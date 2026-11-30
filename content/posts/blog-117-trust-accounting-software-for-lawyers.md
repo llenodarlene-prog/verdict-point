@@ -5,7 +5,7 @@ description: Compare trust accounting software for lawyers by price, three-way r
 slug: /legal-tech/trust-accounting-software-for-lawyers/
 type: blog
 schema: BlogPosting
-draft: true
+draft: false
 tracker_id: Blog:117
 primary_keyword: trust accounting software for lawyers
 cluster: Legal Tech
@@ -13,6 +13,8 @@ launch_silo: Legal Technology Adoption
 silo_role: Supporting
 approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/best-legal-accounting-software/; /legal-tech/billing-software-for-small-law-firms/
 research_record: content/research/blog-117.json
+image: /assets/images/posts/trust-accounting-software-for-lawyers/featured-trust-reconciliation-desk-1600.jpg
+image_alt: Laptop showing a trust account ledger beside a clipboard checklist for trust account reconciliation, a calculator, brass scales, and law books on a desk
 author: Darlene Aberin
 published: 2026-12-04
 publish_time: 16:30
@@ -136,6 +138,8 @@ Whatever tool you choose, the monthly process looks like this:
 Software speeds up steps 2 and 3 and produces the report. A person must still review it and resolve differences. Set a fixed day each month for this work so it never slips.
 
 ## Common Trust Accounting Mistakes
+
+Four errors cause most trust account problems.
 
 ### Depositing Fees Into the Wrong Account
 
