@@ -1,0 +1,33 @@
+<section class="bhc seo" id="calculator" aria-labelledby="case-brief-title" data-calc="case-brief">
+  <div class="bhc-head"><span class="bhc-badge">{{icon:file-description}}</span><div><h2 id="case-brief-title" class="bhc-title">Calculator</h2>
+  <p class="bhc-privacy">{{icon:shield-lock}}Your figures stay in your browser and are not sent to Verdict Point.</p></div></div>
+  <p class="bhc-version">Standard case brief layout, December 7, 2026.</p>
+  <noscript><p class="bhc-noscript">The interactive tool needs JavaScript. The explanation and worked example below work without it.</p></noscript>
+  <div class="bhc-panel">
+    <form class="bhc-form" novalidate>
+      <fieldset class="seo-group"><legend>{{icon:scale}}The Case</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="case-brief-caseName">Case name</label><input id="case-brief-caseName" name="caseName" maxlength="200" aria-describedby="case-brief-caseName-help case-brief-caseName-err"><p class="bhc-note" id="case-brief-caseName-help"></p><p class="bhc-err" id="case-brief-caseName-err"></p></div>
+      <div class="bhc-field"><label for="case-brief-citation">Citation</label><input id="case-brief-citation" name="citation" maxlength="200" aria-describedby="case-brief-citation-help case-brief-citation-err"><p class="bhc-note" id="case-brief-citation-help"></p><p class="bhc-err" id="case-brief-citation-err"></p></div>
+      <div class="bhc-field"><label for="case-brief-court">Court</label><input id="case-brief-court" name="court" maxlength="200" aria-describedby="case-brief-court-help case-brief-court-err"><p class="bhc-note" id="case-brief-court-help"></p><p class="bhc-err" id="case-brief-court-err"></p></div>
+      <div class="bhc-field"><label for="case-brief-year">Year</label><input id="case-brief-year" name="year" maxlength="10" aria-describedby="case-brief-year-help case-brief-year-err"><p class="bhc-note" id="case-brief-year-help"></p><p class="bhc-err" id="case-brief-year-err"></p></div>
+      </div></fieldset>
+      <fieldset class="seo-group"><legend>{{icon:list-details}}The Brief</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="case-brief-facts">Facts</label><textarea id="case-brief-facts" name="facts" rows="4" maxlength="2000" aria-describedby="case-brief-facts-help case-brief-facts-err"></textarea><p class="bhc-note" id="case-brief-facts-help"></p><p class="bhc-err" id="case-brief-facts-err"></p></div>
+      <div class="bhc-field"><label for="case-brief-procedure">Procedural history</label><textarea id="case-brief-procedure" name="procedure" rows="4" maxlength="2000" aria-describedby="case-brief-procedure-help case-brief-procedure-err"></textarea><p class="bhc-note" id="case-brief-procedure-help"></p><p class="bhc-err" id="case-brief-procedure-err"></p></div>
+      <div class="bhc-field"><label for="case-brief-issue">Issue</label><textarea id="case-brief-issue" name="issue" rows="4" maxlength="2000" aria-describedby="case-brief-issue-help case-brief-issue-err"></textarea><p class="bhc-note" id="case-brief-issue-help"></p><p class="bhc-err" id="case-brief-issue-err"></p></div>
+      <div class="bhc-field"><label for="case-brief-holding">Holding</label><textarea id="case-brief-holding" name="holding" rows="4" maxlength="2000" aria-describedby="case-brief-holding-help case-brief-holding-err"></textarea><p class="bhc-note" id="case-brief-holding-help"></p><p class="bhc-err" id="case-brief-holding-err"></p></div>
+      <div class="bhc-field"><label for="case-brief-reasoning">Reasoning</label><textarea id="case-brief-reasoning" name="reasoning" rows="4" maxlength="2000" aria-describedby="case-brief-reasoning-help case-brief-reasoning-err"></textarea><p class="bhc-note" id="case-brief-reasoning-help"></p><p class="bhc-err" id="case-brief-reasoning-err"></p></div>
+      <div class="bhc-field"><label for="case-brief-rule">Rule</label><textarea id="case-brief-rule" name="rule" rows="4" maxlength="2000" aria-describedby="case-brief-rule-help case-brief-rule-err"></textarea><p class="bhc-note" id="case-brief-rule-help"></p><p class="bhc-err" id="case-brief-rule-err"></p></div>
+      <div class="bhc-field"><label for="case-brief-separate">Concurrence or dissent (optional)</label><textarea id="case-brief-separate" name="separate" rows="4" maxlength="2000" aria-describedby="case-brief-separate-help case-brief-separate-err"></textarea><p class="bhc-note" id="case-brief-separate-help"></p><p class="bhc-err" id="case-brief-separate-err"></p></div>
+      <div class="bhc-field"><label for="case-brief-notes">Your notes (optional)</label><textarea id="case-brief-notes" name="notes" rows="4" maxlength="2000" aria-describedby="case-brief-notes-help case-brief-notes-err"></textarea><p class="bhc-note" id="case-brief-notes-help"></p><p class="bhc-err" id="case-brief-notes-err"></p></div>
+      </div></fieldset>
+      <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="clear">{{icon:x}}Clear</button></div>
+    </form>
+    <div class="bhc-result" aria-labelledby="case-brief-result-h"><h3 id="case-brief-result-h" data-result-h tabindex="-1">{{icon:sparkles}}Results</h3><div class="bhc-out" data-out></div>
+      <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy summary</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button></div></div>
+  </div>
+  <details class="ldc-steps" data-steps-wrap hidden><summary>{{icon:list-details}}Show the full breakdown</summary><div data-steps></div></details>
+  <p class="bhc-live" aria-live="polite" data-live></p>
+</section>

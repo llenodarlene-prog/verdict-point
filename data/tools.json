@@ -222,5 +222,53 @@
     "category": "Contracts and Documents",
     "task": "Draft a privacy policy",
     "description": "Draft a plain-English privacy policy for an app or website that covers each item California's online privacy law requires."
+  },
+  {
+    "name": "Statute of Limitations Calculator",
+    "url": "/tools/statute-of-limitations-calculator/",
+    "icon": "calendar-due",
+    "category": "Dates and Deadlines",
+    "task": "Find a Florida filing deadline",
+    "description": "Find the last day to file a Florida civil claim from the date it arose, using the limitation periods in section 95.11, Florida Statutes."
+  },
+  {
+    "name": "Maximum Medical Improvement (MMI) Calculator",
+    "url": "/tools/maximum-medical-improvement-calculator/",
+    "icon": "calendar-check",
+    "category": "Fees and Settlements",
+    "task": "Map Florida benefits around MMI",
+    "description": "Map when Florida temporary workers' comp benefits end and impairment benefits begin, from your benefit start date, MMI date, and rating."
+  },
+  {
+    "name": "Document Review Cost Calculator",
+    "url": "/tools/document-review-cost-calculator/",
+    "icon": "search",
+    "category": "Litigation and Discovery",
+    "task": "Estimate document review cost",
+    "description": "Estimate document review hours, cost, and timeline from your document count, culling rate, review speed, and reviewer rates."
+  },
+  {
+    "name": "Contract Review Cost Calculator",
+    "url": "/tools/contract-review-cost-calculator/",
+    "icon": "file-invoice",
+    "category": "Contracts and Documents",
+    "task": "Compare contract review costs",
+    "description": "Compare the cost of reviewing a batch of contracts by the hour, at a flat fee, or with software that cuts review time."
+  },
+  {
+    "name": "Legal AI Savings Calculator",
+    "url": "/tools/legal-ai-savings-calculator/",
+    "icon": "chart-line",
+    "category": "Software and Technology",
+    "task": "Estimate legal AI savings",
+    "description": "Estimate the hours and dollars a legal AI tool could save your team in a year, net of seat and setup costs, with payback months."
+  },
+  {
+    "name": "Case Brief Generator",
+    "url": "/tools/case-brief-generator/",
+    "icon": "file-description",
+    "category": "Law School and Careers",
+    "task": "Build a case brief",
+    "description": "Turn your notes on a court opinion into a clean case brief with citation, facts, issue, holding, reasoning, and rule."
   }
 ]
