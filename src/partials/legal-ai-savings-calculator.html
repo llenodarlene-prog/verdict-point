@@ -1,0 +1,28 @@
+<section class="bhc seo" id="calculator" aria-labelledby="legal-ai-savings-title" data-calc="legal-ai-savings">
+  <div class="bhc-head"><span class="bhc-badge">{{icon:chart-line}}</span><div><h2 id="legal-ai-savings-title" class="bhc-title">Calculator</h2>
+  <p class="bhc-privacy">{{icon:shield-lock}}Your figures stay in your browser and are not sent to Verdict Point.</p></div></div>
+  <p class="bhc-version">Pure arithmetic on your own figures, December 7, 2026.</p>
+  <noscript><p class="bhc-noscript">The interactive tool needs JavaScript. The explanation and worked example below work without it.</p></noscript>
+  <div class="bhc-panel">
+    <form class="bhc-form" novalidate>
+      <fieldset class="seo-group"><legend>{{icon:clock-hour-4}}Time Saved</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="legal-ai-savings-users">Number of users</label><input id="legal-ai-savings-users" name="users" inputmode="numeric" aria-describedby="legal-ai-savings-users-help legal-ai-savings-users-err"><p class="bhc-note" id="legal-ai-savings-users-help"></p><p class="bhc-err" id="legal-ai-savings-users-err"></p></div>
+      <div class="bhc-field"><label for="legal-ai-savings-adoption">Share who use it regularly (%)</label><input id="legal-ai-savings-adoption" name="adoption" inputmode="decimal" aria-describedby="legal-ai-savings-adoption-help legal-ai-savings-adoption-err"><p class="bhc-note" id="legal-ai-savings-adoption-help"></p><p class="bhc-err" id="legal-ai-savings-adoption-err"></p></div>
+      <div class="bhc-field"><label for="legal-ai-savings-hoursSaved">Hours saved per user each week</label><input id="legal-ai-savings-hoursSaved" name="hoursSaved" inputmode="decimal" aria-describedby="legal-ai-savings-hoursSaved-help legal-ai-savings-hoursSaved-err"><p class="bhc-note" id="legal-ai-savings-hoursSaved-help"></p><p class="bhc-err" id="legal-ai-savings-hoursSaved-err"></p></div>
+      <div class="bhc-field"><label for="legal-ai-savings-weeks">Working weeks a year</label><input id="legal-ai-savings-weeks" name="weeks" inputmode="decimal" aria-describedby="legal-ai-savings-weeks-help legal-ai-savings-weeks-err"><p class="bhc-note" id="legal-ai-savings-weeks-help"></p><p class="bhc-err" id="legal-ai-savings-weeks-err"></p></div>
+      <div class="bhc-field"><label for="legal-ai-savings-value">Value of one hour ($)</label><input id="legal-ai-savings-value" name="value" inputmode="decimal" aria-describedby="legal-ai-savings-value-help legal-ai-savings-value-err"><p class="bhc-note" id="legal-ai-savings-value-help">Your cost per hour, or the rate you could rebill.</p><p class="bhc-err" id="legal-ai-savings-value-err"></p></div>
+      </div></fieldset>
+      <fieldset class="seo-group"><legend>{{icon:report-money}}Tool Cost</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="legal-ai-savings-seatCost">Cost per seat per month ($)</label><input id="legal-ai-savings-seatCost" name="seatCost" inputmode="decimal" aria-describedby="legal-ai-savings-seatCost-help legal-ai-savings-seatCost-err"><p class="bhc-note" id="legal-ai-savings-seatCost-help"></p><p class="bhc-err" id="legal-ai-savings-seatCost-err"></p></div>
+      <div class="bhc-field"><label for="legal-ai-savings-setup">One-time setup and training ($)</label><input id="legal-ai-savings-setup" name="setup" inputmode="decimal" aria-describedby="legal-ai-savings-setup-help legal-ai-savings-setup-err"><p class="bhc-note" id="legal-ai-savings-setup-help"></p><p class="bhc-err" id="legal-ai-savings-setup-err"></p></div>
+      </div></fieldset>
+      <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="clear">{{icon:x}}Clear</button></div>
+    </form>
+    <div class="bhc-result" aria-labelledby="legal-ai-savings-result-h"><h3 id="legal-ai-savings-result-h" data-result-h tabindex="-1">{{icon:sparkles}}Results</h3><div class="bhc-out" data-out></div>
+      <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy summary</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button></div></div>
+  </div>
+  <details class="ldc-steps" data-steps-wrap hidden><summary>{{icon:list-details}}Show the full breakdown</summary><div data-steps></div></details>
+  <p class="bhc-live" aria-live="polite" data-live></p>
+</section>

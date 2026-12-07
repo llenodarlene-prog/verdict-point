@@ -1,0 +1,26 @@
+<section class="bhc seo" id="calculator" aria-labelledby="mmi-title" data-calc="mmi">
+  <div class="bhc-head"><span class="bhc-badge">{{icon:calendar-check}}</span><div><h2 id="mmi-title" class="bhc-title">Calculator</h2>
+  <p class="bhc-privacy">{{icon:shield-lock}}Your figures stay in your browser and are not sent to Verdict Point.</p></div></div>
+  <p class="bhc-version">Florida Statutes s. 440.02(12) and s. 440.15 (2026), reviewed December 7, 2026.</p>
+  <noscript><p class="bhc-noscript">The interactive tool needs JavaScript. The explanation and worked example below work without it.</p></noscript>
+  <div class="bhc-panel">
+    <form class="bhc-form" novalidate>
+      <fieldset class="seo-group"><legend>{{icon:calendar-event}}Key Dates</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="mmi-start">Date temporary benefits began</label><input id="mmi-start" name="start" type="date" aria-describedby="mmi-start-help mmi-start-err"><p class="bhc-note" id="mmi-start-help"></p><p class="bhc-err" id="mmi-start-err"></p></div>
+      <div class="bhc-field"><label for="mmi-mmi">Date of maximum medical improvement</label><input id="mmi-mmi" name="mmi" type="date" aria-describedby="mmi-mmi-help mmi-mmi-err"><p class="bhc-note" id="mmi-mmi-help">From your doctor. Leave blank to see the 104-week limit.</p><p class="bhc-err" id="mmi-mmi-err"></p></div>
+      </div></fieldset>
+      <fieldset class="seo-group"><legend>{{icon:cash}}Impairment Benefits (Optional)</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="mmi-rating">Impairment rating (%)</label><input id="mmi-rating" name="rating" inputmode="decimal" aria-describedby="mmi-rating-help mmi-rating-err"><p class="bhc-note" id="mmi-rating-help">Assigned by the certifying doctor.</p><p class="bhc-err" id="mmi-rating-err"></p></div>
+      <div class="bhc-field"><label for="mmi-aww">Average weekly wage ($)</label><input id="mmi-aww" name="aww" inputmode="decimal" aria-describedby="mmi-aww-help mmi-aww-err"><p class="bhc-note" id="mmi-aww-help"></p><p class="bhc-err" id="mmi-aww-err"></p></div>
+      <div class="bhc-field"><label for="mmi-maxRate">Maximum weekly benefit ($)</label><input id="mmi-maxRate" name="maxRate" inputmode="decimal" aria-describedby="mmi-maxRate-help mmi-maxRate-err"><p class="bhc-note" id="mmi-maxRate-help">$1,358 for 2026 Florida injuries.</p><p class="bhc-err" id="mmi-maxRate-err"></p></div>
+      </div></fieldset>
+      <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="clear">{{icon:x}}Clear</button></div>
+    </form>
+    <div class="bhc-result" aria-labelledby="mmi-result-h"><h3 id="mmi-result-h" data-result-h tabindex="-1">{{icon:sparkles}}Results</h3><div class="bhc-out" data-out></div>
+      <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy summary</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button></div></div>
+  </div>
+  <details class="ldc-steps" data-steps-wrap hidden><summary>{{icon:list-details}}Show the full breakdown</summary><div data-steps></div></details>
+  <p class="bhc-live" aria-live="polite" data-live></p>
+</section>

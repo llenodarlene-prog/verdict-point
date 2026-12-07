@@ -75,4 +75,6 @@ Blocked on owner screenshots (sites block automated access):
 
 Owner-supplied sources added 2026-11-26: #24 California probate mode (Prob. Code 10810), #9 app privacy policy generator (BPC 22575, 22577), Texas impairment benefits (Labor Code 408.061, 408.062, 408.121, 408.126; dollar caps entered by the user until the TDI rate table is supplied), Georgia PPD (34-9-263) and TTD (34-9-261).
 
-Remaining: #3 alimony (states with published formulas), #13 AI legal document generator, #17 bar exam score, #19 statute of limitations, #20 case brief generator, #23 MMI explainer, #26 PFAS tracker, #34 legal AI savings, #35 document review estimator, #37 contract review cost, #40 salary comparison.
+Set of 7 (2026-12-07), built: #19 statute of limitations (FL s. 95.11, s. 95.031), #23 MMI calculator (FL s. 440.02(12), s. 440.15), #35 document review cost, #37 contract review cost, #34 legal AI savings, #20 case brief generator. #3 alimony held: ilga.gov returned 503 and Justia 403 for 750 ILCS 5/504; needs the live statute or an owner copy.
+
+Remaining: #3 alimony (pending source), #13 AI legal document generator (template-based), #17 bar exam score, #26 PFAS tracker, #40 salary comparison.

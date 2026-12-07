@@ -1,0 +1,27 @@
+<section class="bhc seo" id="calculator" aria-labelledby="contract-review-cost-title" data-calc="contract-review-cost">
+  <div class="bhc-head"><span class="bhc-badge">{{icon:file-invoice}}</span><div><h2 id="contract-review-cost-title" class="bhc-title">Calculator</h2>
+  <p class="bhc-privacy">{{icon:shield-lock}}Your figures stay in your browser and are not sent to Verdict Point.</p></div></div>
+  <p class="bhc-version">Pure arithmetic on your own figures, December 7, 2026.</p>
+  <noscript><p class="bhc-noscript">The interactive tool needs JavaScript. The explanation and worked example below work without it.</p></noscript>
+  <div class="bhc-panel">
+    <form class="bhc-form" novalidate>
+      <fieldset class="seo-group"><legend>{{icon:file-description}}Contracts</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="contract-review-cost-contracts">Number of contracts</label><input id="contract-review-cost-contracts" name="contracts" inputmode="decimal" aria-describedby="contract-review-cost-contracts-help contract-review-cost-contracts-err"><p class="bhc-note" id="contract-review-cost-contracts-help"></p><p class="bhc-err" id="contract-review-cost-contracts-err"></p></div>
+      <div class="bhc-field"><label for="contract-review-cost-hours">Review hours per contract</label><input id="contract-review-cost-hours" name="hours" inputmode="decimal" aria-describedby="contract-review-cost-hours-help contract-review-cost-hours-err"><p class="bhc-note" id="contract-review-cost-hours-help"></p><p class="bhc-err" id="contract-review-cost-hours-err"></p></div>
+      <div class="bhc-field"><label for="contract-review-cost-rate">Hourly rate ($)</label><input id="contract-review-cost-rate" name="rate" inputmode="decimal" aria-describedby="contract-review-cost-rate-help contract-review-cost-rate-err"><p class="bhc-note" id="contract-review-cost-rate-help"></p><p class="bhc-err" id="contract-review-cost-rate-err"></p></div>
+      </div></fieldset>
+      <fieldset class="seo-group"><legend>{{icon:scale}}Alternatives (Optional)</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="contract-review-cost-flatFee">Flat fee per contract ($)</label><input id="contract-review-cost-flatFee" name="flatFee" inputmode="decimal" aria-describedby="contract-review-cost-flatFee-help contract-review-cost-flatFee-err"><p class="bhc-note" id="contract-review-cost-flatFee-help"></p><p class="bhc-err" id="contract-review-cost-flatFee-err"></p></div>
+      <div class="bhc-field"><label for="contract-review-cost-timeSaved">Time saved with software (%)</label><input id="contract-review-cost-timeSaved" name="timeSaved" inputmode="decimal" aria-describedby="contract-review-cost-timeSaved-help contract-review-cost-timeSaved-err"><p class="bhc-note" id="contract-review-cost-timeSaved-help"></p><p class="bhc-err" id="contract-review-cost-timeSaved-err"></p></div>
+      <div class="bhc-field"><label for="contract-review-cost-toolCost">Software cost for the batch ($)</label><input id="contract-review-cost-toolCost" name="toolCost" inputmode="decimal" aria-describedby="contract-review-cost-toolCost-help contract-review-cost-toolCost-err"><p class="bhc-note" id="contract-review-cost-toolCost-help"></p><p class="bhc-err" id="contract-review-cost-toolCost-err"></p></div>
+      </div></fieldset>
+      <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="clear">{{icon:x}}Clear</button></div>
+    </form>
+    <div class="bhc-result" aria-labelledby="contract-review-cost-result-h"><h3 id="contract-review-cost-result-h" data-result-h tabindex="-1">{{icon:sparkles}}Results</h3><div class="bhc-out" data-out></div>
+      <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy summary</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button></div></div>
+  </div>
+  <details class="ldc-steps" data-steps-wrap hidden><summary>{{icon:list-details}}Show the full breakdown</summary><div data-steps></div></details>
+  <p class="bhc-live" aria-live="polite" data-live></p>
+</section>
