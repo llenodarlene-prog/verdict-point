@@ -1,0 +1,29 @@
+<section class="bhc seo" id="calculator" aria-labelledby="doc-review-title" data-calc="doc-review">
+  <div class="bhc-head"><span class="bhc-badge">{{icon:search}}</span><div><h2 id="doc-review-title" class="bhc-title">Calculator</h2>
+  <p class="bhc-privacy">{{icon:shield-lock}}Your figures stay in your browser and are not sent to Verdict Point.</p></div></div>
+  <p class="bhc-version">Pure arithmetic on your own figures, December 7, 2026.</p>
+  <noscript><p class="bhc-noscript">The interactive tool needs JavaScript. The explanation and worked example below work without it.</p></noscript>
+  <div class="bhc-panel">
+    <form class="bhc-form" novalidate>
+      <fieldset class="seo-group"><legend>{{icon:search}}Documents</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="doc-review-docs">Documents collected</label><input id="doc-review-docs" name="docs" inputmode="decimal" aria-describedby="doc-review-docs-help doc-review-docs-err"><p class="bhc-note" id="doc-review-docs-help"></p><p class="bhc-err" id="doc-review-docs-err"></p></div>
+      <div class="bhc-field"><label for="doc-review-cull">Culled before review (%)</label><input id="doc-review-cull" name="cull" inputmode="decimal" aria-describedby="doc-review-cull-help doc-review-cull-err"><p class="bhc-note" id="doc-review-cull-help">Removed by search terms, dedupe, or filters.</p><p class="bhc-err" id="doc-review-cull-err"></p></div>
+      <div class="bhc-field"><label for="doc-review-speed">Documents reviewed per hour</label><input id="doc-review-speed" name="speed" inputmode="decimal" aria-describedby="doc-review-speed-help doc-review-speed-err"><p class="bhc-note" id="doc-review-speed-help"></p><p class="bhc-err" id="doc-review-speed-err"></p></div>
+      </div></fieldset>
+      <fieldset class="seo-group"><legend>{{icon:users}}Rates and Team</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="doc-review-rate">First-pass rate per hour ($)</label><input id="doc-review-rate" name="rate" inputmode="decimal" aria-describedby="doc-review-rate-help doc-review-rate-err"><p class="bhc-note" id="doc-review-rate-help"></p><p class="bhc-err" id="doc-review-rate-err"></p></div>
+      <div class="bhc-field"><label for="doc-review-qcPct">Quality-control review (% of hours)</label><input id="doc-review-qcPct" name="qcPct" inputmode="decimal" aria-describedby="doc-review-qcPct-help doc-review-qcPct-err"><p class="bhc-note" id="doc-review-qcPct-help"></p><p class="bhc-err" id="doc-review-qcPct-err"></p></div>
+      <div class="bhc-field"><label for="doc-review-qcRate">Quality-control rate per hour ($)</label><input id="doc-review-qcRate" name="qcRate" inputmode="decimal" aria-describedby="doc-review-qcRate-help doc-review-qcRate-err"><p class="bhc-note" id="doc-review-qcRate-help"></p><p class="bhc-err" id="doc-review-qcRate-err"></p></div>
+      <div class="bhc-field"><label for="doc-review-reviewers">Number of reviewers</label><input id="doc-review-reviewers" name="reviewers" inputmode="numeric" aria-describedby="doc-review-reviewers-help doc-review-reviewers-err"><p class="bhc-note" id="doc-review-reviewers-help"></p><p class="bhc-err" id="doc-review-reviewers-err"></p></div>
+      <div class="bhc-field"><label for="doc-review-hoursPerDay">Review hours per day each</label><input id="doc-review-hoursPerDay" name="hoursPerDay" inputmode="decimal" aria-describedby="doc-review-hoursPerDay-help doc-review-hoursPerDay-err"><p class="bhc-note" id="doc-review-hoursPerDay-help"></p><p class="bhc-err" id="doc-review-hoursPerDay-err"></p></div>
+      </div></fieldset>
+      <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="clear">{{icon:x}}Clear</button></div>
+    </form>
+    <div class="bhc-result" aria-labelledby="doc-review-result-h"><h3 id="doc-review-result-h" data-result-h tabindex="-1">{{icon:sparkles}}Results</h3><div class="bhc-out" data-out></div>
+      <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy summary</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button></div></div>
+  </div>
+  <details class="ldc-steps" data-steps-wrap hidden><summary>{{icon:list-details}}Show the full breakdown</summary><div data-steps></div></details>
+  <p class="bhc-live" aria-live="polite" data-live></p>
+</section>
