@@ -270,5 +270,37 @@
     "category": "Law School and Careers",
     "task": "Build a case brief",
     "description": "Turn your notes on a court opinion into a clean case brief with citation, facts, issue, holding, reasoning, and rule."
+  },
+  {
+    "name": "Legal Document Generator",
+    "url": "/tools/legal-document-generator/",
+    "icon": "file-description",
+    "category": "Contracts and Documents",
+    "task": "Draft a simple legal document",
+    "description": "Draft a cease and desist letter or a bill of sale from a plain-English template, then copy or print it to review and sign."
+  },
+  {
+    "name": "UBE Score Calculator",
+    "url": "/tools/ube-score-calculator/",
+    "icon": "chart-bar",
+    "category": "Law School and Careers",
+    "task": "Estimate a UBE score",
+    "description": "Estimate your Uniform Bar Exam total from scaled MBE, MEE, and MPT scores, and see which jurisdictions' minimum passing scores it meets."
+  },
+  {
+    "name": "Lawyer Salary Comparison Calculator",
+    "url": "/tools/lawyer-salary-comparison/",
+    "icon": "chart-bar",
+    "category": "Law School and Careers",
+    "task": "Compare a legal salary",
+    "description": "Compare a lawyer or paralegal salary with national BLS pay data for May 2025, including the median, 10th and 90th percentiles, and industry medians."
+  },
+  {
+    "name": "PFAS Water and Claim Checker",
+    "url": "/tools/pfas-water-claim-checker/",
+    "icon": "search",
+    "category": "Fees and Settlements",
+    "task": "Check PFAS water results",
+    "description": "Compare PFAS results from your water report with EPA's 2024 limits, see the health effects ATSDR links to PFAS, and find where AFFF lawsuits are filed."
   }
 ]

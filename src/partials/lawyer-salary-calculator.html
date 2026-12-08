@@ -1,0 +1,21 @@
+<section class="bhc seo" id="calculator" aria-labelledby="lawyer-salary-title" data-calc="lawyer-salary">
+  <div class="bhc-head"><span class="bhc-badge">{{icon:chart-bar}}</span><div><h2 id="lawyer-salary-title" class="bhc-title">Calculator</h2>
+  <p class="bhc-privacy">{{icon:shield-lock}}Your figures stay in your browser and are not sent to Verdict Point.</p></div></div>
+  <p class="bhc-version">BLS Occupational Outlook Handbook, May 2025 data, reviewed December 8, 2026.</p>
+  <noscript><p class="bhc-noscript">The interactive tool needs JavaScript. The explanation and worked example below work without it.</p></noscript>
+  <div class="bhc-panel">
+    <form class="bhc-form" novalidate>
+      <fieldset class="seo-group"><legend>{{icon:cash}}Your Pay</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="lawyer-salary-role">Role</label><select id="lawyer-salary-role" name="role" aria-describedby="lawyer-salary-role-help"><option value="lawyer">Lawyer</option><option value="paralegal">Paralegal or legal assistant</option></select><p class="bhc-note" id="lawyer-salary-role-help"></p><p class="bhc-err" id="lawyer-salary-role-err"></p></div>
+      <div class="bhc-field"><label for="lawyer-salary-salary">Annual salary ($)</label><input id="lawyer-salary-salary" name="salary" inputmode="decimal" aria-describedby="lawyer-salary-salary-help lawyer-salary-salary-err"><p class="bhc-note" id="lawyer-salary-salary-help"></p><p class="bhc-err" id="lawyer-salary-salary-err"></p></div>
+      <div class="bhc-field"><label for="lawyer-salary-industry">Industry (optional)</label><select id="lawyer-salary-industry" name="industry" aria-describedby="lawyer-salary-industry-help"><option value="">National only</option><option value="Federal government">Federal government</option><option value="Federal government, excluding postal service">Federal government, excluding postal service</option><option value="Finance and insurance">Finance and insurance</option><option value="Legal services">Legal services</option><option value="Local government, excluding education and hospitals">Local government, excluding education and hospitals</option><option value="State government, excluding education and hospitals">State government, excluding education and hospitals</option></select><p class="bhc-note" id="lawyer-salary-industry-help"></p><p class="bhc-err" id="lawyer-salary-industry-err"></p></div>
+      </div></fieldset>
+      <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="clear">{{icon:x}}Clear</button></div>
+    </form>
+    <div class="bhc-result" aria-labelledby="lawyer-salary-result-h"><h3 id="lawyer-salary-result-h" data-result-h tabindex="-1">{{icon:sparkles}}Results</h3><div class="bhc-out" data-out></div>
+      <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy summary</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button></div></div>
+  </div>
+  <details class="ldc-steps" data-steps-wrap hidden><summary>{{icon:list-details}}Show the full breakdown</summary><div data-steps></div></details>
+  <p class="bhc-live" aria-live="polite" data-live></p>
+</section>
