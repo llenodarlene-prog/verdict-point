@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-18
+modified: 2026-12-08
 ---
 
 # Law Firm KPI Calculator for Utilization and Realization
@@ -74,7 +74,7 @@ These figures are invented to show the arithmetic. They are not benchmarks or ty
 
 The calculator does not grade results, because a useful benchmark depends on practice area, firm size, billing model, and region. Compare a result with your own earlier periods, or with a published survey whose definitions match yours. Billing and collection figures from industry surveys are collected in [law firm billing statistics](/law-firms/law-firm-billing-statistics/).
 
-To work out the billable hours that feed these metrics, use the [billable hours calculator](/tools/billable-hours-calculator/).
+To work out the billable hours that feed these metrics, use the [billable hours calculator](/tools/billable-hours-calculator/). To find the hours you need just to cover costs, use the [law firm break-even calculator](/tools/law-firm-break-even-calculator/).
 
 ## Frequently Asked Questions
 

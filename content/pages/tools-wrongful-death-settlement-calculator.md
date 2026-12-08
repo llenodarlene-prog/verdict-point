@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-25
+modified: 2026-12-08
 ---
 
 # Wrongful Death Settlement Calculator
@@ -46,6 +46,7 @@ A family lost $45,000 a year in support for an estimated 20 years. At a 3% disco
 
 - **Not a prediction.** Every amount is your own input.
 - **Discount rates** used by economists and courts vary.
+- **Filing deadline.** Florida generally allows 2 years to bring a wrongful death action. Check the date with the [statute of limitations calculator](/tools/statute-of-limitations-calculator/).
 - **Not legal advice.** Wrongful death claims are complex, and a lawyer can explain who may recover.
 
 ## Frequently Asked Questions

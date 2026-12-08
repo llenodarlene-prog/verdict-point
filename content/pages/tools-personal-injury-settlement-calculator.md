@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-25
+modified: 2026-12-08
 ---
 
 # Personal Injury Settlement Calculator
@@ -49,7 +49,7 @@ A Florida driver has a knee injury with $24,000 in medical bills, $18,000 in est
 - **Other states.** Fault rules differ. Choose "Another state" for a simple percentage reduction.
 - **Not legal advice.** Talk to a personal injury lawyer about your claim.
 
-For crash claims, the [car accident settlement calculator](/tools/car-accident-settlement-calculator/) adds vehicle damage. The [contingency fee calculator](/tools/contingency-fee-calculator/) shows how a lawyer's share works.
+For crash claims, the [car accident settlement calculator](/tools/car-accident-settlement-calculator/) adds vehicle damage. The [contingency fee calculator](/tools/contingency-fee-calculator/) shows how a lawyer's share works, and the [statute of limitations calculator](/tools/statute-of-limitations-calculator/) shows how long you have to file in Florida.
 
 ## Frequently Asked Questions
 

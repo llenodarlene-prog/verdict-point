@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-07
+modified: 2026-12-08
 ---
 
 # eDiscovery Cost Calculator: Per-GB, Per-User, and Per-Case Pricing
@@ -35,6 +35,8 @@ Culling matters most in the per-GB model. The calculator lets you remove a share
 - **Per user:** price per user × reviewers × months.
 - **Per-case tier:** tier price × months.
 - **Cost per GB:** total cost ÷ starting data.
+
+These figures cover hosting and processing, not reviewer time. Estimate the review labor with the [document review cost calculator](/tools/document-review-cost-calculator/).
 
 ## Worked Example
 

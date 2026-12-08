@@ -10,7 +10,7 @@ parent: /tools/
 parent_label: Tools
 tools_hub: true
 draft: false
-modified: 2026-11-18
+modified: 2026-12-08
 ---
 
 # Settlement Calculators
@@ -32,6 +32,12 @@ Fees and Settlements
 
 - After a crash, start with the [car accident settlement calculator](/tools/car-accident-settlement-calculator/).
 - After losing a job, use the [wrongful termination settlement calculator](/tools/wrongful-termination-settlement-calculator/).
+- For other injuries, use the [personal injury settlement calculator](/tools/personal-injury-settlement-calculator/), or the [dog bite settlement calculator](/tools/dog-bite-settlement-calculator/) for animal attacks.
+- After a family member's death, the [wrongful death settlement calculator](/tools/wrongful-death-settlement-calculator/) lists each survivor's damages.
+- For discrimination or harassment claims, the [EEOC settlement calculator](/tools/eeoc-settlement-calculator/) checks the charge deadline and federal caps.
+- After a work injury, the [workers comp calculator](/tools/workers-comp-calculator/) covers wage benefits, and the [MMI calculator](/tools/maximum-medical-improvement-calculator/) maps when impairment benefits begin.
+- For PFAS exposure, the [PFAS water and claim checker](/tools/pfas-water-claim-checker/) compares water results with EPA limits. It gives no payout figure.
+- Before relying on any estimate, check your Florida filing deadline with the [statute of limitations calculator](/tools/statute-of-limitations-calculator/).
 - To compare fee arrangements on any recovery, use the [contingency fee calculator](/tools/contingency-fee-calculator/).
 
-More settlement tools will be added here as they are built and checked against primary sources. All tools are listed on the [tools page](/tools/).
+All tools are listed on the [tools page](/tools/).

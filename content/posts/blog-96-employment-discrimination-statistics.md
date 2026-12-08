@@ -18,7 +18,7 @@ image_alt: A diverse group of professionals, including a wheelchair user, walkin
 author: Darlene Aberin
 published: 2026-11-18
 publish_time: 16:25
-modified: 2026-11-13
+modified: 2026-12-08
 ---
 
 # Employment Discrimination Statistics: EEOC Charges and Outcomes
@@ -62,7 +62,7 @@ The table's notes say the sum across bases will exceed the actual total, because
 
 Retaliation charges rose by 12,049 in one year, from 42,301 to 54,350, by our calculation. That moved retaliation from 47.8% of charges to 61.6%, even though total charges barely changed.
 
-Retaliation means an employer punished a worker for a protected act, such as complaining about discrimination or joining an investigation. It often travels with another claim. A worker who reports harassment and is then fired may file a charge citing both.
+Retaliation means an employer punished a worker for a protected act, such as complaining about discrimination or joining an investigation. It often travels with another claim. A worker who [reports harassment](/legal/workplace-harassment-statistics/) and is then fired may file a charge citing both.
 
 The table shows the jump but does not explain it. A change in how charges are taken or coded could play a part, as could real changes in workplace behavior. Treat the one-year swing with care until more years confirm it.
 

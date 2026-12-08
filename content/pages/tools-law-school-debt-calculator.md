@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-25
+modified: 2026-12-08
 ---
 
 # Law School Debt Calculator
@@ -41,7 +41,7 @@ Federal loan rates, fees, and borrowing limits change. Check [studentaid.gov](ht
 - **Origination fees** are not included.
 - **Private loans** may have variable rates.
 
-Compare offers with the [law school scholarship calculator](/tools/law-school-scholarship-calculator/), and estimate your score with the [LSAT score calculator](/tools/lsat-score-calculator/).
+Compare offers with the [law school scholarship calculator](/tools/law-school-scholarship-calculator/), and estimate your score with the [LSAT score calculator](/tools/lsat-score-calculator/). To weigh the debt against likely pay, see the [lawyer salary comparison](/tools/lawyer-salary-comparison/).
 
 ## Frequently Asked Questions
 

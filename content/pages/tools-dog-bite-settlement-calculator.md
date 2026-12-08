@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-25
+modified: 2026-12-08
 ---
 
 # Dog Bite Settlement Calculator
@@ -42,7 +42,7 @@ A Florida adult is bitten while lawfully on a neighbor's property. They have $6,
 - **Other states** may require proof that the owner knew the dog was dangerous.
 - **Not legal advice.** Homeowner's or renter's insurance often pays these claims, and a lawyer can review the policy.
 
-The [personal injury settlement calculator](/tools/personal-injury-settlement-calculator/) covers other injuries.
+The [personal injury settlement calculator](/tools/personal-injury-settlement-calculator/) covers other injuries, and the [statute of limitations calculator](/tools/statute-of-limitations-calculator/) shows Florida filing deadlines.
 
 ## Frequently Asked Questions
 

@@ -11,13 +11,13 @@ primary_keyword: legal accounting software
 cluster: Legal Tech
 launch_silo: Legal Technology Adoption
 silo_role: Supporting
-approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/best-legal-billing-software/
+approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/best-legal-billing-software/; /legal-tech/trust-accounting-software-for-lawyers/
 research_record: content/research/blog-74.json
 image: /assets/images/posts/best-legal-accounting-software/featured-trust-balances-review-1600.jpg
 image_alt: Four legal professionals in a conference room reviewing financial charts and ledger summaries on a large wall screen
 author: Darlene Aberin
 published: 2026-11-07
-modified: 2026-11-05
+modified: 2026-12-08
 ---
 
 # 8 Best Legal Accounting Software Platforms for Law Firms
@@ -30,7 +30,7 @@ No vendor paid to be included. We checked product facts and prices against offic
 
 ## Key Takeaways
 
-- **Pick the Model First:** Decide whether you need a full general ledger or a trust-specific control layer.
+- **Pick the Model First:** Decide whether you need a full general ledger or [a trust-specific control layer](/legal-tech/trust-accounting-software-for-lawyers/).
 - **Test Real Reconciliations:** Run three-way reconciliation with your actual account structure, not demo data.
 - **Price the Whole Project:** Add setup, migration, payments, integrations, and training to license fees.
 - **Probe the Hard Cases:** Ask how the system handles negative client balances, uncleared funds, and corrections.

@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-26
+modified: 2026-12-08
 ---
 
 # Workers Comp Calculator
@@ -72,7 +72,7 @@ A worker injured in 2026 earned an average weekly wage of $1,000. They could not
 ## Limits of the Calculator
 
 - **Florida, Georgia, and Texas only.** We add a state only after reading its statute directly. The Texas waiting period is not modeled.
-- **Temporary benefits only.** Permanent impairment is paid separately. Use the [impairment rating payout calculator](/tools/impairment-rating-payout-calculator/) for that part.
+- **Temporary benefits only.** Permanent impairment is paid separately. Use the [impairment rating payout calculator](/tools/impairment-rating-payout-calculator/) for that part, and the [MMI calculator](/tools/maximum-medical-improvement-calculator/) to see when temporary benefits end.
 - **Week-by-week changes.** Partial benefits are compared weekly. If your earnings change from week to week, run the calculator for each stretch.
 - **Not a settlement value.** The estimate leaves out medical benefits, settlements, attorney fees, and offsets.
 - **Not legal advice.** Confirm your figures with the carrier or a workers' compensation attorney.
