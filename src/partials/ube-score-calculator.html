@@ -1,0 +1,25 @@
+<section class="bhc seo" id="calculator" aria-labelledby="ube-score-title" data-calc="ube-score">
+  <div class="bhc-head"><span class="bhc-badge">{{icon:chart-bar}}</span><div><h2 id="ube-score-title" class="bhc-title">Calculator</h2>
+  <p class="bhc-privacy">{{icon:shield-lock}}Your figures stay in your browser and are not sent to Verdict Point.</p></div></div>
+  <p class="bhc-version">NCBE weights and minimum scores, reviewed December 8, 2026.</p>
+  <noscript><p class="bhc-noscript">The interactive tool needs JavaScript. The explanation and worked example below work without it.</p></noscript>
+  <div class="bhc-panel">
+    <form class="bhc-form" novalidate>
+      <fieldset class="seo-group"><legend>{{icon:list-details}}Scaled Scores</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="ube-score-mbe">MBE scaled score</label><input id="ube-score-mbe" name="mbe" inputmode="decimal" aria-describedby="ube-score-mbe-help ube-score-mbe-err"><p class="bhc-note" id="ube-score-mbe-help">Out of about 200.</p><p class="bhc-err" id="ube-score-mbe-err"></p></div>
+      <div class="bhc-field"><label for="ube-score-mee">MEE scaled score</label><input id="ube-score-mee" name="mee" inputmode="decimal" aria-describedby="ube-score-mee-help ube-score-mee-err"><p class="bhc-note" id="ube-score-mee-help">On the MBE scale.</p><p class="bhc-err" id="ube-score-mee-err"></p></div>
+      <div class="bhc-field"><label for="ube-score-mpt">MPT scaled score</label><input id="ube-score-mpt" name="mpt" inputmode="decimal" aria-describedby="ube-score-mpt-help ube-score-mpt-err"><p class="bhc-note" id="ube-score-mpt-help">On the MBE scale.</p><p class="bhc-err" id="ube-score-mpt-err"></p></div>
+      </div></fieldset>
+      <fieldset class="seo-group"><legend>{{icon:scale}}Jurisdiction (Optional)</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="ube-score-jurisdiction">Jurisdiction</label><select id="ube-score-jurisdiction" name="jurisdiction" aria-describedby="ube-score-jurisdiction-help"><option value="">Choose one</option><option value="Alabama">Alabama</option><option value="Alaska">Alaska</option><option value="Arizona">Arizona</option><option value="Arkansas">Arkansas</option><option value="Colorado">Colorado</option><option value="Connecticut">Connecticut</option><option value="District of Columbia">District of Columbia</option><option value="Idaho">Idaho</option><option value="Illinois">Illinois</option><option value="Indiana">Indiana</option><option value="Iowa">Iowa</option><option value="Kansas">Kansas</option><option value="Kentucky">Kentucky</option><option value="Maine">Maine</option><option value="Maryland">Maryland</option><option value="Massachusetts">Massachusetts</option><option value="Michigan">Michigan</option><option value="Minnesota">Minnesota</option><option value="Missouri">Missouri</option><option value="Montana">Montana</option><option value="Nebraska">Nebraska</option><option value="New Hampshire">New Hampshire</option><option value="New Jersey">New Jersey</option><option value="New Mexico">New Mexico</option><option value="New York">New York</option><option value="North Carolina">North Carolina</option><option value="North Dakota">North Dakota</option><option value="Ohio">Ohio</option><option value="Oklahoma">Oklahoma</option><option value="Oregon">Oregon</option><option value="Pennsylvania">Pennsylvania</option><option value="Rhode Island">Rhode Island</option><option value="South Carolina">South Carolina</option><option value="Tennessee">Tennessee</option><option value="Texas">Texas</option><option value="Utah">Utah</option><option value="Vermont">Vermont</option><option value="Virgin Islands">Virgin Islands</option><option value="Washington">Washington</option><option value="West Virginia">West Virginia</option><option value="Wyoming">Wyoming</option></select><p class="bhc-note" id="ube-score-jurisdiction-help"></p><p class="bhc-err" id="ube-score-jurisdiction-err"></p></div>
+      </div></fieldset>
+      <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="clear">{{icon:x}}Clear</button></div>
+    </form>
+    <div class="bhc-result" aria-labelledby="ube-score-result-h"><h3 id="ube-score-result-h" data-result-h tabindex="-1">{{icon:sparkles}}Results</h3><div class="bhc-out" data-out></div>
+      <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy summary</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button></div></div>
+  </div>
+  <details class="ldc-steps" data-steps-wrap hidden><summary>{{icon:list-details}}Show the full breakdown</summary><div data-steps></div></details>
+  <p class="bhc-live" aria-live="polite" data-live></p>
+</section>

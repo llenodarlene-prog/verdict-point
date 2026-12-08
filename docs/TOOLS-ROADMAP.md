@@ -77,4 +77,6 @@ Owner-supplied sources added 2026-11-26: #24 California probate mode (Prob. Code
 
 Set of 7 (2026-12-07), built: #19 statute of limitations (FL s. 95.11, s. 95.031), #23 MMI calculator (FL s. 440.02(12), s. 440.15), #35 document review cost, #37 contract review cost, #34 legal AI savings, #20 case brief generator. #3 alimony held: ilga.gov returned 503 and Justia 403 for 750 ILCS 5/504; needs the live statute or an owner copy.
 
-Remaining: #3 alimony (pending source), #13 AI legal document generator (template-based), #17 bar exam score, #26 PFAS tracker, #40 salary comparison.
+Set of 4 (2026-12-08): #13 legal document generator (template-based, no AI; cease and desist letter and bill of sale), #17 UBE score calculator (NCBE weights, minimum scores, transfer limits), #40 lawyer salary comparison (BLS OOH May 2025), #26 PFAS water and claim checker (EPA 2024 MCLs and May 2026 proposals, ATSDR health effects, D.S.C. MDL 2873; no payout).
+
+Remaining: #3 alimony (ilga.gov 503 again 2026-12-08; needs the statute text).
