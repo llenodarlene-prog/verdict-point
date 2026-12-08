@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-26
+modified: 2026-12-08
 ---
 
 # App Privacy Policy Generator
@@ -62,7 +62,7 @@ A fitness app collects names, email addresses, usage data, and payment details. 
 - **Your answers must be accurate.** A policy that does not match what your service really does can create legal risk of its own.
 - **Not legal advice.** Have a lawyer review the draft before you publish.
 
-If you are drafting other agreements, see the [NDA generator](/tools/nda-generator/) and the [service contract generator](/tools/service-contract-generator/).
+If you are drafting other agreements, see the [NDA generator](/tools/nda-generator/), the [service contract generator](/tools/service-contract-generator/), and the [legal document generator](/tools/legal-document-generator/).
 
 ## Frequently Asked Questions
 

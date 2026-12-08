@@ -1132,7 +1132,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Measuring Law Firm Speed to Lead\". Reader needs an explanation of the named business, process or behavior. Intent is inferred from the query; no positive volume estimate is available.",
     "no_data_publish_decision": "Hold for parent-topic review; do not publish separately until intent is resolved. Prior decision: Merge into stronger parent topic unless SERP shows a clear standalone opportunity.",
     "url_slug": "/law-firms/law-firm-speed-to-lead/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-client-acquisition-statistics/; /legal-tech/legal-technology-statistics/; /legal-tech/mycase-legal-software/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-client-acquisition-statistics/; /legal-tech/legal-technology-statistics/; /legal-tech/mycase-legal-software/; /legal-tech/virtual-receptionist-for-law-firms/",
     "seo_title": "Law Firm Speed to Lead: Measure Useful Response Time",
     "meta_description": "Measure law firm speed to lead with separate acknowledgment and useful-response clocks, visible unanswered inquiries, and realistic coverage rules.",
     "launch_silo": "Client Acquisition & Economics",
@@ -1143,7 +1143,8 @@
     "internal_link_targets": [
       "/law-firms/law-firm-client-acquisition-statistics/",
       "/legal-tech/legal-technology-statistics/",
-      "/legal-tech/mycase-legal-software/"
+      "/legal-tech/mycase-legal-software/",
+      "/legal-tech/virtual-receptionist-for-law-firms/"
     ]
   },
   {
@@ -1805,7 +1806,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks types of lawyers as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal/types-of-lawyers/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/",
     "seo_title": "Types of Lawyers: 15 Practice Areas and What They Do",
     "meta_description": "Fifteen types of lawyers by practice area, from corporate and litigation to immigration and tax, plus how employment settings and workforce data fit in.",
     "launch_silo": "Legal Careers & Compensation",
@@ -1816,7 +1817,9 @@
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/lawyer-vs-attorney/",
-      "/legal-business/in-house-counsel/"
+      "/legal-business/in-house-counsel/",
+      "/legal/us-divorce-statistics/",
+      "/legal/patent-litigation-statistics/"
     ]
   },
   {
@@ -2315,7 +2318,7 @@
     "intent_rationale": "Ubersuggest marks legal accounting software as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-04.",
     "url_slug": "/legal-tech/best-legal-accounting-software/",
-    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-legal-billing-software/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-legal-billing-software/; /legal-tech/trust-accounting-software-for-lawyers/",
     "seo_title": "8 Best Legal Accounting Software Platforms for 2026",
     "meta_description": "Compare eight legal accounting software platforms by trust controls, general ledger, billing links, integrations, published pricing, and law firm fit.",
     "launch_silo": "Legal Technology Adoption",
@@ -2325,7 +2328,8 @@
     "content_number": "74",
     "internal_link_targets": [
       "/legal-tech/legal-technology-statistics/",
-      "/legal-tech/best-legal-billing-software/"
+      "/legal-tech/best-legal-billing-software/",
+      "/legal-tech/trust-accounting-software-for-lawyers/"
     ]
   },
   {

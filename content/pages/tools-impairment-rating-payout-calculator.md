@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-26
+modified: 2026-12-08
 ---
 
 # Impairment Rating Payout Calculator
@@ -98,7 +98,7 @@ If the worker earned their full wage for 10 of those weeks, those weeks pay $300
 - **Not a settlement value.** The estimate leaves out lump-sum settlements, attorney fees, offsets, and permanent total disability.
 - **Not legal advice.** Confirm your figures with the carrier or a workers' compensation attorney.
 
-To compare other claim types, try the [car accident settlement calculator](/tools/car-accident-settlement-calculator/), or check how a lawyer's share works with the [contingency fee calculator](/tools/contingency-fee-calculator/).
+To see when impairment benefits start after maximum medical improvement, use the [MMI calculator](/tools/maximum-medical-improvement-calculator/). To compare other claim types, try the [car accident settlement calculator](/tools/car-accident-settlement-calculator/), or check how a lawyer's share works with the [contingency fee calculator](/tools/contingency-fee-calculator/).
 
 ## Frequently Asked Questions
 

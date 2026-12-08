@@ -1194,7 +1194,8 @@
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/mycase-legal-software/",
       "/law-firms/law-firm-intake-process/",
-      "/legal-marketing/law-firm-marketing-statistics/"
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-tech/virtual-receptionist-for-law-firms/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1765,7 +1766,9 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/lawyer-vs-attorney/",
-      "/legal-business/in-house-counsel/"
+      "/legal-business/in-house-counsel/",
+      "/legal/us-divorce-statistics/",
+      "/legal/patent-litigation-statistics/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2194,7 +2197,8 @@
     "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
-      "/legal-tech/best-legal-billing-software/"
+      "/legal-tech/best-legal-billing-software/",
+      "/legal-tech/trust-accounting-software-for-lawyers/"
     ],
     "natural_anchor_concepts": [
       {

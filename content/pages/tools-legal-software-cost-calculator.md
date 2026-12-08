@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-18
+modified: 2026-12-08
 ---
 
 # Legal Software Cost Calculator for Law Firms
@@ -65,7 +65,7 @@ Option A costs $4,640 less than Option C over three years. Option B looks only $
 - **Connected products:** a separate accounting or payment subscription the plan depends on.
 - **One-time work:** setup, migration, and training quotes.
 
-Payment processing fees are left out on purpose, because they depend on how much you collect. Model them with the [payment processing fee calculator](/tools/payment-processing-fee-calculator/).
+Payment processing fees are left out on purpose, because they depend on how much you collect. Model them with the [payment processing fee calculator](/tools/payment-processing-fee-calculator/). To weigh an AI tool's time savings against its price, use the [legal AI savings calculator](/tools/legal-ai-savings-calculator/).
 
 ## Limits of the Model
 

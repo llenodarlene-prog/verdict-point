@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-25
+modified: 2026-12-08
 ---
 
 # Demand Letter Generator
@@ -46,7 +46,7 @@ A tenant moved out on October 31, 2026, and her $1,850 security deposit was not 
 - **Collecting someone else's consumer debt** can bring in federal debt collection rules, so ask a lawyer.
 - **Not legal advice.**
 
-To set your court deadlines, try the [legal deadline calculator](/tools/legal-deadline-calculator/).
+If you want someone to stop a behavior rather than pay, the [legal document generator](/tools/legal-document-generator/) drafts a cease and desist letter. To set your court deadlines, try the [legal deadline calculator](/tools/legal-deadline-calculator/).
 
 ## Frequently Asked Questions
 

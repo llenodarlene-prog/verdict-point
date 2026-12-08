@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/settlement-calculators/
 parent_label: Settlement Calculators
 draft: false
-modified: 2026-11-18
+modified: 2026-12-08
 ---
 
 # Car Accident Settlement Calculator
@@ -43,7 +43,7 @@ At 20% shared fault, the claim falls to $51,320. The at-fault driver's $50,000 p
 
 - **It does not value your claim.** Liability, evidence, injuries, treatment, and insurance all affect outcomes.
 - **Liens are often negotiable.** Health insurers, Medicare, and Medicaid may have repayment rights. The amount you enter is your own estimate.
-- **Deadlines apply.** Every state sets a time limit to file an injury claim. Use the [legal deadline calculator](/tools/legal-deadline-calculator/) to count days once you know your limit.
+- **Deadlines apply.** Every state sets a time limit to file an injury claim. For Florida, the [statute of limitations calculator](/tools/statute-of-limitations-calculator/) finds yours. Use the [legal deadline calculator](/tools/legal-deadline-calculator/) to count days once you know your limit.
 - **Fees vary.** Compare arrangements with the [contingency fee calculator](/tools/contingency-fee-calculator/).
 
 For crash data by state and year, see our [car accident statistics](/legal/car-accident-statistics/).
