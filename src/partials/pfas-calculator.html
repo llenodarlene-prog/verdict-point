@@ -1,0 +1,27 @@
+<section class="bhc seo" id="calculator" aria-labelledby="pfas-title" data-calc="pfas">
+  <div class="bhc-head"><span class="bhc-badge">{{icon:search}}</span><div><h2 id="pfas-title" class="bhc-title">Calculator</h2>
+  <p class="bhc-privacy">{{icon:shield-lock}}Your figures stay in your browser and are not sent to Verdict Point.</p></div></div>
+  <p class="bhc-version">EPA, ATSDR, and federal court sources, reviewed December 8, 2026.</p>
+  <noscript><p class="bhc-noscript">The interactive tool needs JavaScript. The explanation and worked example below work without it.</p></noscript>
+  <div class="bhc-panel">
+    <form class="bhc-form" novalidate>
+      <fieldset class="seo-group"><legend>{{icon:search}}Water Report Results (ppt)</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="pfas-pfoa">PFOA</label><input id="pfas-pfoa" name="pfoa" inputmode="decimal" aria-describedby="pfas-pfoa-help pfas-pfoa-err"><p class="bhc-note" id="pfas-pfoa-help"></p><p class="bhc-err" id="pfas-pfoa-err"></p></div>
+      <div class="bhc-field"><label for="pfas-pfos">PFOS</label><input id="pfas-pfos" name="pfos" inputmode="decimal" aria-describedby="pfas-pfos-help pfas-pfos-err"><p class="bhc-note" id="pfas-pfos-help"></p><p class="bhc-err" id="pfas-pfos-err"></p></div>
+      <div class="bhc-field"><label for="pfas-pfhxs">PFHxS</label><input id="pfas-pfhxs" name="pfhxs" inputmode="decimal" aria-describedby="pfas-pfhxs-help pfas-pfhxs-err"><p class="bhc-note" id="pfas-pfhxs-help"></p><p class="bhc-err" id="pfas-pfhxs-err"></p></div>
+      <div class="bhc-field"><label for="pfas-pfna">PFNA</label><input id="pfas-pfna" name="pfna" inputmode="decimal" aria-describedby="pfas-pfna-help pfas-pfna-err"><p class="bhc-note" id="pfas-pfna-help"></p><p class="bhc-err" id="pfas-pfna-err"></p></div>
+      <div class="bhc-field"><label for="pfas-genx">HFPO-DA (GenX)</label><input id="pfas-genx" name="genx" inputmode="decimal" aria-describedby="pfas-genx-help pfas-genx-err"><p class="bhc-note" id="pfas-genx-help"></p><p class="bhc-err" id="pfas-genx-err"></p></div>
+      </div></fieldset>
+      <fieldset class="seo-group"><legend>{{icon:list-details}}Exposure</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="pfas-afff">I used or was exposed to firefighting foam (AFFF)</label><input id="pfas-afff" name="afff" type="checkbox" aria-describedby="pfas-afff-help"><p class="bhc-note" id="pfas-afff-help"></p><p class="bhc-err" id="pfas-afff-err"></p></div>
+      </div></fieldset>
+      <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="clear">{{icon:x}}Clear</button></div>
+    </form>
+    <div class="bhc-result" aria-labelledby="pfas-result-h"><h3 id="pfas-result-h" data-result-h tabindex="-1">{{icon:sparkles}}Results</h3><div class="bhc-out" data-out></div>
+      <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy summary</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button></div></div>
+  </div>
+  <details class="ldc-steps" data-steps-wrap hidden><summary>{{icon:list-details}}Show the full breakdown</summary><div data-steps></div></details>
+  <p class="bhc-live" aria-live="polite" data-live></p>
+</section>

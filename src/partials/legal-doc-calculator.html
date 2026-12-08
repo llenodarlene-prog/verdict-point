@@ -1,0 +1,34 @@
+<section class="bhc seo" id="calculator" aria-labelledby="legal-doc-title" data-calc="legal-doc">
+  <div class="bhc-head"><span class="bhc-badge">{{icon:file-description}}</span><div><h2 id="legal-doc-title" class="bhc-title">Calculator</h2>
+  <p class="bhc-privacy">{{icon:shield-lock}}Your figures stay in your browser and are not sent to Verdict Point.</p></div></div>
+  <p class="bhc-version">Plain-English templates, December 8, 2026.</p>
+  <noscript><p class="bhc-noscript">The interactive tool needs JavaScript. The explanation and worked example below work without it.</p></noscript>
+  <div class="bhc-panel">
+    <form class="bhc-form" novalidate>
+      <fieldset class="seo-group"><legend>{{icon:file-description}}Document</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="legal-doc-doc">Document</label><select id="legal-doc-doc" name="doc" aria-describedby="legal-doc-doc-help"><option value="cease-desist">Cease and desist letter</option><option value="bill-of-sale">Bill of sale</option></select><p class="bhc-note" id="legal-doc-doc-help"></p><p class="bhc-err" id="legal-doc-doc-err"></p></div>
+      <div class="bhc-field"><label for="legal-doc-fromName">Your name (sender or seller)</label><input id="legal-doc-fromName" name="fromName" maxlength="120" aria-describedby="legal-doc-fromName-help legal-doc-fromName-err"><p class="bhc-note" id="legal-doc-fromName-help"></p><p class="bhc-err" id="legal-doc-fromName-err"></p></div>
+      <div class="bhc-field"><label for="legal-doc-toName">Other party (recipient or buyer)</label><input id="legal-doc-toName" name="toName" maxlength="120" aria-describedby="legal-doc-toName-help legal-doc-toName-err"><p class="bhc-note" id="legal-doc-toName-help"></p><p class="bhc-err" id="legal-doc-toName-err"></p></div>
+      <div class="bhc-field"><label for="legal-doc-date">Date</label><input id="legal-doc-date" name="date" type="date" aria-describedby="legal-doc-date-help legal-doc-date-err"><p class="bhc-note" id="legal-doc-date-help"></p><p class="bhc-err" id="legal-doc-date-err"></p></div>
+      </div></fieldset>
+      <fieldset class="seo-group"><legend>{{icon:scale}}Cease and Desist Details</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="legal-doc-conduct">Conduct to stop</label><select id="legal-doc-conduct" name="conduct" aria-describedby="legal-doc-conduct-help"><option value="harassment">Harassment or unwanted contact</option><option value="defamation">False statements about you</option><option value="ip">Use of your name, work, or logo</option><option value="debt">Debt collection contact</option><option value="other">Other (describe below)</option></select><p class="bhc-note" id="legal-doc-conduct-help"></p><p class="bhc-err" id="legal-doc-conduct-err"></p></div>
+      <div class="bhc-field"><label for="legal-doc-details">What happened</label><textarea id="legal-doc-details" name="details" rows="4" maxlength="600" aria-describedby="legal-doc-details-help legal-doc-details-err"></textarea><p class="bhc-note" id="legal-doc-details-help"></p><p class="bhc-err" id="legal-doc-details-err"></p></div>
+      <div class="bhc-field"><label for="legal-doc-days">Days to respond</label><input id="legal-doc-days" name="days" inputmode="numeric" aria-describedby="legal-doc-days-help legal-doc-days-err"><p class="bhc-note" id="legal-doc-days-help"></p><p class="bhc-err" id="legal-doc-days-err"></p></div>
+      </div></fieldset>
+      <fieldset class="seo-group"><legend>{{icon:receipt-2}}Bill of Sale Details</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="legal-doc-item">Item sold</label><textarea id="legal-doc-item" name="item" rows="4" maxlength="600" aria-describedby="legal-doc-item-help legal-doc-item-err"></textarea><p class="bhc-note" id="legal-doc-item-help">Include any serial number or VIN.</p><p class="bhc-err" id="legal-doc-item-err"></p></div>
+      <div class="bhc-field"><label for="legal-doc-price">Price ($)</label><input id="legal-doc-price" name="price" inputmode="decimal" aria-describedby="legal-doc-price-help legal-doc-price-err"><p class="bhc-note" id="legal-doc-price-help"></p><p class="bhc-err" id="legal-doc-price-err"></p></div>
+      <div class="bhc-field"><label for="legal-doc-asIs">Sold as is, no warranties</label><input id="legal-doc-asIs" name="asIs" type="checkbox" aria-describedby="legal-doc-asIs-help"><p class="bhc-note" id="legal-doc-asIs-help"></p><p class="bhc-err" id="legal-doc-asIs-err"></p></div>
+      </div></fieldset>
+      <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="clear">{{icon:x}}Clear</button></div>
+    </form>
+    <div class="bhc-result" aria-labelledby="legal-doc-result-h"><h3 id="legal-doc-result-h" data-result-h tabindex="-1">{{icon:sparkles}}Results</h3><div class="bhc-out" data-out></div>
+      <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy summary</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button></div></div>
+  </div>
+  <details class="ldc-steps" data-steps-wrap hidden><summary>{{icon:list-details}}Show the full breakdown</summary><div data-steps></div></details>
+  <p class="bhc-live" aria-live="polite" data-live></p>
+</section>
