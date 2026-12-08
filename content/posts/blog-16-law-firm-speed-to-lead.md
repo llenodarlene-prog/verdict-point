@@ -11,13 +11,13 @@ primary_keyword: law firm speed to lead
 cluster: Law Firms
 launch_silo: Client Acquisition & Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-client-acquisition-statistics/; /legal-tech/legal-technology-statistics/; /legal-tech/mycase-legal-software/; /law-firms/law-firm-intake-process/; /legal-marketing/law-firm-marketing-statistics/
+approved_internal_links: /law-firms/law-firm-client-acquisition-statistics/; /legal-tech/legal-technology-statistics/; /legal-tech/mycase-legal-software/; /law-firms/law-firm-intake-process/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/virtual-receptionist-for-law-firms/
 research_record: content/research/blog-16.json
 image: /assets/images/posts/law-firm-speed-to-lead/attorney-phone-call-wall-clock-desk-1600.jpg
 image_alt: Professional on a desk phone at a laptop with a wall clock behind her in a sunlit office
 author: Darlene Aberin
 published: 2026-10-17
-modified: 2026-10-18
+modified: 2026-12-08
 ---
 
 # Law Firm Speed to Lead: Measure the Wait Until a Useful Reply
@@ -53,7 +53,7 @@ Published studies on law firm speed to lead can show that contact failures deser
 
 Clio's [2024 secret-shopper findings](https://www.prnewswire.com/news-releases/ai-powered-legal-practices-surge-clios-latest-legal-trends-report-reveals-major-shift-302268966.html) report that only 40% of firms answered calls and 48% were essentially unreachable by phone. Other channel and intake figures appear in the [law firm marketing statistics](/legal-marketing/law-firm-marketing-statistics/).
 
-Those findings describe the study's sample and method. They do not establish the current performance of a particular firm, a specific practice area, or an after-hours service.
+Those findings describe the study's sample and method. They do not establish the current performance of a particular firm, a specific practice area, or an [after-hours service](/legal-tech/virtual-receptionist-for-law-firms/).
 
 Do not attach an unsourced conversion multiplier to the figures. A response-time article should not promise that replying within a chosen number of minutes produces a fixed increase in signed clients.
 

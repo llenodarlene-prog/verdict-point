@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-25
+modified: 2026-12-08
 ---
 
 # Law Firm Break-Even Calculator
@@ -40,7 +40,7 @@ A firm that bills $300 an hour but writes off time and chases late payments may 
 - **Flat-fee and contingency work** needs a different model. Treat the revenue as monthly cash.
 - **Taxes** are not included, so include them in owner pay if needed.
 
-See more [law firm profitability statistics](/law-firms/law-firm-profitability-statistics/) for context.
+To see what each new client costs to win, use the [client acquisition cost calculator](/tools/law-firm-client-acquisition-cost-calculator/). See more [law firm profitability statistics](/law-firms/law-firm-profitability-statistics/) for context.
 
 ## Frequently Asked Questions
 

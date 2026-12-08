@@ -11,13 +11,13 @@ primary_keyword: types of lawyers
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/
 research_record: content/research/blog-62.json
 image: /assets/images/posts/types-of-lawyers/lawyers-from-several-practice-areas-library-meeting-1600.jpg
 image_alt: Group of lawyers reviewing documents together around a table in a law library
 author: Darlene Aberin
 published: 2026-10-27
-modified: 2026-10-27
+modified: 2026-12-08
 ---
 
 # 15 Types of Lawyers and Their Practice Areas
@@ -81,7 +81,7 @@ Ask whether the work emphasizes counseling, negotiation, investigation, or litig
 
 ### 5 Family Lawyers
 
-Family lawyers work on legal issues involving family relationships. The ABA Family Law Section covers adoption, divorce, parentage, and related subjects.
+Family lawyers work on legal issues involving family relationships. The ABA Family Law Section covers adoption, [divorce](/legal/us-divorce-statistics/), parentage, and related subjects.
 
 Possible assignments include reviewing proposed agreements or preparing material for a family-court proceeding. The relevant jurisdiction and circumstances determine the legal requirements. A general description cannot establish an outcome for an individual family.
 
@@ -113,7 +113,7 @@ Ask whether the role involves advisory work, controversy, or a specialist tax ar
 
 ### 9 Intellectual Property Lawyers
 
-Intellectual property lawyers work with rights involving inventions, brands, and creative material. The ABA intellectual-property subjects distinguish copyright, patent, and trademark work.
+Intellectual property lawyers work with rights involving inventions, brands, and creative material. The ABA intellectual-property subjects distinguish copyright, [patent](/legal/patent-litigation-statistics/), and trademark work.
 
 Protecting a brand differs from negotiating a technology license or litigating an infringement claim. These subjects can involve different procedures and qualifications. Read the specific role before treating IP as one interchangeable specialization.
 

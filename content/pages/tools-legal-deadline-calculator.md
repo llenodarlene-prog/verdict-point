@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-18
+modified: 2026-12-08
 ---
 
 # Legal Deadline Calculator for Court Dates and Business Days
@@ -23,7 +23,7 @@ legal-deadline
 
 ## How the Calculator Works
 
-This legal deadline calculator does date arithmetic. You supply the period from the rule, order, or statute that governs your matter, and the calculator counts it. It does not choose the rule for you, and it does not know about extensions, service methods, or local court closures unless you add them.
+This legal deadline calculator does date arithmetic. You supply the period from the rule, order, or statute that governs your matter, and the calculator counts it. It does not choose the rule for you, and it does not know about extensions, service methods, or local court closures unless you add them. To find the deadline for filing a new Florida lawsuit, use the [statute of limitations calculator](/tools/statute-of-limitations-calculator/).
 
 The default settings follow the general counting method in [Federal Rule of Civil Procedure 6(a)(1)](https://www.law.cornell.edu/rules/frcp/rule_6) for periods stated in days:
 
