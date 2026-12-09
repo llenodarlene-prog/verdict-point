@@ -38,7 +38,7 @@ The site's typefaces are served by Google Fonts. When a page loads, your browser
 
 ## Information You Choose to Send Us
 
-If you email us at [verdictpoint@gmail.com](mailto:verdictpoint@gmail.com), we receive your email address, your name if you include it, and anything you write. Our email is provided by Google through Gmail. We use these messages only to read and respond to your enquiry, such as an editorial tip, a correction request, or a contributor or business question. We do not sell or rent email addresses, and we do not add them to mailing lists.
+If you email us at [verdictpoint6@gmail.com](mailto:verdictpoint6@gmail.com), we receive your email address, your name if you include it, and anything you write. Our email is provided by Google through Gmail. We use these messages only to read and respond to your enquiry, such as an editorial tip, a correction request, or a contributor or business question. We do not sell or rent email addresses, and we do not add them to mailing lists.
 
 We keep correspondence only as long as it is useful for the enquiry, for maintaining an accurate record of corrections, or for meeting legal obligations. You can ask us to delete your messages at any time.
 
@@ -48,7 +48,7 @@ Our articles link to sources such as government data, vendor documentation, and 
 
 ## Your Choices and Rights
 
-Depending on where you live, you may have the right to ask what personal information we hold about you, to correct it, or to have it deleted. Because we hold very little, most requests concern email correspondence. Send any request to [verdictpoint@gmail.com](mailto:verdictpoint@gmail.com) and we will respond within a reasonable time. You can also limit what is shared by using browser settings or extensions that block third-party requests, such as font downloads and analytics.
+Depending on where you live, you may have the right to ask what personal information we hold about you, to correct it, or to have it deleted. Because we hold very little, most requests concern email correspondence. Send any request to [verdictpoint6@gmail.com](mailto:verdictpoint6@gmail.com) and we will respond within a reasonable time. You can also limit what is shared by using browser settings or extensions that block third-party requests, such as font downloads and analytics.
 
 ## Children's Privacy
 
@@ -68,4 +68,4 @@ If the site begins to use new tools, such as a newsletter or advertising, we wil
 
 ## Contact
 
-Questions about this policy can be sent to [verdictpoint@gmail.com](mailto:verdictpoint@gmail.com).
+Questions about this policy can be sent to [verdictpoint6@gmail.com](mailto:verdictpoint6@gmail.com).
