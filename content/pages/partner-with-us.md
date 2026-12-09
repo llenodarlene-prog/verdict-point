@@ -12,7 +12,7 @@ draft: false
 
 Verdict Point is an independent publication about the business of law. Our readers are managing partners, operations leads, legal marketers, and legal technology buyers. We work with a small number of partners whose material is useful to that audience and can meet the same evidence standards as our own research.
 
-All partnership enquiries are handled by email at [verdictpoint@gmail.com](mailto:verdictpoint@gmail.com). We do not publish a rate card on this page. Terms are agreed in writing for each piece.
+All partnership enquiries are handled by email at [verdictpoint6@gmail.com](mailto:verdictpoint6@gmail.com). We do not publish a rate card on this page. Terms are agreed in writing for each piece.
 
 ## Ways to Work With Us
 
@@ -47,7 +47,7 @@ Payment never buys a conclusion. Sponsors do not review or approve our independe
 
 ## How to Send a Proposal
 
-Email [verdictpoint@gmail.com](mailto:verdictpoint@gmail.com) with the details below so we can reply with a clear answer.
+Email [verdictpoint6@gmail.com](mailto:verdictpoint6@gmail.com) with the details below so we can reply with a clear answer.
 
 1. **Partnership Type:** Sponsored post, guest post, research collaboration, or source suggestion.
 2. **Proposed Topic:** A working title and two or three sentences on what the reader will learn.
