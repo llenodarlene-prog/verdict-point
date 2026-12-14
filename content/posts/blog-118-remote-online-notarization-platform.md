@@ -18,7 +18,7 @@ image_alt: Notary holding up an ID card during a video call with a signer, with 
 author: Darlene Aberin
 published: 2026-12-03
 publish_time: 10:40
-modified: 2026-11-26
+modified: 2026-12-03
 ---
 
 # How to Choose a Remote Online Notarization Platform

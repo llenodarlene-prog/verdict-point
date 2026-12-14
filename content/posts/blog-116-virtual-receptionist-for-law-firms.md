@@ -18,7 +18,7 @@ image_alt: Smiling receptionist wearing a headset at a marble front desk in a la
 author: Darlene Aberin
 published: 2026-12-04
 publish_time: 10:30
-modified: 2026-11-26
+modified: 2026-12-04
 ---
 
 # Virtual Receptionist for Law Firms: Intake Quality Matters More Than a Greeting

@@ -18,7 +18,7 @@ image_alt: Two document folders, each with a house key, beneath a dotted US map,
 author: Darlene Aberin
 published: 2026-11-16
 publish_time: 09:20
-modified: 2026-11-10
+modified: 2026-11-16
 ---
 
 # US Divorce Statistics: Rates, Counts, and Trends

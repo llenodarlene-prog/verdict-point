@@ -19,7 +19,7 @@ source_document: https://docs.google.com/document/d/18r6jRfZn1tEbDf53Rwrl5cOW4tY
 author: Darlene Aberin
 published: 2026-11-24
 publish_time: 10:15
-modified: 2026-11-20
+modified: 2026-11-24
 ---
 
 # Law Firm Profitability Statistics: Growth, Margin, and Cost Pressure

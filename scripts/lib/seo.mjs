@@ -67,7 +67,7 @@ export function articleSchema({ metadata, url, site, siteUrl, image, body, crumb
   };
   if (image) article.image = { '@type': 'ImageObject', url: `${siteUrl}${image.path}`, width: image.width, height: image.height, caption: image.alt };
   if (metadata.published) article.datePublished = metadata.published;
-  if (metadata.modified) article.dateModified = metadata.modified;
+  if (metadata.modified) article.dateModified = [metadata.modified, metadata.published].filter(Boolean).sort().at(-1);
   if (metadata.author) article.author = { '@type': 'Person', name: metadata.author };
   const breadcrumb = {
     '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`,

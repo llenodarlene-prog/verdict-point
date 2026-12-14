@@ -17,7 +17,7 @@ image: /assets/images/posts/best-lawyer-time-tracking-software/featured-lawyer-r
 image_alt: Lawyer at an office desk reviewing a timeline of email, document, meeting, and call entries with check boxes on a monitor
 author: Darlene Aberin
 published: 2026-11-06
-modified: 2026-11-05
+modified: 2026-11-06
 ---
 
 # 9 Best Lawyer Time Tracking Software Tools for Billable Work

@@ -18,7 +18,7 @@ image_alt: Podcast microphone and headphones on a law office desk beside a lapto
 author: Darlene Aberin
 published: 2026-11-29
 publish_time: 10:20
-modified: 2026-11-23
+modified: 2026-11-29
 ---
 
 # 15 Best Legal Podcasts for Lawyers and Law Firm Leaders

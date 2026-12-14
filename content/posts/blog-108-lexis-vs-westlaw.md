@@ -18,7 +18,7 @@ image_alt: Lawyer reading a case book while research results fill two monitors a
 author: Darlene Aberin
 published: 2026-11-28
 publish_time: 16:40
-modified: 2026-11-21
+modified: 2026-11-28
 ---
 
 # Lexis vs Westlaw: Legal Research Platforms Compared

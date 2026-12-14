@@ -21,7 +21,7 @@ source_document: https://docs.google.com/document/d/1uMcjfXbvn5SfYITn16p0IiREUTg
 author: Darlene Aberin
 published: 2026-11-22
 publish_time: 17:50
-modified: 2026-11-14
+modified: 2026-11-22
 ---
 
 # Law Firm Social Media Statistics: Adoption Is Not Acquisition

@@ -232,7 +232,7 @@ for (const page of parsed) {
     renderedBody = trail + renderedBody;
     if (featured) renderedBody = renderedBody.replace(/(<\/h1>)/, `$1${figure({ alt: metadata.image_alt || featured.alt, src: featured.path, caption: '' }, { eager: true, className: 'post-featured' })}`);
     // The byline names the verified author, links to their profile, and shows the last update.
-    const updated = metadata.modified || metadata.published;
+    const updated = [metadata.modified, metadata.published].filter(Boolean).sort().at(-1); // never show a date before the publish date
     const byline = `<p class="byline">By ${profile ? `<a href="${escapeHtml(profile.slug)}" rel="author">${escapeHtml(metadata.author)}</a>` : escapeHtml(metadata.author || site.name)}${updated ? ` <span aria-hidden="true">·</span> Updated <time datetime="${escapeHtml(updated)}">${escapeHtml(new Date(`${updated}T00:00:00Z`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' }))}</time>` : ''}</p>`;
     renderedBody = renderedBody.replace(/(<\/h1>)/, `$1${byline}`);
   }

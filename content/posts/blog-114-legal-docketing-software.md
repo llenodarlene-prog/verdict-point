@@ -18,7 +18,7 @@ image_alt: Lawyer studying a large wall calendar marked with red circles and col
 author: Darlene Aberin
 published: 2026-12-02
 publish_time: 10:30
-modified: 2026-11-26
+modified: 2026-12-02
 ---
 
 # Legal Docketing Software: How Rules-Based Deadline Tools Work

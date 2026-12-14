@@ -18,7 +18,7 @@ image_alt: A laptop showing a document review list with highlighted text in fron
 author: Darlene Aberin
 published: 2026-11-22
 publish_time: 10:30
-modified: 2026-11-14
+modified: 2026-11-22
 ---
 
 # Relativity eDiscovery Hosting: What Firms Need to Decide Before 2028
