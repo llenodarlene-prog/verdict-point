@@ -19,7 +19,7 @@ source_document: https://docs.google.com/document/d/1gmLwSKmHuDDyEzm-aKxaY_VYPBK
 author: Darlene Aberin
 published: 2026-11-20
 publish_time: 18:40
-modified: 2026-11-14
+modified: 2026-11-20
 ---
 
 # Everlaw eDiscovery: Test Collaboration Before Review Begins

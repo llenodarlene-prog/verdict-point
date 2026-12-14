@@ -18,7 +18,7 @@ image_alt: Metal engineering prototype beside technical blueprints and a stack o
 author: Darlene Aberin
 published: 2026-11-17
 publish_time: 10:40
-modified: 2026-11-12
+modified: 2026-11-17
 ---
 
 # Patent Litigation Statistics: Court Filings and PTAB Activity

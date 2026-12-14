@@ -18,7 +18,7 @@ image_alt: Professionals walking down a bright office hallway behind a desk hold
 author: Darlene Aberin
 published: 2026-11-18
 publish_time: 08:50
-modified: 2026-11-13
+modified: 2026-11-18
 ---
 
 # Workplace Harassment Statistics: EEOC Charges and Outcomes

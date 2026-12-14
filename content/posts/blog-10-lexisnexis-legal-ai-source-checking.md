@@ -19,7 +19,7 @@ source_document: https://docs.google.com/document/d/184grE2_HNYKs2COI8DgX9AK8yMF
 author: Darlene Aberin
 published: 2026-11-21
 publish_time: 09:45
-modified: 2026-11-14
+modified: 2026-11-21
 ---
 
 # LexisNexis Legal AI: A Source-Checking Workflow for Law Firms

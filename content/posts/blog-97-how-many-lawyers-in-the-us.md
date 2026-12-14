@@ -18,7 +18,7 @@ image_alt: Hundreds of professionals in business attire standing across a gold-o
 author: Darlene Aberin
 published: 2026-11-19
 publish_time: 09:35
-modified: 2026-11-13
+modified: 2026-11-19
 ---
 
 # How Many Lawyers Are in the US? 2026 Lawyer Statistics

@@ -18,7 +18,7 @@ image_alt: Four stacks of case files on a desk in front of a brass line chart th
 author: Darlene Aberin
 published: 2026-11-17
 publish_time: 19:05
-modified: 2026-11-13
+modified: 2026-11-17
 ---
 
 # US Bankruptcy Statistics: Filings by Chapter and Case Type

@@ -18,7 +18,7 @@ image_alt: A lawyer reading a printed document beside a monitor showing an AI as
 author: Darlene Aberin
 published: 2026-11-21
 publish_time: 17:20
-modified: 2026-11-14
+modified: 2026-11-21
 ---
 
 # How to Run a Harvey Legal AI Pilot That Produces a Clear Decision

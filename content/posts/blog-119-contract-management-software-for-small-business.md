@@ -18,7 +18,7 @@ image_alt: Printed contract with red-underlined clauses beside a notepad checkli
 author: Darlene Aberin
 published: 2026-12-03
 publish_time: 16:20
-modified: 2026-11-26
+modified: 2026-12-03
 ---
 
 # Contract Management Software for Small Business: Renewals First

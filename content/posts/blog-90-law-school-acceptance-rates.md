@@ -18,7 +18,7 @@ image_alt: Card files on a law library desk sorted into two holders, one green a
 author: Darlene Aberin
 published: 2026-11-15
 publish_time: 18:15
-modified: 2026-11-10
+modified: 2026-11-15
 ---
 
 # Law School Acceptance Rates: 2026 Admissions Statistics

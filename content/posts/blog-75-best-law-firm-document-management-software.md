@@ -17,7 +17,7 @@ image: /assets/images/posts/best-law-firm-document-management-software/featured-
 image_alt: Two lawyers at a laptop beside floating panels of matter folders, document versions, search results, and locked user permissions
 author: Darlene Aberin
 published: 2026-11-08
-modified: 2026-11-05
+modified: 2026-11-08
 ---
 
 # 8 Best Law Firm Document Management Software Platforms

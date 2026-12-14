@@ -18,7 +18,7 @@ image_alt: Legal review team at monitors while a wall display shows scattered do
 author: Darlene Aberin
 published: 2026-11-10
 publish_time: 08:30
-modified: 2026-11-05
+modified: 2026-11-10
 ---
 
 # 10 Best eDiscovery Software Platforms for Legal Teams

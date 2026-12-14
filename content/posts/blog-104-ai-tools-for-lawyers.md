@@ -18,7 +18,7 @@ image_alt: Laptop with a scales-of-justice chip linked to icons for research, dr
 author: Darlene Aberin
 published: 2026-11-26
 publish_time: 17:15
-modified: 2026-11-20
+modified: 2026-11-26
 ---
 
 # 10 Best AI Tools for Lawyers by Task, Risk, and Firm Size

@@ -18,7 +18,7 @@ image_alt: A caregiver kneeling beside a smiling elderly woman in a care home lo
 author: Darlene Aberin
 published: 2026-11-20
 publish_time: 11:15
-modified: 2026-11-13
+modified: 2026-11-20
 ---
 
 # Nursing Home Abuse Statistics: Deficiencies and Enforcement
