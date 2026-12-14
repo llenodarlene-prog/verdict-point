@@ -18,7 +18,7 @@ image_alt: Billing ledger sheets on a clipboard and desk with a gold fountain pe
 author: Darlene Aberin
 published: 2026-12-01
 publish_time: 16:30
-modified: 2026-11-26
+modified: 2026-12-01
 ---
 
 # Billing Software for Small Law Firms: Compare the Work, Not Just the Seat Price

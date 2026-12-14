@@ -18,7 +18,7 @@ image_alt: Split view of two law office desks, one with navy leather folders and
 author: Darlene Aberin
 published: 2026-12-02
 publish_time: 16:40
-modified: 2026-11-26
+modified: 2026-12-02
 ---
 
 # Clio vs PracticePanther: Which Fits Your Law Firm Workflow?

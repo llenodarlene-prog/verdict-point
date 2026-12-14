@@ -18,7 +18,7 @@ image_alt: Aerial view of a busy city intersection at dusk with cars moving thro
 author: Darlene Aberin
 published: 2026-11-19
 publish_time: 18:10
-modified: 2026-11-13
+modified: 2026-11-19
 ---
 
 # Car Accident Statistics: Fatal Crashes, Deaths, and Risk Measures

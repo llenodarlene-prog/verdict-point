@@ -19,7 +19,7 @@ source_document: https://docs.google.com/document/d/1kS8W-JhPrwFjv6jqqmd-n-VgtIu
 author: Darlene Aberin
 published: 2026-11-23
 publish_time: 09:25
-modified: 2026-11-14
+modified: 2026-11-23
 ---
 
 # Law Firm Client Acquisition Statistics: Lead Costs, Intake, and Signed Matters

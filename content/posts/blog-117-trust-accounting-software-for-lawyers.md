@@ -18,7 +18,7 @@ image_alt: Laptop showing a trust account ledger beside a clipboard checklist fo
 author: Darlene Aberin
 published: 2026-12-04
 publish_time: 16:30
-modified: 2026-11-26
+modified: 2026-12-04
 ---
 
 # Trust Accounting Software for Lawyers: Trust Ledgers vs Full Bookkeeping

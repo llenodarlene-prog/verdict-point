@@ -19,7 +19,7 @@ source_document: https://docs.google.com/document/d/1hfyjw7lw78_uGpmrVJgTSiPchYu
 author: Darlene Aberin
 published: 2026-11-23
 publish_time: 18:05
-modified: 2026-11-20
+modified: 2026-11-23
 ---
 
 # Law Firm Billing Statistics: From Recorded Time to Collected Cash

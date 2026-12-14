@@ -18,7 +18,7 @@ image_alt: Lawyer in a navy suit talking with a prospective client across a desk
 author: Darlene Aberin
 published: 2026-12-01
 publish_time: 10:20
-modified: 2026-11-26
+modified: 2026-12-01
 ---
 
 # Legal Intake Software: Compare Lead Capture, Follow-Up, and Handoff

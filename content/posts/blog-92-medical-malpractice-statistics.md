@@ -18,7 +18,7 @@ image_alt: Stethoscope beside a sealed records folder and x-ray film on a desk i
 author: Darlene Aberin
 published: 2026-11-16
 publish_time: 17:45
-modified: 2026-11-10
+modified: 2026-11-16
 ---
 
 # Medical Malpractice Statistics: Payments, Claims, and Data Limits

@@ -18,7 +18,7 @@ image_alt: Contract page with red handwritten edits, highlighted clauses, and an
 author: Darlene Aberin
 published: 2026-11-30
 publish_time: 10:30
-modified: 2026-11-26
+modified: 2026-11-30
 ---
 
 # AI Contract Management Software: Contract Review vs Full CLM

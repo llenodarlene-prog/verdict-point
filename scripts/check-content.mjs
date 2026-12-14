@@ -48,6 +48,7 @@ for (const file of files) {
   if (record.seo_title ? seoTitle !== norm(record.seo_title) : !lower(seoTitle).includes(lower(record.primary_keyword))) fail(`${file}: SEO title is not tracker-approved or does not contain the exact keyword`);
   if (record.meta_description ? description !== norm(record.meta_description) : !lower(description).includes(lower(record.primary_keyword))) fail(`${file}: meta description is not tracker-approved or does not contain the exact keyword`);
   if (seoTitle.length > 60) fail(`${file}: SEO title is ${seoTitle.length} characters; maximum is 60`);
+  if (metadata.published && metadata.modified && String(metadata.modified) < String(metadata.published)) fail(`${file}: modified date ${metadata.modified} is before the publish date ${metadata.published}; a scheduled post must show its publish date`);
   const words = body.replace(/[#*_`>\[\]()|]/g, ' ').trim().split(/\s+/).filter(Boolean);
   if (words.length < 2000 || words.length > 2600) fail(`${file}: publishable word count is ${words.length}, expected 2000-2500 and never above 2600`);
   else if (words.length > 2500 && metadata.word_count_exception !== 'approved') fail(`${file}: ${words.length} words requires word_count_exception: approved`);

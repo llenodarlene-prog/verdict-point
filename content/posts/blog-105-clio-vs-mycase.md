@@ -18,7 +18,7 @@ image_alt: Laptop showing a law practice dashboard linked to icons for clients, 
 author: Darlene Aberin
 published: 2026-11-27
 publish_time: 10:10
-modified: 2026-11-26
+modified: 2026-11-27
 ---
 
 # Clio vs MyCase: Which Practice Management Platform Fits Your Firm?
