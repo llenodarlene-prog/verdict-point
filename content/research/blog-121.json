@@ -1,0 +1,405 @@
+{
+  "tracker_id": "Blog:121",
+  "status": "verified",
+  "research_question": "Owner-approved addition: \"Law Firm Compensation Models: How Partner Pay Systems Work\". Verify every claim against primary or official pages before publication.",
+  "research_brief": {
+    "purpose": "Owner-supplied editorial draft for law firm compensation models, rewritten, expanded, and fact-checked against live sources.",
+    "audience": "Lawyers, law firm managers, and corporate legal teams in the United States.",
+    "publication_year": "2026",
+    "data_period": "Sources as displayed on 2026-12-14",
+    "scope_limitations": "Owner draft (2026-12-09 package) was revised: figures updated to the live pages, unsupported claims cut. americanbar.org blocks automated reads, so ABA pages cited in the draft were replaced with state bar and Florida Bar primary sources. Not legal advice; not a hands-on product test."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm compensation models",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-15",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law firm compensation models",
+        "type": "short-tail",
+        "volume": 40,
+        "difficulty": 23,
+        "cpc": 12.155,
+        "intent": "Commercial",
+        "ranking_url": "http://www.lwcareers.com/en/beginning-your-legal-career/united-states/compensation-benefits",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "small law firm compensation models",
+        "type": "long-tail",
+        "volume": 40,
+        "difficulty": 44,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://www.lwcareers.com/en/beginning-your-legal-career/united-states/compensation-benefits",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm partner compensation consultant",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://www.lwcareers.com/en/beginning-your-legal-career/united-states/compensation-benefits",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "partner compensation disputes",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://www.lwcareers.com/en/beginning-your-legal-career/united-states/compensation-benefits",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how are law firm partners paid",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://www.lwcareers.com/en/beginning-your-legal-career/united-states/compensation-benefits",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/instructions/i1065sk1",
+      "title": "www.irs.gov",
+      "publisher": "www.irs.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm compensation models",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf",
+      "title": "www-media.floridabar.org",
+      "publisher": "www-media.floridabar.org",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm compensation models",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/publications/p541",
+      "title": "www.irs.gov",
+      "publisher": "www.irs.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm compensation models",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Florida Rule 4-5.6 bars agreements restricting a lawyer's right to practice after termination, except agreements concerning benefits upon retirement.",
+      "source_url": "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Florida Rule 4-5.4(c) bars a partnership with a nonlawyer if any activities consist of the practice of law.",
+      "source_url": "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Schedule K-1 (Form 1065) reports guaranteed payments in boxes 4a, 4b, and 4c.",
+      "source_url": "https://www.irs.gov/instructions/i1065sk1",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Salary Benefits",
+      "url": "http://www.lwcareers.com/en/beginning-your-legal-career/united-states/compensation-benefits",
+      "publisher": "www.lwcareers.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-15)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Understanding law firm compensation structures",
+      "url": "http://facebook.com/oliviavizachero.okvinc/posts/lawyers-you-need-to-understand-your-firms-compensation-structure-if-you-dont-und/503722625289317/",
+      "publisher": "facebook.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-15)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Top 3 Methods to Determine Compensation of Law Partners",
+      "url": "http://www.timesolv.com/resources/blog/top-3-methods-to-determine-compensation-of-law-partners/",
+      "publisher": "www.timesolv.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-15)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Connect with Your Practice Mastered",
+      "url": "http://yourpracticemastered.myclickfunnels.com/connect--254b8",
+      "publisher": "yourpracticemastered.myclickfunnels.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-15)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Succession Planning at Your Law Firm | Clio",
+      "url": "http://www.clio.com/blog/law-firm-succession-planning/",
+      "publisher": "www.clio.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-15)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    }
+  ],
+  "content_gaps": [
+    "Ranking pages describe lockstep and production pay without running one pool through every model.",
+    "Few results cite the professional-conduct limits on partnership agreements."
+  ],
+  "value_add": "Runs one illustrative $750,000 pool through four models with arithmetic that sums to the pool, and cites Florida rule text on partnership agreement limits.",
+  "plan": {
+    "reader_title": "\"Law Firm Compensation Models: How Partner Pay Systems Work\"",
+    "seo_title": "\"Law Firm Compensation Models for Partners, Explained\"",
+    "meta_description": "Compare law firm compensation models for partners, including lockstep, formula, committee, and hybrid systems, with a worked example that splits one profit pool four ways.",
+    "slug": "/law-firms/law-firm-compensation-models/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "law firm partner compensation consultant"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Separate the Money Before You Pick a Model",
+      "The Four Main Law Firm Compensation Models",
+      "One Pool, Four Results: A Worked Example",
+      "The Origination Credit Problem",
+      "What a Scorecard Leaves Out",
+      "What Partnership Agreements Cannot Say",
+      "Governance Questions to Settle",
+      "How to Audit a Proposed Formula",
+      "Choosing Among Law Firm Compensation Models",
+      "Common Mistakes in Partner Pay Systems",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www.irs.gov/instructions/i1065sk1"
+        ]
+      }
+    ],
+    "visuals": [
+      "/assets/images/posts/law-firm-compensation-models/featured-partners-charts-table-1600.jpg"
+    ],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-succession-planning/"
+    ],
+    "external_link_opportunities": [
+      "https://www.irs.gov/instructions/i1065sk1",
+      "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf",
+      "https://www.irs.gov/publications/p541"
+    ],
+    "excluded_claims": [
+      "Draft figures not matching the live source pages were replaced or cut."
+    ],
+    "drafting_cautions": [
+      "Label illustrative examples.",
+      "Date every figure."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Florida Rule 4-5.6 bars agreements restricting a lawyer's right to practice after termination, except agreements concerning benefits upon retirement.",
+      "source_url": "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Florida Rule 4-5.4(c) bars a partnership with a nonlawyer if any activities consist of the practice of law.",
+      "source_url": "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Schedule K-1 (Form 1065) reports guaranteed payments in boxes 4a, 4b, and 4c.",
+      "source_url": "https://www.irs.gov/instructions/i1065sk1",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  }
+}

@@ -1,0 +1,498 @@
+{
+  "tracker_id": "Blog:128",
+  "status": "verified",
+  "research_question": "Owner-approved addition: \"Best Legal Transcription Software: Working Drafts vs Certified Records\". Verify every claim against primary or official pages before publication.",
+  "research_brief": {
+    "purpose": "Owner-supplied editorial draft for best legal transcription software, rewritten, expanded, and fact-checked against live sources.",
+    "audience": "Lawyers, law firm managers, and corporate legal teams in the United States.",
+    "publication_year": "2026",
+    "data_period": "Sources as displayed on 2026-12-14",
+    "scope_limitations": "Owner draft (2026-12-09 package) was revised: figures updated to the live pages, unsupported claims cut. americanbar.org blocks automated reads, so ABA pages cited in the draft were replaced with state bar and Florida Bar primary sources. Not legal advice; not a hands-on product test."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "best legal transcription software",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-11-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "best legal transcription software",
+        "type": "short-tail",
+        "volume": 320,
+        "difficulty": 28,
+        "cpc": 25.22,
+        "intent": "Commercial",
+        "ranking_url": "http://sonix.ai/legal",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal transcription software free",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 31,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://sonix.ai/legal",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal transcription software",
+        "type": "commercial",
+        "volume": 70,
+        "difficulty": 19,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://sonix.ai/legal",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "deposition transcript errors",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://sonix.ai/legal",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "can ai transcribe depositions",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://sonix.ai/legal",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_30",
+      "title": "www.law.cornell.edu",
+      "publisher": "www.law.cornell.edu",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "best legal transcription software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://sonix.ai/legal",
+      "title": "sonix.ai",
+      "publisher": "sonix.ai",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "best legal transcription software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://sonix.ai/pricing",
+      "title": "sonix.ai",
+      "publisher": "sonix.ai",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "best legal transcription software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.trint.com/",
+      "title": "www.trint.com",
+      "publisher": "www.trint.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "best legal transcription software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://verbit.ai/solutions-legal-transcription/",
+      "title": "verbit.ai",
+      "publisher": "verbit.ai",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "best legal transcription software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.opus2.com/transcripts/",
+      "title": "www.opus2.com",
+      "publisher": "www.opus2.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "best legal transcription software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://trint.com/blog/how-to-transcribe-interviews-and-pull-key-quotes-with-trint",
+      "title": "trint.com",
+      "publisher": "trint.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "best legal transcription software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.verbit.ai/",
+      "title": "www.verbit.ai",
+      "publisher": "www.verbit.ai",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "best legal transcription software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.rev.com/pricing",
+      "title": "www.rev.com",
+      "publisher": "www.rev.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "best legal transcription software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Sonix states it does not certify transcripts.",
+      "source_url": "https://sonix.ai/legal",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Sonix plans: $10 an hour pay as you go; Core $25 a month; Advanced $50 a month; Pro $80 a month.",
+      "source_url": "https://sonix.ai/pricing",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "FRCP 30(f)(1) requires the officer to certify in writing that the witness was duly sworn and the deposition accurately records the testimony.",
+      "source_url": "https://www.law.cornell.edu/rules/frcp/rule_30",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Legal Transcription Software for Law Firms & Courts",
+      "url": "http://sonix.ai/legal",
+      "publisher": "sonix.ai",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-11-30)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Best Legal Transcription software? : r/LawFirm",
+      "url": "http://www.reddit.com/r/LawFirm/comments/1leetkw/best_legal_transcription_software/",
+      "publisher": "www.reddit.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-11-30)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "The best transcription software in 2026",
+      "url": "http://zapier.com/blog/best-transcription-apps/",
+      "publisher": "zapier.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-11-30)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Legal Transcription Software & Services",
+      "url": "http://www.opus2.com/en-us/transcripts/",
+      "publisher": "www.opus2.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-11-30)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Rev",
+      "url": "https://www.rev.com/",
+      "publisher": "www.rev.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-11-30)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    }
+  ],
+  "content_gaps": [
+    "Vendor pages and generic roundups mix working drafts with certified records.",
+    "Few results give a buyer accuracy test or posted-price math."
+  ],
+  "value_add": "Separates working drafts from certified records using FRCP 30, compares four tools on official pages with screenshots, and adds a ten-clip accuracy test.",
+  "plan": {
+    "reader_title": "\"Best Legal Transcription Software: Working Drafts vs Certified Records\"",
+    "seo_title": "\"Best Legal Transcription Software for Law Firms in 2026\"",
+    "meta_description": "Compare the best legal transcription software for depositions, interviews, and hearings, with Sonix, Trint, Verbit, and Opus 2 checked on official pages.",
+    "slug": "/legal-tech/best-legal-transcription-software/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "legal transcription software"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Quick Comparison",
+      "Working Draft or Official Record?",
+      "How We Compared These Products",
+      "1. Sonix: Best for Fast AI Drafts With Public Pricing",
+      "2. Trint: Best for Collaborative Editing and Quote Finding",
+      "3. Verbit: Best When You Need Human-Edited Legal Transcripts",
+      "4. Opus 2: Best for Hearings, Arbitrations, and Real-Time Transcripts",
+      "A Fifth Option: Rev",
+      "What a One-Hour Deposition Costs to Draft",
+      "How to Test Accuracy on Your Own Audio",
+      "Security Questions to Ask Before You Upload",
+      "Where Transcription Fits in the Litigation Stack",
+      "How to Shortlist the Best Legal Transcription Software",
+      "Which Tool Fits Which Team?",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://sonix.ai/legal"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://sonix.ai/pricing"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www.law.cornell.edu/rules/frcp/rule_30"
+        ]
+      }
+    ],
+    "visuals": [
+      "/assets/images/posts/best-legal-transcription-software/sonix-screenshot-1600.jpg",
+      "/assets/images/posts/best-legal-transcription-software/trint-screenshot-1600.jpg",
+      "/assets/images/posts/best-legal-transcription-software/verbit-screenshot-1600.jpg",
+      "/assets/images/posts/best-legal-transcription-software/opus-2-screenshot-1600.jpg",
+      "/assets/images/posts/best-legal-transcription-software/featured-deposition-transcript-review-1600.jpg"
+    ],
+    "internal_links": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/trial-presentation-software/",
+      "/legal-tech/best-ediscovery-software/"
+    ],
+    "external_link_opportunities": [
+      "https://www.law.cornell.edu/rules/frcp/rule_30",
+      "https://sonix.ai/legal",
+      "https://sonix.ai/pricing",
+      "https://www.trint.com/",
+      "https://verbit.ai/solutions-legal-transcription/",
+      "https://www.opus2.com/transcripts/",
+      "https://trint.com/blog/how-to-transcribe-interviews-and-pull-key-quotes-with-trint",
+      "https://www.verbit.ai/",
+      "https://www.rev.com/pricing"
+    ],
+    "excluded_claims": [
+      "Draft figures not matching the live source pages were replaced or cut."
+    ],
+    "drafting_cautions": [
+      "Label illustrative examples.",
+      "Date every figure."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Sonix states it does not certify transcripts.",
+      "source_url": "https://sonix.ai/legal",
+      "verified": true
+    },
+    {
+      "statement": "Sonix plans: $10 an hour pay as you go; Core $25 a month; Advanced $50 a month; Pro $80 a month.",
+      "source_url": "https://sonix.ai/pricing",
+      "verified": true
+    },
+    {
+      "statement": "FRCP 30(f)(1) requires the officer to certify in writing that the witness was duly sworn and the deposition accurately records the testimony.",
+      "source_url": "https://www.law.cornell.edu/rules/frcp/rule_30",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  }
+}

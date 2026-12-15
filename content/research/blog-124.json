@@ -1,0 +1,467 @@
+{
+  "tracker_id": "Blog:124",
+  "status": "verified",
+  "research_question": "Owner-approved addition: \"Judicial Vacancies in the United States: Current Numbers and Trends\". Verify every claim against primary or official pages before publication.",
+  "research_brief": {
+    "purpose": "Owner-supplied editorial draft for judicial vacancies, rewritten, expanded, and fact-checked against live sources.",
+    "audience": "Lawyers, law firm managers, and corporate legal teams in the United States.",
+    "publication_year": "2026",
+    "data_period": "Sources as displayed on 2026-12-14",
+    "scope_limitations": "Owner draft (2026-12-09 package) was revised: figures updated to the live pages, unsupported claims cut. americanbar.org blocks automated reads, so ABA pages cited in the draft were replaced with state bar and Florida Bar primary sources. Not legal advice; not a hands-on product test."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "judicial vacancies",
+    "intent": "Informational",
+    "serp_checked_at": "2026-11-17",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "judicial vacancies",
+        "type": "short-tail",
+        "volume": 880,
+        "difficulty": 41,
+        "cpc": 10.17,
+        "intent": "Informational",
+        "ranking_url": "http://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "federal judicial vacancies",
+        "type": "long-tail",
+        "volume": 720,
+        "difficulty": 50,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "http://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "current judicial vacancies",
+        "type": "commercial",
+        "volume": 210,
+        "difficulty": 41,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "http://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "future judicial vacancies",
+        "type": "problem",
+        "volume": 210,
+        "difficulty": 51,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "http://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how many judicial vacancies are there",
+        "type": "question",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "http://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "judicial vacancies",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/judges-judgeships/judicial-vacancies/archive-judicial-vacancies/2026/01/summary",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "judicial vacancies",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/judges-judgeships/judicial-vacancies/archive-judicial-vacancies/2026/09/summary",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "judicial vacancies",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/data-news/judicial-vacancies/current-judicial-vacancies",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "judicial vacancies",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/data-news/judicial-vacancies/judicial-emergencies/judicial-emergency-definition",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "judicial vacancies",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/data-news/judicial-vacancies/judicial-emergencies",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "judicial vacancies",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "judicial vacancies",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "As of December 14, 2026 the federal judiciary reported 19 vacancies across 890 authorized judgeships, all in district courts.",
+      "source_url": "https://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "The January 31, 2026 summary reported 41 vacancies and the September 30, 2026 summary reported 25.",
+      "source_url": "https://www.uscourts.gov/judges-judgeships/judicial-vacancies/archive-judicial-vacancies/2026/01/summary",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "The judicial emergencies list showed 12 emergencies as of December 14, 2026.",
+      "source_url": "https://www.uscourts.gov/data-news/judicial-vacancies/judicial-emergencies",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Judicial Vacancies (U.S. Courts)",
+      "url": "http://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+      "publisher": "www.uscourts.gov",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-11-17)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Maryland Judicial Vacancies",
+      "url": "http://www.mdcourts.gov/judgeselect/judicialvacancy",
+      "publisher": "www.mdcourts.gov",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-11-17)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Current Judicial Vacancies",
+      "url": "http://www.uscourts.gov/data-news/judicial-vacancies/current-judicial-vacancies",
+      "publisher": "www.uscourts.gov",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-11-17)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Judicial Vacancy Reports",
+      "url": "http://courts.ca.gov/news-reference/reports-publications/judges/judicial-vacancy-reports",
+      "publisher": "courts.ca.gov",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-11-17)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Judicial Vacancies - UNM School of Law",
+      "url": "http://lawschool.unm.edu/judsel/index.html",
+      "publisher": "lawschool.unm.edu",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-11-17)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    }
+  ],
+  "content_gaps": [
+    "The official dashboard gives a live count but no trend across the year or denominator guidance.",
+    "State court results do not cover federal emergency criteria."
+  ],
+  "value_add": "Dated December 14, 2026 snapshot with a three-point 2026 trend, the emergency definition quoted from the source, district locations, and quoting rules.",
+  "plan": {
+    "reader_title": "\"Judicial Vacancies in the United States: Current Numbers and Trends\"",
+    "seo_title": "\"Judicial Vacancies 2026: Current Federal Numbers\"",
+    "meta_description": "Federal judicial vacancies stood at 19 of 890 authorized judgeships on December 14, 2026, down from 41 in January. See the court breakdown, emergencies, and how to read the data.",
+    "slug": "/legal/judicial-vacancies/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "current judicial vacancies"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Federal Judicial Vacancies as of December 14, 2026",
+      "Not Every Seat Is a Lifetime Appointment",
+      "How Judicial Vacancies Changed During 2026",
+      "Judicial Vacancies by Court Level",
+      "Where the Current Vacancies Are",
+      "What Is a Judicial Emergency?",
+      "Current Judicial Emergencies",
+      "Do Vacancies Cause Court Backlogs?",
+      "How to Quote Judicial Vacancy Data Correctly",
+      "Why Judicial Vacancies Matter for Lawyers and Clients",
+      "How the Count Moves Month to Month",
+      "Reading the Emergency Numbers",
+      "Building Your Own Judicial Vacancies Tracker",
+      "Quick Facts on Judicial Vacancies",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www.uscourts.gov/judges-judgeships/judicial-vacancies"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www.uscourts.gov/judges-judgeships/judicial-vacancies/archive-judicial-vacancies/2026/01/summary"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www.uscourts.gov/data-news/judicial-vacancies/judicial-emergencies"
+        ]
+      }
+    ],
+    "visuals": [
+      "/assets/images/posts/judicial-vacancies/us-courts-vacancies-summary-screenshot-1600.jpg",
+      "/assets/images/posts/judicial-vacancies/us-courts-judicial-emergencies-screenshot-1600.jpg",
+      "/assets/images/posts/judicial-vacancies/featured-empty-bench-chairs-1600.jpg"
+    ],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/court-backlog-statistics/"
+    ],
+    "external_link_opportunities": [
+      "https://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+      "https://www.uscourts.gov/judges-judgeships/judicial-vacancies/archive-judicial-vacancies/2026/01/summary",
+      "https://www.uscourts.gov/judges-judgeships/judicial-vacancies/archive-judicial-vacancies/2026/09/summary",
+      "https://www.uscourts.gov/data-news/judicial-vacancies/current-judicial-vacancies",
+      "https://www.uscourts.gov/data-news/judicial-vacancies/judicial-emergencies/judicial-emergency-definition",
+      "https://www.uscourts.gov/data-news/judicial-vacancies/judicial-emergencies",
+      "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf"
+    ],
+    "excluded_claims": [
+      "Draft figures not matching the live source pages were replaced or cut."
+    ],
+    "drafting_cautions": [
+      "Label illustrative examples.",
+      "Date every figure."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "As of December 14, 2026 the federal judiciary reported 19 vacancies across 890 authorized judgeships, all in district courts.",
+      "source_url": "https://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+      "verified": true
+    },
+    {
+      "statement": "The January 31, 2026 summary reported 41 vacancies and the September 30, 2026 summary reported 25.",
+      "source_url": "https://www.uscourts.gov/judges-judgeships/judicial-vacancies/archive-judicial-vacancies/2026/01/summary",
+      "verified": true
+    },
+    {
+      "statement": "The judicial emergencies list showed 12 emergencies as of December 14, 2026.",
+      "source_url": "https://www.uscourts.gov/data-news/judicial-vacancies/judicial-emergencies",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  }
+}

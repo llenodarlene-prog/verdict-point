@@ -1,0 +1,468 @@
+{
+  "tracker_id": "Blog:122",
+  "status": "verified",
+  "research_question": "Owner-approved addition: \"Outside Counsel Guidelines: What Corporate Legal Departments Should Include\". Verify every claim against primary or official pages before publication.",
+  "research_brief": {
+    "purpose": "Owner-supplied editorial draft for outside counsel guidelines, rewritten, expanded, and fact-checked against live sources.",
+    "audience": "Lawyers, law firm managers, and corporate legal teams in the United States.",
+    "publication_year": "2026",
+    "data_period": "Sources as displayed on 2026-12-14",
+    "scope_limitations": "Owner draft (2026-12-09 package) was revised: figures updated to the live pages, unsupported claims cut. americanbar.org blocks automated reads, so ABA pages cited in the draft were replaced with state bar and Florida Bar primary sources. Not legal advice; not a hands-on product test."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "outside counsel guidelines",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-11",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "outside counsel guidelines",
+        "type": "short-tail",
+        "volume": 110,
+        "difficulty": 22,
+        "cpc": 17.62,
+        "intent": "Informational",
+        "ranking_url": "http://uk.practicallaw.thomsonreuters.com/w-000-4857?contextData=(sc.Default)&transitionType=Default",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "sample outside counsel guidelines",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 12,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "http://uk.practicallaw.thomsonreuters.com/w-000-4857?contextData=(sc.Default)&transitionType=Default",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "outside counsel guidelines template",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "http://uk.practicallaw.thomsonreuters.com/w-000-4857?contextData=(sc.Default)&transitionType=Default",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "outside counsel guidelines conflicts",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "http://uk.practicallaw.thomsonreuters.com/w-000-4857?contextData=(sc.Default)&transitionType=Default",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what are outside counsel guidelines",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "http://uk.practicallaw.thomsonreuters.com/w-000-4857?contextData=(sc.Default)&transitionType=Default",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://cloc.org/cloc-core-12/firm-and-vendor-management/",
+      "title": "cloc.org",
+      "publisher": "cloc.org",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "outside counsel guidelines",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://ledes.org/ledes-98b-format/",
+      "title": "ledes.org",
+      "publisher": "ledes.org",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "outside counsel guidelines",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://utbms.com/",
+      "title": "utbms.com",
+      "publisher": "utbms.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "outside counsel guidelines",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://brightflag.com/asset/sample-outside-counsel-guidelines/",
+      "title": "brightflag.com",
+      "publisher": "brightflag.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "outside counsel guidelines",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://ledes.org/ledes-98bi-format/",
+      "title": "ledes.org",
+      "publisher": "ledes.org",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "outside counsel guidelines",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://ledes.org/",
+      "title": "ledes.org",
+      "publisher": "ledes.org",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "outside counsel guidelines",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://cloc.org/cloc-core-12/financial-management-2/",
+      "title": "cloc.org",
+      "publisher": "cloc.org",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "outside counsel guidelines",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "LEDES 1998B is an ASCII, pipe delimited format containing 24 fields and is the most widely used ebilling standard in the US legal industry.",
+      "source_url": "https://ledes.org/ledes-98b-format/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "UTBMS codes let receiving systems electronically test invoice submissions for consistent enforcement of billing guidelines.",
+      "source_url": "https://utbms.com/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Brightflag's updated sample guidelines add 9 new clauses covering AI use, fee arrangements, data standards, and practice-area rules.",
+      "source_url": "https://brightflag.com/asset/sample-outside-counsel-guidelines/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Outside Counsel Guidelines | Practical Law - Thomson Reuters",
+      "url": "http://uk.practicallaw.thomsonreuters.com/w-000-4857?contextData=(sc.Default)&transitionType=Default",
+      "publisher": "uk.practicallaw.thomsonreuters.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-11)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "10 Outside Counsel Guideline Practices for Strong Operational Relationships",
+      "url": "http://www.acc.com/resource-library/10-outside-counsel-guideline-practices-strong-operational-relationships",
+      "publisher": "www.acc.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-11)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Outside Counsel Guidelines: Best Practices",
+      "url": "http://brightflag.com/resources/tips-for-creating-outside-counsel-guidelines/",
+      "publisher": "brightflag.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-11)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "OUTSIDE COUNSEL GUIDELINES (URI)",
+      "url": "http://web.uri.edu/wp-content/uploads/sites/461/OGC-Protocol-03-7-22-Outside-Counsel-Guidelines.pdf",
+      "publisher": "web.uri.edu",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-11)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Blackstone Inc. | Outside Counsel Policy",
+      "url": "http://www.blackstone.com/outside-counsel-policy/",
+      "publisher": "www.blackstone.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-11)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    }
+  ],
+  "content_gaps": [
+    "Sample policies list rules but rarely show how to make each rule testable by software.",
+    "Few results cover an exception workflow for urgent work."
+  ],
+  "value_add": "Section-by-section table with records to keep, vague-versus-testable rule examples, LEDES and UTBMS explained from primary pages, and an exception workflow.",
+  "plan": {
+    "reader_title": "\"Outside Counsel Guidelines: What Corporate Legal Departments Should Include\"",
+    "seo_title": "\"Outside Counsel Guidelines: What to Include in 2026\"",
+    "meta_description": "Build outside counsel guidelines that law firms can follow, with sections on staffing, rates, budgets, LEDES and UTBMS invoices, expenses, and a workable exception process.",
+    "slug": "/legal-business/outside-counsel-guidelines/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "outside counsel guidelines template"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What Outside Counsel Guidelines Do",
+      "The Sections Every Guideline Needs",
+      "Scope, Authority, and Matter Opening",
+      "Staffing and Rates",
+      "Budgets and Forecasts",
+      "Invoice Rules That Software Can Check",
+      "Common Billing Rules to Consider",
+      "An Exception Process That Does Not Stop the Work",
+      "Roll Out the Guidelines in Four Stages",
+      "Who Owns the Policy?",
+      "Enforcing Guidelines With Software",
+      "A Monthly Scorecard for Each Firm",
+      "Reporting Requirements",
+      "Data Security and Confidentiality Terms",
+      "Closing a Matter",
+      "Sharing the Guidelines With Firms",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://ledes.org/ledes-98b-format/"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://utbms.com/"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://brightflag.com/asset/sample-outside-counsel-guidelines/"
+        ]
+      }
+    ],
+    "visuals": [
+      "/assets/images/posts/outside-counsel-guidelines/featured-legal-team-binder-review-1600.jpg"
+    ],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/legal-tech/legal-ebilling-software/",
+      "/legal-business/general-counsel/"
+    ],
+    "external_link_opportunities": [
+      "https://cloc.org/cloc-core-12/firm-and-vendor-management/",
+      "https://ledes.org/ledes-98b-format/",
+      "https://utbms.com/",
+      "https://brightflag.com/asset/sample-outside-counsel-guidelines/",
+      "https://ledes.org/ledes-98bi-format/",
+      "https://ledes.org/",
+      "https://cloc.org/cloc-core-12/financial-management-2/"
+    ],
+    "excluded_claims": [
+      "Draft figures not matching the live source pages were replaced or cut."
+    ],
+    "drafting_cautions": [
+      "Label illustrative examples.",
+      "Date every figure."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "LEDES 1998B is an ASCII, pipe delimited format containing 24 fields and is the most widely used ebilling standard in the US legal industry.",
+      "source_url": "https://ledes.org/ledes-98b-format/",
+      "verified": true
+    },
+    {
+      "statement": "UTBMS codes let receiving systems electronically test invoice submissions for consistent enforcement of billing guidelines.",
+      "source_url": "https://utbms.com/",
+      "verified": true
+    },
+    {
+      "statement": "Brightflag's updated sample guidelines add 9 new clauses covering AI use, fee arrangements, data standards, and practice-area rules.",
+      "source_url": "https://brightflag.com/asset/sample-outside-counsel-guidelines/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  }
+}

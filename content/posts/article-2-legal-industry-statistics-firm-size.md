@@ -12,14 +12,14 @@ secondary_keywords: legal sector employment; law firm revenue
 cluster: Legal
 launch_silo: Legal Industry & Economics
 silo_role: Bridge
-approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/ai-in-law-firms-statistics/; /law-firms/law-firm-billing-statistics/; /law-firms/law-firm-profitability-statistics/; /legal/lawyer-vs-attorney/; /legal/what-does-a-paralegal-do/; /law-firms/biglaw-salary-scale/; /legal/paralegal-salary/; /legal/corporate-lawyer-salary/; /legal-business/general-counsel/; /legal/what-is-a-law-clerk/; /legal/types-of-lawyers/; /legal/how-to-become-a-legal-assistant/; /legal/legal-assistant-and-paralegal/; /legal-business/in-house-counsel/; /legal-business/legal-process-outsourcing/
+approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/ai-in-law-firms-statistics/; /law-firms/law-firm-billing-statistics/; /law-firms/law-firm-profitability-statistics/; /legal/lawyer-vs-attorney/; /legal/what-does-a-paralegal-do/; /law-firms/biglaw-salary-scale/; /legal/paralegal-salary/; /legal/corporate-lawyer-salary/; /legal-business/general-counsel/; /legal/what-is-a-law-clerk/; /legal/types-of-lawyers/; /legal/how-to-become-a-legal-assistant/; /legal/legal-assistant-and-paralegal/; /legal-business/in-house-counsel/; /legal-business/legal-process-outsourcing/; /legal/judicial-vacancies/; /legal/court-backlog-statistics/
 research_record: content/research/article-2.json
 source_document: https://docs.google.com/document/d/1hdZjh4nxwnP3L-HK8BGhrdwOaPZCxjmH2BB6vJTAhfs/edit?usp=drivesdk
 image: /assets/images/posts/legal-industry-statistics-firm-size/law-firm-size-models-1200.jpg
 image_alt: Three architectural models of office buildings in increasing size beside printed charts, a magnifying glass, and a ruler
 author: Darlene Aberin
 published: 2026-10-03
-modified: 2026-10-26
+modified: 2026-12-15
 ---
 
 # Legal Industry Statistics by Firm Size
@@ -165,7 +165,7 @@ Billing shows the difference. A small firm may run one compact process managed b
 
 ## How to Compare Legal-Market Numbers Without Mixing Them
 
-Useful legal industry statistics do not all need the same method. The reader only needs to keep unlike measures apart and say what each one adds.
+Useful legal industry statistics do not all need the same method. The reader only needs to keep unlike measures apart and say what each one adds. Court data needs the same care: [judicial vacancies](/legal/judicial-vacancies/) are a count on one date, while [court backlog statistics](/legal/court-backlog-statistics/) cover 12-month periods.
 
 Table: Six checks before comparing legal-market numbers {.checklist}
 | Check | Question to Ask |
