@@ -112,7 +112,7 @@ The brochure says users can "Review, approve, adjust, and reject invoices right 
 
 On rules, it says users "can assign panel timekeeper rates by role, and Passport automatically enforces panel billing guidelines during invoice review."
 
-The brochure does not list prices. A separate Wolters Kluwer brochure describes Intelligent Invoice Conversion for Passport and TyMetrix 360 clients. It converts PDF or paper invoices into LEDES files, "with our staff reviewing each invoice for accuracy," and returns them "in roughly 72 hours or less" to run through the billing rules.
+The brochure does not list prices. The current Passport product page adds that it "automatically catches billing errors and enforces compliance with outside counsel guidelines." It lists "Annual SOC 1 Type 2 and SOC 2 Type 2 audits" and ISO 27001:2022 certification. It also claims that teams pairing Passport with LegalVIEW BillAnalyzer "can save up to 10% on legal spend," which is a vendor estimate. A separate Wolters Kluwer brochure describes Intelligent Invoice Conversion for Passport and TyMetrix 360 clients. It converts PDF or paper invoices into LEDES files, "with our staff reviewing each invoice for accuracy," and returns them "in roughly 72 hours or less" to run through the billing rules.
 
 ## An Illustrative Invoice Audit
 
@@ -254,3 +254,4 @@ Measure how many invoices import cleanly, how many flags are false alarms, appro
 * [CLOC: Financial Management](https://cloc.org/cloc-core-12/financial-management-2/)
 * [Brightflag FAQ](https://brightflag.com/brightflag-faq/)
 * [Wolters Kluwer Intelligent Invoice Conversion brochure](https://assets.contenthub.wolterskluwer.com/api/public/content/a5ae87ec12f245958a95d0bad9df5a7b?v=7119e83d)
+* [Wolters Kluwer Passport](https://www.wolterskluwer.com/en/solutions/enterprise-legal-management/passport)
