@@ -127,7 +127,7 @@ Review the search terms report every week. It shows the actual searches that tri
 
 ## Advertising Rules Are Part of the Campaign
 
-Lawyer advertising rules vary by state. Florida's rules give a clear example of the issues to check.
+Lawyer advertising rules vary by state. The ABA Model Rules set the template many states start from. In the 2004 edition, Model Rule 7.2(b) bars giving "anything of value to a person for recommending the lawyer's services," except that a lawyer may "pay the reasonable costs of advertisements or communications permitted by this Rule." Rule 7.2(c) required each ad to include "the name and office address of at least one lawyer or law firm responsible for its content." The ABA has amended Rule 7.2 since then, so check your state's current version. Florida's rules give a clear, current example of the issues to check.
 
 [Florida Rule 4-7.17](https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf) says a lawyer "may not give anything of value to a person for recommending the lawyer's services, except that a lawyer may pay the reasonable cost of advertising." Paying Google for clicks is advertising. Paying a lead seller per signed case may raise referral-fee questions. Read your state's rules before you sign any pay-per-lead deal.
 

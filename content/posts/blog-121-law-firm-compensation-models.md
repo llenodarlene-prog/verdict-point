@@ -40,10 +40,12 @@ This guide explains how each model works, runs one worked example through all fo
 "Compensation" covers several different payments. Keep them apart:
 
 * **Draws:** Advances paid during the year against expected profit.
-* **Guaranteed payments:** Fixed amounts paid to a partner regardless of profit. The [IRS Partner's Instructions for Schedule K-1](https://www.irs.gov/instructions/i1065sk1) report these in boxes 4a, 4b, and 4c, for services and for capital.
+* **Guaranteed payments:** Fixed amounts paid to a partner regardless of profit. [IRS Publication 541](https://www.irs.gov/publications/p541) defines them as payments "made by a partnership to a partner that are determined without regard to the partnership's income." The [IRS Partner's Instructions for Schedule K-1](https://www.irs.gov/instructions/i1065sk1) report them in boxes 4a, 4b, and 4c.
 * **Salary:** Paid to non-equity partners, who usually do not share in profit.
 * **Return on capital:** Interest or a share tied to money a partner put in.
 * **Profit distributions:** The share of what is left for equity partners.
+
+Guaranteed payments matter in hybrid pay plans. Publication 541 says the partnership treats them as if paid to someone who is not a partner when it figures gross income and deductions. For other tax purposes, they are "treated as a partner's distributive share of ordinary income." A minimum-pay guarantee works the same way. If a partner is promised at least $8,000 but their profit share is $6,000, the IRS example treats the $2,000 difference as the guaranteed payment. Have your accountant confirm how your own plan is reported.
 
 Many firms now have two partner tiers. Non-equity partners usually earn a salary plus a bonus and do not share the profit pool. Spell out how a non-equity partner moves to equity and what capital they must contribute.
 
