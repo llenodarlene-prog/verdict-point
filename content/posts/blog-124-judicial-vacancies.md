@@ -128,7 +128,7 @@ A few rows show how the rules work:
 
 The South Carolina seat is an emergency because its caseload is very high, even though it is new. The New York seats qualify through the longer duration test.
 
-Emergencies are a subset of vacancies, not extra seats. The 12 emergencies are counted inside the 19 vacancies, not added to them. One listed row carried a placeholder date of 01/01/3000, which suggests a vacancy tied to a future event. Read each row before you count it.
+Emergencies are a subset of vacancies, not extra seats. The 12 emergencies are counted inside the 19 vacancies, not added to them. One listed row carried a stand-in date of 01/01/3000, which suggests a vacancy tied to a future event. Read each row before you count it.
 
 ## Do Vacancies Cause Court Backlogs?
 

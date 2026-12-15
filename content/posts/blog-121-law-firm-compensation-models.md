@@ -133,7 +133,7 @@ Some of the most useful work in a firm never shows up as origination or collecti
 4. Building systems and technology
 5. Serving on firm committees
 
-Do not invent a dollar value for each one. Instead, decide what evidence counts. That could be hours logged on structured mentoring, client feedback, committee service, or documented support on pitches. Agree in advance who checks the evidence.
+Do not make up a dollar value for each one. Instead, decide what evidence counts. That could be hours logged on structured mentoring, client feedback, committee service, or documented support on pitches. Agree in advance who checks the evidence.
 
 ## What Partnership Agreements Cannot Say
 
