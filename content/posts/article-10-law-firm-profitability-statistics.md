@@ -11,7 +11,7 @@ primary_keyword: law firm profitability statistics
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Hub
-approved_internal_links: /law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/
+approved_internal_links: /law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-succession-planning/; /legal-business/outside-counsel-guidelines/
 research_record: content/research/article-10.json
 image: /assets/images/posts/law-firm-profitability-statistics/featured-partners-reviewing-charts-1600.jpg
 image_alt: Four lawyers around a conference table as one points to bar and donut charts on a laptop
@@ -19,7 +19,7 @@ source_document: https://docs.google.com/document/d/18r6jRfZn1tEbDf53Rwrl5cOW4tY
 author: Darlene Aberin
 published: 2026-11-24
 publish_time: 10:15
-modified: 2026-11-24
+modified: 2026-12-15
 ---
 
 # Law Firm Profitability Statistics: Growth, Margin, and Cost Pressure
@@ -102,7 +102,7 @@ Utilization comparisons should group similar roles. A managing partner with lead
 
 ## Realization Reflects Pricing and Delivery
 
-Realization falls when firms discount invoices, write down time, or exclude recorded work. Some changes protect a client relationship or honor a fee agreement. Others reveal poor estimates, inefficient staffing, or unclear scope.
+Realization falls when firms discount invoices, write down time, or exclude recorded work. Corporate clients' [outside counsel guidelines](/legal-business/outside-counsel-guidelines/) are a common source of those reductions. Some changes protect a client relationship or honor a fee agreement. Others reveal poor estimates, inefficient staffing, or unclear scope.
 
 A firm should code the reason for each reduction. That makes it possible to separate intentional pricing from preventable loss.
 
@@ -129,7 +129,7 @@ A practical internal model can begin with collected revenue. The firm then subtr
 
 ## Partner Compensation Can Change the Story
 
-One firm may record partner salaries as an operating expense. Another may distribute earnings after reporting profit. Both can be internally valid, but their margin figures are not directly comparable.
+One firm may record partner salaries as an operating expense. Another may distribute earnings after reporting profit. Both can be internally valid, but their margin figures are not directly comparable. How partners split the pool, and what a retiring partner receives, are separate design choices covered in [law firm compensation models](/law-firms/law-firm-compensation-models/) and [law firm succession planning](/law-firms/law-firm-succession-planning/).
 
 State whether owner pay is above or below the selected profit line. If leaders want both views, report operating profit before owner distributions and distributable profit after required costs.
 

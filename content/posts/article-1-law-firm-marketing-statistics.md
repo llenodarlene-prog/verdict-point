@@ -12,14 +12,14 @@ secondary_keywords: law firm marketing budget; legal lead generation cost
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Hub
-approved_internal_links: /legal-marketing/law-firm-website-statistics/; /legal-marketing/law-firm-seo-statistics/; /legal-marketing/law-firm-social-media-statistics/; /law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-seo-practice-area-pages/; /legal-marketing/law-firm-seo-metrics/; /legal-marketing/ai-search-law-firms/; /legal-marketing/local-seo-for-law-firms-multiple-offices/; /legal-marketing/law-firm-local-seo-listing-consistency/; /law-firms/law-firm-intake-process/; /law-firms/law-firm-speed-to-lead/; /legal-marketing/law-firm-reviews-process/; /legal-marketing/law-firm-online-reviews-response/; /legal-marketing/law-firm-seo/; /legal-marketing/law-firm-seo-companies/; /legal-marketing/law-firm-marketing-companies/
+approved_internal_links: /legal-marketing/law-firm-website-statistics/; /legal-marketing/law-firm-seo-statistics/; /legal-marketing/law-firm-social-media-statistics/; /law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-seo-practice-area-pages/; /legal-marketing/law-firm-seo-metrics/; /legal-marketing/ai-search-law-firms/; /legal-marketing/local-seo-for-law-firms-multiple-offices/; /legal-marketing/law-firm-local-seo-listing-consistency/; /law-firms/law-firm-intake-process/; /law-firms/law-firm-speed-to-lead/; /legal-marketing/law-firm-reviews-process/; /legal-marketing/law-firm-online-reviews-response/; /legal-marketing/law-firm-seo/; /legal-marketing/law-firm-seo-companies/; /legal-marketing/law-firm-marketing-companies/; /legal-marketing/law-firm-ppc/; /legal-marketing/law-firm-marketing-attribution/
 research_record: content/research/article-1.json
 source_document: https://docs.google.com/document/d/12Oj_ZLuEeLe4j3_MmJD9PmRFY3iWndWUecvVaPEHPrk/edit?usp=drivesdk
 image: /assets/images/posts/law-firm-marketing-statistics/marketing-measurement-session-1600.jpg
 image_alt: Law firm team reviewing marketing charts and printed reports at a conference table overlooking a city
 author: Darlene Aberin
 published: 2026-10-03
-modified: 2026-11-20
+modified: 2026-12-15
 ---
 
 # Law Firm Marketing Statistics: What the Numbers Mean for 2027 Budgets
@@ -90,7 +90,7 @@ The legal category also posted a 5.87% click-through rate and a 5.55% conversion
 google-ads-cpl-by-industry-2026
 ```
 
-A $131.63 cost per lead sounds high until it is compared with what a signed matter is worth, and that is the point. A lead is an inquiry, not a client. The same cost can be excellent in a high-value practice area and poor in a low-value one.
+A $131.63 cost per lead sounds high until it is compared with what a signed matter is worth, and that is the point. A lead is an inquiry, not a client. The same cost can be excellent in a high-value practice area and poor in a low-value one. Measuring [law firm PPC](/legal-marketing/law-firm-ppc/) by cost per signed client, and using [law firm marketing attribution](/legal-marketing/law-firm-marketing-attribution/) to follow leads across channels, closes that gap.
 
 ### Turning Cost Per Lead Into a Budget Test
 

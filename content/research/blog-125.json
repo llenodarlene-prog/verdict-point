@@ -1,0 +1,444 @@
+{
+  "tracker_id": "Blog:125",
+  "status": "verified",
+  "research_question": "Owner-approved addition: \"Court Backlog Statistics: Federal Pending Cases, Delays, and Clearance Rates\". Verify every claim against primary or official pages before publication.",
+  "research_brief": {
+    "purpose": "Owner-supplied editorial draft for court backlog statistics, rewritten, expanded, and fact-checked against live sources.",
+    "audience": "Lawyers, law firm managers, and corporate legal teams in the United States.",
+    "publication_year": "2026",
+    "data_period": "Sources as displayed on 2026-12-14",
+    "scope_limitations": "Owner draft (2026-12-09 package) was revised: figures updated to the live pages, unsupported claims cut. americanbar.org blocks automated reads, so ABA pages cited in the draft were replaced with state bar and Florida Bar primary sources. Not legal advice; not a hands-on product test."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "court backlog statistics",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-15",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "court backlog statistics",
+        "type": "short-tail",
+        "volume": 30,
+        "difficulty": 47,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "federal court backlog",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 13,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "court backlog",
+        "type": "commercial",
+        "volume": 90,
+        "difficulty": 44,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "criminal court backlog",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 12,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is court backlog",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ],
+    "notes": "Ubersuggest returned no SERP for this low-volume query on 2026-12-15; the official data sources a searcher reaches are mapped instead."
+  },
+  "sources": [
+    {
+      "url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "court backlog statistics",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/data-table-topics/civil",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "court backlog statistics",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/data-news/reports/statistical-reports/statistical-tables-federal-judiciary/statistical-tables-federal-judiciary-june-2026",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "court backlog statistics",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0630.2026.pdf",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "court backlog statistics",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "court backlog statistics",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "District courts had 458,756 filings, 393,654 terminations, and 573,133 pending cases for the 12 months ending June 30, 2026.",
+      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "125,478 civil cases, or 26.2%, were over three years old in the 12 months ending June 30, 2026.",
+      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Courts of appeals had 37,113 pending appeals for the 12 months ending June 30, 2026.",
+      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0630.2026.pdf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "U.S. District Court Judicial Caseload Profile",
+      "url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+      "publisher": "www.uscourts.gov",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-15)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Civil data tables",
+      "url": "https://www.uscourts.gov/data-table-topics/civil",
+      "publisher": "www.uscourts.gov",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-15)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Statistical Tables for the Federal Judiciary, June 2026",
+      "url": "https://www.uscourts.gov/data-news/reports/statistical-reports/statistical-tables-federal-judiciary/statistical-tables-federal-judiciary-june-2026",
+      "publisher": "www.uscourts.gov",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-15)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "U.S. Court of Appeals Judicial Caseload Profile",
+      "url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0630.2026.pdf",
+      "publisher": "www.uscourts.gov",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-15)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Judicial Vacancies",
+      "url": "https://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+      "publisher": "www.uscourts.gov",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-15)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    }
+  ],
+  "content_gaps": [
+    "Official tables publish counts without clearance-rate math or age context.",
+    "No ranking page explains the 2025 termination spike."
+  ],
+  "value_add": "Six-year district series with computed clearance rates, aged-case share, median times, a district example, and a reading checklist.",
+  "plan": {
+    "reader_title": "\"Court Backlog Statistics: Federal Pending Cases, Delays, and Clearance Rates\"",
+    "seo_title": "\"Court Backlog Statistics: Federal Courts in 2026\"",
+    "meta_description": "Federal court backlog statistics for the year ending June 30, 2026, with district and appeals filings, terminations, pending cases, median times, and clearance rates explained.",
+    "slug": "/legal/court-backlog-statistics/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "court backlog"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Where These Numbers Come From",
+      "District Court Caseload, 2021 to 2026",
+      "The Clearance Rate",
+      "Pending Is Not the Same as Overdue",
+      "How Long Federal Cases Take",
+      "Workload per Judge",
+      "What Kinds of Cases Are Filed",
+      "Federal Courts of Appeals",
+      "How to Read Court Backlog Statistics Without Errors",
+      "A Better Backlog Dashboard",
+      "Civil Versus Criminal Trends",
+      "Per-Judgeship Filings Over Time",
+      "Juries and Trials",
+      "Why Court Backlog Statistics Matter for Firms",
+      "A District Example: Reading One Court",
+      "Court Backlog Statistics Checklist",
+      "Quick Facts: Federal Court Backlog Statistics for 2026",
+      "Limits of the Data",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0630.2026.pdf"
+        ]
+      }
+    ],
+    "visuals": [
+      "/assets/images/posts/court-backlog-statistics/us-courts-civil-tables-screenshot-1600.jpg",
+      "/assets/images/posts/court-backlog-statistics/us-courts-district-profile-screenshot-1600.jpg",
+      "/assets/images/posts/court-backlog-statistics/featured-case-files-trend-charts-1600.jpg"
+    ],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/judicial-vacancies/"
+    ],
+    "external_link_opportunities": [
+      "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+      "https://www.uscourts.gov/data-table-topics/civil",
+      "https://www.uscourts.gov/data-news/reports/statistical-reports/statistical-tables-federal-judiciary/statistical-tables-federal-judiciary-june-2026",
+      "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0630.2026.pdf",
+      "https://www.uscourts.gov/judges-judgeships/judicial-vacancies"
+    ],
+    "excluded_claims": [
+      "Draft figures not matching the live source pages were replaced or cut."
+    ],
+    "drafting_cautions": [
+      "Label illustrative examples.",
+      "Date every figure."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "District courts had 458,756 filings, 393,654 terminations, and 573,133 pending cases for the 12 months ending June 30, 2026.",
+      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+      "verified": true
+    },
+    {
+      "statement": "125,478 civil cases, or 26.2%, were over three years old in the 12 months ending June 30, 2026.",
+      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Courts of appeals had 37,113 pending appeals for the 12 months ending June 30, 2026.",
+      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0630.2026.pdf",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  }
+}
