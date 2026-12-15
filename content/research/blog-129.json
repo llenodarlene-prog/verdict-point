@@ -208,6 +208,32 @@
       "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
       "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
       "verified": true
+    },
+    {
+      "url": "https://www.oncuetech.com/support/oncue-basics/oncue-facts-and-specifications/",
+      "title": "www.oncuetech.com",
+      "publisher": "www.oncuetech.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-15",
+      "scope": "trial presentation software",
+      "method": "Opened and read the live page on 2026-12-15 (Claude fact-check of the owner December 15 addendum).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.lexisnexis.com/Casemapsuitesupport/sanction/SN5/system_requirements.htm",
+      "title": "www.lexisnexis.com",
+      "publisher": "www.lexisnexis.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-15",
+      "scope": "trial presentation software",
+      "method": "Opened and read the live page on 2026-12-15 (Claude fact-check of the owner December 15 addendum).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
     }
   ],
   "statistics": [
@@ -471,7 +497,9 @@
       "https://www.cand.uscourts.gov/attorneys/courtroom-technology",
       "https://www.law.cornell.edu/rules/fre/rule_107",
       "https://my.ipro.com/help/TrialDirector/Content/TrialDirector/F_Articles/PRESENT/Overview_Presentation.htm",
-      "https://www.litsoftware.com/trialpad"
+      "https://www.litsoftware.com/trialpad",
+      "https://www.oncuetech.com/support/oncue-basics/oncue-facts-and-specifications/",
+      "https://www.lexisnexis.com/Casemapsuitesupport/sanction/SN5/system_requirements.htm"
     ],
     "excluded_claims": [
       "Draft figures not matching the live source pages were replaced or cut."

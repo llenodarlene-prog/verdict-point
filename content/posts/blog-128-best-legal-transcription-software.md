@@ -44,7 +44,7 @@ The table sums up each product from its official pages.
 | Sonix | Fast AI drafts of interviews and recordings | $10 an hour, or $25 to $80 a month | No; your team reviews | SOC 2 Type 2 audited; HIPAA BAA on Enterprise |
 | Trint | Team editing and quote finding | Not listed on the pages we read | No; your team reviews | ISO 27001 and Cyber Essentials |
 | Verbit | Legal transcripts with human editing | Custom plans | Yes | ISO 27001 and SOC 2 |
-| Opus 2 | Hearings, arbitrations, and inquiries | By quote | Reporters and editors | No certification named on the pages we read |
+| Opus 2 | Hearings, arbitrations, and inquiries | By quote | Reporters and editors | ISO/IEC 27001:2022 and Cyber Essentials + |
 
 ## Working Draft or Official Record?
 
@@ -90,7 +90,7 @@ Trint's security statements are specific. The home page lists "ISO 27001 and Cyb
 
 Trint transcribes in 50+ languages and can "Translate transcripts into 70+ languages." A November 2026 Trint article says that "With clear audio, Trint transcribes with impressive accuracy." It then advises checking "names, numbers and any quotes against the original recording." That is good advice for every tool here.
 
-We could not confirm Trint's prices. Its old pricing URL returned an error, and the plans page sits inside the app.
+Trint's terms, last updated August 4, 2026, offer monthly and annual subscriptions by tier. For prices, they refer readers to the pricing page inside the app, so we could not confirm a dollar figure.
 
 **Choose Trint if:** several people need to edit, tag, and pull quotes from the same recordings, and EU or US data storage matters.
 
@@ -102,7 +102,7 @@ Verbit sits between software and service. Its legal transcription page opens wit
 
 The legal page describes two layers. Rough drafts are "delivered within 24 hours." Final transcripts are human-edited, and "Turnaround depends on volume and customization." The page says "Certified court reporters and certified electronic reporters can perform quality control." It also offers a product called Legal Capture to "Capture depositions, interviews, and all other legal proceedings as they happen."
 
-For security, the legal page says customers can "Meet ISO 27001 and SOC 2 requirements." The FAQ mentions "SOC 2 Type II controls." Verbit does not publish prices. The page invites buyers to "build a custom plan."
+For security, the legal page says customers can "Meet ISO 27001 and SOC 2 requirements." The FAQ mentions "SOC 2 Type II controls." Verbit does not publish prices. Its plans page lists Legal Transcription, Legal Capture, and Legal Visor with "Book a demo" buttons. The Legal Transcription plan offers "ready-to-certify final transcripts" and says "Certified transcripts available on request."
 
 **Choose Verbit if:** you want a vendor that combines AI speed with human editing and court reporting staff.
 
@@ -114,7 +114,7 @@ Opus 2 is a London-based legal software company. Its transcripts line is a manag
 
 For recordings made outside a hearing, Opus 2 offers deferred transcripts. It uses "a combination of market-leading speech-to-text (STT) AI with experienced editors." The page claims "150,000+ pages transcribed last year." It names public inquiries it has supported, including the Grenfell Tower Inquiry.
 
-Opus 2 does not publish prices. Buyers start a quote. We did not find a named security certification on the pages we read, so ask for one in writing.
+Opus 2 does not publish prices. Buyers start a quote. Its security page lists ISO/IEC 27001:2022 and Cyber Essentials +, and offers multifactor authentication and single sign-on. It does not mention SOC 2, so ask for current certificates during procurement.
 
 **Choose Opus 2 if:** you run long hearings or arbitrations and want a live transcript that counsel can annotate during the day.
 
@@ -216,3 +216,6 @@ No. We compared each product using its official pages and the site owner's scree
 * [Opus 2 transcripts](https://www.opus2.com/transcripts/)
 * [Rev pricing](https://www.rev.com/pricing)
 * [Federal Rule of Civil Procedure 30](https://www.law.cornell.edu/rules/frcp/rule_30)
+* [Opus 2 security](https://www.opus2.com/security/)
+* [Verbit plans](https://verbit.ai/plans/)
+* [Trint terms and conditions](https://www.trint.com/docs/terms-conditions)
