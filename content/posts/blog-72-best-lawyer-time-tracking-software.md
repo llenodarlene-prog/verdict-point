@@ -126,7 +126,7 @@ Clio's pricing page shows its Starter plan from $49 per user per month. Its high
 
 Sixminute, built by Amsterdam-based Unison Labs, observes work across the applications a lawyer uses and turns it into draft time entries. Its [website](https://sixminute.ai/ "sponsored") says it "does not record screens or individual keystrokes." Drafts stay with the timekeeper: "No other role in the firm, including an administrator, can see another person's drafts."
 
-![Sixminute home page reading AI time capture for law firms above a list of draft entries with matter, duration, label, and narrative](/assets/images/posts/best-lawyer-time-tracking-software/sixminute-screenshot-1600.jpg "Sixminute home page, captured December 2026.")
+![Sixminute home page reading AI time capture for law firms above six draft time entries with matter, duration, activity code, and narrative](/assets/images/posts/best-lawyer-time-tracking-software/sixminute-screenshot-1600.jpg "Sixminute home page, captured December 2026.")
 
 In the demo, related activities are grouped into entries with a matter, narrative, and activity code. The lawyer edits, merges, or rejects them, then releases them to the practice management system. That connector is "agreed and built during onboarding." Firm records use firm-specific encryption keys and are hosted in Frankfurt. Retention is set with each firm, and pricing is not public.
 
