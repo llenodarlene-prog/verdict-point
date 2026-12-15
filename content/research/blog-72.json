@@ -7,7 +7,7 @@
     "audience": "Law firm owners, legal operations staff, and legal teams in the United States.",
     "publication_year": "2026",
     "data_period": "Vendor pages as displayed on 2026-11-05",
-    "scope_limitations": "Claims the vendor pages did not support were corrected or cut; WiseTime $360 price cut (not in page text); Rocket Matter starting price corrected from $39 (a CRM add-on) to $59; TimeSolv $49 starting price cut (plan prices not in page text; $147 figure is a marketing add-on); Smokeball overnight-entry claim cut."
+    "scope_limitations": "Claims the vendor pages did not support were corrected or cut; WiseTime $360 price cut (not in page text); Rocket Matter starting price corrected from $39 (a CRM add-on) to $59; TimeSolv $49 starting price cut (plan prices not in page text; $147 figure is a marketing add-on); Smokeball overnight-entry claim cut. Sponsored listing for Sixminute added 2026-12-15 (paid placement, labeled in the post, link marked rel=sponsored); ranked tools unchanged."
   },
   "keyword_research": {
     "approved_primary_keyword": "lawyer time tracking software",
@@ -259,6 +259,45 @@
       "scope": "TimeSolv pricing",
       "method": "Opened and read the live page on 2026-11-05 (Claude fact-check); pages that block automated clients were checked against screenshots of the live page supplied by the site owner on 2026-11-04; fact-check sign-off by Darlene Aberin.",
       "limitations": "Vendor page; prices and features can change without notice. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://sixminute.ai/",
+      "title": "Sixminute",
+      "publisher": "sixminute.ai",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-15",
+      "scope": "Smokeball support: AutoTime Basics",
+      "method": "Opened and read the live page on 2026-12-15 (Claude fact-check). Demo-only details come from a recorded vendor demo supplied to the site owner.",
+      "limitations": "Vendor page for a sponsored listing; claims are the vendor's own.",
+      "verified": true
+    },
+    {
+      "url": "https://sixminute.ai/security",
+      "title": "Sixminute",
+      "publisher": "sixminute.ai",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-15",
+      "scope": "Smokeball support: AutoTime Basics",
+      "method": "Opened and read the live page on 2026-12-15 (Claude fact-check). Demo-only details come from a recorded vendor demo supplied to the site owner.",
+      "limitations": "Vendor page for a sponsored listing; claims are the vendor's own.",
+      "verified": true
+    },
+    {
+      "url": "https://sixminute.ai/about",
+      "title": "Sixminute",
+      "publisher": "sixminute.ai",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-15",
+      "scope": "Smokeball support: AutoTime Basics",
+      "method": "Opened and read the live page on 2026-12-15 (Claude fact-check). Demo-only details come from a recorded vendor demo supplied to the site owner.",
+      "limitations": "Vendor page for a sponsored listing; claims are the vendor's own.",
       "verified": true
     }
   ],
@@ -545,7 +584,8 @@
       "https://www.smokeball.com/features/do/autotime",
       "https://www.smokeball.com/pricing",
       "https://www.timesolv.com/billing-invoicing-features/invoicing/",
-      "https://www.timesolv.com/pricing/"
+      "https://www.timesolv.com/pricing/",
+      "https://sixminute.ai/"
     ],
     "excluded_claims": [
       "Unverifiable or blocked sources cut: ACC CLO survey figures, ABA Formal Opinions 08-451 and 512, ABA Business Law Section page, Clio pricing page, Reuters coverage of the ALSP report"
