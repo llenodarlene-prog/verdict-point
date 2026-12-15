@@ -1,0 +1,511 @@
+{
+  "tracker_id": "Blog:129",
+  "status": "verified",
+  "research_question": "Owner-approved addition: \"Trial Presentation Software: OnCue, TrialDirector, TrialPad, and Sanction Compared\". Verify every claim against primary or official pages before publication.",
+  "research_brief": {
+    "purpose": "Owner-supplied editorial draft for trial presentation software, rewritten, expanded, and fact-checked against live sources.",
+    "audience": "Lawyers, law firm managers, and corporate legal teams in the United States.",
+    "publication_year": "2026",
+    "data_period": "Sources as displayed on 2026-12-14",
+    "scope_limitations": "Owner draft (2026-12-09 package) was revised: figures updated to the live pages, unsupported claims cut. americanbar.org blocks automated reads, so ABA pages cited in the draft were replaced with state bar and Florida Bar primary sources. Not legal advice; not a hands-on product test."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "trial presentation software",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-08",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "trial presentation software",
+        "type": "short-tail",
+        "volume": 140,
+        "difficulty": 26,
+        "cpc": 14.73,
+        "intent": "Commercial",
+        "ranking_url": "http://www.oncuetech.com/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "trial presentation software for ipad",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://www.oncuetech.com/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best trial presentation software",
+        "type": "commercial",
+        "volume": 30,
+        "difficulty": 40,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://www.oncuetech.com/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "courtroom exhibit display problems",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://www.oncuetech.com/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is trial presentation software",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://www.oncuetech.com/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.oncuetech.com/",
+      "title": "www.oncuetech.com",
+      "publisher": "www.oncuetech.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "trial presentation software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.oncuetech.com/pricing",
+      "title": "www.oncuetech.com",
+      "publisher": "www.oncuetech.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "trial presentation software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://help.trialdirector.com/Content/TrialDirector/F_Articles/PRESENT/TrialDirector360_PRESENT.htm",
+      "title": "help.trialdirector.com",
+      "publisher": "help.trialdirector.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "trial presentation software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://support.litsoftware.com/get-to-know-trialpad",
+      "title": "support.litsoftware.com",
+      "publisher": "support.litsoftware.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "trial presentation software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.litsoftware.com/pricing",
+      "title": "www.litsoftware.com",
+      "publisher": "www.litsoftware.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "trial presentation software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.lexisnexis.com/en-us/products/sanction.page",
+      "title": "www.lexisnexis.com",
+      "publisher": "www.lexisnexis.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "trial presentation software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.cand.uscourts.gov/attorneys/courtroom-technology",
+      "title": "www.cand.uscourts.gov",
+      "publisher": "www.cand.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "trial presentation software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/rules/fre/rule_107",
+      "title": "www.law.cornell.edu",
+      "publisher": "www.law.cornell.edu",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "trial presentation software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://my.ipro.com/help/TrialDirector/Content/TrialDirector/F_Articles/PRESENT/Overview_Presentation.htm",
+      "title": "my.ipro.com",
+      "publisher": "my.ipro.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "trial presentation software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.litsoftware.com/trialpad",
+      "title": "www.litsoftware.com",
+      "publisher": "www.litsoftware.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "trial presentation software",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "OnCue Flex is $100 per license per month; Pro is $900 per license per year.",
+      "source_url": "https://www.oncuetech.com/pricing",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "TrialPad Solo Litigator is $50 a month billed annually via the App Store and includes five apps.",
+      "source_url": "https://www.litsoftware.com/pricing",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "TrialDirector's guide says it is best to work with PRESENT in dual monitor mode.",
+      "source_url": "https://help.trialdirector.com/Content/TrialDirector/F_Articles/PRESENT/TrialDirector360_PRESENT.htm",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "OnCue — Trial presentation software for professionals",
+      "url": "http://www.oncuetech.com/",
+      "publisher": "www.oncuetech.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-08)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "7 Essential Tools for Trial Prep and Presentation",
+      "url": "http://www.nextpoint.com/ediscovery-blog/7-essential-tools-for-trial-prep-and-presentation",
+      "publisher": "www.nextpoint.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-08)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Best Trial Presentation Software? : r/paralegal",
+      "url": "http://www.reddit.com/r/paralegal/comments/1kd5at2/best_trial_presentation_software/",
+      "publisher": "www.reddit.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-08)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Best Trial Presentation Software for Lawyers 2026",
+      "url": "http://directory.lawnext.com/categories/trial-presentation/",
+      "publisher": "directory.lawnext.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-08)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Litigation Presentation Software | Sanction",
+      "url": "http://www.lexisnexis.com/en-us/products/sanction.page",
+      "publisher": "www.lexisnexis.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-12-08)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    }
+  ],
+  "content_gaps": [
+    "Ranking pages are single-vendor or community threads without posted prices side by side.",
+    "Few results cover courtroom equipment rules or FRE 107."
+  ],
+  "value_add": "Four tools compared on official pages with screenshots, posted-price math, a seven-step courtroom rehearsal, N.D. Cal. equipment rules, and FRE 107.",
+  "plan": {
+    "reader_title": "\"Trial Presentation Software: OnCue, TrialDirector, TrialPad, and Sanction Compared\"",
+    "seo_title": "\"Trial Presentation Software Compared for 2026 Trials\"",
+    "meta_description": "Compare trial presentation software by price, platform, exhibit control, and deposition video sync, with OnCue, TrialDirector, TrialPad, and Sanction checked on official pages.",
+    "slug": "/legal-tech/trial-presentation-software/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "best trial presentation software"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Quick Comparison",
+      "How We Compared These Products",
+      "What Trial Presentation Software Must Do",
+      "1. OnCue: Best for Exhibit-Heavy Trials With Clear Pricing",
+      "2. TrialDirector 360: Best for Preview-Before-Display Workflows",
+      "3. TrialPad: Best for Lawyers Who Present From an iPad or Mac",
+      "4. Sanction: Best for Cases Built Around Video Testimony",
+      "What One Trial Costs: A Worked Example",
+      "The Courtroom Rehearsal That Finds Problems",
+      "What Courts Expect You to Bring",
+      "Illustrative Aids Have Their Own Rule",
+      "Where Presentation Fits in Your Trial Stack",
+      "Which Tool Fits Which Team?",
+      "Training the Operator",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www.oncuetech.com/pricing"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www.litsoftware.com/pricing"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://help.trialdirector.com/Content/TrialDirector/F_Articles/PRESENT/TrialDirector360_PRESENT.htm"
+        ]
+      }
+    ],
+    "visuals": [
+      "/assets/images/posts/trial-presentation-software/oncue-screenshot-1600.jpg",
+      "/assets/images/posts/trial-presentation-software/trialdirector-screenshot-1600.jpg",
+      "/assets/images/posts/trial-presentation-software/trialpad-screenshot-1600.jpg",
+      "/assets/images/posts/trial-presentation-software/sanction-screenshot-1600.jpg",
+      "/assets/images/posts/trial-presentation-software/featured-courtroom-exhibit-screens-1600.jpg"
+    ],
+    "internal_links": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/best-legal-transcription-software/"
+    ],
+    "external_link_opportunities": [
+      "https://www.oncuetech.com/",
+      "https://www.oncuetech.com/pricing",
+      "https://help.trialdirector.com/Content/TrialDirector/F_Articles/PRESENT/TrialDirector360_PRESENT.htm",
+      "https://support.litsoftware.com/get-to-know-trialpad",
+      "https://www.litsoftware.com/pricing",
+      "https://www.lexisnexis.com/en-us/products/sanction.page",
+      "https://www.cand.uscourts.gov/attorneys/courtroom-technology",
+      "https://www.law.cornell.edu/rules/fre/rule_107",
+      "https://my.ipro.com/help/TrialDirector/Content/TrialDirector/F_Articles/PRESENT/Overview_Presentation.htm",
+      "https://www.litsoftware.com/trialpad"
+    ],
+    "excluded_claims": [
+      "Draft figures not matching the live source pages were replaced or cut."
+    ],
+    "drafting_cautions": [
+      "Label illustrative examples.",
+      "Date every figure."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "OnCue Flex is $100 per license per month; Pro is $900 per license per year.",
+      "source_url": "https://www.oncuetech.com/pricing",
+      "verified": true
+    },
+    {
+      "statement": "TrialPad Solo Litigator is $50 a month billed annually via the App Store and includes five apps.",
+      "source_url": "https://www.litsoftware.com/pricing",
+      "verified": true
+    },
+    {
+      "statement": "TrialDirector's guide says it is best to work with PRESENT in dual monitor mode.",
+      "source_url": "https://help.trialdirector.com/Content/TrialDirector/F_Articles/PRESENT/TrialDirector360_PRESENT.htm",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  }
+}

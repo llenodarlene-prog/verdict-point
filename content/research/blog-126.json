@@ -1,0 +1,466 @@
+{
+  "tracker_id": "Blog:126",
+  "status": "verified",
+  "research_question": "Owner-approved addition: \"Law Firm PPC: Google Ads Costs, Lead Quality, and Signed-Case ROI\". Verify every claim against primary or official pages before publication.",
+  "research_brief": {
+    "purpose": "Owner-supplied editorial draft for law firm ppc, rewritten, expanded, and fact-checked against live sources.",
+    "audience": "Lawyers, law firm managers, and corporate legal teams in the United States.",
+    "publication_year": "2026",
+    "data_period": "Sources as displayed on 2026-12-14",
+    "scope_limitations": "Owner draft (2026-12-09 package) was revised: figures updated to the live pages, unsupported claims cut. americanbar.org blocks automated reads, so ABA pages cited in the draft were replaced with state bar and Florida Bar primary sources. Not legal advice; not a hands-on product test."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm ppc",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-09-24",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law firm ppc",
+        "type": "short-tail",
+        "volume": 720,
+        "difficulty": 36,
+        "cpc": 204.85,
+        "intent": "Commercial",
+        "ranking_url": "http://smbteam.com/law-firm-marketing/ppc/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "personal injury law firm ppc",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://smbteam.com/law-firm-marketing/ppc/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm ppc services",
+        "type": "commercial",
+        "volume": 880,
+        "difficulty": 9,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://smbteam.com/law-firm-marketing/ppc/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm ppc not producing cases",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://smbteam.com/law-firm-marketing/ppc/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how much does law firm ppc cost",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://smbteam.com/law-firm-marketing/ppc/",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/google-ads/answer/3095550?hl=en",
+      "title": "support.google.com",
+      "publisher": "support.google.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm ppc",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://support.google.com/google-ads/answer/2998031?hl=en",
+      "title": "support.google.com",
+      "publisher": "support.google.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm ppc",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://support.google.com/google-ads/answer/15713840?hl=en",
+      "title": "support.google.com",
+      "publisher": "support.google.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm ppc",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://support.google.com/google-ads/answer/6095882?hl=en",
+      "title": "support.google.com",
+      "publisher": "support.google.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm ppc",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://support.google.com/google-ads/answer/3123169?hl=en",
+      "title": "support.google.com",
+      "publisher": "support.google.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm ppc",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://support.google.com/google-ads/answer/6259715?hl=en",
+      "title": "support.google.com",
+      "publisher": "support.google.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm ppc",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf",
+      "title": "www-media.floridabar.org",
+      "publisher": "www-media.floridabar.org",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm ppc",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Google Ads offline conversion imports let advertisers give the GCLID back to Google Ads when a lead later converts, for example by signing a contract.",
+      "source_url": "https://support.google.com/google-ads/answer/2998031?hl=en",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Google Ads applies a 30-day default conversion window for Search campaigns, adjustable from 1 to 90 days.",
+      "source_url": "https://support.google.com/google-ads/answer/3123169?hl=en",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Florida Rule 4-7.17(b) lets a lawyer pay the reasonable cost of advertising but bars giving anything of value for recommending the lawyer's services.",
+      "source_url": "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "PPC for Lawyers | Targeted Google Ads for Law Firms",
+      "url": "http://smbteam.com/law-firm-marketing/ppc/",
+      "publisher": "smbteam.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-09-24)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "PPC For Law Firms",
+      "url": "http://ppcforlawfirms.com/",
+      "publisher": "ppcforlawfirms.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-09-24)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "The Ultimate Guide to PPC Advertising for Lawyers",
+      "url": "http://www.beaconlive.com/blog/law-firm-ppc",
+      "publisher": "www.beaconlive.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-09-24)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "PPC Management Services for the Legal Industry",
+      "url": "http://www.logicalposition.com/industry/legal/ppc",
+      "publisher": "www.logicalposition.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-09-24)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Breaking Down the Costs of PPC Advertising at Law Firms",
+      "url": "http://natlawreview.com/article/how-sign-300-cases-month-ppc-advertising-breaking-down-costs",
+      "publisher": "natlawreview.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-09-24)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    }
+  ],
+  "content_gaps": [
+    "Agency pages sell services and stop at cost per click or cost per lead.",
+    "Few results show how to import signed outcomes or set the conversion window."
+  ],
+  "value_add": "Worked two-campaign math to cost per signed client and contribution ROAS, Google Ads settings quoted from help pages, and Florida advertising rule text.",
+  "plan": {
+    "reader_title": "\"Law Firm PPC: Google Ads Costs, Lead Quality, and Signed-Case ROI\"",
+    "seo_title": "\"Law Firm PPC: Measure Cost per Signed Case in 2026\"",
+    "meta_description": "Run law firm PPC on cost per signed case, not cost per click, with worked campaign math, Google Ads conversion settings, and advertising rules to check before launch.",
+    "slug": "/legal-marketing/law-firm-ppc/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "law firm ppc services"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Metrics That Get Mixed Up",
+      "Worked Example: Two Campaigns",
+      "From Cost per Client to Return",
+      "Set Up Conversions That Mean Something",
+      "Search Intent and Campaign Structure",
+      "Advertising Rules Are Part of the Campaign",
+      "Intake Speed Changes Ad Economics",
+      "A Weekly Law Firm PPC Review",
+      "PPC Versus SEO",
+      "Budgeting a Law Firm PPC Test",
+      "When to Pause a Campaign",
+      "Questions to Ask a PPC Agency",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://support.google.com/google-ads/answer/2998031?hl=en"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://support.google.com/google-ads/answer/3123169?hl=en"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf"
+        ]
+      }
+    ],
+    "visuals": [
+      "/assets/images/posts/law-firm-ppc/google-ads-offline-conversions-screenshot-1600.jpg",
+      "/assets/images/posts/law-firm-ppc/google-ads-enhanced-conversions-screenshot-1600.jpg",
+      "/assets/images/posts/law-firm-ppc/featured-ad-funnel-dashboard-1600.jpg"
+    ],
+    "internal_links": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-marketing-attribution/",
+      "/legal-marketing/law-firm-seo-metrics/"
+    ],
+    "external_link_opportunities": [
+      "https://support.google.com/google-ads/answer/3095550?hl=en",
+      "https://support.google.com/google-ads/answer/2998031?hl=en",
+      "https://support.google.com/google-ads/answer/15713840?hl=en",
+      "https://support.google.com/google-ads/answer/6095882?hl=en",
+      "https://support.google.com/google-ads/answer/3123169?hl=en",
+      "https://support.google.com/google-ads/answer/6259715?hl=en",
+      "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf"
+    ],
+    "excluded_claims": [
+      "Draft figures not matching the live source pages were replaced or cut."
+    ],
+    "drafting_cautions": [
+      "Label illustrative examples.",
+      "Date every figure."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Google Ads offline conversion imports let advertisers give the GCLID back to Google Ads when a lead later converts, for example by signing a contract.",
+      "source_url": "https://support.google.com/google-ads/answer/2998031?hl=en",
+      "verified": true
+    },
+    {
+      "statement": "Google Ads applies a 30-day default conversion window for Search campaigns, adjustable from 1 to 90 days.",
+      "source_url": "https://support.google.com/google-ads/answer/3123169?hl=en",
+      "verified": true
+    },
+    {
+      "statement": "Florida Rule 4-7.17(b) lets a lawyer pay the reasonable cost of advertising but bars giving anything of value for recommending the lawyer's services.",
+      "source_url": "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  }
+}

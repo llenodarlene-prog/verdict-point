@@ -1,0 +1,467 @@
+{
+  "tracker_id": "Blog:120",
+  "status": "verified",
+  "research_question": "Owner-approved addition: \"Law Firm Succession Planning: A Practical Checklist for Owners and Partners\". Verify every claim against primary or official pages before publication.",
+  "research_brief": {
+    "purpose": "Owner-supplied editorial draft for law firm succession planning, rewritten, expanded, and fact-checked against live sources.",
+    "audience": "Lawyers, law firm managers, and corporate legal teams in the United States.",
+    "publication_year": "2026",
+    "data_period": "Sources as displayed on 2026-12-14",
+    "scope_limitations": "Owner draft (2026-12-09 package) was revised: figures updated to the live pages, unsupported claims cut. americanbar.org blocks automated reads, so ABA pages cited in the draft were replaced with state bar and Florida Bar primary sources. Not legal advice; not a hands-on product test."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm succession planning",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-09-22",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-15"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law firm succession planning",
+        "type": "short-tail",
+        "volume": 90,
+        "difficulty": 14,
+        "cpc": 64.54,
+        "intent": "Commercial",
+        "ranking_url": "http://www.calbar.ca.gov/legal-professionals/ethics-compliance-practice-resources/practice-management-and-professional-pathways/succession-planning-california-attorneys",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm succession planning checklist",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://www.calbar.ca.gov/legal-professionals/ethics-compliance-practice-resources/practice-management-and-professional-pathways/succession-planning-california-attorneys",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm succession planning services",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://www.calbar.ca.gov/legal-professionals/ethics-compliance-practice-resources/practice-management-and-professional-pathways/succession-planning-california-attorneys",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "lawyer died who handles clients",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://www.calbar.ca.gov/legal-professionals/ethics-compliance-practice-resources/practice-management-and-professional-pathways/succession-planning-california-attorneys",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is a law firm succession plan",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "http://www.calbar.ca.gov/legal-professionals/ethics-compliance-practice-resources/practice-management-and-professional-pathways/succession-planning-california-attorneys",
+        "retrieved_at": "2026-12-15",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://assets.osbplf.org/Planning%20for%20the%20Unexpected%20-%20for%20website.pdf",
+      "title": "assets.osbplf.org",
+      "publisher": "assets.osbplf.org",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm succession planning",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.texasbar.com/AM/Template.cfm?Section=Succession_Planning&Template=/Succession/vendor/Instructions.cfm",
+      "title": "www.texasbar.com",
+      "publisher": "www.texasbar.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm succession planning",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf",
+      "title": "www-media.floridabar.org",
+      "publisher": "www-media.floridabar.org",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm succession planning",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://osbplf.org/coverage/retirement.html",
+      "title": "osbplf.org",
+      "publisher": "osbplf.org",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm succession planning",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://assets.osbplf.org/forms/practice_forms/checklist-for-lawyers-planning-to-retire.pdf",
+      "title": "assets.osbplf.org",
+      "publisher": "assets.osbplf.org",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm succession planning",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.texasbar.com/AM/Template.cfm?Section=Succession_Planning&Template=/Succession/home.cfm",
+      "title": "www.texasbar.com",
+      "publisher": "www.texasbar.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm succession planning",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.wsba.org/for-legal-professionals/member-support/practice-management-assistance/transition-your-practice",
+      "title": "www.wsba.org",
+      "publisher": "www.wsba.org",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-14",
+      "scope": "law firm succession planning",
+      "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Florida Rule 4-1.17 presumes client consent to substitution of counsel if the client does not object within 30 days after written notice.",
+      "source_url": "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Oregon PLF's Planning for the Unexpected handbook sets out ten steps, including choosing an Assisting Attorney and Authorized Signer and reviewing annually.",
+      "source_url": "https://assets.osbplf.org/Planning%20for%20the%20Unexpected%20-%20for%20website.pdf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    },
+    {
+      "claim": "Texas lawyers may designate one or more custodian-attorneys through the State Bar portal; designees may accept or decline.",
+      "source_url": "https://www.texasbar.com/AM/Template.cfm?Section=Succession_Planning&Template=/Succession/vendor/Instructions.cfm",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Published source",
+      "sample": "Not applicable",
+      "denominator": "As stated in the source",
+      "unit": "As stated",
+      "method": "Published statement",
+      "limitations": "Source-published figure; can change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Succession Planning for California Attorneys",
+      "url": "http://www.calbar.ca.gov/legal-professionals/ethics-compliance-practice-resources/practice-management-and-professional-pathways/succession-planning-california-attorneys",
+      "publisher": "www.calbar.ca.gov",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-09-22)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Succession Planning",
+      "url": "http://www.americanbar.org/groups/professional_responsibility/resources/lawyersintransition/successionplanning/",
+      "publisher": "www.americanbar.org",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-09-22)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Succession Planning at Your Law Firm | Clio",
+      "url": "http://www.clio.com/blog/law-firm-succession-planning/",
+      "publisher": "www.clio.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-09-22)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Succession Planning for Law Firms the Ultimate Guide - BPM",
+      "url": "http://www.bpm.com/insights/succession-planning-law-firms/",
+      "publisher": "www.bpm.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-09-22)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    },
+    {
+      "title": "Succession Planning for Law Firms",
+      "url": "http://www.planningforlawfirms.com/services/succession-planning/law-firms/",
+      "publisher": "www.planningforlawfirms.com",
+      "format": "Ranking page",
+      "updated_at": "Not stated",
+      "headings": [
+        "Not reviewed in full"
+      ],
+      "coverage": [
+        "Product overview or vendor page"
+      ],
+      "sources": [
+        "Not reviewed in full"
+      ],
+      "data_assets": [
+        "Not reviewed in full"
+      ],
+      "link_patterns": [
+        "Not reviewed in full"
+      ],
+      "trust_signals": [
+        "SERP position from Ubersuggest (collected 2026-09-22)"
+      ],
+      "covered_well": "Ranks for or answers the primary query.",
+      "gaps": "No dated, cross-source verification of the figures this post covers."
+    }
+  ],
+  "content_gaps": [
+    "Top results are bar landing pages or vendor overviews without a dated, step-by-step continuity checklist.",
+    "Few results separate the trust account signer from the assisting attorney or show a 30-day sequence."
+  ],
+  "value_add": "Turns three public bar resources (Oregon PLF, Texas Bar, Florida Rule 4-1.17) into a 30-day continuity sequence and dry-run test, with quoted rule text checked 2026-12-14.",
+  "plan": {
+    "reader_title": "\"Law Firm Succession Planning: A Practical Checklist for Owners and Partners\"",
+    "seo_title": "\"Law Firm Succession Planning Checklist for 2026\"",
+    "meta_description": "A law firm succession planning checklist built on bar guidance from Oregon, Texas, and Florida, covering assisting attorneys, trust accounts, access, and client notice.",
+    "slug": "/law-firms/law-firm-succession-planning/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "law firm succession planning services"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Two Plans, Two Jobs",
+      "What Oregon's Handbook Recommends",
+      "Step One: Choose the Backup Lawyer",
+      "Step Two: Separate the Trust Account Signer",
+      "Step Three: Decide When the Plan Starts",
+      "Step Four: Write It Down",
+      "Step Five: Build the Access File",
+      "The Texas Option: Designate a Custodian-Attorney",
+      "What Clients Need to Hear",
+      "Selling the Practice: Florida's Rule as an Example",
+      "Tie the Plan to Your Partnership Agreement",
+      "A 30-Day Law Firm Succession Planning Sequence",
+      "What a Dry Run Should Prove",
+      "Common Failure Points",
+      "Who Should Own Law Firm Succession Planning?",
+      "Frequently Asked Questions",
+      "Resources"
+    ],
+    "evidence_map": [
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://assets.osbplf.org/Planning%20for%20the%20Unexpected%20-%20for%20website.pdf"
+        ]
+      },
+      {
+        "section": "See body citation",
+        "sources": [
+          "https://www.texasbar.com/AM/Template.cfm?Section=Succession_Planning&Template=/Succession/vendor/Instructions.cfm"
+        ]
+      }
+    ],
+    "visuals": [
+      "/assets/images/posts/law-firm-succession-planning/featured-partners-review-binder-1600.jpg"
+    ],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/",
+      "/legal-tech/trust-accounting-software-for-lawyers/"
+    ],
+    "external_link_opportunities": [
+      "https://assets.osbplf.org/Planning%20for%20the%20Unexpected%20-%20for%20website.pdf",
+      "https://www.texasbar.com/AM/Template.cfm?Section=Succession_Planning&Template=/Succession/vendor/Instructions.cfm",
+      "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf",
+      "https://osbplf.org/coverage/retirement.html",
+      "https://assets.osbplf.org/forms/practice_forms/checklist-for-lawyers-planning-to-retire.pdf",
+      "https://www.texasbar.com/AM/Template.cfm?Section=Succession_Planning&Template=/Succession/home.cfm",
+      "https://www.wsba.org/for-legal-professionals/member-support/practice-management-assistance/transition-your-practice"
+    ],
+    "excluded_claims": [
+      "Draft figures not matching the live source pages were replaced or cut."
+    ],
+    "drafting_cautions": [
+      "Label illustrative examples.",
+      "Date every figure."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Florida Rule 4-1.17 presumes client consent to substitution of counsel if the client does not object within 30 days after written notice.",
+      "source_url": "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Oregon PLF's Planning for the Unexpected handbook sets out ten steps, including choosing an Assisting Attorney and Authorized Signer and reviewing annually.",
+      "source_url": "https://assets.osbplf.org/Planning%20for%20the%20Unexpected%20-%20for%20website.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Texas lawyers may designate one or more custodian-attorneys through the State Bar portal; designees may accept or decline.",
+      "source_url": "https://www.texasbar.com/AM/Template.cfm?Section=Succession_Planning&Template=/Succession/vendor/Instructions.cfm",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  },
+  "qa": {
+    "completed": true,
+    "reviewer": "Darlene Aberin",
+    "reviewed_at": "2026-12-14"
+  }
+}
