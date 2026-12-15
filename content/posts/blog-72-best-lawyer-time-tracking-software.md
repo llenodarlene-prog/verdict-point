@@ -78,7 +78,7 @@ Passive tools record application activity in the background and show a timeline 
 
 *Sponsored listing: Sixminute paid for this entry. We reviewed its public pages and a recorded vendor demo, but did not test it with firm data.*
 
-Sixminute, built by Amsterdam-based Unison Labs, observes work across the applications a lawyer uses and turns it into draft time entries. Its website, sixminute.ai, says it "does not record screens or individual keystrokes." Drafts stay with the timekeeper: "No other role in the firm, including an administrator, can see another person's drafts."
+Sixminute, built by Amsterdam-based Unison Labs, observes work across the applications a lawyer uses and turns it into draft time entries. Its [website](https://sixminute.ai/ "sponsored") says it "does not record screens or individual keystrokes." Drafts stay with the timekeeper: "No other role in the firm, including an administrator, can see another person's drafts."
 
 ![Sixminute home page reading AI time capture for law firms above a list of draft entries with matter, duration, label, and narrative](/assets/images/posts/best-lawyer-time-tracking-software/sixminute-screenshot-1600.jpg "Sixminute home page, captured December 2026.")
 
