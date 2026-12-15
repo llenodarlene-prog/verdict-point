@@ -1,7 +1,7 @@
 ---
-title: 9 Best Lawyer Time Tracking Software Tools for Billable Work
-seo_title: 9 Best Lawyer Time Tracking Software Tools for 2026
-description: Compare nine lawyer time tracking software tools by passive capture, timers, mobile entry, billing links, privacy controls, published pricing, and firm fit.
+title: 10 Best Lawyer Time Tracking Software Tools for Billable Work
+seo_title: 10 Best Lawyer Time Tracking Software Tools for 2026
+description: Compare ten lawyer time tracking software tools by passive capture, timers, mobile entry, billing links, privacy controls, published pricing, and firm fit.
 slug: /legal-tech/best-lawyer-time-tracking-software/
 type: blog
 schema: BlogPosting
@@ -20,13 +20,13 @@ published: 2026-11-06
 modified: 2026-12-15
 ---
 
-# 9 Best Lawyer Time Tracking Software Tools for Billable Work
+# 10 Best Lawyer Time Tracking Software Tools for Billable Work
 
-The best lawyer time tracking software depends on where your firm loses time. WiseTime and Smokeball AutoTime rebuild the day from activity. MyCase mixes timers with a missed-time finder. Clio, TimeSolv, Bill4Time, LeanLaw, PracticePanther, and Rocket Matter tie each entry straight to matters and invoices.
+The best lawyer time tracking software depends on where your firm loses time. WiseTime, Smokeball AutoTime, and Sixminute (sponsored) rebuild the day from activity. MyCase mixes timers with a missed-time finder. Clio, TimeSolv, Bill4Time, LeanLaw, PracticePanther, and Rocket Matter tie each entry straight to matters and invoices.
 
 Whatever you pick, captured activity shouldn't flow onto a bill unchecked. A lawyer still needs to confirm the matter, the duration, the narrative, and the client's billing rules before any charge goes out.
 
-Sixminute paid for a clearly labeled sponsored listing. No other vendor paid to be included, and the nine ranked tools were chosen before that listing. We checked product facts and prices against official vendor pages on November 5, 2026. Where a page blocks automated readers, we checked a screenshot of the live page supplied by the site owner. We didn't test paid accounts or measure recovered revenue. This article is general information, not legal or billing advice.
+Sixminute paid for its listing, which is labeled Sponsored. No other vendor paid to be included. We checked product facts and prices against official vendor pages on November 5, 2026. Where a page blocks automated readers, we checked a screenshot of the live page supplied by the site owner. We didn't test paid accounts or measure recovered revenue. This article is general information, not legal or billing advice.
 
 ## Key Takeaways
 
@@ -37,7 +37,7 @@ Sixminute paid for a clearly labeled sponsored listing. No other vendor paid to 
 
 ## Quick Comparison
 
-The table compares the nine ranked tools and one sponsored listing on capture method, billing link, and the published US price we found on November 5, 2026. Promotions, add-ons, and monthly terms can change the real total.
+The table compares the ten tools on capture method, billing link, and the published US price we found on November 5, 2026. Promotions, add-ons, and monthly terms can change the real total.
 
 | Platform | Best For | Capture Model | Billing Connection | Published Starting Price |
 |---|---|---|---|---|
@@ -73,20 +73,6 @@ A prompt or finder flags activity inside the software, such as a saved note or a
 ### Passive Capture
 
 Passive tools record application activity in the background and show a timeline for review. They catch the most, so firms need firm rules on who sees the data and how long it stays.
-
-## Sponsored: Sixminute for AI Capture With Private Drafts
-
-*Sponsored listing: Sixminute paid for this entry. We reviewed its public pages and a recorded vendor demo, but did not test it with firm data.*
-
-Sixminute, built by Amsterdam-based Unison Labs, observes work across the applications a lawyer uses and turns it into draft time entries. Its [website](https://sixminute.ai/ "sponsored") says it "does not record screens or individual keystrokes." Drafts stay with the timekeeper: "No other role in the firm, including an administrator, can see another person's drafts."
-
-![Sixminute home page reading AI time capture for law firms above a list of draft entries with matter, duration, label, and narrative](/assets/images/posts/best-lawyer-time-tracking-software/sixminute-screenshot-1600.jpg "Sixminute home page, captured December 2026.")
-
-In the demo, related activities are grouped into entries with a matter, narrative, and activity code. The lawyer edits, merges, or rejects them, then releases them to the practice management system. That connector is "agreed and built during onboarding." Firm records use firm-specific encryption keys and are hosted in Frankfurt. Retention is set with each firm, and pricing is not public.
-
-**Best fit:** Firms that want passive capture without screenshots and with drafts only the lawyer sees.
-
-**Test:** Ask which applications can be excluded and how long raw activity is kept.
 
 ## 1. WiseTime: Best for Private Passive Desktop Capture
 
@@ -134,7 +120,21 @@ Clio's pricing page shows its Starter plan from $49 per user per month. Its high
 
 **Test:** Enter time on desktop and mobile, change the billing status, revise a narrative, and trace the entry into a draft bill.
 
-## 5. TimeSolv: Best for Detailed Time and E-Billing
+## 5. Sixminute (Sponsored): Best for Passive Capture With Private Drafts
+
+*Sponsored listing: Sixminute paid for this entry. We reviewed its public pages and a recorded vendor demo, but did not test it with firm data.*
+
+Sixminute, built by Amsterdam-based Unison Labs, observes work across the applications a lawyer uses and turns it into draft time entries. Its [website](https://sixminute.ai/ "sponsored") says it "does not record screens or individual keystrokes." Drafts stay with the timekeeper: "No other role in the firm, including an administrator, can see another person's drafts."
+
+![Sixminute home page reading AI time capture for law firms above a list of draft entries with matter, duration, label, and narrative](/assets/images/posts/best-lawyer-time-tracking-software/sixminute-screenshot-1600.jpg "Sixminute home page, captured December 2026.")
+
+In the demo, related activities are grouped into entries with a matter, narrative, and activity code. The lawyer edits, merges, or rejects them, then releases them to the practice management system. That connector is "agreed and built during onboarding." Firm records use firm-specific encryption keys and are hosted in Frankfurt. Retention is set with each firm, and pricing is not public.
+
+**Best fit:** Firms that want passive capture without screenshots and with drafts only the lawyer sees.
+
+**Test:** Ask which applications can be excluded and how long raw activity is kept.
+
+## 6. TimeSolv: Best for Detailed Time and E-Billing
 
 TimeSolv's plans cover time and expense tracking, LEDES billing, batch invoicing, a mobile app, and trust accounting. Its [invoicing page](https://www.timesolv.com/billing-invoicing-features/invoicing/) says it supports LEDES 1998B, 1998BI, and UTBMS task codes.
 
@@ -146,7 +146,7 @@ The pricing page advertises 25% off the first year on annual plans, but its plan
 
 **Test:** Create entries with required task codes, trigger a validation error, and fix it without changing approved time.
 
-## 6. Bill4Time: Best Transparent Specialist Pricing
+## 7. Bill4Time: Best Transparent Specialist Pricing
 
 Bill4Time's pricing page lists Time and Billing at $39 per user per month on yearly billing. Legal Pro costs $59, and Legal Enterprise costs $89. The legal tiers are where firms should look for trust accounting and legal billing formats.
 
@@ -156,7 +156,7 @@ Bill4Time's pricing page lists Time and Billing at $39 per user per month on yea
 
 **Test:** Rebuild one client's codes, rates, narrative rules, and invoice format in the tier you plan to buy.
 
-## 7. LeanLaw: Best for QuickBooks Online Firms
+## 8. LeanLaw: Best for QuickBooks Online Firms
 
 LeanLaw Core costs $55 per user per month, and Pro costs $75. The pricing page says every plan runs on QuickBooks Online with trust accounting included. Users enter time by matter, apply rates, and send approved financial data into QuickBooks.
 
@@ -168,7 +168,7 @@ QuickBooks Online is a separate subscription.
 
 **Test:** Correct a posted entry after it syncs and confirm both systems still match.
 
-## 8. PracticePanther: Best Straightforward Small-Firm Suite
+## 9. PracticePanther: Best Straightforward Small-Firm Suite
 
 PracticePanther's Solo plan costs $49 per user per month on yearly billing. Essential costs $69, Business $89, and Business Pro $114. The pricing page lists LEDES billing on the Business plan.
 
@@ -178,7 +178,7 @@ PracticePanther's Solo plan costs $49 per user per month on yearly billing. Esse
 
 **Test:** Run a lawyer, a paralegal, and a nonbillable user through the same matter, then review permissions and rates.
 
-## 9. Rocket Matter: Best for Flexible Rates and Batch Billing
+## 10. Rocket Matter: Best for Flexible Rates and Batch Billing
 
 Rocket Matter's pricing page lists its Essentials plan at $59 per user per month, paid yearly. Higher plans cost $95, $115, and $145 per user.
 
