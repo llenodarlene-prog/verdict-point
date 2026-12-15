@@ -195,6 +195,32 @@
       "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
       "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
       "verified": true
+    },
+    {
+      "url": "https://brightflag.com/brightflag-faq/",
+      "title": "brightflag.com",
+      "publisher": "brightflag.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-15",
+      "scope": "legal ebilling software",
+      "method": "Opened and read the live page on 2026-12-15 (Claude fact-check of the owner December 15 addendum).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://assets.contenthub.wolterskluwer.com/api/public/content/a5ae87ec12f245958a95d0bad9df5a7b?v=7119e83d",
+      "title": "assets.contenthub.wolterskluwer.com",
+      "publisher": "assets.contenthub.wolterskluwer.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-15",
+      "scope": "legal ebilling software",
+      "method": "Opened and read the live page on 2026-12-15 (Claude fact-check of the owner December 15 addendum).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
     }
   ],
   "statistics": [
@@ -459,7 +485,9 @@
       "https://assets.contenthub.wolterskluwer.com/api/public/content/fbaccac978104bbe82b7007a7b221711",
       "https://cloc.org/cloc-core-12/financial-management-2/",
       "https://ledes.org/ledes-98bi-format/",
-      "https://www.brightflag.com/"
+      "https://www.brightflag.com/",
+      "https://brightflag.com/brightflag-faq/",
+      "https://assets.contenthub.wolterskluwer.com/api/public/content/a5ae87ec12f245958a95d0bad9df5a7b?v=7119e83d"
     ],
     "excluded_claims": [
       "Draft figures not matching the live source pages were replaced or cut."

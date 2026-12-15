@@ -41,10 +41,10 @@ The table sums up each product from its official pages.
 
 | Product | Platform | Published price | Free trial | Best fit |
 | --- | --- | --- | --- | --- |
-| OnCue | Desktop app (platform not named on the pages we read) | $100 a month (Flex) or $900 a year (Pro) per license | 45-day evaluation | Exhibit-heavy trials with an operator |
+| OnCue | Windows 10 64-bit and Windows 11, installed locally | $100 a month (Flex) or $900 a year (Pro) per license | 45-day evaluation | Exhibit-heavy trials with an operator |
 | TrialDirector 360 | Desktop app with a dual monitor setup | Not found on the pages we read | Not found | Teams that preview items before display |
 | TrialPad | iPad and Mac | $50 a month, billed annually (Solo Litigator) | 7-day App Store trial | Lawyers who present without an operator |
-| Sanction | Desktop app (platform not named on the page) | Not listed | Trial on request | Video-driven cases |
+| Sanction | Windows, installed locally (v5 documentation) | Not listed | Trial on request | Video-driven cases |
 
 ## How We Compared These Products
 
@@ -79,6 +79,8 @@ OnCue is the only product here with a full public price list. The [OnCue pricing
 * **Firmwide:** $600 per license per year, with a 100-license minimum.
 
 "Every license includes 2 activations." OnCue also offers "a free 45-day evaluation."
+
+OnCue's specifications page, updated October 27, 2026, says "OnCue works on Windows 10 64-bit and Windows 11." The app runs locally and "OnCue does not provide any cloud storage." It goes online only to check for updates and verify the license. The page notes that Macs running Parallels have been used in court, but it lists no native Mac version.
 
 **Choose OnCue if:** you have many exhibits, a trained operator, and want to know your cost before you call sales.
 
@@ -124,7 +126,7 @@ LexisNexis sells Sanction as "Litigation presentation software." Its product pag
 
 ![LexisNexis Sanction litigation presentation software page](/assets/images/posts/trial-presentation-software/sanction-screenshot-1600.jpg "LexisNexis Sanction product page, captured December 2026.")
 
-The page does not list prices or name a supported platform. It offers a free trial on request. Ask LexisNexis which operating systems and versions are current before you plan your hardware.
+The product page lists no prices and offers a free trial on request. The Sanction v5 system requirements page, dated 2018, lists Windows 7, 8, and 10 and says to install Sanction on your local computer. That page predates Windows 11, so ask LexisNexis which versions are supported now.
 
 **Choose Sanction if:** your case depends on playing many deposition clips and your firm already buys LexisNexis litigation tools.
 
@@ -208,7 +210,7 @@ Not always. TrialPad is designed for lawyers to run themselves. Long trials with
 
 ### Does Trial Presentation Software Work on an iPad?
 
-TrialPad runs on iPad and Mac. The OnCue, TrialDirector, and Sanction pages we read did not name iPad support.
+TrialPad runs on iPad and Mac. OnCue and Sanction document Windows, and the TrialDirector pages we read did not name iPad support.
 
 ### Is This a Hands-On Review of Trial Presentation Software?
 
@@ -226,3 +228,5 @@ No. We compared each product using its official pages and the site owner's scree
 * [LexisNexis Sanction](https://www.lexisnexis.com/en-us/products/sanction.page)
 * [N.D. Cal. courtroom technology](https://www.cand.uscourts.gov/attorneys/courtroom-technology)
 * [Federal Rule of Evidence 107](https://www.law.cornell.edu/rules/fre/rule_107)
+* [OnCue facts and specifications](https://www.oncuetech.com/support/oncue-basics/oncue-facts-and-specifications/)
+* [Sanction v5 system requirements](https://www.lexisnexis.com/Casemapsuitesupport/sanction/SN5/system_requirements.htm)

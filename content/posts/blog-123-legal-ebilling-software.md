@@ -100,7 +100,7 @@ Two features stand out for busy teams:
 
 Brightflag cites a Forrester Total Economic Impact study "commissioned by Brightflag" that found "a 387% ROI over three years for a composite organization." That study was paid for by the vendor and models a composite company, so treat it as a sponsored estimate.
 
-Brightflag does not publish prices.
+Brightflag does not publish dollar prices. Its FAQ says the price "is based on a fixed one-time implementation fee and an annual subscription," with the subscription "based on your annual outside counsel spend." The FAQ also says Brightflag is "SOC 1 Type 2 and SOC 2 Type 2 compliant."
 
 ## Wolters Kluwer Passport: Rules Enforced Inside Outlook
 
@@ -112,7 +112,7 @@ The brochure says users can "Review, approve, adjust, and reject invoices right 
 
 On rules, it says users "can assign panel timekeeper rates by role, and Passport automatically enforces panel billing guidelines during invoice review."
 
-The brochure does not list prices.
+The brochure does not list prices. A separate Wolters Kluwer brochure describes Intelligent Invoice Conversion for Passport and TyMetrix 360 clients. It converts PDF or paper invoices into LEDES files, "with our staff reviewing each invoice for accuracy," and returns them "in roughly 72 hours or less" to run through the billing rules.
 
 ## An Illustrative Invoice Audit
 
@@ -252,3 +252,5 @@ Measure how many invoices import cleanly, how many flags are false alarms, appro
 * [Brightflag](https://www.brightflag.com/)
 * [Wolters Kluwer ELM Companion for Office brochure](https://assets.contenthub.wolterskluwer.com/api/public/content/fbaccac978104bbe82b7007a7b221711)
 * [CLOC: Financial Management](https://cloc.org/cloc-core-12/financial-management-2/)
+* [Brightflag FAQ](https://brightflag.com/brightflag-faq/)
+* [Wolters Kluwer Intelligent Invoice Conversion brochure](https://assets.contenthub.wolterskluwer.com/api/public/content/a5ae87ec12f245958a95d0bad9df5a7b?v=7119e83d)
