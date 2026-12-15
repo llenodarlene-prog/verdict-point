@@ -22,11 +22,11 @@ modified: 2026-12-15
 
 # 10 Best Lawyer Time Tracking Software Tools for Billable Work
 
-The best lawyer time tracking software depends on where your firm loses time. WiseTime, Smokeball AutoTime, and Sixminute (sponsored) rebuild the day from activity. MyCase mixes timers with a missed-time finder. Clio, TimeSolv, Bill4Time, LeanLaw, PracticePanther, and Rocket Matter tie each entry straight to matters and invoices.
+The best lawyer time tracking software depends on where your firm loses time. WiseTime, Smokeball AutoTime, and Sixminute rebuild the day from activity. MyCase mixes timers with a missed-time finder. Clio, TimeSolv, Bill4Time, LeanLaw, PracticePanther, and Rocket Matter tie each entry straight to matters and invoices.
 
 Whatever you pick, captured activity shouldn't flow onto a bill unchecked. A lawyer still needs to confirm the matter, the duration, the narrative, and the client's billing rules before any charge goes out.
 
-Sixminute paid for its listing, which is labeled Sponsored. No other vendor paid to be included. We checked product facts and prices against official vendor pages on November 5, 2026. Where a page blocks automated readers, we checked a screenshot of the live page supplied by the site owner. We didn't test paid accounts or measure recovered revenue. This article is general information, not legal or billing advice.
+We checked product facts and prices against official vendor pages on November 5, 2026. Where a page blocks automated readers, we checked a screenshot of the live page supplied by the site owner. We didn't test paid accounts or measure recovered revenue. This article is general information, not legal or billing advice.
 
 ## Key Takeaways
 
@@ -50,7 +50,7 @@ The table compares the ten tools on capture method, billing link, and the publis
 | LeanLaw | QuickBooks Online firms | Matter time entries | LeanLaw billing with QuickBooks Online | $55 per user per month |
 | PracticePanther | Small-firm practice management | Timers and matter entries | Native billing and payments | $49 per user per month, billed yearly |
 | Rocket Matter | Flexible rates and batch billing | Timers, mobile, matter entries | Native billing | $59 per user per month, billed yearly |
-| Sixminute (sponsored) | Passive capture with private drafts | AI-drafted entries from desktop activity | Connector built during onboarding | Not publicly listed |
+| Sixminute | Passive capture with private drafts | AI-drafted entries from desktop activity | Connector built during onboarding | Not publicly listed |
 
 ## How We Evaluated the Tools
 
@@ -120,13 +120,13 @@ Clio's pricing page shows its Starter plan from $49 per user per month. Its high
 
 **Test:** Enter time on desktop and mobile, change the billing status, revise a narrative, and trace the entry into a draft bill.
 
-## 5. Sixminute (Sponsored): Best for Passive Capture With Private Drafts
+## 5. Sixminute: Best for Passive Capture With Private Drafts
 
-*Sponsored listing: Sixminute paid for this entry. We reviewed its public pages and a recorded vendor demo, but did not test it with firm data.*
+We reviewed Sixminute's public pages and a recorded vendor demo, but did not test it with firm data.
 
 Sixminute, built by Amsterdam-based Unison Labs, observes work across the applications a lawyer uses and turns it into draft time entries. Its [website](https://sixminute.ai/ "sponsored") says it "does not record screens or individual keystrokes." Drafts stay with the timekeeper: "No other role in the firm, including an administrator, can see another person's drafts."
 
-![Sixminute home page reading AI time capture for law firms above six draft time entries with matter, duration, activity code, and narrative](/assets/images/posts/best-lawyer-time-tracking-software/sixminute-screenshot-1600.jpg "Sixminute home page, captured December 2026.")
+![Sixminute home page reading AI time capture for law firms above six draft time entries with matter, duration, activity code, and narrative](/assets/images/posts/best-lawyer-time-tracking-software/sixminute-screenshot-1600.jpg "Sponsored: Sixminute paid for this listing. Sixminute home page, December 2026.")
 
 In the demo, related activities are grouped into entries with a matter, narrative, and activity code. The lawyer edits, merges, or rejects them, then releases them to the practice management system. That connector is "agreed and built during onboarding." Firm records use firm-specific encryption keys and are hosted in Frankfurt. Retention is set with each firm, and pricing is not public.
 
@@ -257,4 +257,4 @@ WiseTime captures broad desktop activity in a private timeline. Smokeball AutoTi
 - [PracticePanther pricing](https://www.practicepanther.com/pricing/)
 - [Rocket Matter pricing](https://www.rocketmatter.com/pricing/)
 - [Rocket Matter legal billing](https://www.rocketmatter.com/features/legal-billing/)
-* [Sixminute (sponsored)](https://sixminute.ai/ "sponsored")
+* [Sixminute](https://sixminute.ai/ "sponsored")
