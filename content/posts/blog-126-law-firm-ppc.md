@@ -1,7 +1,7 @@
 ---
 title: "Law Firm PPC: Google Ads Costs, Lead Quality, and Signed-Case ROI"
 seo_title: "Law Firm PPC: Measure Cost per Signed Case in 2026"
-description: Run law firm PPC on cost per signed case, not cost per click, with worked campaign math, Google Ads conversion settings, and advertising rules to check before launch.
+description: Run law firm PPC on cost per signed case, not cost per click, with worked campaign math, Google Ads conversion settings, and advertising rules to check first.
 slug: /legal-marketing/law-firm-ppc/
 type: blog
 schema: BlogPosting
@@ -166,7 +166,7 @@ Start small and measure. A useful law firm PPC test runs long enough to produce 
 
 1. **Pick one practice area and one location.** Mixing several makes results hard to read.
 2. **Set a fixed budget and time frame.** For example, three months.
-3. **Define a qualified lead in writing** before launch.
+3. **Define a qualified lead in writing** before the first ad runs.
 4. **Track every lead to an outcome,** including "did not sign" and the reason.
 5. **Judge the test on cost per signed client,** compared with what a client is worth to the firm.
 
