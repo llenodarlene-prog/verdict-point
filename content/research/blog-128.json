@@ -195,6 +195,45 @@
       "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
       "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
       "verified": true
+    },
+    {
+      "url": "https://www.opus2.com/security/",
+      "title": "www.opus2.com",
+      "publisher": "www.opus2.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-15",
+      "scope": "best legal transcription software",
+      "method": "Opened and read the live page on 2026-12-15 (Claude fact-check of the owner December 15 addendum).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://verbit.ai/plans/",
+      "title": "verbit.ai",
+      "publisher": "verbit.ai",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-15",
+      "scope": "best legal transcription software",
+      "method": "Opened and read the live page on 2026-12-15 (Claude fact-check of the owner December 15 addendum).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.trint.com/docs/terms-conditions",
+      "title": "www.trint.com",
+      "publisher": "www.trint.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-15",
+      "scope": "best legal transcription software",
+      "method": "Opened and read the live page on 2026-12-15 (Claude fact-check of the owner December 15 addendum).",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
     }
   ],
   "statistics": [
@@ -458,7 +497,10 @@
       "https://www.opus2.com/transcripts/",
       "https://trint.com/blog/how-to-transcribe-interviews-and-pull-key-quotes-with-trint",
       "https://www.verbit.ai/",
-      "https://www.rev.com/pricing"
+      "https://www.rev.com/pricing",
+      "https://www.opus2.com/security/",
+      "https://verbit.ai/plans/",
+      "https://www.trint.com/docs/terms-conditions"
     ],
     "excluded_claims": [
       "Draft figures not matching the live source pages were replaced or cut."
