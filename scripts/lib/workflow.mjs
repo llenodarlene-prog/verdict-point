@@ -149,7 +149,10 @@ export function auditCitations(body, sources = [], claims = [], { minContextual 
   const verified = new Set(sources.filter(source => source.verified === true).map(source => normalizeHttpUrl(source.url)).filter(Boolean));
   const contextualSet = new Set(contextual);
   const failures = [];
-  if (contextual.length < minContextual || contextual.length > maxContextual) failures.push(`needs ${minContextual}-${maxContextual} distinct contextual external source links before Resources; found ${contextual.length}`);
+  // A paid link written as [text](url "sponsored") is a disclosed placement, not a source citation, so it does not count toward the citation range. It must still be a verified research source.
+  const sponsored = new Set([...body.matchAll(/\]\((https?:\/\/[^)\s]+)\s+"sponsored"\)/g)].map(match => normalizeHttpUrl(match[1])).filter(Boolean));
+  const citations = contextual.filter(url => !sponsored.has(url));
+  if (citations.length < minContextual || citations.length > maxContextual) failures.push(`needs ${minContextual}-${maxContextual} distinct contextual external source links before Resources; found ${citations.length}`);
   for (const url of bare) failures.push(`bare external URL must use a descriptive Markdown link (${url})`);
   for (const url of all) if (!verified.has(url)) failures.push(`external link is absent from verified research sources (${url})`);
   for (const claim of claims) {
