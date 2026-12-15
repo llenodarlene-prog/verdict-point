@@ -141,7 +141,9 @@ A sale is part of the exit plan, and states regulate it. [Florida Rule 4-1.17](h
 
 The entire practice or area must be sold to lawyers authorized in Florida. Written notice must go to each client by certified mail. The notice must cover the sale, the client's right to choose other counsel, and "the fact that the client's consent to the substitution of counsel will be presumed if the client does not object within 30 days." Pending litigation needs court approval before counsel changes.
 
-Other states use different notice periods and terms. Read your own state's version of Rule 1.17 before you sign a letter of intent.
+Other states use different notice periods and terms. The ABA Model Rules show the gap. In the 2004 edition of the Model Rules, Rule 1.17(c)(3) presumes consent to the transfer of client files if the client does not object "within ninety (90) days of receipt of the notice." Rule 1.17(d) adds that "The fees charged clients shall not be increased by reason of the sale." The ABA has amended its Model Rules since 2004, and only your state's adopted version binds you. Read it before you sign a letter of intent.
+
+The duty behind a continuity plan is simple. Model Rule 1.3 says "A lawyer shall act with reasonable diligence and promptness in representing a client." A plan helps you keep that promise when you cannot work.
 
 ## Tie the Plan to Your Partnership Agreement
 

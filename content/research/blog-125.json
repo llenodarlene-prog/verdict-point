@@ -6,7 +6,7 @@
     "purpose": "Owner-supplied editorial draft for court backlog statistics, rewritten, expanded, and fact-checked against live sources.",
     "audience": "Lawyers, law firm managers, and corporate legal teams in the United States.",
     "publication_year": "2026",
-    "data_period": "Sources as displayed on 2026-12-14",
+    "data_period": "U.S. Courts caseload profiles for 12-month periods ending September 30, 2026 (checked 2026-12-15)",
     "scope_limitations": "Owner draft (2026-12-09 package) was revised: figures updated to the live pages, unsupported claims cut. americanbar.org blocks automated reads, so ABA pages cited in the draft were replaced with state bar and Florida Bar primary sources. Not legal advice; not a hands-on product test."
   },
   "keyword_research": {
@@ -144,12 +144,38 @@
       "method": "Opened and read the live page on 2026-12-14 (Claude fact-check via web fetch; PDFs read with text extraction).",
       "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
       "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0930.2026.pdf",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-15",
+      "scope": "court backlog statistics",
+      "method": "Downloaded the PDF on 2026-12-15 and read it with text extraction.",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0930.2026.pdf",
+      "title": "www.uscourts.gov",
+      "publisher": "www.uscourts.gov",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-15",
+      "scope": "court backlog statistics",
+      "method": "Downloaded the PDF on 2026-12-15 and read it with text extraction.",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
     }
   ],
   "statistics": [
     {
-      "claim": "District courts had 458,756 filings, 393,654 terminations, and 573,133 pending cases for the 12 months ending June 30, 2026.",
-      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+      "claim": "District courts had 489,668 filings, 416,450 terminations, and 592,534 pending cases for the 12 months ending September 30, 2026.",
+      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0930.2026.pdf",
       "data_year": "2026",
       "geography": "United States",
       "population": "Published source",
@@ -164,8 +190,8 @@
       "verified": true
     },
     {
-      "claim": "125,478 civil cases, or 26.2%, were over three years old in the 12 months ending June 30, 2026.",
-      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+      "claim": "148,841 civil cases, or 29.9%, were over three years old in the 12 months ending September 30, 2026.",
+      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0930.2026.pdf",
       "data_year": "2026",
       "geography": "United States",
       "population": "Published source",
@@ -180,8 +206,8 @@
       "verified": true
     },
     {
-      "claim": "Courts of appeals had 37,113 pending appeals for the 12 months ending June 30, 2026.",
-      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0630.2026.pdf",
+      "claim": "Courts of appeals had 37,879 pending appeals for the 12 months ending September 30, 2026.",
+      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0930.2026.pdf",
       "data_year": "2026",
       "geography": "United States",
       "population": "Published source",
@@ -341,7 +367,7 @@
   "plan": {
     "reader_title": "\"Court Backlog Statistics: Federal Pending Cases, Delays, and Clearance Rates\"",
     "seo_title": "\"Court Backlog Statistics: Federal Courts in 2026\"",
-    "meta_description": "Federal court backlog statistics for the year ending June 30, 2026, with district and appeals filings, terminations, pending cases, median times, and clearance rates explained.",
+    "meta_description": "Federal court backlog statistics for the year ending September 30, 2026: district and appeals filings, terminations, pending cases, median times, and clearance rates.",
     "slug": "/legal/court-backlog-statistics/",
     "search_intent": "Informational",
     "secondary_keywords": [
@@ -374,19 +400,19 @@
       {
         "section": "See body citation",
         "sources": [
-          "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf"
+          "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0930.2026.pdf"
         ]
       },
       {
         "section": "See body citation",
         "sources": [
-          "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf"
+          "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0930.2026.pdf"
         ]
       },
       {
         "section": "See body citation",
         "sources": [
-          "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0630.2026.pdf"
+          "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0930.2026.pdf"
         ]
       }
     ],
@@ -404,7 +430,9 @@
       "https://www.uscourts.gov/data-table-topics/civil",
       "https://www.uscourts.gov/data-news/reports/statistical-reports/statistical-tables-federal-judiciary/statistical-tables-federal-judiciary-june-2026",
       "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0630.2026.pdf",
-      "https://www.uscourts.gov/judges-judgeships/judicial-vacancies"
+      "https://www.uscourts.gov/judges-judgeships/judicial-vacancies",
+      "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0930.2026.pdf",
+      "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0930.2026.pdf"
     ],
     "excluded_claims": [
       "Draft figures not matching the live source pages were replaced or cut."
@@ -416,18 +444,18 @@
   },
   "claims": [
     {
-      "statement": "District courts had 458,756 filings, 393,654 terminations, and 573,133 pending cases for the 12 months ending June 30, 2026.",
-      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+      "statement": "District courts had 489,668 filings, 416,450 terminations, and 592,534 pending cases for the 12 months ending September 30, 2026.",
+      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0930.2026.pdf",
       "verified": true
     },
     {
-      "statement": "125,478 civil cases, or 26.2%, were over three years old in the 12 months ending June 30, 2026.",
-      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf",
+      "statement": "148,841 civil cases, or 29.9%, were over three years old in the 12 months ending September 30, 2026.",
+      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0930.2026.pdf",
       "verified": true
     },
     {
-      "statement": "Courts of appeals had 37,113 pending appeals for the 12 months ending June 30, 2026.",
-      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0630.2026.pdf",
+      "statement": "Courts of appeals had 37,879 pending appeals for the 12 months ending September 30, 2026.",
+      "source_url": "https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0930.2026.pdf",
       "verified": true
     }
   ],

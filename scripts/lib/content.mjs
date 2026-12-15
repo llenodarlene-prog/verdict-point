@@ -25,6 +25,8 @@ export async function readContent(file) {
 function inline(value) {
   let text = escapeHtml(value);
   text = text.replace(/!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)/g, '<img src="$2" alt="$1" title="$3" loading="lazy">');
+  // Paid placements: [text](https://example.com "sponsored") renders with rel="sponsored" as search engines require.
+  text = text.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\s+&quot;sponsored&quot;\)/g, '<a href="$2" rel="sponsored noopener">$1</a>');
   text = text.replace(/\[([^\]]+)\]\((https?:\/\/[^)]+|\/[^)]*|mailto:[^)\s]+)\)/g, '<a href="$2">$1</a>');
   text = text.replace(/`([^`]+)`/g, '<code>$1</code>');
   text = text.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>').replace(/\*([^*]+)\*/g, '<em>$1</em>');

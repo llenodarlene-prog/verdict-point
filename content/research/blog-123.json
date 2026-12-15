@@ -221,6 +221,19 @@
       "method": "Opened and read the live page on 2026-12-15 (Claude fact-check of the owner December 15 addendum).",
       "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
       "verified": true
+    },
+    {
+      "url": "https://www.wolterskluwer.com/en/solutions/enterprise-legal-management/passport",
+      "title": "www.wolterskluwer.com",
+      "publisher": "www.wolterskluwer.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-15",
+      "scope": "legal ebilling software",
+      "method": "Owner-supplied copy of the live page text (2026-12-15); checked against the quoted wording.",
+      "limitations": "Official or vendor page; figures and terms can change. Not legal advice.",
+      "verified": true
     }
   ],
   "statistics": [
@@ -487,7 +500,8 @@
       "https://ledes.org/ledes-98bi-format/",
       "https://www.brightflag.com/",
       "https://brightflag.com/brightflag-faq/",
-      "https://assets.contenthub.wolterskluwer.com/api/public/content/a5ae87ec12f245958a95d0bad9df5a7b?v=7119e83d"
+      "https://assets.contenthub.wolterskluwer.com/api/public/content/a5ae87ec12f245958a95d0bad9df5a7b?v=7119e83d",
+      "https://www.wolterskluwer.com/en/solutions/enterprise-legal-management/passport"
     ],
     "excluded_claims": [
       "Draft figures not matching the live source pages were replaced or cut."

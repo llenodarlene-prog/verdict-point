@@ -134,7 +134,7 @@ Emergencies are a subset of vacancies, not extra seats. The 12 emergencies are c
 
 Vacancies reduce capacity, but they are only one factor. Workload also depends on new filings, case mix, senior judges who keep hearing cases, visiting judges, and staffing.
 
-The district courts' national caseload profile shows that vacancy time fell sharply. Vacant judgeship months dropped from 783.0 in the 12 months ending June 30, 2021 to 262.0 in the 12 months ending June 30, 2026. Pending cases moved for other reasons, including large swings in mass litigation. Our [court backlog statistics](/legal/court-backlog-statistics/) page walks through those numbers.
+The district courts' national caseload profile shows that vacancy time fell sharply. Vacant judgeship months dropped from 792.4 in the 12 months ending September 30, 2021 to 224.0 in the 12 months ending September 30, 2026. Pending cases moved for other reasons, since filings and closures swung widely over the same years. Our [court backlog statistics](/legal/court-backlog-statistics/) page walks through those numbers.
 
 To judge pressure on one district, pair its vacancies with its filings, terminations, pending cases, and median time to disposition for the same period.
 
@@ -232,4 +232,4 @@ The Administrative Office of the U.S. Courts publishes it on uscourts.gov, with 
 * [U.S. Courts: Judicial emergency definition](https://www.uscourts.gov/data-news/judicial-vacancies/judicial-emergencies/judicial-emergency-definition)
 * [U.S. Courts: January 2026 vacancy summary](https://www.uscourts.gov/judges-judgeships/judicial-vacancies/archive-judicial-vacancies/2026/01/summary)
 * [U.S. Courts: September 2026 vacancy summary](https://www.uscourts.gov/judges-judgeships/judicial-vacancies/archive-judicial-vacancies/2026/09/summary)
-* [U.S. Courts: District court caseload profile, June 30, 2026](https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf)
+* [U.S. Courts: District court caseload profile, September 30, 2026](https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0930.2026.pdf)

@@ -1,7 +1,7 @@
 ---
 title: "Court Backlog Statistics: Federal Pending Cases, Delays, and Clearance Rates"
 seo_title: "Court Backlog Statistics: Federal Courts in 2026"
-description: Federal court backlog statistics for the year ending June 30, 2026, with district and appeals filings, terminations, pending cases, median times, and clearance rates explained.
+description: Federal court backlog statistics for the year ending September 30, 2026: district and appeals filings, terminations, pending cases, median times, and clearance rates.
 slug: /legal/court-backlog-statistics/
 type: blog
 schema: BlogPosting
@@ -23,23 +23,23 @@ modified: 2026-12-17
 
 # Court Backlog Statistics: Federal Pending Cases, Delays, and Clearance Rates
 
-Federal district courts had 573,133 pending cases at the end of the 12 months ending June 30, 2026, according to the U.S. Courts' national caseload profile. They received 458,756 filings and closed 393,654 cases in that year, so filings outpaced closures. About 125,478 civil cases, or 26.2%, were more than three years old.
+Federal district courts had 592,534 pending cases at the end of the 12 months ending September 30, 2026, according to the U.S. Courts' national caseload profile. They received 489,668 filings and closed 416,450 cases in that year, so filings outpaced closures. About 148,841 civil cases, or 29.9%, were more than three years old.
 
 Those court backlog statistics need context. This page explains what the federal numbers show, how to compute a clearance rate, and why a pending count alone does not prove a backlog.
 
 ## Key Takeaways
 
-* **573,133 pending:** District courts had 573,133 pending cases for the year ending June 30, 2026, up from 513,303 a year earlier.
-* **Filings beat closures:** 458,756 filings against 393,654 terminations gives a clearance rate of about 85.8%.
-* **Old civil cases:** 125,478 civil cases, or 26.2%, were over three years old, down from 41.7% two years earlier.
-* **Civil trials take time:** The median time from filing to trial for civil cases was 33.7 months.
-* **Appeals grew too:** Courts of appeals had 37,113 pending appeals, up from 33,438 a year earlier.
+* **592,534 pending:** District courts had 592,534 pending cases for the year ending September 30, 2026, up from 526,581 a year earlier.
+* **Filings beat closures:** 489,668 filings against 416,450 terminations gives a clearance rate of about 85.0%.
+* **Old civil cases:** 148,841 civil cases, or 29.9%, were over three years old, down from 39.3% two years earlier.
+* **Civil trials take time:** The median time from filing to trial for civil cases was 33.0 months.
+* **Appeals grew too:** Courts of appeals had 37,879 pending appeals, up from 33,748 a year earlier.
 
 ## Where These Numbers Come From
 
-The federal judiciary publishes caseload data every quarter. The most detailed national view is the [district court judicial caseload profile](https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf) for the 12 months ending June 30, 2026. It shows six years side by side for all district courts combined, then for each district.
+The federal judiciary publishes caseload data every quarter. The most detailed national view is the [district court judicial caseload profile](https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0930.2026.pdf) for the 12 months ending September 30, 2026. It shows six years side by side for all district courts combined, then for each district. This page uses that September edition, which replaced the June 30 edition. The June profile had shown 573,133 pending cases.
 
-The judiciary's civil data tables and the June 2026 statistical tables give more detail by case type.
+The judiciary's civil data tables give more detail by case type.
 
 ![U.S. Courts civil data table listing for June 30, 2026](/assets/images/posts/court-backlog-statistics/us-courts-civil-tables-screenshot-1600.jpg "U.S. Courts civil caseload table listing, captured December 2026.")
 
@@ -47,20 +47,20 @@ These figures cover federal courts only. State courts, which handle most US case
 
 ## District Court Caseload, 2021 to 2026
 
-All figures are for 12-month periods ending June 30.
+All figures are for 12-month periods ending September 30.
 
 | Year | Filings | Terminations | Pending |
 | --- | --- | --- | --- |
-| 2021 | 469,750 | 353,351 | 715,242 |
-| 2022 | 385,613 | 383,834 | 716,286 |
-| 2023 | 384,488 | 408,133 | 692,219 |
-| 2024 | 431,025 | 394,999 | 724,209 |
-| 2025 | 386,242 | 587,183 | 513,303 |
-| 2026 | 458,756 | 393,654 | 573,133 |
+| 2021 | 440,181 | 356,143 | 740,677 |
+| 2022 | 365,807 | 402,463 | 703,580 |
+| 2023 | 427,489 | 386,609 | 743,825 |
+| 2024 | 383,485 | 487,076 | 634,011 |
+| 2025 | 402,975 | 502,504 | 526,581 |
+| 2026 | 489,668 | 416,450 | 592,534 |
 
-![U.S. Courts district court judicial caseload profile for June 30, 2026](/assets/images/posts/court-backlog-statistics/us-courts-district-profile-screenshot-1600.jpg "U.S. Courts district court caseload profile, captured December 2026.")
+![U.S. Courts district court judicial caseload profile for June 30, 2026](/assets/images/posts/court-backlog-statistics/us-courts-district-profile-screenshot-1600.jpg "U.S. Courts district court caseload profile (June 30, 2026 edition), captured December 2026.")
 
-Two patterns stand out. In 2025, terminations jumped to 587,183 and pending cases fell by more than 210,000. In 2026, filings rose again and pending cases climbed by about 59,800. The profile does not explain the 2025 drop. A swing that large in one year usually reflects a large block of related cases closing, so check the case-type tables before treating it as faster judging.
+Two patterns stand out. In 2024 and 2025, terminations ran far above filings, and pending cases fell from 743,825 to 526,581 over two years. In 2026, filings jumped to 489,668 and pending cases climbed by about 66,000. The profile does not explain the drop. A swing that large usually reflects large blocks of related cases closing, so check the case-type tables before treating it as faster judging.
 
 ## The Clearance Rate
 
@@ -68,18 +68,18 @@ A clearance rate compares cases closed with cases filed in the same period:
 
 **Clearance rate = terminations ÷ filings × 100**
 
-For district courts in the year ending June 30, 2026:
+For district courts in the year ending September 30, 2026:
 
-1. 393,654 ÷ 458,756 × 100 = **85.8%**
+1. 416,450 ÷ 489,668 × 100 = **85.0%**
 
 Under 100% means more cases came in than went out. The pending count tends to rise. Over 100% means the court closed more than it received.
 
 The same math for earlier years shows how much it moves:
 
-* **2024:** 394,999 ÷ 431,025 = 91.6%
-* **2025:** 587,183 ÷ 386,242 = 152.0%
+* **2024:** 487,076 ÷ 383,485 = 127.0%
+* **2025:** 502,504 ÷ 402,975 = 124.7%
 
-A 152% rate in 2025 does not mean judges worked 52% faster. It means a large set of cases closed at once. Clearance rates are a signal to look closer, not a final verdict.
+A rate near 125% does not mean judges worked a quarter faster. It means a large set of cases closed at once. Clearance rates are a signal to look closer, not a final verdict.
 
 ## Pending Is Not the Same as Overdue
 
@@ -89,14 +89,14 @@ The district profile reports civil cases over three years old:
 
 | Year | Civil cases over 3 years old | Share of civil pending |
 | --- | --- | --- |
-| 2021 | 68,193 | 11.3% |
-| 2022 | 84,477 | 13.9% |
-| 2023 | 197,152 | 33.5% |
-| 2024 | 261,163 | 41.7% |
-| 2025 | 124,112 | 29.7% |
-| 2026 | 125,478 | 26.2% |
+| 2021 | 68,878 | 10.9% |
+| 2022 | 85,487 | 14.3% |
+| 2023 | 232,568 | 36.2% |
+| 2024 | 210,800 | 39.3% |
+| 2025 | 122,733 | 28.3% |
+| 2026 | 148,841 | 29.9% |
 
-The share of old civil cases rose to 41.7% in 2024, then fell to 26.2% in 2026. That is a better backlog measure than raw pending counts.
+The share of old civil cases peaked at 39.3% in 2024, fell to 28.3% in 2025, and edged up to 29.9% in 2026. That is a better backlog measure than raw pending counts.
 
 ## How Long Federal Cases Take
 
@@ -104,53 +104,53 @@ The district profile also reports median times in months:
 
 | Measure | 2021 | 2024 | 2025 | 2026 |
 | --- | --- | --- | --- | --- |
-| Criminal felony, filing to disposition | 10.2 | 11.3 | 9.8 | 7.4 |
-| Civil, filing to disposition | 8.6 | 8.1 | 22.5 | 6.9 |
-| Civil, filing to trial | 28.3 | 35.0 | 34.1 | 33.7 |
+| Criminal felony, filing to disposition | 10.3 | 11.2 | 9.0 | 7.3 |
+| Civil, filing to disposition | 8.5 | 13.7 | 15.6 | 7.0 |
+| Civil, filing to trial | 30.5 | 34.7 | 34.8 | 33.0 |
 
-Most civil cases end without a trial, so the median time to disposition is far shorter than the time to trial. A civil case that does go to trial took a median of 33.7 months to get there in 2026, nearly three years.
+Most civil cases end without a trial, so the median time to disposition is far shorter than the time to trial. A civil case that does go to trial took a median of 33.0 months to get there in 2026, nearly three years.
 
-The 22.5-month civil median in 2025 matches the year many old cases closed. When a large group of old cases closes, the median age at closing jumps, even if new cases move normally.
+The higher civil medians in 2024 and 2025 match the years many old cases closed. When a large group of old cases closes, the median age at closing jumps, even if new cases move normally.
 
 ## Workload per Judge
 
 The profile divides work by the 677 district judgeships:
 
-* **Pending cases per judgeship:** 847 in 2026, up from 758 in 2025.
-* **Weighted filings per judgeship:** 584 in 2026, up from 511.
+* **Pending cases per judgeship:** 875 in 2026, up from 778 in 2025.
+* **Weighted filings per judgeship:** 608 in 2026, up from 534.
 * **Trials completed per judgeship:** 15 in 2026.
-* **Vacant judgeship months:** 262.0 in 2026, down from 414.0 in 2025 and 783.0 in 2021.
+* **Vacant judgeship months:** 224.0 in 2026, down from 408.0 in 2025 and 792.4 in 2021.
 
-Weighted filings adjust for how much judge time different case types need. They are the figure the judiciary uses to define judicial emergencies. the [judicial vacancies](/legal/judicial-vacancies/) covers those rules and the current open seats.
+Weighted filings adjust for how much judge time different case types need. They are the figure the judiciary uses to define judicial emergencies. The post on [judicial vacancies](/legal/judicial-vacancies/) explains those rules and the current open seats.
 
 ## What Kinds of Cases Are Filed
 
-For the 12 months ending June 30, 2026, the profile lists 359,059 civil filings and 74,197 criminal felony defendants. The largest civil categories were:
+For the 12 months ending September 30, 2026, the profile lists 387,996 civil filings and 76,534 criminal felony defendants. The largest civil categories were:
 
-* **Prisoner petitions:** 106,497
-* **Civil rights:** 56,851
-* **All other civil:** 45,130
-* **Personal injury and product liability:** 33,147
-* **Contracts:** 30,492
+* **Prisoner petitions:** 129,679
+* **Civil rights:** 57,618
+* **All other civil:** 48,309
+* **Contracts:** 30,021
+* **Other torts:** 29,597
 
-Immigration was the largest criminal category, with 34,647 defendants. The profile notes that criminal data "count defendants rather than cases."
+Immigration was the largest criminal category, with 37,462 defendants. The profile notes that criminal data "count defendants rather than cases."
 
 ## Federal Courts of Appeals
 
-The [courts of appeals caseload profile](https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0630.2026.pdf) for the same period shows:
+The [courts of appeals caseload profile](https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0930.2026.pdf) for the same period shows:
 
-* **Filings:** 44,203, up from 41,012.
-* **Terminations:** 40,666, up from 40,140.
-* **Pending appeals:** 37,113, up from 33,438.
-* **Median time from notice of appeal to disposition:** 10.1 months.
+* **Filings:** 44,937, up from 41,824.
+* **Terminations:** 40,994, up from 40,411.
+* **Pending appeals:** 37,879, up from 33,748.
+* **Median time from notice of appeal to disposition:** 9.9 months.
 
-The appeals clearance rate was 40,666 ÷ 44,203, or about 92.0%. Appellate vacancy months fell to 0.0 in 2026.
+The appeals clearance rate was 40,994 ÷ 44,937, or about 91.2%.
 
 ## How to Read Court Backlog Statistics Without Errors
 
 Keep these rules in mind when you compare court data.
 
-* **Match the periods.** These are 12-month periods ending June 30. Do not compare them with fiscal-year or calendar-year tables without saying so.
+* **Match the periods.** These are 12-month periods ending September 30. Do not compare them with fiscal-year or calendar-year tables without saying so.
 * **Match the units.** Criminal counts here are defendants, not cases.
 * **Separate civil and criminal.** Adding them hides different trends.
 * **Look at age, not just volume.** The share of cases over three years old says more about delay than total pending.
@@ -171,7 +171,7 @@ Show civil and criminal separately. Mark unusual years and note the reporting pe
 
 ## Civil Versus Criminal Trends
 
-Civil and criminal cases move on different tracks. The median criminal felony case took 7.4 months from filing to disposition in the year ending June 30, 2026, down from 11.3 months in 2024. The median civil case took 6.9 months.
+Civil and criminal cases move on different tracks. The median criminal felony case took 7.3 months from filing to disposition in the year ending September 30, 2026, down from 11.2 months in 2024. The median civil case took 7.0 months.
 
 Criminal cases face speedy trial rules, which push them forward. Civil cases have no equal deadline, so a court under strain may see civil delays grow first. When you study court backlog statistics for one district, compare its civil median times with the national figures above.
 
@@ -181,32 +181,32 @@ The district profile reports filings per judgeship across six years:
 
 | Year | Total filings per judgeship | Civil | Criminal felony |
 | --- | --- | --- | --- |
-| 2021 | 694 | 553 | 106 |
-| 2022 | 570 | 434 | 96 |
-| 2023 | 568 | 436 | 93 |
-| 2024 | 637 | 503 | 95 |
-| 2025 | 571 | 425 | 107 |
-| 2026 | 678 | 530 | 110 |
+| 2021 | 650 | 509 | 104 |
+| 2022 | 540 | 406 | 95 |
+| 2023 | 631 | 502 | 92 |
+| 2024 | 566 | 430 | 98 |
+| 2025 | 595 | 448 | 108 |
+| 2026 | 723 | 573 | 113 |
 
-With the number of judgeships fixed at 677 in every year shown, these per-seat figures move with filings. The 2026 total of 678 per judgeship was the highest in the six-year window.
+With the number of judgeships fixed at 677 in every year shown, these per-seat figures move with filings. The 2026 total of 723 per judgeship was the highest in the six-year window.
 
 ## Juries and Trials
 
-The profile also reports jury use. An average of 54.1 jurors were present for jury selection in 2026, and 41.3% were not selected or challenged. Trials completed were 16 per judgeship in 2023 and 15 in each year from 2024 through 2026.
+The profile also reports jury use. An average of 54.4 jurors were present for jury selection in 2026, and 40.9% were not selected or challenged. Trials completed were 16 per judgeship in 2023 and 15 in each year from 2024 through 2026.
 
 Trial counts matter for backlog. If trials stay flat while filings rise, more cases must end by settlement, motion, or dismissal to keep pace.
 
 ## Why Court Backlog Statistics Matter for Firms
 
-Court backlog statistics help lawyers set client expectations. A client who asks how long a federal civil case takes deserves a dated, sourced answer, such as the 33.7-month median from filing to trial. They also help firms plan cash flow on contingency matters, where fees arrive only at the end.
+Court backlog statistics help lawyers set client expectations. A client who asks how long a federal civil case takes deserves a dated, sourced answer, such as the 33.0-month median from filing to trial. They also help firms plan cash flow on contingency matters, where fees arrive only at the end.
 
 ## A District Example: Reading One Court
 
-National totals can hide local strain. The same profile gives each district its own page. Massachusetts is one example. Its filings rose from 4,583 in the year ending June 30, 2025 to 6,422 in 2026. Terminations rose from 3,669 to 5,206. Pending cases rose from 6,277 to 7,476.
+National totals can hide local strain. The same profile gives each district its own page. Massachusetts is one example. Its filings rose from 4,795 in the year ending September 30, 2025 to 6,883 in 2026. Terminations rose from 3,893 to 5,752. Pending cases rose from 6,435 to 7,557.
 
-Its clearance rate for 2026 was 5,206 ÷ 6,422, or about 81.1%. That is lower than the national 85.8%, so pending cases grew faster there. Massachusetts also had 2 judicial vacancies on December 14, 2026, the only district besides the Southern District of New York with more than one.
+Its clearance rate for 2026 was 5,752 ÷ 6,883, or about 83.6%. That is lower than the national 85.0%, so pending cases grew faster there. Massachusetts also had 2 judicial vacancies on December 14, 2026, the only district besides the Southern District of New York with more than one.
 
-That does not prove the vacancies caused the growth. Filings rose about 40% in one year, which would strain any court. To judge the cause, look at the district's case types and filings per judgeship.
+That does not prove the vacancies caused the growth. Filings rose about 43.5% in one year, which would strain any court. To judge the cause, look at the district's case types and filings per judgeship.
 
 ## Court Backlog Statistics Checklist
 
@@ -223,15 +223,15 @@ Before you publish or cite court backlog statistics, confirm:
 
 These are the main national figures in one place.
 
-* **District filings:** 458,756
-* **District terminations:** 393,654
-* **District pending:** 573,133
-* **District clearance rate:** about 85.8%
-* **Civil cases over 3 years old:** 125,478, or 26.2%
-* **Median civil time to trial:** 33.7 months
-* **Appeals pending:** 37,113
+* **District filings:** 489,668
+* **District terminations:** 416,450
+* **District pending:** 592,534
+* **District clearance rate:** about 85.0%
+* **Civil cases over 3 years old:** 148,841, or 29.9%
+* **Median civil time to trial:** 33.0 months
+* **Appeals pending:** 37,879
 
-All figures cover the 12 months ending June 30, 2026, from the U.S. Courts caseload profiles.
+All figures cover the 12 months ending September 30, 2026, from the U.S. Courts caseload profiles.
 
 ## Limits of the Data
 
@@ -241,11 +241,11 @@ The profiles report counts and medians, not reasons. They do not show how many c
 
 ### How Many Cases Are Pending in Federal District Courts?
 
-The national profile reported 573,133 pending cases for the 12 months ending June 30, 2026.
+The national profile reported 592,534 pending cases for the 12 months ending September 30, 2026.
 
 ### Is There a Federal Court Backlog?
 
-Filings exceeded terminations in the year ending June 30, 2026, so pending cases rose. But the share of civil cases over three years old fell from 41.7% in 2024 to 26.2% in 2026. The answer depends on which measure you use.
+Filings exceeded terminations in the year ending September 30, 2026, so pending cases rose. But the share of civil cases over three years old fell from 39.3% in 2024 to 29.9% in 2026. The answer depends on which measure you use.
 
 ### What Is a Good Clearance Rate?
 
@@ -253,7 +253,7 @@ A rate near or above 100% means a court is keeping up with new filings. Read any
 
 ### How Long Does a Federal Civil Case Take to Reach Trial?
 
-The median time from filing to trial for civil cases was 33.7 months in the year ending June 30, 2026.
+The median time from filing to trial for civil cases was 33.0 months in the year ending September 30, 2026.
 
 ### Do These Court Backlog Statistics Include State Courts?
 
@@ -261,10 +261,12 @@ No. These court backlog statistics cover federal courts only. State court system
 
 ### How Often Are Federal Court Backlog Statistics Updated?
 
-The judiciary publishes caseload tables quarterly. The district profiles shown here cover 12-month periods ending June 30.
+The judiciary publishes caseload tables quarterly. The district profiles shown here cover 12-month periods ending September 30.
 
 ## Resources
 
+* [U.S. Courts: District court judicial caseload profile, September 30, 2026](https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0930.2026.pdf)
+* [U.S. Courts: Courts of appeals judicial caseload profile, September 30, 2026](https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0930.2026.pdf)
 * [U.S. Courts: District court judicial caseload profile, June 30, 2026](https://www.uscourts.gov/sites/default/files/document/fcms_na_distprofile0630.2026.pdf)
 * [U.S. Courts: Courts of appeals judicial caseload profile, June 30, 2026](https://www.uscourts.gov/sites/default/files/document/fcms_na_appprofile0630.2026.pdf)
 * [U.S. Courts: Civil data tables](https://www.uscourts.gov/data-table-topics/civil)
