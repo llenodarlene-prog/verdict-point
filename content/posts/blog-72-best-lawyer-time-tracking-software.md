@@ -17,7 +17,7 @@ image: /assets/images/posts/best-lawyer-time-tracking-software/featured-lawyer-r
 image_alt: Lawyer at an office desk reviewing a timeline of email, document, meeting, and call entries with check boxes on a monitor
 author: Darlene Aberin
 published: 2026-11-06
-modified: 2026-11-06
+modified: 2026-12-15
 ---
 
 # 9 Best Lawyer Time Tracking Software Tools for Billable Work
@@ -26,19 +26,18 @@ The best lawyer time tracking software depends on where your firm loses time. Wi
 
 Whatever you pick, captured activity shouldn't flow onto a bill unchecked. A lawyer still needs to confirm the matter, the duration, the narrative, and the client's billing rules before any charge goes out.
 
-No vendor paid to be included. We checked product facts and prices against official vendor pages on November 5, 2026. Where a page blocks automated readers, we checked a screenshot of the live page supplied by the site owner. We didn't test paid accounts or measure recovered revenue. This article is general information, not legal or billing advice.
+Sixminute paid for a clearly labeled sponsored listing. No other vendor paid to be included, and the nine ranked tools were chosen before that listing. We checked product facts and prices against official vendor pages on November 5, 2026. Where a page blocks automated readers, we checked a screenshot of the live page supplied by the site owner. We didn't test paid accounts or measure recovered revenue. This article is general information, not legal or billing advice.
 
 ## Key Takeaways
 
 - **Capture Methods Solve Different Problems:** Passive capture finds forgotten desktop work, while timers and prompts depend on habit.
 - **Private Until Posted:** Raw activity should stay with the lawyer until they review it and choose what to post.
 - **Recovered Isn't Billable:** A minute the software finds still needs a matter, a narrative, and a billing decision.
-- **Flat-Fee Firms Benefit Too:** Time data shows what a fixed-fee matter really costs to deliver.
 - **Test the Edge Cases:** Corrections, duplicates, mobile entries, rate changes, and exports matter more than a clean demo.
 
 ## Quick Comparison
 
-The table compares the nine tools on capture method, billing link, and the published US price we found on November 5, 2026. Promotions, add-ons, and monthly terms can change the real total.
+The table compares the nine ranked tools and one sponsored listing on capture method, billing link, and the published US price we found on November 5, 2026. Promotions, add-ons, and monthly terms can change the real total.
 
 | Platform | Best For | Capture Model | Billing Connection | Published Starting Price |
 |---|---|---|---|---|
@@ -51,6 +50,7 @@ The table compares the nine tools on capture method, billing link, and the publi
 | LeanLaw | QuickBooks Online firms | Matter time entries | LeanLaw billing with QuickBooks Online | $55 per user per month |
 | PracticePanther | Small-firm practice management | Timers and matter entries | Native billing and payments | $49 per user per month, billed yearly |
 | Rocket Matter | Flexible rates and batch billing | Timers, mobile, matter entries | Native billing | $59 per user per month, billed yearly |
+| Sixminute (sponsored) | Passive capture with private drafts | AI-drafted entries from desktop activity | Connector built during onboarding | Not publicly listed |
 
 ## How We Evaluated the Tools
 
@@ -74,6 +74,20 @@ A prompt or finder flags activity inside the software, such as a saved note or a
 
 Passive tools record application activity in the background and show a timeline for review. They catch the most, so firms need firm rules on who sees the data and how long it stays.
 
+## Sponsored: Sixminute for AI Capture With Private Drafts
+
+*Sponsored listing: Sixminute paid for this entry. We reviewed its public pages and a recorded vendor demo, but did not test it with firm data.*
+
+Sixminute, built by Amsterdam-based Unison Labs, observes work across the applications a lawyer uses and turns it into draft time entries. Its website, sixminute.ai, says it "does not record screens or individual keystrokes." Drafts stay with the timekeeper: "No other role in the firm, including an administrator, can see another person's drafts."
+
+![Sixminute home page reading AI time capture for law firms above a list of draft entries with matter, duration, label, and narrative](/assets/images/posts/best-lawyer-time-tracking-software/sixminute-screenshot-1600.jpg "Sixminute home page, captured December 2026.")
+
+In the demo, related activities are grouped into entries with a matter, narrative, and activity code. The lawyer edits, merges, or rejects them, then releases them to the practice management system. That connector is "agreed and built during onboarding." Firm records use firm-specific encryption keys and are hosted in Frankfurt. Retention is set with each firm, and pricing is not public.
+
+**Best fit:** Firms that want passive capture without screenshots and with drafts only the lawyer sees.
+
+**Test:** Ask which applications can be excluded and how long raw activity is kept.
+
 ## 1. WiseTime: Best for Private Passive Desktop Capture
 
 WiseTime records activity on Windows, Mac, and Linux and places it in a private timeline. Its pricing page says users can review, add, delete, or write narratives before sharing time, and can set rules to keep private tasks out.
@@ -96,13 +110,13 @@ Smokeball's pricing page says AutoTime is included in the Prosper+ plan, and Gro
 
 **Best fit:** Firms that already do most of their work inside Smokeball.
 
-**Test:** Check how the system treats short actions, duplicate activity, internal work, fixed-fee matters, and deleted drafts.
+**Test:** Check short actions, duplicates, internal work, and deleted drafts.
 
 ## 3. MyCase: Best Mix of Timers and Missed-Time Review
 
 MyCase Basic costs $50 per user per month on yearly billing, or $60 month to month. The [MyCase time tracking page](https://www.mycase.com/features/law-firm-time-tracking-software/) says users can run up to three timers at once as they move between cases.
 
-The same page describes Smart Time Finder, which tracks activity inside MyCase to flag billable time you forgot to enter. The page says higher tiers provide the more advanced features, including Smart Time Finder, so confirm the plan you need before you budget.
+The same page describes Smart Time Finder, which tracks activity inside MyCase to flag billable time you forgot to enter. The page says Smart Time Finder sits in higher tiers.
 
 ![MyCase time tracking page headed Time tracking to capture every billable minute, with an email signup field](/assets/images/posts/best-lawyer-time-tracking-software/mycase-screenshot-1600.jpg "MyCase time tracking page, captured November 2026.")
 
@@ -113,8 +127,6 @@ The same page describes Smart Time Finder, which tracks activity inside MyCase t
 ## 4. Clio: Best Broad Practice Management Workflow
 
 Clio's pricing page shows its Starter plan from $49 per user per month. Its higher Core, Signature, and Elite plans list prices on request. Time entries, billing, payments, and matter records sit in one system.
-
-Clio is a broad platform, not a specialist passive recorder. If your firm wants background capture too, price a second lawyer time tracking software product alongside it.
 
 ![Clio Manage pricing page with Starter marked starting at $49 per user, and Core, Signature, and Elite each showing a Get pricing button](/assets/images/posts/legal-practice-management-software/clio-screenshot-1600.jpg "Clio pricing page, captured November 2026.")
 
@@ -138,8 +150,6 @@ The pricing page advertises 25% off the first year on annual plans, but its plan
 
 Bill4Time's pricing page lists Time and Billing at $39 per user per month on yearly billing. Legal Pro costs $59, and Legal Enterprise costs $89. The legal tiers are where firms should look for trust accounting and legal billing formats.
 
-Published tiers make it easy to see when a legal feature needs an upgrade. Confirm which tier holds the features your clients require.
-
 ![Bill4Time yearly pricing: Time and Billing $39, Time and Billing Enterprise $69, Legal Pro $59, Legal Enterprise $89 per user](/assets/images/posts/legal-practice-management-software/bill4time-screenshot-1600.jpg "Bill4Time pricing page, captured November 2026.")
 
 **Best fit:** Firms that want specialist time and billing with clear plan limits.
@@ -150,7 +160,7 @@ Published tiers make it easy to see when a legal feature needs an upgrade. Confi
 
 LeanLaw Core costs $55 per user per month, and Pro costs $75. The pricing page says every plan runs on QuickBooks Online with trust accounting included. Users enter time by matter, apply rates, and send approved financial data into QuickBooks.
 
-QuickBooks Online is a separate subscription. Decide early which system owns time, invoices, payments, and corrections.
+QuickBooks Online is a separate subscription.
 
 ![LeanLaw pricing page comparing its Core and Pro plans](/assets/images/posts/best-lawyer-time-tracking-software/leanlaw-screenshot-1600.jpg "LeanLaw pricing page, captured November 2026.")
 
@@ -162,8 +172,6 @@ QuickBooks Online is a separate subscription. Decide early which system owns tim
 
 PracticePanther's Solo plan costs $49 per user per month on yearly billing. Essential costs $69, Business $89, and Business Pro $114. The pricing page lists LEDES billing on the Business plan.
 
-It's a practical choice for firms that want a general legal platform with timers. If passive capture is your priority, compare it with WiseTime or AutoTime.
-
 ![PracticePanther pricing page listing its plans with annual and monthly prices per user](/assets/images/posts/best-lawyer-time-tracking-software/practicepanther-screenshot-1600.jpg "PracticePanther pricing page, captured November 2026.")
 
 **Best fit:** Small firms that want time and billing next to everyday matter work.
@@ -172,9 +180,7 @@ It's a practical choice for firms that want a general legal platform with timers
 
 ## 9. Rocket Matter: Best for Flexible Rates and Batch Billing
 
-Rocket Matter's pricing page lists its Essentials plan at $59 per user per month, paid yearly. Higher plans cost $95, $115, and $145 per user. Its legal billing page focuses on capturing billable minutes and sending invoices faster.
-
-The $39 figure in some older summaries is a CRM add-on, not the starting plan.
+Rocket Matter's pricing page lists its Essentials plan at $59 per user per month, paid yearly. Higher plans cost $95, $115, and $145 per user.
 
 ![Rocket Matter legal billing page headed Stop Leaking Billable Hours, Run a More Profitable Firm, with demo and free trial buttons](/assets/images/posts/best-lawyer-time-tracking-software/rocket-matter-screenshot-1600.jpg "Rocket Matter legal billing page, captured November 2026.")
 
@@ -195,7 +201,7 @@ Here is the plain arithmetic for a five-user firm, using only prices printed on 
 | LeanLaw Core | $55 per user | 5 × $55 | $275 |
 | Rocket Matter Essentials | $59 per user, yearly | 5 × $59 | $295 |
 
-This is our calculation, not a vendor quote. LeanLaw also needs a QuickBooks Online subscription, and Clio's Starter plan may lack features a growing firm wants. WiseTime, Smokeball, and TimeSolv need quotes, so they aren't in the table.
+This is our calculation, not a vendor quote. WiseTime, Smokeball, TimeSolv, and Sixminute need quotes, so they aren't in the table.
 
 ## Choose by Timekeeping Failure
 
@@ -217,10 +223,8 @@ Bring these questions to every demo of lawyer time tracking software and ask for
 2. Who can see raw activity before the lawyer posts it?
 3. Can users edit duration, matter, narrative, and billing status?
 4. How does the system stop duplicate entries across integrations?
-5. Which mobile, email, document, and research activity shows up?
-6. What happens to entries when a matter, user, or rate changes?
-7. Can the firm export raw, approved, billed, and written-down time?
-8. Which licenses, add-ons, and setup fees change the total cost?
+5. Can the firm export raw, approved, billed, and written-down time?
+6. Which licenses, add-ons, and setup fees change the total cost?
 
 ## Frequently Asked Questions
 
@@ -231,10 +235,6 @@ Lawyer time tracking software records time spent on client and internal work, li
 ### Is Passive Time Tracking the Same as Employee Monitoring?
 
 Not always. A privacy-focused legal tool can keep activity private until the user reviews and posts it. Check the settings, access rights, and retention period before rollout.
-
-### Can Flat-Fee Firms Benefit From Time Tracking?
-
-Yes. Time data shows the labor cost and margin of a flat-fee matter, even when the client never sees an hourly bill.
 
 ### Should Captured Time Go Straight to an Invoice?
 
@@ -257,3 +257,4 @@ WiseTime captures broad desktop activity in a private timeline. Smokeball AutoTi
 - [PracticePanther pricing](https://www.practicepanther.com/pricing/)
 - [Rocket Matter pricing](https://www.rocketmatter.com/pricing/)
 - [Rocket Matter legal billing](https://www.rocketmatter.com/features/legal-billing/)
+* [Sixminute (sponsored)](https://sixminute.ai/ "sponsored")
