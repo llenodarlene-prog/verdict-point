@@ -195,7 +195,7 @@ for (const page of parsed) {
     '@graph': [
       {
         '@type': 'Organization', '@id': `${siteUrl}/#organization`, name: site.name, url: `${siteUrl}/`,
-        email: SITE_EMAIL, contactPoint: { '@type': 'ContactPoint', contactType: 'editorial', email: SITE_EMAIL, url: `${siteUrl}/contact/` },
+        email: SITE_EMAIL, contactPoint: { '@type': 'ContactPoint', contactType: 'editorial', email: SITE_EMAIL, url: `${siteUrl}/contact/` }, address: { '@type': 'PostalAddress', addressRegion: 'Albay', addressCountry: 'PH' }, sameAs: ['https://www.linkedin.com/company/verdict-point/'],
         ...(logoImage ? { logo: { '@type': 'ImageObject', url: `${siteUrl}${logoImage.path}`, width: logoImage.width, height: logoImage.height } } : {})
       },
       { '@type': 'WebSite', '@id': `${siteUrl}/#website`, name: site.name, url: `${siteUrl}/`, publisher: { '@id': `${siteUrl}/#organization` }, inLanguage: site.locale || 'en-US' },
