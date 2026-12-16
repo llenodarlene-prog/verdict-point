@@ -45,6 +45,7 @@ export function articleSchema({ metadata, url, site, siteUrl, image, body, crumb
   const articleId = `${url}#article`;
   const organization = {
     '@type': 'Organization', '@id': orgId, name: site.name, url: siteUrl,
+    email: 'verdictpoint6@gmail.com', contactPoint: { '@type': 'ContactPoint', contactType: 'editorial', email: 'verdictpoint6@gmail.com', url: `${siteUrl}/contact/` },
     ...(logo ? { logo: { '@type': 'ImageObject', url: `${siteUrl}${logo.path}`, width: logo.width, height: logo.height } } : {})
   };
   const website = {

@@ -45,3 +45,24 @@ if (revealTargets.length && !reducedMotion && 'IntersectionObserver' in window) 
     observer.observe(element);
   }
 }
+
+// WebMCP: browsers with an agent API can call a read-only search over the site's published index (llms.txt).
+if (navigator.modelContext && typeof navigator.modelContext.registerTool === 'function') {
+  try {
+    navigator.modelContext.registerTool({
+      name: 'search_verdict_point',
+      description: 'Search Verdict Point published articles, guides and tools by keyword. Returns matching titles, URLs and summaries. Read-only.',
+      inputSchema: { type: 'object', properties: { query: { type: 'string', description: 'Words to search for' }, limit: { type: 'number', description: 'Maximum results (default 10)' } }, required: ['query'] },
+      annotations: { readOnlyHint: true },
+      async execute({ query, limit = 10 }) {
+        const text = await (await fetch('/llms.txt')).text();
+        const terms = String(query || '').toLowerCase().split(/\s+/).filter(Boolean);
+        const results = [...text.matchAll(/^- \[([^\]]+)\]\(([^)]+)\)(?::\s*(.*))?$/gm)]
+          .map(([, title, url, summary = '']) => ({ title, url, summary, score: terms.filter(t => `${title} ${summary}`.toLowerCase().includes(t)).length }))
+          .filter(item => item.score > 0).sort((a, b) => b.score - a.score).slice(0, Math.max(1, Math.min(Number(limit) || 10, 25)))
+          .map(({ score, ...item }) => item);
+        return { content: [{ type: 'text', text: JSON.stringify(results) }] };
+      }
+    });
+  } catch (error) { /* the page works the same without agent tools */ }
+}
