@@ -29,6 +29,10 @@ At Verdict Point, she combines her professional experience with research into ho
 
 Darlene lives in Albay, Philippines, and enjoys reading, gardening, traveling, and family time.
 
+## Profiles
+
+You can also find Darlene on [LinkedIn](https://www.linkedin.com/in/darlene-aberin-a8565221b/) and see her published work on [Muck Rack](https://muckrack.com/darlene-lleno/articles).
+
 ## Contact
 
 For writing opportunities or editorial collaborations, contact [darleneaberin@gmail.com](mailto:darleneaberin@gmail.com).
