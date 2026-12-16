@@ -14,7 +14,8 @@ ErrorDocument 404 /404/
   RewriteCond %{REQUEST_FILENAME}/index.md -f
   RewriteRule ^(.*?)/?$ $1/index.md [L,T=text/markdown]
 </IfModule>
-AddType "text/markdown; charset=utf-8" .md
+AddType text/markdown .md
+AddCharset utf-8 .md
 <IfModule mod_headers.c>
   Header append Vary Accept
   Header set Link "</llms.txt>; rel=describedby; type=text/plain"
