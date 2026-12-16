@@ -203,7 +203,8 @@ for (const page of parsed) {
       '@type': 'Person', '@id': `${canonical(profile.slug)}#person`, name: metadata.author_profile || metadata.author, url: canonical(profile.slug),
       jobTitle: profile.job_title, description: profile.description, worksFor: { '@id': `${siteUrl}/#organization` },
       ...(profile.image ? { image: `${siteUrl}${profile.image}` } : {}), ...(profile.email ? { email: `mailto:${profile.email}` } : {}),
-      ...(profile.home_location ? { homeLocation: { '@type': 'Place', name: profile.home_location } } : {}), ...(profile.knows_about ? { knowsAbout: profile.knows_about } : {})
+      ...(profile.home_location ? { homeLocation: { '@type': 'Place', name: profile.home_location } } : {}), ...(profile.knows_about ? { knowsAbout: profile.knows_about } : {}),
+      ...(Array.isArray(profile.same_as) && profile.same_as.length ? { sameAs: profile.same_as } : {})
     };
     const graph = schema['@graph'];
     if (article) graph.find(entity => entity['@id'] === `${url}#article`).author = { '@id': person['@id'] };
