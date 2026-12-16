@@ -302,5 +302,53 @@
     "category": "Fees and Settlements",
     "task": "Check PFAS water results",
     "description": "Compare PFAS results from your water report with EPA's 2024 limits, see the health effects ATSDR links to PFAS, and find where AFFF lawsuits are filed."
+  },
+  {
+    "name": "Wage Garnishment Calculator",
+    "url": "/tools/wage-garnishment-calculator/",
+    "icon": "wallet",
+    "category": "Judgments and Interest",
+    "task": "Estimate a wage garnishment",
+    "description": "Estimate the most that can be garnished from a paycheck under federal limits for ordinary debts, child support, and federal student loans."
+  },
+  {
+    "name": "Overtime Calculator",
+    "url": "/tools/overtime-calculator/",
+    "icon": "clock-hour-4",
+    "category": "Employment and Wages",
+    "task": "Work out overtime pay",
+    "description": "Work out weekly overtime pay under the federal FLSA rule of time and a half over 40 hours, with an optional California daily overtime mode."
+  },
+  {
+    "name": "Pain and Suffering Calculator",
+    "url": "/tools/pain-and-suffering-calculator/",
+    "icon": "scale",
+    "category": "Fees and Settlements",
+    "task": "Estimate pain and suffering",
+    "description": "See how the multiplier and per diem methods turn your medical bills, lost wages, and recovery time into an illustrative pain and suffering range."
+  },
+  {
+    "name": "Prejudgment Interest Calculator",
+    "url": "/tools/prejudgment-interest-calculator/",
+    "icon": "percentage",
+    "category": "Judgments and Interest",
+    "task": "Calculate prejudgment interest",
+    "description": "Calculate simple or compound prejudgment interest on a claim from the date the loss began to the date of judgment, at the rate your state or court sets."
+  },
+  {
+    "name": "Severance Pay Calculator",
+    "url": "/tools/severance-pay-calculator/",
+    "icon": "moneybag",
+    "category": "Employment and Wages",
+    "task": "Estimate severance pay",
+    "description": "Estimate a severance package from your pay, years of service, and the weeks-per-year formula in your offer or policy, with minimums, caps, and unused PTO."
+  },
+  {
+    "name": "LLC Name Generator",
+    "url": "/tools/llc-name-generator/",
+    "icon": "building",
+    "category": "Business Formation",
+    "task": "Generate LLC name ideas",
+    "description": "Generate LLC name ideas from your keywords and location, with a required LLC ending added and restricted words flagged before you search your state's name database."
   }
 ]

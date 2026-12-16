@@ -1,0 +1,26 @@
+<section class="bhc seo" id="calculator" aria-labelledby="garnishment-title" data-calc="garnishment">
+  <div class="bhc-head"><span class="bhc-badge">{{icon:wallet}}</span><div><h2 id="garnishment-title" class="bhc-title">Calculator</h2>
+  <p class="bhc-privacy">{{icon:shield-lock}}Your figures stay in your browser and are not sent to Verdict Point.</p></div></div>
+  <p class="bhc-version">Federal Consumer Credit Protection Act limits, reviewed December 16, 2026.</p>
+  <noscript><p class="bhc-noscript">The interactive tool needs JavaScript. The explanation and worked example below work without it.</p></noscript>
+  <div class="bhc-panel">
+    <form class="bhc-form" novalidate>
+      <fieldset class="seo-group"><legend>{{icon:cash}}Paycheck</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="garnishment-disposable">Disposable earnings this pay period ($)</label><input id="garnishment-disposable" name="disposable" inputmode="decimal" aria-describedby="garnishment-disposable-help garnishment-disposable-err"><p class="bhc-note" id="garnishment-disposable-help">Pay after legally required deductions, such as taxes and Social Security.</p><p class="bhc-err" id="garnishment-disposable-err"></p></div>
+      <div class="bhc-field"><label for="garnishment-period">Pay period</label><select id="garnishment-period" name="period" aria-describedby="garnishment-period-help"><option value="weekly">Weekly</option><option value="biweekly">Every two weeks</option><option value="semimonthly">Twice a month</option><option value="monthly">Monthly</option></select><p class="bhc-note" id="garnishment-period-help"></p><p class="bhc-err" id="garnishment-period-err"></p></div>
+      </div></fieldset>
+      <fieldset class="seo-group"><legend>{{icon:file-invoice}}Type of Debt</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="garnishment-debt">Debt type</label><select id="garnishment-debt" name="debt" aria-describedby="garnishment-debt-help"><option value="ordinary">Ordinary debt (credit card, medical, judgment)</option><option value="support">Child support or alimony</option><option value="student">Federal student loan (administrative)</option></select><p class="bhc-note" id="garnishment-debt-help"></p><p class="bhc-err" id="garnishment-debt-err"></p></div>
+      <div class="bhc-field"><label for="garnishment-family">Supporting another spouse or child (support orders)</label><input id="garnishment-family" name="family" type="checkbox" aria-describedby="garnishment-family-help"><p class="bhc-note" id="garnishment-family-help"></p><p class="bhc-err" id="garnishment-family-err"></p></div>
+      <div class="bhc-field"><label for="garnishment-arrears">Payments more than 12 weeks behind (support orders)</label><input id="garnishment-arrears" name="arrears" type="checkbox" aria-describedby="garnishment-arrears-help"><p class="bhc-note" id="garnishment-arrears-help"></p><p class="bhc-err" id="garnishment-arrears-err"></p></div>
+      </div></fieldset>
+      <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="clear">{{icon:x}}Clear</button></div>
+    </form>
+    <div class="bhc-result" aria-labelledby="garnishment-result-h"><h3 id="garnishment-result-h" data-result-h tabindex="-1">{{icon:sparkles}}Results</h3><div class="bhc-out" data-out></div>
+      <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy summary</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button></div></div>
+  </div>
+  <details class="ldc-steps" data-steps-wrap hidden><summary>{{icon:list-details}}Show the full breakdown</summary><div data-steps></div></details>
+  <p class="bhc-live" aria-live="polite" data-live></p>
+</section>

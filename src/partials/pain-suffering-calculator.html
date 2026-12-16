@@ -1,0 +1,27 @@
+<section class="bhc seo" id="calculator" aria-labelledby="pain-suffering-title" data-calc="pain-suffering">
+  <div class="bhc-head"><span class="bhc-badge">{{icon:scale}}</span><div><h2 id="pain-suffering-title" class="bhc-title">Calculator</h2>
+  <p class="bhc-privacy">{{icon:shield-lock}}Your figures stay in your browser and are not sent to Verdict Point.</p></div></div>
+  <p class="bhc-version">Illustrative methods on your own figures, reviewed December 16, 2026.</p>
+  <noscript><p class="bhc-noscript">The interactive tool needs JavaScript. The explanation and worked example below work without it.</p></noscript>
+  <div class="bhc-panel">
+    <form class="bhc-form" novalidate>
+      <fieldset class="seo-group"><legend>{{icon:receipt}}Economic Losses</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="pain-suffering-medical">Medical bills ($)</label><input id="pain-suffering-medical" name="medical" inputmode="decimal" aria-describedby="pain-suffering-medical-help pain-suffering-medical-err"><p class="bhc-note" id="pain-suffering-medical-help"></p><p class="bhc-err" id="pain-suffering-medical-err"></p></div>
+      <div class="bhc-field"><label for="pain-suffering-wages">Lost wages ($)</label><input id="pain-suffering-wages" name="wages" inputmode="decimal" aria-describedby="pain-suffering-wages-help pain-suffering-wages-err"><p class="bhc-note" id="pain-suffering-wages-help"></p><p class="bhc-err" id="pain-suffering-wages-err"></p></div>
+      </div></fieldset>
+      <fieldset class="seo-group"><legend>{{icon:math-function}}Methods</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="pain-suffering-low">Low multiplier</label><input id="pain-suffering-low" name="low" inputmode="decimal" aria-describedby="pain-suffering-low-help pain-suffering-low-err"><p class="bhc-note" id="pain-suffering-low-help">A number you choose, e.g. 1.5.</p><p class="bhc-err" id="pain-suffering-low-err"></p></div>
+      <div class="bhc-field"><label for="pain-suffering-high">High multiplier</label><input id="pain-suffering-high" name="high" inputmode="decimal" aria-describedby="pain-suffering-high-help pain-suffering-high-err"><p class="bhc-note" id="pain-suffering-high-help">A number you choose, e.g. 3.</p><p class="bhc-err" id="pain-suffering-high-err"></p></div>
+      <div class="bhc-field"><label for="pain-suffering-daily">Per diem rate ($ per day)</label><input id="pain-suffering-daily" name="daily" inputmode="decimal" aria-describedby="pain-suffering-daily-help pain-suffering-daily-err"><p class="bhc-note" id="pain-suffering-daily-help">Often based on daily earnings.</p><p class="bhc-err" id="pain-suffering-daily-err"></p></div>
+      <div class="bhc-field"><label for="pain-suffering-days">Days of recovery</label><input id="pain-suffering-days" name="days" inputmode="numeric" aria-describedby="pain-suffering-days-help pain-suffering-days-err"><p class="bhc-note" id="pain-suffering-days-help"></p><p class="bhc-err" id="pain-suffering-days-err"></p></div>
+      </div></fieldset>
+      <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="clear">{{icon:x}}Clear</button></div>
+    </form>
+    <div class="bhc-result" aria-labelledby="pain-suffering-result-h"><h3 id="pain-suffering-result-h" data-result-h tabindex="-1">{{icon:sparkles}}Results</h3><div class="bhc-out" data-out></div>
+      <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy summary</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button></div></div>
+  </div>
+  <details class="ldc-steps" data-steps-wrap hidden><summary>{{icon:list-details}}Show the full breakdown</summary><div data-steps></div></details>
+  <p class="bhc-live" aria-live="polite" data-live></p>
+</section>

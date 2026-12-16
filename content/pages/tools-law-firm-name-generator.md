@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-24
+modified: 2026-12-16
 ---
 
 # Law Firm Name Generator
@@ -59,7 +59,7 @@ If one lawyer practiced alone, "Rivera & Associates" and "Rivera & Chen" would g
 - **Entity names must match registration.** Endings like PLLC or P.A. must match how you register with the state.
 - **Not legal advice.** Some bars review firm names or ads. Ask yours if you are unsure.
 
-Once your firm is named, the [law firm KPI calculator](/tools/law-firm-kpi-calculator/) helps you track early performance. For marketing help, compare [law firm marketing companies](/legal-marketing/law-firm-marketing-companies/).
+Naming a business that is not a law firm? Try the [LLC name generator](/tools/llc-name-generator/). Once your firm is named, the [law firm KPI calculator](/tools/law-firm-kpi-calculator/) helps you track early performance. For marketing help, compare [law firm marketing companies](/legal-marketing/law-firm-marketing-companies/).
 
 ## Frequently Asked Questions
 
