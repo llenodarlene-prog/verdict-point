@@ -158,7 +158,8 @@ const chartBlock = block => {
 };
 const defaultShareImage = assetFor('/assets/brand/verdict-point-social.png');
 const logoImage = assetFor('/assets/brand/verdict-point-icon.png');
-const footer = replace(footerTemplate, shared);
+const SITE_EMAIL = 'verdictpoint6@gmail.com';
+const footer = replace(footerTemplate, { ...shared, SITE_EMAIL });
 const sourceFiles = (await walk('content')).filter(file => file.endsWith('.md')).sort();
 const parsed = [];
 const sourceRoutes = new Map();
@@ -194,6 +195,7 @@ for (const page of parsed) {
     '@graph': [
       {
         '@type': 'Organization', '@id': `${siteUrl}/#organization`, name: site.name, url: `${siteUrl}/`,
+        email: SITE_EMAIL, contactPoint: { '@type': 'ContactPoint', contactType: 'editorial', email: SITE_EMAIL, url: `${siteUrl}/contact/` },
         ...(logoImage ? { logo: { '@type': 'ImageObject', url: `${siteUrl}${logoImage.path}`, width: logoImage.width, height: logoImage.height } } : {})
       },
       { '@type': 'WebSite', '@id': `${siteUrl}/#website`, name: site.name, url: `${siteUrl}/`, publisher: { '@id': `${siteUrl}/#organization` }, inLanguage: site.locale || 'en-US' },
@@ -259,12 +261,14 @@ for (const page of parsed) {
     GOOGLE_TAG: googleTag, LANG: site.locale || 'en-US', TITLE: escapeHtml(fullTitle), DESCRIPTION: escapeHtml(metadata.description), ROBOTS: metadata.noindex === true ? 'noindex,nofollow' : robots,
     CANONICAL: url, OG_TYPE: article ? 'article' : 'website', SCHEMA: JSON.stringify(schema).replaceAll('<', '\\u003c'), FONT_LINKS: fontLinks, CSS_VERSION: assetVersion.css, JS_VERSION: assetVersion.js,
     PAGE_HEAD: tool ? `<link rel="stylesheet" href="${tool.css}"><link rel="modulepreload" href="${tool.core}">` : metadata.tools_hub === true ? `<link rel="stylesheet" href="${toolCss}">` : metadata.faq_hub === true ? faqHead : '', PAGE_SCRIPTS: (tool || metadata.tools_hub === true || metadata.faq_hub === true ? iconSprite : '') + (tool ? `<script type="module" src="${tool.js}"></script>` : metadata.faq_hub === true ? faqScript : ''),
-    ARTICLE_META: headMeta({ metadata, site, siteUrl, image: featured || defaultShareImage, article }),
+    ARTICLE_META: (metadata.draft !== true && metadata.noindex !== true ? `<link rel="alternate" type="text/markdown" href="${metadata.slug}index.md">` : '') + headMeta({ metadata, site, siteUrl, image: featured || defaultShareImage, article }),
     HEADER: header, FOOTER: footer, CONTENT: designed ? `<div class="home" data-page-slug="${escapeHtml(metadata.slug)}">${renderedBody}</div>` : `<article class="shell prose" data-page-slug="${escapeHtml(metadata.slug)}">${renderedBody}</article>`
   });
   const target = metadata.slug === '/' ? path.join(dist, 'index.html') : path.join(dist, cleanSlug(metadata.slug), 'index.html');
   await mkdir(path.dirname(target), { recursive: true });
   await writeFile(target, html);
+  // Agents that send Accept: text/markdown get this copy (see .htaccess). The home page uses llms.txt instead.
+  if (!designed && metadata.draft !== true && metadata.noindex !== true) await writeFile(path.join(path.dirname(target), 'index.md'), `${/^# /.test(body.trim()) ? '' : `# ${metadata.title}\n\n`}> ${metadata.description}\n\nCanonical: ${url}\n\n${body.trim()}\n`);
   pages.push({ ...metadata, source, url, article });
 }
 
@@ -283,6 +287,7 @@ await writeFile(path.join(dist, 'llms.txt'), [`# ${site.name}`, '', `> ${site.ta
   '## Topic Hubs', ...hubNav.map(item => `- [${item.label}](${canonical(item.url)})`), '',
   ...llmsSections.flatMap(({ item, posts: items }) => [`## ${item.label}`, ...items.map(page => `- [${page.title}](${page.url}): ${page.description}`), '']),
   '## About', ...keyPages.map(page => `- [${page.title}](${page.url})`), ''].join('\n'));
+await writeFile(path.join(dist, 'index.md'), await readFile(path.join(dist, 'llms.txt'), 'utf8'));
 const robotsText = await readFile(indexable ? 'src/static/robots-production.txt' : 'src/static/robots-staging.txt', 'utf8');
 await writeFile(path.join(dist, 'robots.txt'), robotsText.replaceAll('{{SITE_URL}}', siteUrl));
 const htaccess = await readFile('src/static/.htaccess', 'utf8');

@@ -7,6 +7,20 @@ ErrorDocument 404 /404/
   RewriteCond %{HTTP_HOST} ^www\.verdictpoint\.org$ [NC]
   RewriteRule ^(.*)$ https://verdictpoint.org/$1 [R=301,L]
 </IfModule>
+# Agents that ask for Markdown get the page's index.md copy.
+<IfModule mod_rewrite.c>
+  RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_FILENAME}/index.md -f
+  RewriteRule ^(.*?)/?$ $1/index.md [L,E=MDNEG:1]
+</IfModule>
+<FilesMatch "\.md$">
+  ForceType "text/markdown; charset=utf-8"
+</FilesMatch>
+<IfModule mod_headers.c>
+  Header append Vary Accept
+  Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+</IfModule>
 {{REDIRECTS}}
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"
