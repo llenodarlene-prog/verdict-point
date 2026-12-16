@@ -33,7 +33,8 @@ for (const file of htmlFiles) {
   const robots = html.match(/<meta name="robots" content="([^"]+)">/)?.[1];
   if (route !== '/404/' && robots !== (shouldIndex ? 'index,follow' : 'noindex,nofollow,noarchive')) failures.push(`${rel}: incorrect robots directive ${robots}`);
   if (robots === 'index,follow') expectedUrls.add(expectedCanonical);
-  if (!html.includes('fonts.googleapis.com/css2?')) failures.push(`${rel}: approved fonts are not loaded`);
+  // Approved fonts are self-hosted: both families must be declared and their latin files preloaded on every page.
+  if (!['Inter', 'Playfair Display'].every(family => html.includes(`font-family:'${family}'`)) || !html.includes('/assets/fonts/inter-latin.woff2')) failures.push(`${rel}: approved fonts are not loaded`);
   for (const item of [...nav.primary, ...nav.footer]) if (!html.includes(`href="${item.url}"`)) failures.push(`${rel}: missing shared navigation URL ${item.url}`);
   for (const image of html.matchAll(/<img\b[^>]*>/g)) {
     if (!/\salt="[^"]+"/.test(image[0])) failures.push(`${rel}: image missing useful alt text`);
