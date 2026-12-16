@@ -31,13 +31,21 @@ const GOOGLE_TAG_ID = 'GTM-TBHKHRXB';
 // GA4 measurement ID, configured directly with gtag.js so data flows without a GA4 tag inside the GTM container.
 // Do not also add a GA4 Google tag for this ID inside GTM, or page views are counted twice.
 const GA4_MEASUREMENT_ID = 'G-ZZ3NJFL8GE';
-const googleTag = indexable ? `<script async src="https://www.googletagmanager.com/gtm.js?id=${GOOGLE_TAG_ID}"></script>
-  <script async src="https://www.googletagmanager.com/gtag/js?id=${GA4_MEASUREMENT_ID}"></script>
+// GA4 loads at once so every page view is counted. The GTM container (which holds no GA4 tag) loads after the page has
+// finished loading, so its script no longer competes with the content for bandwidth on mobile.
+const googleTag = indexable ? `<script async src="https://www.googletagmanager.com/gtag/js?id=${GA4_MEASUREMENT_ID}"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
     gtag('config', '${GA4_MEASUREMENT_ID}');
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        dataLayer.push({ 'gtm.start': new Date().getTime(), event: 'gtm.js' });
+        var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtm.js?id=${GOOGLE_TAG_ID}';
+        document.head.appendChild(s);
+      }, 1500);
+    });
   </script>` : '';
 
 async function walk(dir) {
@@ -50,7 +58,10 @@ const cleanSlug = slug => slug === '/' ? '' : slug.replace(/^\//, '').replace(/\
 const canonical = slug => `${siteUrl}${slug === '/' ? '/' : `/${cleanSlug(slug)}/`}`;
 const isoDate = value => value ? new Date(`${value}T00:00:00Z`).toISOString() : null;
 const uniqueFonts = [...new Set(Object.values(site.fonts || {}).filter(Boolean))];
-const fontLinks = uniqueFonts.length ? `<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?${uniqueFonts.map(font => `family=${encodeURIComponent(font).replaceAll('%20', '+')}:wght@400;500;600;700`).join('&')}&display=swap" rel="stylesheet">` : '';
+// Fonts are self-hosted (Inter and Playfair Display, SIL Open Font License, latin and latin-ext variable files) so the first
+// paint does not wait on fonts.googleapis.com. The @font-face rules are inlined and the two latin files are preloaded.
+const fontFaces = (await readFile('src/styles/fonts.css', 'utf8')).trim();
+const fontLinks = `<link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/fonts/playfair-display-latin.woff2" as="font" type="font/woff2" crossorigin><style>${fontFaces}</style>`;
 
 function contentCards(items, heading) {
   if (!items.length) return `<section class="content-list"><h2>${escapeHtml(heading)}</h2><p>No published items are available yet.</p></section>`;
