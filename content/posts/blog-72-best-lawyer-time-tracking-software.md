@@ -45,12 +45,12 @@ The table compares the ten tools on capture method, billing link, and the publis
 | Smokeball AutoTime | Firms working inside Smokeball | Entries built from Smokeball activity | Native Smokeball billing | Quote required |
 | MyCase | Timers plus missed-time review | Up to three timers and Smart Time Finder | Native MyCase billing | $50 per user per month, billed yearly |
 | Clio | Broad matter and billing workflow | Timers and activity entries | Native Clio billing | From $49 per user per month |
+| Sixminute | Passive capture with private drafts | AI-drafted entries from desktop activity | Connector built during onboarding | Not publicly listed |
 | TimeSolv | Detailed time and e-billing | Timers, entries, mobile app | Native billing with LEDES | Plan prices not shown in page text |
 | Bill4Time | Clear specialist tiers | Timers, mobile, expenses | Native billing with LEDES on legal tiers | $39 per user per month, billed yearly |
 | LeanLaw | QuickBooks Online firms | Matter time entries | LeanLaw billing with QuickBooks Online | $55 per user per month |
 | PracticePanther | Small-firm practice management | Timers and matter entries | Native billing and payments | $49 per user per month, billed yearly |
 | Rocket Matter | Flexible rates and batch billing | Timers, mobile, matter entries | Native billing | $59 per user per month, billed yearly |
-| Sixminute | Passive capture with private drafts | AI-drafted entries from desktop activity | Connector built during onboarding | Not publicly listed |
 
 ## How We Evaluated the Tools
 
