@@ -1,6 +1,12 @@
 Options -Indexes
 DirectoryIndex index.html
 ErrorDocument 404 /404/
+# One canonical host: send www to the bare domain so search engines see a single copy of the site.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{HTTP_HOST} ^www\.verdictpoint\.org$ [NC]
+  RewriteRule ^(.*)$ https://verdictpoint.org/$1 [R=301,L]
+</IfModule>
 {{REDIRECTS}}
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"
