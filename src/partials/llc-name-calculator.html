@@ -1,0 +1,22 @@
+<section class="bhc seo" id="calculator" aria-labelledby="llc-name-title" data-calc="llc-name">
+  <div class="bhc-head"><span class="bhc-badge">{{icon:building}}</span><div><h2 id="llc-name-title" class="bhc-title">Calculator</h2>
+  <p class="bhc-privacy">{{icon:shield-lock}}Your figures stay in your browser and are not sent to Verdict Point.</p></div></div>
+  <p class="bhc-version">Delaware LLC Act § 18-102 name rules, reviewed December 16, 2026.</p>
+  <noscript><p class="bhc-noscript">The interactive tool needs JavaScript. The explanation and worked example below work without it.</p></noscript>
+  <div class="bhc-panel">
+    <form class="bhc-form" novalidate>
+      <fieldset class="seo-group"><legend>{{icon:building}}Your Business</legend>
+      <div class="bhc-row">
+      <div class="bhc-field"><label for="llc-name-keywords">Keywords</label><input id="llc-name-keywords" name="keywords" maxlength="80" aria-describedby="llc-name-keywords-help llc-name-keywords-err"><p class="bhc-note" id="llc-name-keywords-help">Up to three words, separated by commas, e.g. maple, coffee.</p><p class="bhc-err" id="llc-name-keywords-err"></p></div>
+      <div class="bhc-field"><label for="llc-name-industry">Industry</label><select id="llc-name-industry" name="industry" aria-describedby="llc-name-industry-help"><option value="general">General</option><option value="consulting">Consulting</option><option value="construction">Construction</option><option value="food">Food and beverage</option><option value="realestate">Real estate</option><option value="tech">Technology</option><option value="health">Health and wellness</option><option value="retail">Retail</option><option value="creative">Creative services</option></select><p class="bhc-note" id="llc-name-industry-help"></p><p class="bhc-err" id="llc-name-industry-err"></p></div>
+      <div class="bhc-field"><label for="llc-name-place">City or region (optional)</label><input id="llc-name-place" name="place" maxlength="40" aria-describedby="llc-name-place-help llc-name-place-err"><p class="bhc-note" id="llc-name-place-help"></p><p class="bhc-err" id="llc-name-place-err"></p></div>
+      <div class="bhc-field"><label for="llc-name-ending">LLC ending</label><select id="llc-name-ending" name="ending" aria-describedby="llc-name-ending-help"><option value="LLC">LLC</option><option value="L.L.C.">L.L.C.</option><option value="Limited Liability Company">Limited Liability Company</option></select><p class="bhc-note" id="llc-name-ending-help"></p><p class="bhc-err" id="llc-name-ending-err"></p></div>
+      </div></fieldset>
+      <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="clear">{{icon:x}}Clear</button></div>
+    </form>
+    <div class="bhc-result" aria-labelledby="llc-name-result-h"><h3 id="llc-name-result-h" data-result-h tabindex="-1">{{icon:sparkles}}Results</h3><div class="bhc-out" data-out></div>
+      <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy summary</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button></div></div>
+  </div>
+  <details class="ldc-steps" data-steps-wrap hidden><summary>{{icon:list-details}}Show the full breakdown</summary><div data-steps></div></details>
+  <p class="bhc-live" aria-live="polite" data-live></p>
+</section>

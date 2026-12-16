@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-18
+modified: 2026-12-16
 ---
 
 # Wrongful Termination Settlement Calculator
@@ -61,7 +61,7 @@ Testing 6 months of front pay at an expected $1,500 a month from other work adds
 - **Taxes and costs are not included.** Back pay is usually taxed as wages. Litigation costs and liens are separate.
 - **Deadlines matter.** Federal discrimination claims usually start with a charge to the EEOC within strict time limits. Use the [legal deadline calculator](/tools/legal-deadline-calculator/) to count days, and check the limit that applies to you.
 
-For context on how often charges are filed and resolved, see our [employment discrimination statistics](/legal/employment-discrimination-statistics/). To compare fee arrangements, try the [contingency fee calculator](/tools/contingency-fee-calculator/).
+For context on how often charges are filed and resolved, see our [employment discrimination statistics](/legal/employment-discrimination-statistics/). To compare fee arrangements, try the [contingency fee calculator](/tools/contingency-fee-calculator/). If you were offered a package on the way out, the [severance pay calculator](/tools/severance-pay-calculator/) checks the math, and the [overtime calculator](/tools/overtime-calculator/) helps total unpaid overtime.
 
 ## Frequently Asked Questions
 

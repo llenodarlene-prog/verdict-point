@@ -80,3 +80,7 @@ Set of 7 (2026-12-07), built: #19 statute of limitations (FL s. 95.11, s. 95.031
 Set of 4 (2026-12-08): #13 legal document generator (template-based, no AI; cease and desist letter and bill of sale), #17 UBE score calculator (NCBE weights, minimum scores, transfer limits), #40 lawyer salary comparison (BLS OOH May 2025), #26 PFAS water and claim checker (EPA 2024 MCLs and May 2026 proposals, ATSDR health effects, D.S.C. MDL 2873; no payout).
 
 Remaining: #3 alimony (ilga.gov 503 again 2026-12-08; needs the statute text).
+
+## Set of 6 (2026-12-16), built after the 40-tool brief
+
+Chosen from Ubersuggest US data (2026-12-16) for demand and verifiable rules: overtime calculator (22,200 / 22; FLSA via DOL, California DLSE FAQ), severance pay calculator (2,400 / 15; DOL severance guidance), LLC name generator (2,400 / 20; Delaware § 18-102), wage garnishment calculator (1,000 / 14; DOL Fact Sheet #30), pain and suffering calculator (1,000 / 13; user-chosen methods, no preset multiplier), prejudgment interest calculator (880 / 12; user-entered rate). WARN Act notice check left out: eCFR and the U.S. Code pages did not load for verification. Skipped: federal sentencing guidelines (high risk of harmful error) and child support (state formulas).

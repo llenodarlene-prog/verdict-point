@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-10-28
+modified: 2026-12-16
 ---
 
 # Post-Judgment Interest Calculator for Federal Judgments
@@ -61,12 +61,12 @@ This example is hypothetical. The 5% rate was chosen to make the arithmetic easy
 ## What the Calculator Does Not Cover
 
 - **State court judgments:** state rates and compounding rules differ, and this tool does not apply them.
-- **Prejudgment interest:** the law that governs the claim decides whether it applies and how it is calculated.
+- **Prejudgment interest:** the law that governs the claim decides whether it applies and how it is calculated. Once you know the rate, the [prejudgment interest calculator](/tools/prejudgment-interest-calculator/) does the math.
 - **Criminal and condemnation judgments:** the U.S. Courts page lists separate statutes for these, 18 U.S.C. 3612(f)(2) and 40 U.S.C. 3116.
 - **Tax cases and claims against the United States:** section 1961 has its own exceptions for these.
 - **Partial payments, credits, costs, and fees:** the calculator assumes no payments before the payment date.
 
-Confirm the rate, the dates, and any payments with the judgment and the clerk before relying on a figure.
+Confirm the rate, the dates, and any payments with the judgment and the clerk before relying on a figure. If the judgment is collected from wages, the [wage garnishment calculator](/tools/wage-garnishment-calculator/) shows the federal limits.
 
 ## Frequently Asked Questions
 
