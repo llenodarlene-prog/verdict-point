@@ -1,11 +1,22 @@
 Options -Indexes
-DirectoryIndex index.html
+DirectoryIndex index.html index.php
 ErrorDocument 404 /404/
 # One canonical host: send www to the bare domain so search engines see a single copy of the site.
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteCond %{HTTP_HOST} ^www\.verdictpoint\.org$ [NC]
   RewriteRule ^(.*)$ https://verdictpoint.org/$1 [R=301,L]
+  # MCP server: /mcp and /mcp/ run the PHP endpoint; its Server Card is also at /mcp/server-card.
+  RewriteRule ^mcp$ mcp/index.php [L]
+  RewriteRule ^mcp/server-card$ mcp/server-card.json [L]
+</IfModule>
+<FilesMatch "^(server-card\.json|ai-catalog\.json)$">
+  <IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Cache-Control "public, max-age=3600"
+  </IfModule>
+</FilesMatch>
+<IfModule mod_rewrite.c>
 </IfModule>
 # Agents that ask for Markdown get the page's index.md copy.
 <IfModule mod_rewrite.c>
@@ -18,7 +29,7 @@ AddType text/markdown .md
 AddCharset utf-8 .md
 <IfModule mod_headers.c>
   Header append Vary Accept
-  Header set Link "</llms.txt>; rel=describedby; type=text/plain"
+  Header set Link "</llms.txt>; rel=describedby; type=text/plain, </sitemap.xml>; rel=sitemap; type=application/xml, </.well-known/mcp/server-card.json>; rel=service-desc; type=application/json"
 </IfModule>
 {{REDIRECTS}}
 <IfModule mod_headers.c>
