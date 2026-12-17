@@ -172,6 +172,8 @@ for (const file of sourceFiles) {
   for (const field of ['title', 'description', 'slug', 'type']) if (!metadata[field]) throw new Error(`${file}: missing ${field}`);
   if (!/^\/(?:$|.*\/)$/.test(metadata.slug)) throw new Error(`${file}: slug must start and end with /`);
   assertUniqueRoute(metadata.slug, file, sourceRoutes);
+  // Some tracker values keep their YAML quotes ("A: B"); pages show them without the outer quotes.
+  for (const key of ['title', 'seo_title', 'description', 'image_alt']) if (typeof metadata[key] === 'string' && /^"[^"]*"$/.test(metadata[key])) metadata[key] = metadata[key].slice(1, -1);
   parsed.push({ ...metadata, body, source: file, article: ['article', 'blog'].includes(String(metadata.type).toLowerCase()) });
 }
 const publishedPosts = parsed.filter(page => page.article && page.draft !== true).sort((a, b) => String(b.modified || b.published).localeCompare(String(a.modified || a.published)));
