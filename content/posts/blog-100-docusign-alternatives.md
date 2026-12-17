@@ -63,7 +63,7 @@ Every one of these DocuSign alternatives was judged on the same published facts.
 
 Adobe sells e-signatures inside its Acrobat team plans. Acrobat Standard for teams costs US$16.99 per license per month on an annual plan billed monthly, or US$203.88 per year prepaid. Acrobat Pro for teams costs US$23.99 per month, or US$287.88 per year. Both plans say they keep records and audit trails.
 
-![Adobe Acrobat business pricing page comparing Acrobat team plans with per-license monthly prices](/assets/images/posts/docusign-alternatives/adobe-acrobat-sign-screenshot-1600.jpg "Adobe Acrobat business pricing page, captured November 2026.")
+![Adobe Acrobat home screen with PDF Spaces and suggested tools](/assets/images/posts/docusign-alternatives/adobe-acrobat-sign-screenshot-1600.jpg "Adobe Acrobat product image, December 2026.")
 
 Pro adds bulk e-signature requests, password and security certification, and integrations with Microsoft and Box. Adobe also states that the Standard and Pro e-signatures do not offer the same level of compliance as Acrobat Sign Solutions, its enterprise product sold through sales.
 

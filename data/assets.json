@@ -4261,23 +4261,27 @@
   },
   {
     "path": "/assets/images/posts/docusign-alternatives/adobe-acrobat-sign-screenshot-1600.jpg",
-    "title": "Adobe Acrobat business pricing page",
+    "title": "Adobe Acrobat home screen",
     "use": "Blog 100 tool screenshot",
     "width": 1600,
-    "height": 900,
+    "height": 840,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.adobe.com/acrobat/business/pricing-plans.html, captured by the site owner and supplied 2026-11-20",
-    "alt_guidance": "Adobe Acrobat business pricing page comparing Acrobat team plans with per-license monthly prices"
+    "rights_source": "Owner-supplied Adobe product image of the Acrobat home screen, supplied 2026-12-17; replaces a pricing capture that showed regional (PHP) prices",
+    "alt_guidance": "Adobe Acrobat home screen with PDF Spaces and suggested tools",
+    "captured_at": "2026-12-17",
+    "source_url": "https://www.adobe.com/acrobat.html"
   },
   {
     "path": "/assets/images/posts/docusign-alternatives/adobe-acrobat-sign-screenshot-800.jpg",
-    "title": "Adobe Acrobat business pricing page",
+    "title": "Adobe Acrobat home screen",
     "use": "Blog 100 tool screenshot",
     "width": 800,
-    "height": 450,
+    "height": 420,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.adobe.com/acrobat/business/pricing-plans.html, captured by the site owner and supplied 2026-11-20",
-    "alt_guidance": "Adobe Acrobat business pricing page comparing Acrobat team plans with per-license monthly prices"
+    "rights_source": "Owner-supplied Adobe product image of the Acrobat home screen, supplied 2026-12-17; replaces a pricing capture that showed regional (PHP) prices",
+    "alt_guidance": "Adobe Acrobat home screen with PDF Spaces and suggested tools",
+    "captured_at": "2026-12-17",
+    "source_url": "https://www.adobe.com/acrobat.html"
   },
   {
     "path": "/assets/images/posts/docusign-alternatives/dropbox-sign-screenshot-1600.jpg",
@@ -4493,23 +4497,27 @@
   },
   {
     "path": "/assets/images/posts/docusign-vs-adobe-sign/adobe-acrobat-sign-screenshot-1600.jpg",
-    "title": "Adobe Acrobat business pricing page",
+    "title": "Adobe Acrobat home screen",
     "use": "Blog 101 tool screenshot",
     "width": 1600,
-    "height": 900,
+    "height": 840,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.adobe.com/acrobat/business/pricing-plans.html, captured by the site owner and supplied 2026-11-20",
-    "alt_guidance": "Adobe Acrobat business pricing page comparing Acrobat team plans with per-license monthly prices"
+    "rights_source": "Owner-supplied Adobe product image of the Acrobat home screen, supplied 2026-12-17; replaces a pricing capture that showed regional (PHP) prices",
+    "alt_guidance": "Adobe Acrobat home screen with PDF Spaces and suggested tools",
+    "captured_at": "2026-12-17",
+    "source_url": "https://www.adobe.com/acrobat.html"
   },
   {
     "path": "/assets/images/posts/docusign-vs-adobe-sign/adobe-acrobat-sign-screenshot-800.jpg",
-    "title": "Adobe Acrobat business pricing page",
+    "title": "Adobe Acrobat home screen",
     "use": "Blog 101 tool screenshot",
     "width": 800,
-    "height": 450,
+    "height": 420,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.adobe.com/acrobat/business/pricing-plans.html, captured by the site owner and supplied 2026-11-20",
-    "alt_guidance": "Adobe Acrobat business pricing page comparing Acrobat team plans with per-license monthly prices"
+    "rights_source": "Owner-supplied Adobe product image of the Acrobat home screen, supplied 2026-12-17; replaces a pricing capture that showed regional (PHP) prices",
+    "alt_guidance": "Adobe Acrobat home screen with PDF Spaces and suggested tools",
+    "captured_at": "2026-12-17",
+    "source_url": "https://www.adobe.com/acrobat.html"
   },
   {
     "path": "/assets/images/posts/legalzoom-alternatives/featured-legal-tasks-document-hub-1600.jpg",
