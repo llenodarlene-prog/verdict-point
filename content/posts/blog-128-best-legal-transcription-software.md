@@ -84,7 +84,7 @@ Sonix supports 54+ languages. It does not sell human transcription. Its own page
 
 Trint pitches itself to newsrooms and law firms. The Trint home page says: "Securely transcribe your client consultations, depositions and strategy calls." It also promises you can "search for key moments" across recordings.
 
-![Trint transcript editor showing speaker-separated text with timestamps](/assets/images/posts/best-legal-transcription-software/trint-screenshot-1600.jpg "Trint transcript editor in a Trint how-to article, captured December 2026.")
+![Trint how-to article headed How to Transcribe Interviews and Pull Key Quotes, with a small preview of a speaker-labeled transcript](/assets/images/posts/best-legal-transcription-software/trint-screenshot-1600.jpg "Trint how-to article on transcribing interviews, captured December 2026.")
 
 Trint's security statements are specific. The home page lists "ISO 27001 and Cyber Essentials certifications." It offers "Options to store your data in either the EU or US." It says "We never train our algorithms on your transcripts."
 
