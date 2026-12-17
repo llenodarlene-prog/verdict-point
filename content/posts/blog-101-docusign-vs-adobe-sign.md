@@ -82,7 +82,7 @@ The plans table lists conditional routing, data residency, a HIPAA business asso
 
 Adobe sells e-signatures inside its Acrobat team subscriptions. The [Adobe Acrobat business pricing page](https://www.adobe.com/acrobat/business/pricing-plans.html) lists Acrobat Standard for teams and Acrobat Pro for teams, with Acrobat Sign Solutions available through sales.
 
-![Adobe Acrobat business pricing page comparing Acrobat team plans with per-license monthly prices](/assets/images/posts/docusign-vs-adobe-sign/adobe-acrobat-sign-screenshot-1600.jpg "Adobe Acrobat business pricing page, captured November 2026.")
+![Adobe Acrobat home screen with PDF Spaces and suggested tools](/assets/images/posts/docusign-vs-adobe-sign/adobe-acrobat-sign-screenshot-1600.jpg "Adobe Acrobat product image, December 2026.")
 
 ### Prices and Terms
 
