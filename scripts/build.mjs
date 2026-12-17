@@ -312,6 +312,8 @@ const mcpConfig = JSON.parse(await readFile('data/mcp.json', 'utf8'));
   const mcpDir = path.join(dist, 'mcp');
   await mkdir(mcpDir, { recursive: true });
   await cp('src/mcp/server.php', path.join(mcpDir, 'index.php'));
+  await cp('src/mcp/calculators.php', path.join(mcpDir, 'calculators.php'));
+  await cp('src/mcp/calc', path.join(mcpDir, 'calc'), { recursive: true });
   await writeFile(path.join(mcpDir, 'data.json'), JSON.stringify({ site: { name: site.name, url: siteUrl, disclaimer: footerCopy.disclaimer }, server: mcpConfig, articles, calculators }) + '\n');
   const card = { $schema: 'https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json', name: mcpConfig.name, title: mcpConfig.title, version: mcpConfig.version, description: mcpConfig.description, websiteUrl: `${siteUrl}/`,
     ...(logoImage ? { icons: [{ src: `${siteUrl}${logoImage.path}`, mimeType: 'image/png' }] } : {}),

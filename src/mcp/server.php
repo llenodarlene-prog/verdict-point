@@ -59,12 +59,12 @@ function mcp_tools(array $data, array $calcs): array {
             'annotations' => ['readOnlyHint' => true, 'openWorldHint' => false]];
     }
     if ($calcs) {
-        $desc = "Run one of the site's calculators and return its results. Results are illustrative estimates, not financial advice. Calculators: ";
-        foreach ($calcs as $id => $c) $desc .= "$id (" . $c['summary'] . '; inputs: ' . implode(', ', array_map(fn($k, $f) => "$k [{$f[0]}-{$f[1]}]" . (isset($f[2]) ? " {$f[2]}" : ''), array_keys($c['inputs']), $c['inputs'])) . '). ';
+        $desc = "Run one of the site's calculators and return its results. Results are illustrative estimates, not advice. Calculators: ";
+        foreach ($calcs as $id => $c) $desc .= "$id (" . $c['summary'] . '; inputs: ' . implode(', ', array_map(fn($k, $f) => $k . ' ' . (isset($f['choices']) ? '[one of ' . implode('|', $f['choices']) . ']' : match ($f['type'] ?? 'number') { 'bool' => '[true|false]', 'date' => '[YYYY-MM-DD]', 'text' => '[text]', default => "[{$f[0]}-{$f[1]}]" }) . (empty($f['optional']) || ($f['type'] ?? '') === 'bool' ? '' : ' optional') . (isset($f[2]) ? " {$f[2]}" : ''), array_keys($c['inputs']), $c['inputs'])) . '). ';
         $tools[] = ['name' => 'run_calculator', 'title' => 'Run calculator', 'description' => trim($desc),
             'inputSchema' => ['type' => 'object', 'properties' => [
                 'calculator' => ['type' => 'string', 'enum' => array_keys($calcs)],
-                'inputs' => ['type' => 'object', 'description' => 'Numeric inputs for the chosen calculator, named as listed in this description', 'additionalProperties' => ['type' => ['number', 'string']]]],
+                'inputs' => ['type' => 'object', 'description' => 'Inputs for the chosen calculator, named as listed in this description', 'additionalProperties' => ['type' => ['number', 'string', 'boolean']]]],
                 'required' => ['calculator', 'inputs']],
             'annotations' => ['readOnlyHint' => true, 'openWorldHint' => false]];
     }
@@ -116,7 +116,23 @@ function tool_run_calculator(array $data, array $calcs, array $args): array {
     foreach ($c['inputs'] as $key => $field) {
         [$min, $max] = $field;
         $choices = $field['choices'] ?? null;
+        $type = $field['type'] ?? 'number';
         $value = $given[$key] ?? ($field['default'] ?? null);
+        if ($type === 'bool') {
+            if ($value === null) $value = false;
+            if (!is_bool($value)) throw new InvalidArgumentException("$key must be true or false");
+            $in[$key] = $value; continue;
+        }
+        if (($value === null || $value === '') && !empty($field['optional'])) { $in[$key] = null; continue; }
+        if ($type === 'date') {
+            $d = is_string($value) ? DateTimeImmutable::createFromFormat('!Y-m-d', $value) : false;
+            if (!$d || $d->format('Y-m-d') !== $value) throw new InvalidArgumentException("$key is required and must be a date in YYYY-MM-DD form");
+            $in[$key] = $value; continue;
+        }
+        if ($type === 'text') {
+            if (!is_string($value) || trim($value) === '') throw new InvalidArgumentException("$key is required and must be text");
+            $in[$key] = mb_substr($value, 0, (int) ($field['max_length'] ?? 300)); continue;
+        }
         if ($choices) {
             if (!in_array($value, $choices, true)) throw new InvalidArgumentException("$key must be one of: " . implode(', ', $choices));
             $in[$key] = $value; continue;
@@ -127,7 +143,9 @@ function tool_run_calculator(array $data, array $calcs, array $args): array {
         if (!empty($field['integer']) && floor($value) !== $value) throw new InvalidArgumentException("$key must be a whole number");
         $in[$key] = $value;
     }
-    return ['calculator' => $id, 'name' => $c['name'], 'url' => ($data['site']['url'] ?? '') . $c['url'], 'inputs' => $in, 'results' => ($c['run'])($in),
+    $results = ($c['run'])($in);
+    if (isset($results['empty'])) throw new InvalidArgumentException((string) $results['empty']);
+    return ['calculator' => $id, 'name' => $c['name'], 'url' => ($data['site']['url'] ?? '') . $c['url'], 'inputs' => $in, 'results' => $results,
         'note' => 'Illustrative estimate from the inputs given. ' . ($data['site']['disclaimer'] ?? '')];
 }
 
