@@ -163,7 +163,7 @@ Slate describes [Amicus](https://slate.com/podcasts/amicus) as "a legal podcast 
 
 Crooked Media calls [Strict Scrutiny](https://crooked.com/podcast-series/strict-scrutiny/) "a podcast about the United States Supreme Court and the legal culture that surrounds it." Hosts Leah Litman, Kate Shaw, and Melissa Murray are law professors. A November 16, 2026 episode asked whether the Court will make it harder to sue federal officers.
 
-![Strict Scrutiny podcast page on Crooked Media](/assets/images/posts/legal-podcasts/strict-scrutiny-screenshot-1600.jpg "Strict Scrutiny page on Crooked Media, captured November 2026.")
+![Strict Scrutiny podcast page on Crooked Media](/assets/images/posts/legal-podcasts/strict-scrutiny-screenshot-1600.jpg "Strict Scrutiny page on Crooked Media, captured December 2026.")
 
 **Best for:** In-depth Supreme Court analysis.
 

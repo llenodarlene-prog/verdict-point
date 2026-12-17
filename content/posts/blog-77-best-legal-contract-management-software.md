@@ -105,7 +105,7 @@ The [Agiloft CLM page](https://www.agiloft.com/platform/contract-management-soft
 
 Ask the vendor to separate Astra's AI features from the core CLM scope in the proposal.
 
-![Agiloft page headed Accelerate Deals and Mitigate Risk With AI-Native CLM, with a Schedule a Demo button and platform video](/assets/images/posts/best-legal-contract-management-software/agiloft-screenshot-1600.jpg "Agiloft CLM page, captured November 2026.")
+![Agiloft page headed Accelerate Deals and Mitigate Risk With AI-Native CLM Platform, with a Schedule a Demo button and customer logos](/assets/images/posts/best-legal-contract-management-software/agiloft-screenshot-1600.jpg "Agiloft CLM page, captured December 2026.")
 
 **Best fit:** Teams that need deep configuration without building a custom app.
 
@@ -153,7 +153,7 @@ SpotDraft's pricing page says plans are priced on contract volume and that in-ho
 
 Get the exact volumes, assumptions, and exclusions in writing before you sign.
 
-![SpotDraft pricing page listing flexible contract-volume pricing, in-house implementation always included, and always-on support](/assets/images/posts/best-legal-contract-management-software/spotdraft-screenshot-1600.jpg "SpotDraft pricing page, captured November 2026.")
+![SpotDraft pricing page listing flexible contract-volume pricing, in-house implementation always included, and always-on support](/assets/images/posts/best-legal-contract-management-software/spotdraft-screenshot-1600.jpg "SpotDraft pricing page, captured December 2026.")
 
 **Best fit:** Legal teams that want broad business access without paying for every viewer.
 

@@ -106,7 +106,7 @@ Brightflag does not publish dollar prices. Its FAQ says the price "is based on a
 
 Wolters Kluwer's ELM Solutions sells Passport for enterprise legal management. Its [ELM Companion for Office brochure](https://assets.contenthub.wolterskluwer.com/api/public/content/fbaccac978104bbe82b7007a7b221711) describes invoice review inside Microsoft Office.
 
-![Wolters Kluwer Passport ELM Companion page showing invoice details and review actions](/assets/images/posts/legal-ebilling-software/wolters-kluwer-passport-screenshot-1600.jpg "Wolters Kluwer Passport ELM Companion brochure, captured December 2026.")
+![Wolters Kluwer Passport ELM Companion brochure page listing key features for enterprise legal management](/assets/images/posts/legal-ebilling-software/wolters-kluwer-passport-screenshot-1600.jpg "Wolters Kluwer Passport ELM Companion brochure, captured December 2026.")
 
 The brochure says users can "Review, approve, adjust, and reject invoices right in your inbox." They can "drill down to the line item, add comments, reason types." For each invoice they see the billing organization, matter, dates, "days in queue, invoice history, status, messages, and flags."
 

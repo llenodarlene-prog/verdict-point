@@ -78,7 +78,7 @@ Gavel Exec does not describe itself as a repository or renewal tracker. Pair it 
 
 Ironclad is a full lifecycle platform with AI built in. Its [Ironclad AI page](https://ironcladapp.com/product/ironclad-ai) lists "AI-assisted drafting, editing, summarization, and redlining" and "Clause and metadata extraction."
 
-![Ironclad AI product page describing agentic contracting across the contract lifecycle](/assets/images/posts/ai-contract-management-software/ironclad-screenshot-1600.jpg "Ironclad AI product page, captured November 2026.")
+![Ironclad AI product page describing agentic contracting across the contract lifecycle](/assets/images/posts/ai-contract-management-software/ironclad-screenshot-1600.jpg "Ironclad AI product page, captured December 2026.")
 
 Ironclad also offers portfolio insights that cover "terms, obligations, renewals, and workflow status." A Renewal Agent "automatically generates a brief with key terms, auto-renewal windows, and savings opportunities."
 
