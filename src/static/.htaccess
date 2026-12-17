@@ -12,14 +12,13 @@ ErrorDocument 404 /404/
   RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteCond %{REQUEST_FILENAME}/index.md -f
-  RewriteRule ^(.*?)/?$ $1/index.md [L,E=MDNEG:1]
+  RewriteRule ^(.*?)/?$ $1/index.md [L,T=text/markdown]
 </IfModule>
-<FilesMatch "\.md$">
-  ForceType "text/markdown; charset=utf-8"
-</FilesMatch>
+AddType text/markdown .md
+AddCharset utf-8 .md
 <IfModule mod_headers.c>
   Header append Vary Accept
-  Header set Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
+  Header set Link "</llms.txt>; rel=describedby; type=text/plain"
 </IfModule>
 {{REDIRECTS}}
 <IfModule mod_headers.c>
