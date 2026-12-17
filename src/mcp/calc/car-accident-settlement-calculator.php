@@ -1,0 +1,6 @@
+<?php
+// Port of src/scripts/calculators/car-accident-core.js (logic in _settlement.php)
+return ['id' => 'car-accident-settlement-calculator', 'core' => 'car-accident', 'name' => 'Car Accident Settlement Calculator', 'url' => '/tools/car-accident-settlement-calculator/',
+  'summary' => 'illustrative car accident claim value and net after fault, policy limit, fees, costs and liens',
+  'inputs' => ['medical' => [0, 1e9, 'medical bills to date $', 'optional' => true], 'futureMedical' => [0, 1e9, 'future medical care $', 'optional' => true], 'lostWages' => [0, 1e9, 'lost wages to date $', 'optional' => true], 'futureWages' => [0, 1e9, 'future lost earnings $', 'optional' => true], 'property' => [0, 1e9, 'vehicle and property damage $', 'optional' => true], 'otherCosts' => [0, 1e9, 'other out-of-pocket costs $', 'optional' => true], 'nonEconomic' => [0, 1e9, 'pain and suffering figure to test $', 'optional' => true], 'faultPct' => [0, 100, 'your share of fault %', 'optional' => true], 'policyLimit' => [0, 1e9, 'policy limit $', 'optional' => true], 'feePct' => [0, 100, 'attorney fee %', 'optional' => true], 'caseCosts' => [0, 1e9, 'case costs $', 'optional' => true], 'liens' => [0, 1e9, 'medical liens $', 'optional' => true]],
+  'compute' => fn(array $v): array => vp_car_accident($v)];
