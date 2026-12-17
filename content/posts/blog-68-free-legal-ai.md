@@ -96,7 +96,7 @@ For every proposed clause, check the legal effect and consistency with the rest 
 
 TheLawGPT publishes a "free forever" plan at $0 per seat. It allows three legal questions per day, file uploads up to 1 MB, and access to case-law search. The detailed plan table shows one level of follow-up depth on the free tier.
 
-![TheLawGPT pricing table with a $0 Free plan next to Starter, Pro, and Business plans](/assets/images/posts/free-legal-ai/thelawgpt-screenshot-1600.jpg "TheLawGPT pricing page showing the $0 Free plan beside paid plans, captured November 2026.")
+![TheLawGPT pricing table with a $0 Free plan next to Starter, Pro, and Business plans](/assets/images/posts/free-legal-ai/thelawgpt-screenshot-1600.jpg "TheLawGPT pricing page showing the $0 Free plan beside paid plans, captured December 2026.")
 
 The tool may help frame a research question or identify authorities to inspect. It can also provide a preliminary explanation for a person deciding what professional help to seek.
 

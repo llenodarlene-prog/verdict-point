@@ -65,7 +65,7 @@ We opened each vendor's home and pricing pages on November 26, 2026 and recorded
 
 Smith.ai prices by call. Its [receptionist pricing page](https://smith.ai/pricing/receptionists) lists Starter at $300 a month for 30 calls, Basic at $810 for 90 calls, and Pro at $2,100 for 300 calls. Overage costs $11.50, $10.50, and $8.50 per call. Enterprise is custom.
 
-![Smith.ai home page describing end-to-end intake for law firms with AI and human receptionists](/assets/images/posts/virtual-receptionist-for-law-firms/smith-ai-screenshot-1600.jpg "Smith.ai home page, captured November 2026.")
+![Smith.ai home page describing end-to-end intake for law firms with AI and human receptionists](/assets/images/posts/virtual-receptionist-for-law-firms/smith-ai-screenshot-1600.jpg "Smith.ai home page, captured December 2026.")
 
 Legal intake is part of the plan. New client intake of up to five short questions is free, and extended intake costs $1.50. A dedicated Spanish line costs $1.00. The first CRM integration is free, and each extra CRM costs $0.50 per call. A 12-month commitment earns a 10% discount.
 

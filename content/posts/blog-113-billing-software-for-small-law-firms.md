@@ -78,7 +78,7 @@ Our [Clio vs MyCase](/legal-tech/clio-vs-mycase/) comparison, based on an earlie
 
 PracticePanther publishes every plan. Its [pricing page](https://www.practicepanther.com/pricing/) lists Solo at $49, Essential at $69, Business at $89, and Business Pro at $114 per user per month billed annually. Monthly billing costs $59, $79, $99, and $124. The annual option saves $120 per user per year.
 
-![PracticePanther home page with a trial offer describing intake, case management, billing, payments, and accounting](/assets/images/posts/billing-software-for-small-law-firms/practicepanther-screenshot-1600.jpg "PracticePanther home page, captured November 2026.")
+![PracticePanther home page headed The Leader in All-in-One Legal Practice Management Software, beside a product dashboard and a free trial signup](/assets/images/posts/billing-software-for-small-law-firms/practicepanther-screenshot-1600.jpg "PracticePanther home page, captured December 2026.")
 
 Time and expense tracking is always included. Business adds UTBMS coding and LEDES billing, intake forms, and native e-signature with unlimited sends. Business Pro adds PantherAccounting Plus with trust and operating accounting and a guided three-way trust reconciliation wizard. Automated payment reminders can go out before or after an invoice is due.
 
@@ -100,7 +100,7 @@ Basic includes time entry and expense tracking, invoices that can be shared by e
 
 TimeSolv focuses on time and billing rather than full practice management. Its home page says "Every plan includes core features like time tracking, invoicing, payments, trust accounting, and reporting."
 
-![TimeSolv home page headed Time and Billing Software](/assets/images/posts/billing-software-for-small-law-firms/timesolv-screenshot-1600.jpg "TimeSolv home page, captured November 2026.")
+![TimeSolv home page headed Track Billable Hours Accurately, with Try for free and Schedule a demo buttons](/assets/images/posts/billing-software-for-small-law-firms/timesolv-screenshot-1600.jpg "TimeSolv home page, captured December 2026.")
 
 The [TimeSolv pricing page](https://www.timesolv.com/pricing/) shows Pro and Legal plans but no base per-user price. Its FAQ says, "You pay per active user, monthly or annually." A promotion offers 25% off the first year on annual plans or the first four months on monthly plans. The feature list includes LEDES billing, trust accounting, and built-in payment processing with next-day funding. Volume pricing is available through sales.
 
