@@ -134,7 +134,7 @@ It claims more than 25 years of work with law firms. Its homepage tabs focus on 
 
 iLawyerMarketing offers law firm SEO, answer engine optimization, web design, Google Ads, Facebook marketing, video, and streaming ads. It says most clients are personal injury, criminal, and family law firms.
 
-![iLawyerMarketing homepage headed Get more signed cases for your law firm with smarter law firm marketing](/assets/images/posts/law-firm-seo-companies/ilawyermarketing-screenshot-1600.jpg "iLawyerMarketing homepage, captured November 2026.")
+![iLawyerMarketing homepage headed Get more signed cases for your law firm with smarter law firm marketing](/assets/images/posts/law-firm-seo-companies/ilawyermarketing-screenshot-1600.jpg "iLawyerMarketing homepage, captured December 2026.")
 
 The agency says it has been in business since 2005. It also states that it limits the number of law firms it works with per geographic area. Pricing is by custom quote.
 
@@ -146,7 +146,7 @@ The agency says it has been in business since 2005. It also states that it limit
 
 BluShark Digital keeps its menu narrow. It lists technical SEO, content, link building, local SEO, and paid ads, with a strong focus on visibility in Google and AI search.
 
-![BluShark Digital homepage headed Your next case goes to the firm that shows up](/assets/images/posts/law-firm-seo-companies/blushark-digital-screenshot-1600.jpg "BluShark Digital homepage, captured November 2026.")
+![BluShark Digital homepage headed Your next case goes to the firm that shows up](/assets/images/posts/law-firm-seo-companies/blushark-digital-screenshot-1600.jpg "BluShark Digital homepage, captured December 2026.")
 
 It claims more than 160 five-star Google reviews and a 4.9 rating on Clutch. No pricing, practice focus, or contract terms are published.
 

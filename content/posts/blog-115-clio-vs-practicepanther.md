@@ -86,7 +86,7 @@ Both products handle time tracking, invoicing, and online payments.
 
 PracticePanther includes time and expense tracking on every plan. Business adds UTBMS coding and LEDES billing. Automated payment reminders can go out before or after an invoice is due. The PracticePanther home page says clients can pay by "credit card, ACH, or eCheck with PantherPayments."
 
-![PracticePanther home page with a 7-day trial offer describing intake, case management, billing, payments, and accounting](/assets/images/posts/clio-vs-practicepanther/practicepanther-screenshot-1600.jpg "PracticePanther home page, captured November 2026.")
+![PracticePanther home page headed The Leader in All-in-One Legal Practice Management Software, beside a product dashboard and a free trial signup](/assets/images/posts/clio-vs-practicepanther/practicepanther-screenshot-1600.jpg "PracticePanther home page, captured December 2026.")
 
 On fees, PracticePanther's [Clio comparison page](https://www.practicepanther.com/comparison/clio/) lists PantherPayments at "2.95% for all card transactions, and a 1% fee per eCheck." The same page claims Clio Payments charges 2.95% for standard cards, 3.75% for American Express, and 1% per eCheck. Treat the Clio rates as PracticePanther's claim and confirm them with Clio.
 

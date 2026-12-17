@@ -63,7 +63,7 @@ The two companies start from different ideas. That difference shapes every cost 
 
 LegalZoom prices each task separately. You pick an LLC package, an estate plan, or a registered agent service and pay for that item. Many packages include a short attorney plan that keeps billing after a trial period. LegalZoom's LLC Pro package, for example, includes 30 days of attorney consultations that then renew at $49 a month.
 
-![LegalZoom business attorney plan page headed Affordable attorney help, whenever life or business calls](/assets/images/posts/legalzoom-vs-rocket-lawyer/legalzoom-attorney-plan-screenshot-1600.jpg "LegalZoom business attorney plan page, captured November 2026.")
+![LegalZoom business attorney plan page headed Affordable attorney help, whenever life or business calls](/assets/images/posts/legalzoom-vs-rocket-lawyer/legalzoom-attorney-plan-screenshot-1600.jpg "LegalZoom business attorney plan page, captured December 2026.")
 
 ### Rocket Lawyer Sells Memberships
 
@@ -85,7 +85,7 @@ Registered agent fees repeat every year, so they matter more over time. LegalZoo
 
 LegalZoom publishes four individual estate packages. Pro Will costs $149, Premium Will $299, Basic Trust $399, and Premium Trust $549. Couple versions cost more. Each will package includes a healthcare directive and medical and financial powers of attorney.
 
-![LegalZoom estate plan comparison page showing Pro Will, Premium Will, Basic Trust, and Premium Trust packages](/assets/images/posts/legalzoom-vs-rocket-lawyer/legalzoom-estate-plans-screenshot-1600.jpg "LegalZoom estate plan comparison page, captured November 2026.")
+![LegalZoom estate plan comparison page showing Pro Will, Premium Will, Basic Trust, and Premium Trust packages](/assets/images/posts/legalzoom-vs-rocket-lawyer/legalzoom-estate-plans-screenshot-1600.jpg "LegalZoom estate plan comparison page, captured December 2026.")
 
 LegalZoom's Pro Will includes 30 days of attorney consultations that renew at $25 a month. Premium Will includes a year that renews at $199 a year.
 

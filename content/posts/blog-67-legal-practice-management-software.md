@@ -86,7 +86,7 @@ Ask the salesperson to export a sample matter during the trial. Open the resulti
 
 [MyCase pricing](https://www.mycase.com/pricing/) lists Basic at $60 per user monthly, or $50 with annual billing. Pro appears at $120 monthly or $100 annually. Advanced appears at $150 monthly or $130 annually.
 
-![MyCase pricing page with annual billing selected, listing Basic at $50, Pro at $100, and Advanced at $130 per user per month](/assets/images/posts/legal-practice-management-software/mycase-screenshot-1600.jpg "MyCase pricing page showing Basic, Pro, and Advanced plans, captured November 2026.")
+![MyCase pricing page with annual billing selected, listing Basic at $50, Pro at $100, and Advanced at $130 per user per month](/assets/images/posts/legal-practice-management-software/mycase-screenshot-1600.jpg "MyCase pricing page showing Basic, Pro, and Advanced plans, captured December 2026.")
 
 The vendor offers a ten-day trial without a credit card. It also describes guided implementation and migration for contacts, matters, notes, tasks, documents, and invoices. The migration remains subject to technical requirements, feasibility, and scope.
 
@@ -134,7 +134,7 @@ Use a representative invoice during the trial. Include multiple timekeepers, exp
 
 CARET Legal's pricing page names three plans: Enterprise, Enterprise Plus, and Enterprise Insights. As of November 2026 it shows no dollar figures, only a demo request for each plan. The page says pricing is per user plus one-time implementation fees.
 
-![CARET Legal pricing page listing Enterprise, Enterprise Plus, and Enterprise Insights plans with Schedule a Demo buttons and feature lists](/assets/images/posts/legal-practice-management-software/caretlegal-screenshot-1600.jpg "CARET Legal pricing page showing the Enterprise, Enterprise Plus, and Enterprise Insights plans, captured November 2026.")
+![CARET Legal pricing page listing Enterprise, Enterprise Plus, and Enterprise Insights plans with Schedule a Demo buttons and feature lists](/assets/images/posts/legal-practice-management-software/caretlegal-screenshot-1600.jpg "CARET Legal pricing page showing the Enterprise, Enterprise Plus, and Enterprise Insights plans, captured December 2026.")
 
 The entry plan includes built-in email, document management, calendaring, tasks, contacts, billing, accounting, reporting, a client portal, storage, LEDES invoicing, and integrated payments. Higher plans add workflow automation, permissions, analytics, and other controls.
 

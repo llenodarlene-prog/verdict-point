@@ -164,7 +164,7 @@ Aderant Milana combines cloud docketing, matter calendars, rules content, remind
 
 The platform syncs matter events to Outlook calendars, supports custom reminders, and uses AutoDocket Pro to process ECF receipts. Pricing is available through a demo and quote.
 
-![Aderant Milana page headed digital docketing and calendar management, with a court rule changes screen and a rules library description](/assets/images/posts/best-legal-calendaring-software/aderant-milana-screenshot-1600.jpg "Aderant Milana product page, captured November 2026.")
+![Aderant Milana page headed Empower Your Attorneys with the Gold Standard of Docketing and Calendar Management](/assets/images/posts/best-legal-calendaring-software/aderant-milana-screenshot-1600.jpg "Aderant Milana product page, captured December 2026.")
 
 **Best fit:** Larger firms planning a cloud replacement or consolidation of docketing and calendaring.
 

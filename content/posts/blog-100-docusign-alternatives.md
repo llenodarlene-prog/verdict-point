@@ -123,7 +123,7 @@ For developers, the Enterprise API plan costs $0.75 per envelope and starts at $
 
 Signeasy lists Personal at $10 per seat per month ($120 billed yearly), Business at $20 per seat per month ($240 yearly), and Business Pro at $30 per seat per month ($360 yearly). Personal allows 5 envelopes a month. Business and Business Pro allow unlimited envelopes, subject to fair usage.
 
-![Signeasy pricing page showing Personal, Business, Business Pro, and Custom plans](/assets/images/posts/docusign-alternatives/signeasy-screenshot-1600.jpg "Signeasy pricing page, captured November 2026.")
+![Signeasy pricing page with a limited-time offer: Personal $7, Business $14, Business Pro $18, down from $10, $20, and $30](/assets/images/posts/docusign-alternatives/signeasy-screenshot-1600.jpg "Signeasy pricing page, captured December 2026.")
 
 The page highlights iPhone, iPad, and Android apps, two-factor login, and integrations with Google Workspace, Microsoft, HubSpot, SharePoint, and OneDrive. HIPAA compliance appears as an option for healthcare teams.
 

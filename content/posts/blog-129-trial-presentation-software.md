@@ -67,7 +67,7 @@ Every product below handles some of these. None of them decides what the jury ma
 
 OnCue calls itself "Trial presentation software for professionals." The OnCue home page describes the core flow in one line: "Pick an exhibit on your laptop and it's up on the courtroom display, with the part that matters called out for the jury."
 
-![OnCue product page showing an exhibit presentation workflow](/assets/images/posts/trial-presentation-software/oncue-screenshot-1600.jpg "OnCue product page, captured December 2026.")
+![OnCue home page headed Show your evidence in its best light, describing essential software for trial presentation](/assets/images/posts/trial-presentation-software/oncue-screenshot-1600.jpg "OnCue home page, captured December 2026.")
 
 The page also lists tools to "highlight, zoom and call out the part that matters," "Cut deposition video into clips, put them in order and play them in court," and "Mark exhibits as they're admitted."
 

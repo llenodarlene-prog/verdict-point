@@ -176,7 +176,7 @@ Its pricing page is a general cost guide. It says agencies charge $3,000 to $5,0
 
 BluShark Digital lists technical SEO, content, link building, local SEO, and paid ads. It claims more than 160 five-star Google reviews and a 4.9 Clutch rating.
 
-![BluShark Digital homepage headed Your next case goes to the firm that shows up](/assets/images/posts/law-firm-marketing-companies/blushark-digital-screenshot-1600.jpg "BluShark Digital homepage, captured November 2026.")
+![BluShark Digital homepage headed Your next case goes to the firm that shows up](/assets/images/posts/law-firm-marketing-companies/blushark-digital-screenshot-1600.jpg "BluShark Digital homepage, captured December 2026.")
 
 No pricing or contract terms are published.
 

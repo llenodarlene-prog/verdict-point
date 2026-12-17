@@ -105,7 +105,7 @@ The [LeanLaw pricing page](https://www.leanlaw.co/pricing/) lists Core at $55 an
 
 Tabs3 offers billing, financials, and practice management modules. Its home page says it "includes a dedicated module for trust accounting" and helps firms "maintain trust-account ledgers." General Ledger is listed among its natively integrated modules.
 
-![Tabs3 home page headed Gain a more profitable and efficient law firm](/assets/images/posts/trust-accounting-software-for-lawyers/tabs3-screenshot-1600.jpg "Tabs3 home page, captured November 2026.")
+![Tabs3 home page headed Legal billing and accounting that gets the numbers right, with a running timer card](/assets/images/posts/trust-accounting-software-for-lawyers/tabs3-screenshot-1600.jpg "Tabs3 home page, captured December 2026.")
 
 The Tabs3 pricing page lists Cloud from $89 per user per month, including Tabs3 Billing, Tabs3 Financials, Tabs3Pay, and Tabs3 Connect. PracticeMaster, its practice management module, adds $35 per user per month. An OnSite version starts at $69, with PracticeMaster at $32. Firms with 10 or more users are encouraged to request a custom quote.
 
