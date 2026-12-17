@@ -73,9 +73,9 @@ Pro adds bulk e-signature requests, password and security certification, and int
 
 ## 2. Dropbox Sign: Best for Small Teams
 
-The [Dropbox Sign pricing page](https://sign.dropbox.com/products/dropbox-sign/pricing) lists Essentials for one user at $15 per month, or $180 billed yearly. Standard, for two or more users, costs $25 per user per month on monthly billing or $17.50 per user per month billed yearly. Premium, for five or more users, is quoted.
+The [Dropbox Sign pricing page](https://sign.dropbox.com/products/dropbox-sign/pricing) lists Essentials for one user at $15 per month, or $180 billed yearly. Standard, for two or more users, costs $25 per user per month billed yearly, starting at $600 a year. Premium, for five or more users, is quoted.
 
-![Dropbox Sign pricing page with Essentials, Standard, and Premium plan cards](/assets/images/posts/docusign-alternatives/dropbox-sign-screenshot-1600.jpg "Dropbox Sign pricing page, captured November 2026.")
+![Dropbox Sign pricing page billed yearly: Essentials $15 a month, Standard $25 per user a month, Premium by quote](/assets/images/posts/docusign-alternatives/dropbox-sign-screenshot-1600.jpg "Dropbox Sign pricing page, captured December 2026.")
 
 Dropbox Sign advertises unlimited signature requests. It also lists templates, non-editable audit trails that time-stamp each action, SMS identity verification, bulk send, single sign-on, and an admin console.
 
@@ -159,7 +159,7 @@ Jotform lists more than 1,000 templates, a mobile app, and approvals. Its pricin
 
 OneSpan Sign lists a Professional plan at $22 per user per month billed yearly, with volume-based Enterprise pricing on request. It offers a 30-day trial, reusable templates, and bulk sending.
 
-![OneSpan Sign product page headed The safest way to complete agreements. Fast., describing an eSignature platform built for customer agreements](/assets/images/posts/docusign-alternatives/onespan-sign-screenshot-1600.jpg "OneSpan Sign product page, captured November 2026.")
+![OneSpan Sign signing screen flagging a required field on a sample contract, with numbered callouts](/assets/images/posts/docusign-alternatives/onespan-sign-screenshot-1600.jpg "OneSpan Sign signing screen with numbered callouts, captured December 2026.")
 
 OneSpan describes a tamper-sealed audit trail that records identity verification, authentication, signing, and document validation in one place. Its FAQ says the platform meets standards including HIPAA, SOC 2 Type 2, and FedRAMP. Some advanced identity features were marked "coming soon" on the page, so confirm what is live.
 
@@ -174,7 +174,7 @@ A five-person team that sends about 300 envelopes a year shows why the unit matt
 | Plan | How it is priced | Year-one cost | Covers 300 envelopes? |
 | --- | --- | --- | --- |
 | DocuSign Standard | $25 per user per month, annual | $1,500 | Yes (500 included across 5 users) |
-| Dropbox Sign Standard | $17.50 per user per month, billed yearly | $1,050 | Yes (unlimited requests) |
+| Dropbox Sign Standard | $25 per user per month, billed yearly | $1,500 | Yes (unlimited requests) |
 | BoldSign Business | $15 per user per month, billed yearly | $900 | Yes (unlimited envelopes) |
 
 These are list prices before tax, add-ons, and identity checks. A team that needs ID verification on every envelope would add $600 a year on BoldSign at $2 each.

@@ -66,7 +66,7 @@ These options cost less than a full agency and give the firm more control. They 
 
 FindLaw, a Thomson Reuters business, describes itself as a "one-stop law firm marketing provider" that works only with attorneys and law firms. Its lawyer marketing page lists websites, local SEO, directory advertising, pay-per-click, social media, content, Spanish-language marketing, and intake help through call answering and web chat.
 
-![FindLaw lawyer marketing page headed We help grow your firm with a consultation button](/assets/images/posts/law-firm-marketing-companies/findlaw-screenshot-1600.jpg "FindLaw lawyer marketing page, captured November 2026.")
+![FindLaw law firm marketing page headed We help grow your firm, with a consultation button and a 17,000+ firms claim](/assets/images/posts/law-firm-marketing-companies/findlaw-screenshot-1600.jpg "FindLaw law firm marketing page, captured December 2026.")
 
 FindLaw says more than 17,000 law firms trust it with their marketing. It does not publish prices and asks firms to schedule a consultation.
 
