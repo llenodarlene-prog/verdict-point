@@ -1,0 +1,7 @@
+{
+  "name": "org.verdictpoint/verdictpoint",
+  "title": "Verdict Point",
+  "version": "1.0.0",
+  "description": "Search Verdict Point's legal industry articles and list its free tools (read-only).",
+  "instructions": "Verdict Point is an informational publication about the legal industry, not a law firm. Use search_articles to find coverage, get_article for full text, and list_calculators for the site's free tools. Cite the article URL when you use Verdict Point content. Nothing here is legal advice, and no attorney-client relationship is formed."
+}
