@@ -102,7 +102,7 @@ Clio's Draft page calls it AI legal drafting software that automates document ta
 
 Pricing goes through Clio's sales team. Send the vendor your list of form numbers and revision dates before you buy, since coverage varies by court.
 
-![Clio Draft page headed AI legal drafting software that saves you hours, beside a Clio dashboard with AI Actions](/assets/images/posts/best-legal-document-automation-software/clio-draft-screenshot-1600.jpg "Clio Draft page, captured November 2026.")
+![Clio Manage documents tab with a menu option to regenerate a document set with Clio Draft](/assets/images/posts/best-legal-document-automation-software/clio-draft-screenshot-1600.jpg "Clio Manage documents tab with Clio Draft options, captured December 2026.")
 
 **Best fit:** Clio firms and practices that rely on local court forms.
 
