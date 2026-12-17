@@ -172,6 +172,8 @@ for (const file of sourceFiles) {
   for (const field of ['title', 'description', 'slug', 'type']) if (!metadata[field]) throw new Error(`${file}: missing ${field}`);
   if (!/^\/(?:$|.*\/)$/.test(metadata.slug)) throw new Error(`${file}: slug must start and end with /`);
   assertUniqueRoute(metadata.slug, file, sourceRoutes);
+  // Some tracker values keep their YAML quotes ("A: B"); pages show them without the outer quotes.
+  for (const key of ['title', 'seo_title', 'description', 'image_alt']) if (typeof metadata[key] === 'string' && /^"[^"]*"$/.test(metadata[key])) metadata[key] = metadata[key].slice(1, -1);
   parsed.push({ ...metadata, body, source: file, article: ['article', 'blog'].includes(String(metadata.type).toLowerCase()) });
 }
 const publishedPosts = parsed.filter(page => page.article && page.draft !== true).sort((a, b) => String(b.modified || b.published).localeCompare(String(a.modified || a.published)));
@@ -181,6 +183,7 @@ for (const post of publishedPosts) {
   post.card_image = thumb ? { src: thumb.path, width: thumb.width, height: thumb.height, alt: post.image_alt || thumb.alt } : null;
 }
 const pages = [];
+const markdownPages = [];
 for (const page of parsed) {
   const { body, source, article, ...metadata } = page;
   const url = canonical(metadata.slug);
@@ -268,7 +271,12 @@ for (const page of parsed) {
   await mkdir(path.dirname(target), { recursive: true });
   await writeFile(target, html);
   // Agents that send Accept: text/markdown get this copy (see .htaccess). The home page uses llms.txt instead.
-  if (!designed && metadata.draft !== true && metadata.noindex !== true) await writeFile(path.join(path.dirname(target), 'index.md'), `${/^# /.test(body.trim()) ? '' : `# ${metadata.title}\n\n`}> ${metadata.description}\n\nCanonical: ${url}\n\n${body.trim()}\n`);
+  if (!designed && metadata.draft !== true && metadata.noindex !== true && !isScheduled(metadata, today) && metadata.slug !== '/404/') {
+    // Links to posts that are not live yet become plain text, and every copy ends with the site disclaimer.
+    const mdBody = body.trim().replace(/\[([^\]]+)\]\((\/[^)\s#?]*)[^)]*\)/g, (link, text, href) => excludedDraftRoutes.has(href) ? text : link);
+    await writeFile(path.join(path.dirname(target), 'index.md'), `${/^# /.test(mdBody) ? '' : `# ${metadata.title}\n\n`}> ${metadata.description}\n\nCanonical: ${url}\n\n${mdBody}\n\n---\n\n${footerCopy.disclaimer}\n`);
+    markdownPages.push({ ...metadata, body, url, article });
+  }
   pages.push({ ...metadata, source, url, article });
 }
 
@@ -288,6 +296,32 @@ await writeFile(path.join(dist, 'llms.txt'), [`# ${site.name}`, '', `> ${site.ta
   ...llmsSections.flatMap(({ item, posts: items }) => [`## ${item.label}`, ...items.map(page => `- [${page.title}](${page.url}): ${page.description}`), '']),
   '## About', ...keyPages.map(page => `- [${page.title}](${page.url})`), ''].join('\n'));
 await writeFile(path.join(dist, 'index.md'), await readFile(path.join(dist, 'llms.txt'), 'utf8'));
+// MCP server (read-only): the shared PHP kit in mcp/, this site's search data, and its Server Card.
+const mcpConfig = JSON.parse(await readFile('data/mcp.json', 'utf8'));
+{
+  const sectionOf = slug => nav.primary.find(item => item.url !== '/' && slug.startsWith(item.url))?.label || 'General';
+  const articles = markdownPages.map(page => ({
+    title: page.title, url: page.url, path: page.slug, section: sectionOf(page.slug), type: page.article ? 'article' : 'page',
+    ...(page.author ? { author: page.author } : {}), ...(page.published ? { published: String(page.published).slice(0, 10) } : {}), ...(page.modified ? { modified: String(page.modified).slice(0, 10) } : {}),
+    description: page.description, keywords: [page.primary_keyword, page.secondary_keywords].flat().filter(Boolean).join('; '),
+    // Every distinct word of the body, so search finds topics a post covers beyond its title and summary.
+    terms: [...new Set(String(page.body || '').toLowerCase().replace(/\]\([^)]*\)/g, ' ').split(/[^a-z0-9]+/).filter(w => w.length > 2))].join(' ')
+  }));
+  const toolList = await readJson('data/tools.json');
+  const calculators = toolList.map(tool => ({ id: tool.url.split('/').filter(Boolean).pop(), name: tool.name, url: canonical(tool.url), category: tool.category, description: tool.description }));
+  const mcpDir = path.join(dist, 'mcp');
+  await mkdir(mcpDir, { recursive: true });
+  await cp('src/mcp/server.php', path.join(mcpDir, 'index.php'));
+  await writeFile(path.join(mcpDir, 'data.json'), JSON.stringify({ site: { name: site.name, url: siteUrl, disclaimer: footerCopy.disclaimer }, server: mcpConfig, articles, calculators }) + '\n');
+  const card = { $schema: 'https://static.modelcontextprotocol.io/schemas/v1/server-card.schema.json', name: mcpConfig.name, title: mcpConfig.title, version: mcpConfig.version, description: mcpConfig.description, websiteUrl: `${siteUrl}/`,
+    ...(logoImage ? { icons: [{ src: `${siteUrl}${logoImage.path}`, mimeType: 'image/png' }] } : {}),
+    remotes: [{ type: 'streamable-http', url: `${siteUrl}/mcp/`, supportedProtocolVersions: ['2025-11-25', '2025-06-18', '2025-03-26'] }] };
+  const cardJson = JSON.stringify(card, null, 2) + '\n';
+  await mkdir(path.join(dist, '.well-known', 'mcp'), { recursive: true });
+  await writeFile(path.join(mcpDir, 'server-card.json'), cardJson);
+  await writeFile(path.join(dist, '.well-known', 'mcp', 'server-card.json'), cardJson);
+  await writeFile(path.join(dist, '.well-known', 'ai-catalog.json'), JSON.stringify({ entries: [{ type: 'application/mcp-server-card+json', url: `${siteUrl}/mcp/server-card` }] }, null, 2) + '\n');
+}
 const robotsText = await readFile(indexable ? 'src/static/robots-production.txt' : 'src/static/robots-staging.txt', 'utf8');
 await writeFile(path.join(dist, 'robots.txt'), robotsText.replaceAll('{{SITE_URL}}', siteUrl));
 const htaccess = await readFile('src/static/.htaccess', 'utf8');
