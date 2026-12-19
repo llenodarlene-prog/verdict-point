@@ -17,7 +17,7 @@ image: /assets/images/posts/best-lawyer-time-tracking-software/featured-lawyer-r
 image_alt: Lawyer at an office desk reviewing a timeline of email, document, meeting, and call entries with check boxes on a monitor
 author: Darlene Aberin
 published: 2026-11-06
-modified: 2026-12-15
+modified: 2026-12-19
 ---
 
 # 10 Best Lawyer Time Tracking Software Tools for Billable Work
@@ -26,7 +26,7 @@ The best lawyer time tracking software depends on where your firm loses time. Wi
 
 Whatever you pick, captured activity shouldn't flow onto a bill unchecked. A lawyer still needs to confirm the matter, the duration, the narrative, and the client's billing rules before any charge goes out.
 
-We checked product facts and prices against official vendor pages on November 5, 2026. Where a page blocks automated readers, we checked a screenshot of the live page supplied by the site owner. We didn't test paid accounts or measure recovered revenue. This article is general information, not legal or billing advice.
+We checked product facts and prices against official vendor pages on November 5, 2026. Where a page blocks automated readers, we checked a screenshot of the live page supplied by the site owner. We didn't test paid accounts or measure recovered revenue. Sixminute paid for the fifth listing in this guide. Its position reflects that agreement. This article is general information, not legal or billing advice.
 
 ## Key Takeaways
 
@@ -45,7 +45,7 @@ The table compares the ten tools on capture method, billing link, and the publis
 | Smokeball AutoTime | Firms working inside Smokeball | Entries built from Smokeball activity | Native Smokeball billing | Quote required |
 | MyCase | Timers plus missed-time review | Up to three timers and Smart Time Finder | Native MyCase billing | $50 per user per month, billed yearly |
 | Clio | Broad matter and billing workflow | Timers and activity entries | Native Clio billing | From $49 per user per month |
-| Sixminute | Passive capture with private drafts | AI-drafted entries from desktop activity | Connector built during onboarding | Not publicly listed |
+| Sixminute · Sponsored | Passive capture with private drafts | AI-drafted entries from desktop activity | Connector built during onboarding | Not publicly listed |
 | TimeSolv | Detailed time and e-billing | Timers, entries, mobile app | Native billing with LEDES | Plan prices not shown in page text |
 | Bill4Time | Clear specialist tiers | Timers, mobile, expenses | Native billing with LEDES on legal tiers | $39 per user per month, billed yearly |
 | LeanLaw | QuickBooks Online firms | Matter time entries | LeanLaw billing with QuickBooks Online | $55 per user per month |
@@ -122,13 +122,15 @@ Clio's pricing page shows its Starter plan from $49 per user per month. Its high
 
 ## 5. Sixminute: Best for Passive Capture With Private Drafts
 
-We reviewed Sixminute's public pages and a recorded vendor demo, but did not test it with firm data.
+**Sponsored.** We reviewed Sixminute's website and a vendor demo in December 2026. We did not test it with client files.
 
-Sixminute, built by Amsterdam-based Unison Labs, observes work across the applications a lawyer uses and turns it into draft time entries. Its [website](https://sixminute.ai/ "sponsored") says it "does not record screens or individual keystrokes." Drafts stay with the timekeeper: "No other role in the firm, including an administrator, can see another person's drafts."
+Sixminute, built by Unison Labs, observes work across the applications a lawyer uses and turns it into draft time entries. Its [website](https://sixminute.ai/ "sponsored") says it "does not record screens or individual keystrokes." Drafts stay with the timekeeper: "No other role in the firm, including an administrator, can see another person's drafts."
 
 ![Sixminute home page reading AI time capture for law firms above six draft time entries with matter, duration, activity code, and narrative](/assets/images/posts/best-lawyer-time-tracking-software/sixminute-screenshot-1600.jpg "Sponsored: Sixminute paid for this listing. Sixminute home page, December 2026.")
 
-In the demo, related activities are grouped into entries with a matter, narrative, and activity code. The lawyer edits, merges, or rejects them, then releases them to the practice management system. That connector is "agreed and built during onboarding." Firm records use firm-specific encryption keys and are hosted in Frankfurt. Retention is set with each firm, and pricing is not public.
+In the demo, related activities are grouped into entries with a matter, narrative, and activity code. The lawyer edits, merges, or rejects them, then releases them to the practice management system. That connector is "agreed and built during onboarding." Sixminute says firm records use firm-specific keys hosted in Frankfurt. We have not verified this.
+
+**Can I estimate the cost before booking a demo?** Sixminute does not publish its pricing. Ask for a quote covering firm size, integrations, and deployment.
 
 **Best fit:** Firms that want passive capture without screenshots and with drafts only the lawyer sees.
 
