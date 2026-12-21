@@ -299,6 +299,149 @@
       "method": "Opened and read the live page on 2026-12-15 (Claude fact-check). Demo-only details come from a recorded vendor demo supplied to the site owner.",
       "limitations": "Vendor page for a sponsored listing; claims are the vendor's own.",
       "verified": true
+    },
+    {
+      "url": "https://wisetime.com/help/faqs-troubleshooting/privacy-faqs/",
+      "title": "WiseTime help: privacy FAQs",
+      "publisher": "wisetime.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Draft-entry visibility, capture scope, exclusions, deletion, retention, and invoice locks for the December 2026 draft controls table and FAQ",
+      "method": "Opened and read the live page on 2026-11-05 (Claude fact-check); pages that block automated clients were checked against screenshots of the live page supplied by the site owner on 2026-11-04; fact-check sign-off by Darlene Aberin.",
+      "limitations": "Vendor page; prices and features can change without notice. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://wisetime.com/privacy-by-design/",
+      "title": "WiseTime: privacy by design",
+      "publisher": "wisetime.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Draft-entry visibility, capture scope, exclusions, deletion, retention, and invoice locks for the December 2026 draft controls table and FAQ",
+      "method": "Opened and read the live page on 2026-11-05 (Claude fact-check); pages that block automated clients were checked against screenshots of the live page supplied by the site owner on 2026-11-04; fact-check sign-off by Darlene Aberin.",
+      "limitations": "Vendor page; prices and features can change without notice. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://wisetime.com/help/faqs-troubleshooting/tagging-posting-faqs/",
+      "title": "WiseTime help: tagging and posting FAQs",
+      "publisher": "wisetime.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Draft-entry visibility, capture scope, exclusions, deletion, retention, and invoice locks for the December 2026 draft controls table and FAQ",
+      "method": "Opened and read the live page on 2026-11-05 (Claude fact-check); pages that block automated clients were checked against screenshots of the live page supplied by the site owner on 2026-11-04; fact-check sign-off by Darlene Aberin.",
+      "limitations": "Vendor page; prices and features can change without notice. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://wisetime.com/help/your-personal-settings/your-exclusion-rules/",
+      "title": "WiseTime help: exclusion rules",
+      "publisher": "wisetime.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Draft-entry visibility, capture scope, exclusions, deletion, retention, and invoice locks for the December 2026 draft controls table and FAQ",
+      "method": "Opened and read the live page on 2026-11-05 (Claude fact-check); pages that block automated clients were checked against screenshots of the live page supplied by the site owner on 2026-11-04; fact-check sign-off by Darlene Aberin.",
+      "limitations": "Vendor page; prices and features can change without notice. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://wisetime.com/help/your-personal-settings/personal-data-retention/",
+      "title": "WiseTime help: personal data retention",
+      "publisher": "wisetime.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Draft-entry visibility, capture scope, exclusions, deletion, retention, and invoice locks for the December 2026 draft controls table and FAQ",
+      "method": "Opened and read the live page on 2026-11-05 (Claude fact-check); pages that block automated clients were checked against screenshots of the live page supplied by the site owner on 2026-11-04; fact-check sign-off by Darlene Aberin.",
+      "limitations": "Vendor page; prices and features can change without notice. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://support.smokeball.com/hc/en-us/articles/5860817836695-Edit-Pending-and-Previous-Entries-in-AutoTime",
+      "title": "Smokeball support: edit pending AutoTime entries",
+      "publisher": "support.smokeball.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Draft-entry visibility, capture scope, exclusions, deletion, retention, and invoice locks for the December 2026 draft controls table and FAQ",
+      "method": "Opened and read the live page on 2026-11-05 (Claude fact-check); pages that block automated clients were checked against screenshots of the live page supplied by the site owner on 2026-11-04; fact-check sign-off by Darlene Aberin.",
+      "limitations": "Vendor page; prices and features can change without notice. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://support.smokeball.com/hc/en-us/articles/5862800969239-AutoTime-History-Preview-Manual-Entry",
+      "title": "Smokeball support: AutoTime history",
+      "publisher": "support.smokeball.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Draft-entry visibility, capture scope, exclusions, deletion, retention, and invoice locks for the December 2026 draft controls table and FAQ",
+      "method": "Opened and read the live page on 2026-11-05 (Claude fact-check); pages that block automated clients were checked against screenshots of the live page supplied by the site owner on 2026-11-04; fact-check sign-off by Darlene Aberin.",
+      "limitations": "Vendor page; prices and features can change without notice. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://support.smokeball.com/hc/en-us/articles/15456895867415-Edit-Time-Entries-in-Smokeball-Desktop",
+      "title": "Smokeball support: edit time entries in Desktop",
+      "publisher": "support.smokeball.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Draft-entry visibility, capture scope, exclusions, deletion, retention, and invoice locks for the December 2026 draft controls table and FAQ",
+      "method": "Opened and read the live page on 2026-11-05 (Claude fact-check); pages that block automated clients were checked against screenshots of the live page supplied by the site owner on 2026-11-04; fact-check sign-off by Darlene Aberin.",
+      "limitations": "Vendor page; prices and features can change without notice. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://supportcenter.mycase.com/en/articles/9369957-smart-time-finder",
+      "title": "MyCase support: Smart Time Finder",
+      "publisher": "supportcenter.mycase.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Draft-entry visibility, capture scope, exclusions, deletion, retention, and invoice locks for the December 2026 draft controls table and FAQ",
+      "method": "Opened and read the live page on 2026-11-05 (Claude fact-check); pages that block automated clients were checked against screenshots of the live page supplied by the site owner on 2026-11-04; fact-check sign-off by Darlene Aberin.",
+      "limitations": "Vendor page; prices and features can change without notice. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://supportcenter.mycase.com/en/articles/9369960-time-tracking",
+      "title": "MyCase support: time tracking",
+      "publisher": "supportcenter.mycase.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Draft-entry visibility, capture scope, exclusions, deletion, retention, and invoice locks for the December 2026 draft controls table and FAQ",
+      "method": "Opened and read the live page on 2026-11-05 (Claude fact-check); pages that block automated clients were checked against screenshots of the live page supplied by the site owner on 2026-11-04; fact-check sign-off by Darlene Aberin.",
+      "limitations": "Vendor page; prices and features can change without notice. Not legal advice.",
+      "verified": true
+    },
+    {
+      "url": "https://supportcenter.mycase.com/en/articles/9369954-how-do-i-edit-or-delete-a-time-or-expense-entry",
+      "title": "MyCase support: edit or delete a time entry",
+      "publisher": "supportcenter.mycase.com",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-21",
+      "scope": "Draft-entry visibility, capture scope, exclusions, deletion, retention, and invoice locks for the December 2026 draft controls table and FAQ",
+      "method": "Opened and read the live page on 2026-11-05 (Claude fact-check); pages that block automated clients were checked against screenshots of the live page supplied by the site owner on 2026-11-04; fact-check sign-off by Darlene Aberin.",
+      "limitations": "Vendor page; prices and features can change without notice. Not legal advice.",
+      "verified": true
     }
   ],
   "statistics": [
@@ -506,9 +649,10 @@
   ],
   "content_gaps": [
     "Top results are mostly single-vendor pages that do not compare published prices on one date.",
-    "Few ranking pages show the arithmetic behind a total monthly cost."
+    "Few ranking pages show the arithmetic behind a total monthly cost.",
+    "December 21, 2026 recheck: none of five competing pages read (MyCase blog, Lawyerist, Smokeball blog, Rocket Matter blog, LawPay blog) explains who can see draft entries, raw-activity retention, or role permissions."
   ],
-  "value_add": "A same-day check of nine vendors' published prices and capture features, with stale draft prices corrected, plus a worked five-user monthly cost table built only from printed rates.",
+  "value_add": "A same-day check of nine vendors' published prices and capture features, with stale draft prices corrected, plus a worked five-user monthly cost table built only from printed rates. December 2026: a dated draft-controls table built from vendor help pages, labeled as desk research, plus a reproducible six-minute demo test. Clio's help center was not readable to our tools, so Clio is not in the table.",
   "plan": {
     "reader_title": "10 Best Lawyer Time Tracking Software Tools for Billable Work",
     "seo_title": "10 Best Lawyer Time Tracking Software Tools for 2026",
@@ -614,6 +758,11 @@
     {
       "statement": "TimeSolv supports LEDES 1998B, 1998BI, and UTBMS task codes.",
       "source_url": "https://www.timesolv.com/billing-invoicing-features/invoicing/",
+      "verified": true
+    },
+    {
+      "statement": "Sixminute says no other role, including an administrator, can see another person's drafts.",
+      "source_url": "https://sixminute.ai/",
       "verified": true
     }
   ],

@@ -94,6 +94,10 @@
      "Choosing Legal Software"
     ],
     [
+     "time",
+     "Time Tracking and Draft Entries"
+    ],
+    [
      "ai",
      "AI in Legal Work"
     ],
@@ -2136,6 +2140,350 @@
    ],
    "featured": false,
    "subtopic": "business"
+  },
+  {
+   "id": "which-time-trackers-keep-drafts-private",
+   "topic": "technology",
+   "q": "Which lawyer time trackers keep draft entries private until submission?",
+   "aliases": "private draft time entries timekeeper visibility",
+   "blocks": [
+    [
+     "p",
+     "WiseTime and Sixminute both say unposted drafts stay with the individual timekeeper. WiseTime says the timeline \"cannot be seen by anyone, not even managers or administrators,\" and Sixminute says no other role, including an administrator, can see another person's drafts."
+    ],
+    [
+     "p",
+     "Smokeball and MyCase help pages don't say who can view suggested entries before they're saved. Compare [draft visibility in lawyer time tracking tools](/legal-tech/best-lawyer-time-tracking-software/) before enabling automated capture."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime privacy FAQs",
+     "url": "https://wisetime.com/help/faqs-troubleshooting/privacy-faqs/"
+    },
+    {
+     "label": "Sixminute",
+     "url": "https://sixminute.ai/"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "can-administrators-see-raw-activity",
+   "topic": "technology",
+   "q": "Can an administrator see a lawyer's raw captured activity?",
+   "aliases": "admin manager raw activity timeline monitoring",
+   "blocks": [
+    [
+     "p",
+     "It depends on the product, so ask for the answer in writing. WiseTime says managers can only view team time after members deliberately post it, and that it is not a tool to monitor employees."
+    ],
+    [
+     "p",
+     "Sixminute says time entries stay private until the lawyer reviews and releases them. For products whose help pages are silent, run the [six-minute draft test](/legal-tech/best-lawyer-time-tracking-software/) with a billing administrator's login."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime privacy FAQs",
+     "url": "https://wisetime.com/help/faqs-troubleshooting/privacy-faqs/"
+    },
+    {
+     "label": "Sixminute",
+     "url": "https://sixminute.ai/"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "what-do-time-trackers-capture",
+   "topic": "technology",
+   "q": "Do lawyer time trackers record window titles, URLs, or screenshots?",
+   "aliases": "window titles urls screenshots keystrokes captured",
+   "blocks": [
+    [
+     "p",
+     "WiseTime says it sees only the window title, never content, and users choose whether to record the website URL alongside it. Sixminute says it does not record screens or individual keystrokes."
+    ],
+    [
+     "p",
+     "Platform-based tools, compared in our [time tracking software guide](/legal-tech/best-lawyer-time-tracking-software/), capture actions inside their own software instead. Smokeball AutoTime tracks items such as documents, emails, and tasks, and MyCase Smart Time Finder logs actions such as calls, notes, and uploaded documents."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime privacy FAQs",
+     "url": "https://wisetime.com/help/faqs-troubleshooting/privacy-faqs/"
+    },
+    {
+     "label": "Sixminute",
+     "url": "https://sixminute.ai/"
+    },
+    {
+     "label": "Smokeball AutoTime Basics",
+     "url": "https://support.smokeball.com/hc/en-us/articles/5860708227863-AutoTime-Basics"
+    },
+    {
+     "label": "MyCase Smart Time Finder",
+     "url": "https://supportcenter.mycase.com/en/articles/9369957-smart-time-finder"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "can-lawyers-exclude-apps-from-tracking",
+   "topic": "technology",
+   "q": "Can a lawyer exclude apps or websites from automatic time tracking?",
+   "aliases": "exclude applications websites personal activity exclusion rules",
+   "blocks": [
+    [
+     "p",
+     "WiseTime lets users exclude an application or a website URL, and filter window titles by keyword. Smokeball lets users exclude a pending entry from the next AutoTime run, and MyCase lets users hide Smart Time Finder activities that aren't billable."
+    ],
+    [
+     "p",
+     "These controls work at different levels, so check whether an exclusion stops capture or only hides the result. Our [time tracking comparison](/legal-tech/best-lawyer-time-tracking-software/) lists each tool's documented controls."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime exclusion rules",
+     "url": "https://wisetime.com/help/your-personal-settings/your-exclusion-rules/"
+    },
+    {
+     "label": "Smokeball: edit pending entries",
+     "url": "https://support.smokeball.com/hc/en-us/articles/5860817836695-Edit-Pending-and-Previous-Entries-in-AutoTime"
+    },
+    {
+     "label": "MyCase Smart Time Finder",
+     "url": "https://supportcenter.mycase.com/en/articles/9369957-smart-time-finder"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "what-happens-when-a-draft-is-deleted",
+   "topic": "technology",
+   "q": "What happens to captured activity when a draft entry is deleted?",
+   "aliases": "delete draft trash activity record",
+   "blocks": [
+    [
+     "p",
+     "In WiseTime, a first delete disables the time so it can be restored, and emptying the trash removes it for good. Smokeball says edits to an AutoTime entry are not reflected in Activity, and deleting a time entry in Smokeball Desktop is permanent."
+    ],
+    [
+     "p",
+     "Ask each vendor whether deleting an entry also deletes the raw activity behind it, and use the [draft entry table](/legal-tech/best-lawyer-time-tracking-software/) to compare answers."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime tagging and posting FAQs",
+     "url": "https://wisetime.com/help/faqs-troubleshooting/tagging-posting-faqs/"
+    },
+    {
+     "label": "Smokeball AutoTime Basics",
+     "url": "https://support.smokeball.com/hc/en-us/articles/5860708227863-AutoTime-Basics"
+    },
+    {
+     "label": "Smokeball: edit time entries in Desktop",
+     "url": "https://support.smokeball.com/hc/en-us/articles/15456895867415-Edit-Time-Entries-in-Smokeball-Desktop"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "can-billed-time-entries-be-edited",
+   "topic": "technology",
+   "q": "Can a time entry be edited after it is added to an invoice?",
+   "aliases": "edit delete invoiced billed time entry locked",
+   "blocks": [
+    [
+     "p",
+     "Often not. MyCase says an entry already added to an invoice cannot be edited or deleted, and Smokeball says you cannot delete an entry associated with a finalized invoice."
+    ],
+    [
+     "p",
+     "Plan corrections before invoicing, or learn the credit and write-down process in your [legal billing software](/legal-tech/best-legal-billing-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "MyCase: edit or delete a time entry",
+     "url": "https://supportcenter.mycase.com/en/articles/9369954-how-do-i-edit-or-delete-a-time-or-expense-entry"
+    },
+    {
+     "label": "Smokeball: edit time entries in Desktop",
+     "url": "https://support.smokeball.com/hc/en-us/articles/15456895867415-Edit-Time-Entries-in-Smokeball-Desktop"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "how-do-time-trackers-prevent-duplicates",
+   "topic": "technology",
+   "q": "How do time trackers prevent duplicate entries?",
+   "aliases": "duplicate entries double billing timer",
+   "blocks": [
+    [
+     "p",
+     "MyCase says Smart Time Finder prompts you to review existing entries for the same day and case before creating a new one, to prevent double-billing an activity. Many vendors don't document duplicate checks, so test a timer and a captured entry for the same task in a trial. Our [lawyer time tracking software comparison](/legal-tech/best-lawyer-time-tracking-software/) covers timers and finders."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "MyCase Smart Time Finder",
+     "url": "https://supportcenter.mycase.com/en/articles/9369957-smart-time-finder"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "can-posted-time-be-withdrawn",
+   "topic": "technology",
+   "q": "Can a lawyer take back time after posting it?",
+   "aliases": "unpost withdraw posted time handover",
+   "blocks": [
+    [
+     "p",
+     "Not in WiseTime. Its help pages say posted time cannot be unposted, that posting is a one-way handover to the team, and that it cannot retrieve or delete time already sent to a connected practice management system."
+    ],
+    [
+     "p",
+     "Review the matter and narrative before posting, since the [practice management software](/legal-tech/legal-practice-management-software/) holds the record after that."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime tagging and posting FAQs",
+     "url": "https://wisetime.com/help/faqs-troubleshooting/tagging-posting-faqs/"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "how-long-is-captured-activity-kept",
+   "topic": "technology",
+   "q": "How long do automatic time trackers keep raw activity?",
+   "aliases": "retention period activity data kept",
+   "blocks": [
+    [
+     "p",
+     "WiseTime lets each user set a retention period and deletes anything older, covering posted and unposted activity. Its pricing page lists retention of up to 12 months on Professional and up to two years on Enterprise."
+    ],
+    [
+     "p",
+     "Sixminute says retention depends on the type of information and the arrangement agreed with each firm. Smokeball's AutoTime history view shows the past 31 days of runs, and our [time tracking guide](/legal-tech/best-lawyer-time-tracking-software/) compares these settings."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime personal data retention",
+     "url": "https://wisetime.com/help/your-personal-settings/personal-data-retention/"
+    },
+    {
+     "label": "WiseTime pricing",
+     "url": "https://wisetime.com/pricing/"
+    },
+    {
+     "label": "Sixminute",
+     "url": "https://sixminute.ai/"
+    },
+    {
+     "label": "Smokeball AutoTime history",
+     "url": "https://support.smokeball.com/hc/en-us/articles/5862800969239-AutoTime-History-Preview-Manual-Entry"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "what-data-remains-when-a-timekeeper-leaves",
+   "topic": "technology",
+   "q": "What happens to a timekeeper's data when they leave the firm?",
+   "aliases": "departing user right to be forgotten anonymized",
+   "blocks": [
+    [
+     "p",
+     "WiseTime says a departing user can request the right to be forgotten, which anonymizes their personal data. The time they already posted still counts in team reports."
+    ],
+    [
+     "p",
+     "Ask other vendors in writing what happens to unposted drafts and raw activity when a user is removed, before you [choose a time tracker](/legal-tech/best-lawyer-time-tracking-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime privacy by design",
+     "url": "https://wisetime.com/privacy-by-design/"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "which-time-tracking-features-cost-extra",
+   "topic": "technology",
+   "q": "Which time tracking features need a higher plan?",
+   "aliases": "plan tier add-on license sso api",
+   "blocks": [
+    [
+     "p",
+     "WiseTime's Professional plan needs at least five users, and Enterprise adds single sign-on, API access, and on-premises connection options. MyCase says bulk adding time entries is only available on its Pro and Advanced tiers."
+    ],
+    [
+     "p",
+     "Get the license list in writing, and compare published plans in our [time tracking software guide](/legal-tech/best-lawyer-time-tracking-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime pricing",
+     "url": "https://wisetime.com/pricing/"
+    },
+    {
+     "label": "MyCase time tracking",
+     "url": "https://supportcenter.mycase.com/en/articles/9369960-time-tracking"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "are-captured-entries-billed-automatically",
+   "topic": "technology",
+   "q": "Are automatically captured time entries billed automatically?",
+   "aliases": "automatic billing autotime review before invoice",
+   "blocks": [
+    [
+     "p",
+     "Not in the products we checked. Smokeball says AutoTime entries are not automatically billed, WiseTime requires users to post time, and Sixminute says entries stay private until the lawyer releases them. A lawyer should still confirm the matter, duration, and narrative before the entry reaches [legal billing software](/legal-tech/best-legal-billing-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Smokeball AutoTime Basics",
+     "url": "https://support.smokeball.com/hc/en-us/articles/5860708227863-AutoTime-Basics"
+    },
+    {
+     "label": "WiseTime privacy FAQs",
+     "url": "https://wisetime.com/help/faqs-troubleshooting/privacy-faqs/"
+    },
+    {
+     "label": "Sixminute",
+     "url": "https://sixminute.ai/"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
   }
  ]
 }

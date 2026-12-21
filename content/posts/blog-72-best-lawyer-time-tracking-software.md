@@ -17,7 +17,7 @@ image: /assets/images/posts/best-lawyer-time-tracking-software/featured-lawyer-r
 image_alt: Lawyer at an office desk reviewing a timeline of email, document, meeting, and call entries with check boxes on a monitor
 author: Darlene Aberin
 published: 2026-11-06
-modified: 2026-12-19
+modified: 2026-12-21
 ---
 
 # 10 Best Lawyer Time Tracking Software Tools for Billable Work
@@ -33,7 +33,7 @@ We checked product facts and prices against official vendor pages on November 5,
 - **Capture Methods Solve Different Problems:** Passive capture finds forgotten desktop work, while timers and prompts depend on habit.
 - **Private Until Posted:** Raw activity should stay with the lawyer until they review it and choose what to post.
 - **Recovered Isn't Billable:** A minute the software finds still needs a matter, a narrative, and a billing decision.
-- **Test the Edge Cases:** Corrections, duplicates, mobile entries, rate changes, and exports matter more than a clean demo.
+- **Test the Edge Cases:** Corrections, duplicates, and exports matter more than a clean demo.
 
 ## Quick Comparison
 
@@ -54,41 +54,29 @@ The table compares the ten tools on capture method, billing link, and the publis
 
 ## How We Evaluated the Tools
 
-Search results often call every billing platform a time tracker. This list of lawyer time tracking software focuses on the capture step: how a lawyer spots work, assigns it to a matter, writes a usable narrative, and approves the entry.
+This list of lawyer time tracking software focuses on the capture step: how a lawyer spots work, assigns it to a matter, writes a usable narrative, and approves the entry.
 
 We checked official pages for passive capture, timers, prompts, mobile entry, privacy, review steps, billing links, LEDES or UTBMS support, and price. We left out general employee-monitoring tools, because legal timekeeping needs matter context and careful handling of client information.
 
 ## Passive Capture, Timers, and Prompts
 
-Lawyer time tracking software records time in one of three ways. Knowing which gap you have tells you which group to shortlist.
-
-### Timers
-
-A timer works when the lawyer remembers to start and stop it. It gives exact control, but it fails on busy days with constant interruptions.
-
-### Prompts and Finders
-
-A prompt or finder flags activity inside the software, such as a saved note or a sent email, that may need an entry. It catches some misses without watching the whole desktop.
-
-### Passive Capture
-
-Passive tools record application activity in the background and show a timeline for review. They catch the most, so firms need firm rules on who sees the data and how long it stays.
+Lawyer time tracking software records time in one of three ways. A timer works only when the lawyer remembers to start it. A prompt or finder flags activity inside the software, such as a saved note. Passive tools record application activity in the background for review, so their access rules matter most.
 
 ## 1. WiseTime: Best for Private Passive Desktop Capture
 
 WiseTime records activity on Windows, Mac, and Linux and places it in a private timeline. Its pricing page says users can review, add, delete, or write narratives before sharing time, and can set rules to keep private tasks out.
 
-The entry plan needs at least five users and keeps data for up to 12 months. A larger tier keeps data for up to two years and starts at 50 users. The page also lists an Outlook add-in and an iPhone and iPad app. We couldn't find a price in the page text, so ask WiseTime for a written quote.
+The entry plan needs at least five users and keeps data for up to 12 months. A larger tier keeps data for up to two years and starts at 50 users. The page text shows no price, so ask for a quote.
 
 ![WiseTime pricing page headed Legal Time Tracking Pricing, introducing two plans for legal time tracking](/assets/images/posts/best-lawyer-time-tracking-software/wisetime-screenshot-1600.jpg "WiseTime pricing page, captured November 2026.")
 
 **Best fit:** Firms that lose time across email, research, drafting, and other desktop work.
 
-**Test:** Record a day with client work, admin, personal tasks, and two similar matters. Then confirm what was excluded and who could see the unposted timeline.
+**Test:** Record a day with client work, admin, and personal tasks, then confirm what was excluded.
 
 ## 2. Smokeball AutoTime: Best for Automatic Capture Inside Smokeball
 
-AutoTime builds entries from work done in Smokeball, such as documents, email, and matter tasks. Smokeball's [AutoTime support article](https://support.smokeball.com/hc/en-us/articles/5860708227863-AutoTime-Basics) says entries are not billed automatically. Users can edit the date, description, duration, rate, and amount before an invoice goes out.
+AutoTime builds entries from work done in Smokeball, such as documents, email, and matter tasks. Smokeball's [AutoTime support article](https://support.smokeball.com/hc/en-us/articles/5860708227863-AutoTime-Basics) says entries are not billed automatically. Users can edit the description, duration, rate, and amount before invoicing.
 
 Smokeball's pricing page says AutoTime is included in the Prosper+ plan, and Grow users can buy it as an add-on. Prices are by quote.
 
@@ -100,7 +88,7 @@ Smokeball's pricing page says AutoTime is included in the Prosper+ plan, and Gro
 
 ## 3. MyCase: Best Mix of Timers and Missed-Time Review
 
-MyCase Basic costs $50 per user per month on yearly billing, or $60 month to month. The [MyCase time tracking page](https://www.mycase.com/features/law-firm-time-tracking-software/) says users can run up to three timers at once as they move between cases.
+MyCase Basic costs $50 per user per month on yearly billing, or $60 month to month. The [MyCase time tracking page](https://www.mycase.com/features/law-firm-time-tracking-software/) says users can run up to three timers at once.
 
 The same page describes Smart Time Finder, which tracks activity inside MyCase to flag billable time you forgot to enter. The page says Smart Time Finder sits in higher tiers.
 
@@ -112,13 +100,13 @@ The same page describes Smart Time Finder, which tracks activity inside MyCase t
 
 ## 4. Clio: Best Broad Practice Management Workflow
 
-Clio's pricing page shows its Starter plan from $49 per user per month. Its higher Core, Signature, and Elite plans list prices on request. Time entries, billing, payments, and matter records sit in one system.
+Clio's pricing page shows its Starter plan from $49 per user per month. Higher plans list prices on request. Time entries, billing, payments, and matter records sit in one system.
 
 ![Clio Manage pricing page with Starter marked starting at $49 per user, and Core, Signature, and Elite each showing a Get pricing button](/assets/images/posts/legal-practice-management-software/clio-screenshot-1600.jpg "Clio pricing page, captured November 2026.")
 
 **Best fit:** Firms that want time, matters, invoices, and payments in one place.
 
-**Test:** Enter time on desktop and mobile, change the billing status, revise a narrative, and trace the entry into a draft bill.
+**Test:** Enter time on mobile, revise a narrative, and trace it into a draft bill.
 
 ## 5. Sixminute: Best for Passive Capture With Private Drafts
 
@@ -215,18 +203,21 @@ Match lawyer time tracking software to the way your time slips away.
 - **Billing Controls:** Choose TimeSolv or Bill4Time for specialist e-billing and clear tiers.
 - **Accounting Fit:** Choose LeanLaw when QuickBooks Online stays your books.
 
-Clio, PracticePanther, and Rocket Matter suit firms that want broad practice management with timekeeping built in. After capture comes invoicing, which our [comparison of legal billing software](/legal-tech/best-legal-billing-software/) covers in detail. For wider adoption trends, see the [legal technology statistics](/legal-tech/legal-technology-statistics/) we track across firms.
+Clio, PracticePanther, and Rocket Matter suit firms that want broad practice management with timekeeping built in. After approval, [legal billing software](/legal-tech/best-legal-billing-software/) determines how the entry moves into an invoice. For adoption trends, see these [legal technology statistics](/legal-tech/legal-technology-statistics/).
 
-## Questions to Ask Before Buying
+## Who Can See a Draft Entry
 
-Bring these questions to every demo of lawyer time tracking software and ask for written answers.
+With lawyer time tracking software, ask who can read an entry before release. This table shows what four vendors' help pages say as of December 21, 2026. It is desk research, not a hands-on test.
 
-1. What activity is captured, and what is deliberately left out?
-2. Who can see raw activity before the lawyer posts it?
-3. Can users edit duration, matter, narrative, and billing status?
-4. How does the system stop duplicate entries across integrations?
-5. Can the firm export raw, approved, billed, and written-down time?
-6. Which licenses, add-ons, and setup fees change the total cost?
+| Control | WiseTime | Sixminute | Smokeball AutoTime | MyCase Smart Time Finder |
+|---|---|---|---|---|
+| Who sees drafts | User only, not admins | Timekeeper only, not admins | Not documented | Not documented |
+| What feeds a draft | Window titles, URLs optional | No screens or keystrokes | Smokeball emails, documents, calls | MyCase calls, notes, uploads |
+| Leaving work out | App and URL exclusions | Not documented | Exclude a pending entry | Hide an activity |
+| After release | Posting is one-way | Entries belong to the firm | Not billed automatically | Locked once on an invoice |
+| Raw data kept | Up to 12 or 24 months by plan | Set with each firm | 31 days of run history | Not documented |
+
+**Run a six-minute test:** In a demo of lawyer time tracking software, create a fictional matter and a six-minute draft. Open it as the lawyer, then as a billing administrator. Release it, then try to move, edit, delete, and export it. No vendor here documents moving a released entry or its edit history, so ask in writing. Treat demo results as vendor claims until your trial confirms them.
 
 ## Frequently Asked Questions
 
