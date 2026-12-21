@@ -16,6 +16,10 @@
     [
      "fees",
      "Fees and Retainers"
+    ],
+    [
+     "trust",
+     "Trust Accounts and Ownership"
     ]
    ]
   },
@@ -155,6 +159,10 @@
     [
      "court",
      "Court Processes"
+    ],
+    [
+     "discovery",
+     "Discovery"
     ],
     [
      "business",
@@ -2484,6 +2492,380 @@
    ],
    "featured": false,
    "subtopic": "time"
+  },
+  {
+   "id": "can-a-flat-fee-go-into-an-operating-account",
+   "topic": "law-firms",
+   "subtopic": "fees",
+   "q": "Can a lawyer put a flat fee straight into the operating account?",
+   "aliases": "flat fee advance deposit operating account trust california",
+   "blocks": [
+    [
+     "p",
+     "In California, yes, but only with written disclosures. California Rule 1.15(b) lets a lawyer deposit a flat fee paid in advance into the firm's operating account if the client is told in writing two things."
+    ],
+    [
+     "ul",
+     [
+      "**Trust option:** the client can require the fee to stay in a trust account until it is earned.",
+      "**Refund right:** the client gets back any unearned part if the work ends early or is not finished."
+     ]
+    ],
+    [
+     "p",
+     "If the flat fee is over $1,000, the client must also sign a writing that agrees to the operating-account deposit. Other states set their own rules, so check yours. See how flat fees and advances differ in this explainer on the [retainer fee](/law-firms/retainer-fee/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 1.15",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.15.pdf"
+    }
+   ]
+  },
+  {
+   "id": "what-is-a-client-trust-account",
+   "topic": "law-firms",
+   "subtopic": "trust",
+   "q": "What is a client trust account?",
+   "aliases": "iolta trust account client funds law firm commingling",
+   "blocks": [
+    [
+     "p",
+     "A client trust account is a separate bank account for money a lawyer holds for someone else. In California, Rule 1.15(a) says client funds, including advances for fees, costs, and expenses, go into an account labeled \"Trust Account\" or similar words."
+    ],
+    [
+     "ul",
+     [
+      "**No mixing:** the firm's own money stays out, except enough to pay bank charges.",
+      "**Shared funds:** the firm's share must be withdrawn at the earliest reasonable time once it becomes fixed.",
+      "**Disputes:** a disputed portion stays in trust until the dispute is resolved."
+     ]
+    ],
+    [
+     "p",
+     "Software can track each client's balance. Compare options in [trust accounting software for lawyers](/legal-tech/trust-accounting-software-for-lawyers/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 1.15",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.15.pdf"
+    }
+   ]
+  },
+  {
+   "id": "how-long-must-lawyers-keep-trust-records",
+   "topic": "law-firms",
+   "subtopic": "trust",
+   "q": "How long must lawyers keep trust account records?",
+   "aliases": "trust records retention five years california rule 1.15",
+   "blocks": [
+    [
+     "p",
+     "In California, at least five years. Rule 1.15(d)(5) requires lawyers to keep records of all funds and property held under the rule for no less than five years after the final distribution of those funds or property."
+    ],
+    [
+     "p",
+     "The same rule requires complete records of client funds and a prompt written accounting to the client. Other states set their own periods. Tools that keep a ledger for each client are compared in [trust accounting software for lawyers](/legal-tech/trust-accounting-software-for-lawyers/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 1.15",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.15.pdf"
+    }
+   ]
+  },
+  {
+   "id": "how-fast-must-a-lawyer-report-client-funds",
+   "topic": "law-firms",
+   "subtopic": "trust",
+   "q": "How quickly must a lawyer tell a client that money arrived?",
+   "aliases": "client funds notice 14 days settlement check received",
+   "blocks": [
+    [
+     "p",
+     "In California, within 14 days, absent good cause. Rule 1.15(d)(1) requires a lawyer to notify the client, or another person with an interest, no later than 14 days after receiving funds, securities, or other property."
+    ],
+    [
+     "p",
+     "The lawyer must also promptly distribute undisputed funds the client is entitled to receive. For how settlement money is split under a contingency agreement, try the [contingency fee calculator](/tools/contingency-fee-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 1.15",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.15.pdf"
+    }
+   ]
+  },
+  {
+   "id": "can-nonlawyers-own-a-law-firm",
+   "topic": "law-firms",
+   "subtopic": "trust",
+   "q": "Can nonlawyers own a law firm?",
+   "aliases": "nonlawyer ownership alternative business structure arizona abs rule 5.4",
+   "blocks": [
+    [
+     "p",
+     "In most places, no. Arizona is an exception. California Rule 5.4(b) bars a lawyer from forming a partnership or other organization with a nonlawyer if any of its activities are the practice of law."
+    ],
+    [
+     "p",
+     "Arizona eliminated its Rule 5.4 and licenses Alternative Business Structures. Its rules took effect January 1, 2021."
+    ],
+    [
+     "ul",
+     [
+      "**Ownership:** nonlawyers may own, manage, or make decisions in an Arizona ABS.",
+      "**Compliance lawyer:** each ABS must appoint at least one Arizona-licensed lawyer to that role.",
+      "**Licensing:** the Arizona Supreme Court grants or denies each application."
+     ]
+    ],
+    [
+     "p",
+     "For how owners and lawyers are paid inside a traditional firm, see these [law firm compensation models](/law-firms/law-firm-compensation-models/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 5.4",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_5.4.pdf"
+    },
+    {
+     "label": "Arizona Supreme Court: Alternative Business Structures",
+     "url": "https://www.azcourts.gov/cld/Alternative-Business-Structure"
+    }
+   ]
+  },
+  {
+   "id": "can-lawyers-share-fees-with-nonlawyers",
+   "topic": "law-firms",
+   "subtopic": "trust",
+   "q": "Can lawyers share fees with nonlawyers?",
+   "aliases": "fee sharing nonlawyer bonus profit sharing staff rule 5.4",
+   "blocks": [
+    [
+     "p",
+     "Generally no, with listed exceptions. California Rule 5.4(a) bars sharing legal fees, directly or indirectly, with a nonlawyer."
+    ],
+    [
+     "ul",
+     [
+      "**Staff plans:** a firm may include nonlawyer employees in a compensation or retirement plan, even one based on profit sharing.",
+      "**Death of a lawyer:** payments over a reasonable period to a lawyer's estate are allowed.",
+      "**Referral services:** fees to a lawyer referral service that meets State Bar standards are allowed."
+     ]
+    ],
+    [
+     "p",
+     "See how firms structure pay for lawyers and staff in [law firm compensation models](/law-firms/law-firm-compensation-models/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 5.4",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_5.4.pdf"
+    }
+   ]
+  },
+  {
+   "id": "how-long-to-answer-a-federal-complaint",
+   "topic": "process",
+   "subtopic": "court",
+   "q": "How long do you have to answer a federal complaint?",
+   "aliases": "answer complaint 21 days 60 days waiver rule 12",
+   "blocks": [
+    [
+     "p",
+     "Usually 21 days after you are served with the summons and complaint, under Federal Rule of Civil Procedure 12(a)(1)(A)."
+    ],
+    [
+     "ul",
+     [
+      "**Waived service:** 60 days after the waiver request was sent, if you timely waived service under Rule 4(d).",
+      "**Counterclaims:** an answer to a counterclaim or crossclaim is due 21 days after service of that pleading."
+     ]
+    ],
+    [
+     "p",
+     "State courts set their own deadlines. Count the days with the [legal deadline calculator](/tools/legal-deadline-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 12 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_12"
+    }
+   ]
+  },
+  {
+   "id": "what-is-discovery",
+   "topic": "process",
+   "subtopic": "discovery",
+   "q": "What is discovery in a lawsuit?",
+   "aliases": "discovery civil litigation scope initial disclosures rule 26",
+   "blocks": [
+    [
+     "p",
+     "Discovery is the stage where each side gets evidence from the other. In federal court, Rule 26(b)(1) allows discovery of any nonprivileged matter relevant to a claim or defense and proportional to the needs of the case."
+    ],
+    [
+     "p",
+     "Most parties must first make initial disclosures under Rule 26(a)(1)(A):"
+    ],
+    [
+     "ul",
+     [
+      "People likely to have discoverable information.",
+      "Documents and electronically stored information they may use.",
+      "A computation of each category of damages claimed.",
+      "Any insurance agreement that may cover a judgment."
+     ]
+    ],
+    [
+     "p",
+     "Firms often use software to review electronic documents. Compare tools in [ediscovery software](/legal-tech/best-ediscovery-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 26 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_26"
+    }
+   ]
+  },
+  {
+   "id": "how-long-can-a-deposition-last",
+   "topic": "process",
+   "subtopic": "discovery",
+   "q": "How long can a deposition last?",
+   "aliases": "deposition time limit 7 hours 10 depositions rule 30",
+   "blocks": [
+    [
+     "p",
+     "In federal court, one day of seven hours, unless the parties stipulate or the court orders otherwise. That limit is in Rule 30(d)(1)."
+    ],
+    [
+     "p",
+     "Each side also generally needs agreement or court permission to take more than 10 depositions under Rule 30(a)(2)(A)(i). Track deposition dates with [legal calendaring software](/legal-tech/best-legal-calendaring-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 30 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_30"
+    }
+   ]
+  },
+  {
+   "id": "how-many-interrogatories-can-you-serve",
+   "topic": "process",
+   "subtopic": "discovery",
+   "q": "How many interrogatories can you serve?",
+   "aliases": "interrogatories limit 25 subparts rule 33",
+   "blocks": [
+    [
+     "p",
+     "In federal court, no more than 25 written interrogatories on any other party, including all discrete subparts, unless the parties stipulate or the court allows more. The limit is in Rule 33(a)(1)."
+    ],
+    [
+     "p",
+     "The responding party must serve answers and objections within 30 days. Calculate the due date with the [legal deadline calculator](/tools/legal-deadline-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 33 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_33"
+    }
+   ]
+  },
+  {
+   "id": "how-long-to-respond-to-discovery-requests",
+   "topic": "process",
+   "subtopic": "discovery",
+   "q": "How long do you have to respond to discovery requests?",
+   "aliases": "discovery response deadline 30 days document requests interrogatories admissions",
+   "blocks": [
+    [
+     "p",
+     "In federal court, generally 30 days after being served, for the three most common written requests."
+    ],
+    [
+     "ul",
+     [
+      "**Interrogatories:** answers and objections within 30 days (Rule 33(b)(2)).",
+      "**Document requests:** a written response within 30 days (Rule 34(b)(2)(A)).",
+      "**Requests for admission:** a written answer or objection within 30 days (Rule 36(a)(3))."
+     ]
+    ],
+    [
+     "p",
+     "Parties can agree to, or a court can order, different times. Count from the service date with the [legal deadline calculator](/tools/legal-deadline-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 33 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_33"
+    },
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 34 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_34"
+    },
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 36 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_36"
+    }
+   ]
+  },
+  {
+   "id": "what-if-you-miss-a-request-for-admission",
+   "topic": "process",
+   "subtopic": "discovery",
+   "q": "What happens if you miss a request for admission deadline?",
+   "aliases": "request for admission deemed admitted rule 36 missed deadline",
+   "blocks": [
+    [
+     "p",
+     "In federal court, the matter is admitted. Rule 36(a)(3) says a matter is admitted unless, within 30 days after being served, the party serves a written answer or objection."
+    ],
+    [
+     "p",
+     "That can decide facts in the case, so calendar these dates as soon as requests arrive. [Legal docketing software](/legal-tech/legal-docketing-software/) can track them."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 36 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_36"
+    }
+   ]
+  },
+  {
+   "id": "what-is-the-federal-catch-all-statute-of-limitations",
+   "topic": "process",
+   "subtopic": "court",
+   "q": "What is the default federal statute of limitations?",
+   "aliases": "statute of limitations federal four years 28 usc 1658",
+   "blocks": [
+    [
+     "p",
+     "Four years, for many claims. Under 28 U.S.C. 1658(a), unless another law says otherwise, a civil action under a federal law enacted after that section may not be started more than four years after the cause of action accrues."
+    ],
+    [
+     "p",
+     "Many statutes set their own periods, and state claims follow state law. Track filing dates with the [legal deadline calculator](/tools/legal-deadline-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "28 U.S.C. 1658 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/uscode/text/28/1658"
+    }
+   ]
   }
  ]
 }
