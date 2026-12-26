@@ -6,6 +6,7 @@
     <button type="button" role="tab" id="bhc-tab-time" aria-controls="bhc-panel-time" aria-selected="true">{{icon:clock-hour-4}}Time Entry</button>
     <button type="button" role="tab" id="bhc-tab-target" aria-controls="bhc-panel-target" aria-selected="false" tabindex="-1">{{icon:target-arrow}}Target Planner</button>
     <button type="button" role="tab" id="bhc-tab-metrics" aria-controls="bhc-panel-metrics" aria-selected="false" tabindex="-1">{{icon:chart-pie}}Law Firm Metrics</button>
+    <button type="button" role="tab" id="bhc-tab-revenue" aria-controls="bhc-panel-revenue" aria-selected="false" tabindex="-1">{{icon:building-bank}}Firm Revenue</button>
     <button type="button" role="tab" id="bhc-tab-chart" aria-controls="bhc-panel-chart" aria-selected="false" tabindex="-1">{{icon:table}}Increment Chart</button>
   </div>
 
@@ -88,6 +89,28 @@
       <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="reset">{{icon:arrow-back-up}}Reset</button></div>
     </form>
     <div class="bhc-result" aria-labelledby="bhc-metrics-result-h"><h3 id="bhc-metrics-result-h" tabindex="-1">{{icon:sparkles}}Result</h3><div class="bhc-out" data-out></div>
+      <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy results</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button><button type="button" data-action="share">{{icon:share}}Share calculation</button></div></div>
+  </div>
+
+  <div class="bhc-panel" role="tabpanel" id="bhc-panel-revenue" aria-labelledby="bhc-tab-revenue" data-tool="revenue" hidden>
+    <form class="bhc-form" novalidate>
+      <div class="bhc-row">
+        <div class="bhc-field"><label for="bhc-att">Number of attorneys</label><input id="bhc-att" name="att" inputmode="numeric" value="5" aria-describedby="bhc-att-err"><p class="bhc-err" id="bhc-att-err"></p></div>
+        <div class="bhc-field"><label for="bhc-rrate">Average hourly billing rate</label><input id="bhc-rrate" name="rate" inputmode="decimal" aria-describedby="bhc-rrate-err"><p class="bhc-err" id="bhc-rrate-err"></p></div>
+      </div>
+      <div class="bhc-row">
+        <div class="bhc-field"><label for="bhc-whours">Available working hours per attorney per week</label><input id="bhc-whours" name="whours" inputmode="decimal" value="40" aria-describedby="bhc-whours-err"><p class="bhc-err" id="bhc-whours-err"></p></div>
+        <div class="bhc-field"><label for="bhc-rweeks">Working weeks per year</label><input id="bhc-rweeks" name="weeks" inputmode="numeric" value="48" aria-describedby="bhc-rweeks-err"><p class="bhc-err" id="bhc-rweeks-err"></p></div>
+      </div>
+      <div class="bhc-field"><label for="bhc-util">Billable utilization rate (%)</label><input id="bhc-util" name="util" inputmode="decimal" aria-describedby="bhc-util-err"><p class="bhc-err" id="bhc-util-err"></p></div>
+      <div class="bhc-row">
+        <div class="bhc-field"><label for="bhc-rreal">Realization rate (%)</label><input id="bhc-rreal" name="realization" inputmode="decimal" value="100" aria-describedby="bhc-rreal-err"><p class="bhc-err" id="bhc-rreal-err"></p></div>
+        <div class="bhc-field"><label for="bhc-rcoll">Collection rate (%)</label><input id="bhc-rcoll" name="collection" inputmode="decimal" value="100" aria-describedby="bhc-rcoll-err"><p class="bhc-err" id="bhc-rcoll-err"></p></div>
+      </div>
+      <p class="bhc-note">Illustrative business planning estimate. Every figure comes from the assumptions you enter; it is not a forecast or a benchmark.</p>
+      <div class="bhc-actions"><button type="submit" class="bhc-primary">{{icon:calculator}}Calculate</button><button type="button" data-action="example">{{icon:sparkles}}Use example</button><button type="button" data-action="reset">{{icon:arrow-back-up}}Reset</button></div>
+    </form>
+    <div class="bhc-result" aria-labelledby="bhc-revenue-result-h"><h3 id="bhc-revenue-result-h" tabindex="-1">{{icon:sparkles}}Result</h3><div class="bhc-out" data-out></div>
       <div class="bhc-actions bhc-share"><button type="button" data-action="copy">{{icon:copy}}Copy results</button><button type="button" data-action="print">{{icon:printer}}Print / Save as PDF</button><button type="button" data-action="share">{{icon:share}}Share calculation</button></div></div>
   </div>
 

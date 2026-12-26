@@ -4,12 +4,13 @@
 export const LIMITS = {
   minutes: [0, 1440], hours: [0, 24], breakMinutes: [0, 1440], customIncrement: [1, 60], rate: [0, 10000],
   annualTarget: [1, 4000], completedHours: [0, 4000], workingWeeks: [1, 52], completedWeeks: [0, 52], workdaysPerWeek: [1, 7],
-  totalWorkHours: [0, 10000], billableHours: [0, 10000], percent: [0, 100]
+  totalWorkHours: [0, 10000], billableHours: [0, 10000], percent: [0, 100],
+  attorneys: [1, 5000], weeklyHours: [1, 100]
 };
 export const INCREMENTS = [0, 6, 10, 15, 30];
 export const ROUNDING = ['exact', 'up', 'nearest', 'down'];
 export const CURRENCIES = ['USD', 'CAD', 'GBP', 'EUR', 'AUD'];
-export const TOOLS = ['time', 'target', 'metrics', 'chart'];
+export const TOOLS = ['time', 'target', 'metrics', 'revenue', 'chart'];
 
 // Reads a typed or pasted value. Commas are accepted as thousands separators; anything else non-numeric is rejected.
 export function parseNumber(value) {
@@ -102,6 +103,32 @@ export function calculateFirmMetrics({ totalWorkHours, billableHours, hourlyRate
   return result;
 }
 
+// Firm revenue planner: an illustrative annual estimate for a group of timekeepers. Every input is the user's own
+// assumption. Available hours = weekly hours × working weeks; billable hours = available hours × utilization.
+// The scenario table repeats the calculation at other utilization rates with everything else held constant.
+export function calculateFirmRevenue({ attorneys, hourlyRate, weeklyHours, workingWeeks, utilizationRate, realizationRate = 100, collectionRate = 100 }) {
+  const rateCents = toCents(hourlyRate);
+  const model = utilization => {
+    const availablePerAttorney = weeklyHours * workingWeeks;
+    const billablePerAttorney = availablePerAttorney * utilization / 100;
+    const billableHours = billablePerAttorney * attorneys;
+    const standardCents = billableHours * rateCents;
+    const billedCents = standardCents * realizationRate / 100;
+    const collectedCents = billedCents * collectionRate / 100;
+    return {
+      utilization, availablePerAttorney, availableHours: availablePerAttorney * attorneys, billablePerAttorney, billableHours,
+      standardRevenue: Math.round(standardCents) / 100, billedRevenue: Math.round(billedCents) / 100, collectedRevenue: Math.round(collectedCents) / 100,
+      collectedPerAttorney: Math.round(collectedCents / attorneys) / 100
+    };
+  };
+  const base = model(utilizationRate);
+  const levels = [...new Set([utilizationRate - 10, utilizationRate - 5, utilizationRate, utilizationRate + 5, utilizationRate + 10].map(u => Math.min(100, Math.max(0, u))))];
+  const scenarios = levels.map(u => { const m = model(u); return { utilization: u, billableHours: m.billableHours, collectedRevenue: m.collectedRevenue, change: Math.round((m.collectedRevenue - base.collectedRevenue) * 100) / 100 }; });
+  // Collected revenue for each one-point change in utilization (the model is linear in utilization).
+  const perPoint = Math.round(weeklyHours * workingWeeks / 100 * attorneys * rateCents * realizationRate / 100 * collectionRate / 100) / 100;
+  return { ...base, scenarios, perPoint };
+}
+
 // One row per minute for the increment chart.
 export function chartRows(method = 'up', custom = null) {
   return Array.from({ length: 60 }, (_, i) => {
@@ -122,7 +149,8 @@ const PARAMS = {
   rate: number('rate'), currency: value => CURRENCIES.includes(value) ? value : undefined,
   target: number('annualTarget'), done: number('completedHours'), weeks: number('workingWeeks'), doneweeks: number('completedWeeks'), days: number('workdaysPerWeek'),
   mode: value => ['hours', 'revenue'].includes(value) ? value : undefined,
-  total: number('totalWorkHours'), billable: number('billableHours'), realization: number('percent'), collection: number('percent')
+  total: number('totalWorkHours'), billable: number('billableHours'), realization: number('percent'), collection: number('percent'),
+  att: number('attorneys'), whours: number('weeklyHours'), util: number('percent')
 };
 function number(limit) { return value => { const n = parseNumber(value); return inRange(n, LIMITS[limit]) ? n : undefined; }; }
 
