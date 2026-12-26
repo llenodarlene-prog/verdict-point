@@ -3278,6 +3278,106 @@
      "url": "https://ledes.org/ledes-98bi-format/"
     }
    ]
+  },
+  {
+   "id": "do-lawyers-have-to-check-ai-citations",
+   "topic": "technology",
+   "subtopic": "ai",
+   "q": "Do lawyers have to check AI-generated case citations?",
+   "aliases": "ai hallucinated citations rule 11 verify cases generative ai filing",
+   "blocks": [
+    [
+     "p",
+     "Yes, in practice. Federal Rule of Civil Procedure 11(b) does not mention AI, but anyone who signs or files a paper certifies that, after an inquiry reasonable under the circumstances, its legal contentions are warranted by existing law or a nonfrivolous argument."
+    ],
+    [
+     "p",
+     "A citation nobody opened cannot meet that standard, whoever or whatever drafted it. Read every cited case in a trusted source before filing. State courts and bars add their own rules, so check yours. Compare tools with citation checks in [AI tools for lawyers](/legal-tech/ai-tools-for-lawyers/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 11 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_11"
+    }
+   ]
+  },
+  {
+   "id": "how-many-lawyers-use-ai",
+   "topic": "technology",
+   "subtopic": "ai",
+   "q": "How many lawyers use AI?",
+   "aliases": "lawyers using ai percentage legal professionals ai adoption clio 79%",
+   "blocks": [
+    [
+     "p",
+     "Most, in Clio's survey data. Its 2024 Legal Trends Report release says 79% of legal professionals now use AI tools in their daily work, up from 19% in 2023."
+    ],
+    [
+     "p",
+     "Clio sells legal software, so treat this as a vendor report, and note that \"using AI\" covers many kinds of tools. See more adoption figures in these [AI in law firms statistics](/legal-tech/ai-in-law-firms-statistics/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Clio via PR Newswire: Legal Trends Report release (Oct. 7, 2024)",
+     "url": "https://www.prnewswire.com/news-releases/ai-powered-legal-practices-surge-clios-latest-legal-trends-report-reveals-major-shift-302268966.html"
+    }
+   ]
+  },
+  {
+   "id": "do-clients-mind-lawyers-using-ai",
+   "topic": "technology",
+   "subtopic": "ai",
+   "q": "Do clients mind if their lawyer uses AI?",
+   "aliases": "clients accept ai law firms client attitudes ai clio",
+   "blocks": [
+    [
+     "p",
+     "Most do not, according to Clio. Its 2024 Legal Trends Report release says 70% of clients either prefer or are neutral toward firms that use AI."
+    ],
+    [
+     "p",
+     "Acceptance is not consent to share confidential information with a tool. Check the vendor's data terms first. Clio sells legal software, so treat this as a vendor report. Free options and their limits are covered in [free legal AI](/legal-tech/free-legal-ai/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Clio via PR Newswire: Legal Trends Report release (Oct. 7, 2024)",
+     "url": "https://www.prnewswire.com/news-releases/ai-powered-legal-practices-surge-clios-latest-legal-trends-report-reveals-major-shift-302268966.html"
+    }
+   ]
+  },
+  {
+   "id": "can-you-search-case-law-for-free",
+   "topic": "technology",
+   "subtopic": "research",
+   "q": "Can you search case law for free?",
+   "aliases": "free case law search google scholar court opinions coverage",
+   "blocks": [
+    [
+     "p",
+     "Yes. Google Scholar has a Case law option for searching and reading court opinions at no charge."
+    ],
+    [
+     "ul",
+     [
+      "**State courts:** published US state appellate and supreme court opinions since 1950.",
+      "**Federal courts:** district, appellate, tax, and bankruptcy courts since 1923.",
+      "**US Supreme Court:** cases since 1791."
+     ]
+    ],
+    [
+     "p",
+     "Free search does not replace a citator that shows whether a case is still good law. Compare paid and free options in [legal research software](/legal-tech/legal-research-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Google Scholar Search Help",
+     "url": "https://scholar.google.com/intl/en/scholar/help.html"
+    }
+   ]
   }
  ]
 }
