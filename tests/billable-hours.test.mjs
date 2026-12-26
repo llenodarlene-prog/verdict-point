@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { roundMinutes, calculateTimeEntry, calculateTargetPlan, calculateFirmMetrics, elapsedMinutes, parseNumber, parseCalculatorState, serializeCalculatorState, chartRows } from '../src/scripts/calculators/billable-hours-core.js';
+import { roundMinutes, calculateTimeEntry, calculateTargetPlan, calculateFirmMetrics, calculateFirmRevenue, elapsedMinutes, parseNumber, parseCalculatorState, serializeCalculatorState, chartRows } from '../src/scripts/calculators/billable-hours-core.js';
 
 const close = (actual, expected, tolerance = 1e-9) => assert.ok(Math.abs(actual - expected) < tolerance, `${actual} != ${expected}`);
 const four = value => value.toFixed(4);
@@ -82,4 +82,21 @@ test('increment chart covers 1 to 60 minutes', () => {
   const rows = chartRows('up', 12);
   assert.equal(rows.length, 60);
   close(rows[36].six, 0.7); close(rows[36].ten, 40 / 60); close(rows[36].fifteen, 0.75); close(rows[36].custom, 48 / 60);
+});
+
+test('firm revenue planner follows the worked example', () => {
+  const r = calculateFirmRevenue({ attorneys: 5, hourlyRate: 300, weeklyHours: 40, workingWeeks: 48, utilizationRate: 60, realizationRate: 90, collectionRate: 95 });
+  assert.equal(r.availableHours, 9600);
+  close(r.billableHours, 5760);
+  assert.equal(r.standardRevenue, 1728000);
+  assert.equal(r.billedRevenue, 1555200);
+  assert.equal(r.collectedRevenue, 1477440);
+  assert.equal(r.collectedPerAttorney, 295488);
+  assert.equal(r.perPoint, 24624);
+  assert.deepEqual(r.scenarios.map(s => s.utilization), [50, 55, 60, 65, 70]);
+  assert.equal(r.scenarios[2].change, 0);
+  assert.equal(r.scenarios[4].change, 246240);
+  const edge = calculateFirmRevenue({ attorneys: 1, hourlyRate: 100, weeklyHours: 40, workingWeeks: 50, utilizationRate: 98 });
+  assert.deepEqual(edge.scenarios.map(s => s.utilization), [88, 93, 98, 100]);
+  assert.equal(edge.collectedRevenue, 196000);
 });

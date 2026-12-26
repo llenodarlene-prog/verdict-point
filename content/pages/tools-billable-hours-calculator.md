@@ -1,7 +1,7 @@
 ---
 title: Billable Hours Calculator for Lawyers and Law Firms
 seo_title: Billable Hours Calculator for Lawyers and Law Firms
-description: Convert minutes to billable hours, calculate targets, and estimate utilization, realization, collections, and billed value.
+description: Convert minutes to billable hours, plan targets, estimate utilization, realization and collections, and model firm billable revenue.
 slug: /tools/billable-hours-calculator/
 type: page
 schema: WebPage
@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-10-28
+modified: 2026-12-26
 ---
 
 # Billable Hours Calculator for Lawyers and Law Firms
@@ -27,7 +27,9 @@ The Time Entry tool converts minutes to decimal hours, then applies the billing 
 
 The Target Planner turns an annual billable target into monthly, weekly, and daily averages. It also uses your hours and weeks completed so far to show the pace you need for the rest of the year.
 
-The Law Firm Metrics tool calculates utilization from hours alone, or follows a revenue estimate from recorded value to billed value to collected value. The Increment Chart lists 1 to 60 minutes under 6-, 10-, and 15-minute increments, plus one custom increment.
+The Law Firm Metrics tool calculates utilization from hours alone, or follows a revenue estimate from recorded value to billed value to collected value. The Firm Revenue planner estimates annual billable, billed, and collected revenue for a group of attorneys, and shows how collected revenue changes at utilization rates 5 and 10 points above and below yours. Its results are illustrative business planning estimates built only from your assumptions, not forecasts or benchmarks.
+
+The Increment Chart lists 1 to 60 minutes under 6-, 10-, and 15-minute increments, plus one custom increment.
 
 Every calculation runs in your browser. Verdict Point does not receive, store, or log the hours, rates, or amounts you enter.
 
@@ -45,6 +47,9 @@ Every calculation runs in your browser. Verdict Point does not receive, store, o
 - **Collection rate:** the share of billed value that is collected. Collected value = billed value × collection rate.
 - **Effective collected rate:** collected value ÷ billable hours.
 - **Overall yield:** collected value ÷ recorded value × 100.
+- **Available hours (Firm Revenue):** attorneys × available hours per week × working weeks.
+- **Estimated billable revenue:** available hours × utilization rate × hourly rate. Billed and collected revenue then apply the realization and collection rates.
+- **Each utilization point:** the change in collected revenue for a one-point change in utilization, with every other input held constant.
 
 Firms define realization and collection in different ways. Some measure realization against standard rates, others against budgets, and some combine both stages into one figure. Use the definitions above when you compare results from this calculator.
 
@@ -75,6 +80,8 @@ For exact and rounded conversions side by side, with worked fee comparisons, see
 **Billable target.** An 1,800-hour annual target across 48 working weeks and five workdays per week averages 150 hours per month, 37.5 hours per working week, and 7.5 hours per workday. A timekeeper with 900 hours completed after 24 weeks still needs 37.5 hours per week for the remaining 24 weeks.
 
 **Firm metrics.** Thirty billable hours in a 40-hour period is 75% utilization. At $350 per hour, the recorded value is $10,500. At 92% realization, the billed value is $9,660. At 95% collection, the collected value is $9,177. That works out to an effective collected rate of $305.90 per billable hour and an overall yield of 87.4%.
+
+**Firm revenue.** Five attorneys with 40 available hours a week for 48 weeks have 9,600 available hours. At 60% utilization that is 5,760 billable hours. At $300 an hour, estimated billable revenue is $1,728,000. At 90% realization and 95% collection, estimated collected revenue is $1,477,440, or $295,488 per attorney. Each utilization point is worth $24,624, so 70% utilization would add $246,240. These are hypothetical inputs, not industry averages.
 
 ## Accuracy and Ethical Use
 

@@ -1,14 +1,15 @@
 <?php
 // Port of src/scripts/calculators/billable-hours-core.js, as tests/support/mcp-adapters.mjs (billableHours) calls it
 return ['id' => 'billable-hours-calculator', 'core' => 'adapter:billableHours', 'name' => 'Billable Hours Calculator', 'url' => '/tools/billable-hours-calculator/',
-  'summary' => 'three tools: time (round minutes to a billing increment and value them), target (annual billable hours pace), metrics (utilization, billed and collected value)',
-  'inputs' => ['tool' => [null, null, 'which tool', 'choices' => ['time', 'target', 'metrics']],
+  'summary' => 'four tools: time (round minutes to a billing increment and value them), target (annual billable hours pace), metrics (utilization, billed and collected value), revenue (illustrative annual firm billable, billed and collected revenue with a utilization scenario table)',
+  'inputs' => ['tool' => [null, null, 'which tool', 'choices' => ['time', 'target', 'metrics', 'revenue']],
     'minutes' => [0, 1440, 'time: minutes worked', 'optional' => true], 'increment' => [0, 60, 'time: billing increment in minutes, 0 for exact (default 6)', 'integer' => true, 'optional' => true],
     'rounding' => [null, null, 'time: rounding method (default up)', 'choices' => ['exact', 'up', 'nearest', 'down'], 'optional' => true], 'rate' => [0, 10000, 'time or metrics: hourly rate $', 'optional' => true],
     'annualTarget' => [1, 4000, 'target: annual billable hour target', 'optional' => true], 'completedHours' => [0, 4000, 'target: hours completed so far', 'optional' => true],
-    'workingWeeks' => [1, 52, 'target: working weeks in the year', 'optional' => true], 'completedWeeks' => [0, 52, 'target: weeks completed', 'optional' => true], 'workdaysPerWeek' => [1, 7, 'target: workdays per week', 'optional' => true],
+    'workingWeeks' => [1, 52, 'target or revenue: working weeks in the year', 'optional' => true], 'completedWeeks' => [0, 52, 'target: weeks completed', 'optional' => true], 'workdaysPerWeek' => [1, 7, 'target: workdays per week', 'optional' => true],
     'totalWorkHours' => [0, 10000, 'metrics: total work hours', 'optional' => true], 'billableHours' => [0, 10000, 'metrics: billable hours', 'optional' => true],
-    'realization' => [0, 100, 'metrics: realization rate % (default 100)', 'optional' => true], 'collection' => [0, 100, 'metrics: collection rate % (default 100)', 'optional' => true]],
+    'realization' => [0, 100, 'metrics or revenue: realization rate % (default 100)', 'optional' => true], 'collection' => [0, 100, 'metrics or revenue: collection rate % (default 100)', 'optional' => true],
+    'attorneys' => [1, 5000, 'revenue: number of attorneys', 'integer' => true, 'optional' => true], 'weeklyHours' => [1, 100, 'revenue: available hours per attorney per week', 'optional' => true], 'utilization' => [0, 100, 'revenue: billable utilization rate %', 'optional' => true]],
   'compute' => function (array $v): array {
     $cents = fn($x) => vp_round($x * 100);
     $ge1 = fn($x) => vp_num($x) && $x >= 1;
@@ -24,6 +25,21 @@ return ['id' => 'billable-hours-calculator', 'core' => 'adapter:billableHours', 
       else { $reqW = $hoursRemaining / $weeksRemaining; $reqD = $reqW / $wd; $status = abs($pace) < 0.005 ? 'on' : ($pace > 0 ? 'ahead' : 'behind'); }
       return ['target' => ['monthlyTarget' => $annual / 12, 'weeklyTarget' => $weekly, 'dailyTarget' => $weekly / $wd, 'hoursRemaining' => $hoursRemaining, 'weeksRemaining' => $weeksRemaining,
         'requiredWeeklyPace' => $reqW, 'requiredDailyPace' => $reqD, 'expectedHoursToDate' => $expected, 'paceDifference' => $pace, 'progressPercent' => min($done / $annual * 100, 100), 'status' => $status]];
+    }
+    if ($v['tool'] === 'revenue') {
+      if (!$ge1($v['attorneys']) || !vp_num($v['rate']) || !$ge1($v['weeklyHours']) || !$ge1($v['workingWeeks']) || !vp_num($v['utilization'])) return ['empty' => 'Enter attorneys, hourly rate, weekly hours, working weeks, and utilization.'];
+      $att = $v['attorneys']; $wh = $v['weeklyHours']; $wk = $v['workingWeeks']; $u0 = $v['utilization']; $re = $v['realization'] ?? 100; $co = $v['collection'] ?? 100; $rc = $cents($v['rate']);
+      $model = function ($u) use ($att, $wh, $wk, $re, $co, $rc) {
+        $ap = $wh * $wk; $bp = $ap * $u / 100; $bh = $bp * $att; $sc = $bh * $rc; $bc = $sc * $re / 100; $cc = $bc * $co / 100;
+        return ['utilization' => $u, 'availablePerAttorney' => $ap, 'availableHours' => $ap * $att, 'billablePerAttorney' => $bp, 'billableHours' => $bh,
+          'standardRevenue' => vp_round($sc) / 100, 'billedRevenue' => vp_round($bc) / 100, 'collectedRevenue' => vp_round($cc) / 100, 'collectedPerAttorney' => vp_round($cc / $att) / 100];
+      };
+      $base = $model($u0);
+      $levels = [];
+      foreach ([$u0 - 10, $u0 - 5, $u0, $u0 + 5, $u0 + 10] as $u) { $u = min(100, max(0, $u)); if (!in_array($u, $levels, false)) $levels[] = $u; }
+      $scen = array_map(function ($u) use ($model, $base) { $m = $model($u); return ['utilization' => $u, 'billableHours' => $m['billableHours'], 'collectedRevenue' => $m['collectedRevenue'], 'change' => vp_round(($m['collectedRevenue'] - $base['collectedRevenue']) * 100) / 100]; }, $levels);
+      $per = vp_round($wh * $wk / 100 * $att * $rc * $re / 100 * $co / 100) / 100;
+      return ['revenue' => $base + ['scenarios' => $scen, 'perPoint' => $per]];
     }
     if ($v['tool'] === 'metrics') {
       $b = $v['billableHours']; $total = $v['totalWorkHours']; $rate = $v['rate'];

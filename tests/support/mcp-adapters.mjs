@@ -43,6 +43,10 @@ export const billableHours = {
       if (!(v.annualTarget >= 1) || !(v.workingWeeks >= 1) || !(v.workdaysPerWeek >= 1)) return { empty: 'Enter the annual target, working weeks, and workdays per week.' };
       return { target: bill.calculateTargetPlan({ annualTarget: v.annualTarget, completedHours: v.completedHours ?? 0, workingWeeks: v.workingWeeks, completedWeeks: Math.min(v.completedWeeks ?? 0, v.workingWeeks), workdaysPerWeek: v.workdaysPerWeek }) };
     }
+    if (v.tool === 'revenue') {
+      if (!(v.attorneys >= 1) || typeof v.rate !== 'number' || !(v.weeklyHours >= 1) || !(v.workingWeeks >= 1) || typeof v.utilization !== 'number') return { empty: 'Enter attorneys, hourly rate, weekly hours, working weeks, and utilization.' };
+      return { revenue: bill.calculateFirmRevenue({ attorneys: v.attorneys, hourlyRate: v.rate, weeklyHours: v.weeklyHours, workingWeeks: v.workingWeeks, utilizationRate: v.utilization, realizationRate: v.realization ?? 100, collectionRate: v.collection ?? 100 }) };
+    }
     if (v.tool === 'metrics') {
       if (typeof v.billableHours !== 'number') return { empty: 'Enter billable hours, with total work hours or an hourly rate.' };
       return { metrics: bill.calculateFirmMetrics({ totalWorkHours: v.totalWorkHours, billableHours: v.billableHours, hourlyRate: v.rate, realizationRate: v.realization ?? 100, collectionRate: v.collection ?? 100 }) };
