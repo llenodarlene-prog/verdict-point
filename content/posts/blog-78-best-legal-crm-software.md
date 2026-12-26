@@ -89,7 +89,7 @@ The [Lawmatics pricing page](https://www.lawmatics.com/pricing) offers tailor-ma
 
 Enterprise adds features for larger cross-functional teams. Check the contact limits against your yearly inquiry volume.
 
-![Lawmatics pricing page headed Your practice, your pricing, comparing Essential, Premium, and Enterprise plan features](/assets/images/posts/best-legal-crm-software/lawmatics-screenshot-1600.jpg "Lawmatics pricing page, captured November 2026.")
+![Lawmatics pricing page headed Your practice, your pricing, comparing Essential, Premium, and Enterprise plan features](/assets/images/posts/best-legal-crm-software/lawmatics-screenshot-1600.jpg "Lawmatics pricing page, captured December 2026.")
 
 **Best fit:** Firms that want detailed nurture campaigns and automated follow-up.
 
