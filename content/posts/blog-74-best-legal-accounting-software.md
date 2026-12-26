@@ -159,7 +159,7 @@ TrustBooks publishes three tiers. Tier One costs $59 per month for trust account
 
 The product highlights client ledgers, one-click reports, and state bar compliance. Its narrow scope suits a solo or small firm that doesn't need a new practice platform.
 
-![TrustBooks pricing page with Tier One at $59, Tier Two at $79, and Tier Three at $249 per month](/assets/images/posts/best-legal-accounting-software/trustbooks-screenshot-1600.jpg "TrustBooks pricing page, captured November 2026.")
+![TrustBooks pricing page with Tier One at $59, Tier Two at $79, and Tier Three at $249 per month](/assets/images/posts/best-legal-accounting-software/trustbooks-screenshot-1600.jpg "TrustBooks pricing page, captured December 2026.")
 
 **Best fit:** Small firms that want a dedicated trust control system with simple published pricing.
 
