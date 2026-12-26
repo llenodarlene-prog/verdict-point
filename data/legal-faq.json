@@ -3027,6 +3027,257 @@
      "url": "https://support.google.com/analytics/answer/6366371"
     }
    ]
+  },
+  {
+   "id": "how-much-of-the-workday-do-lawyers-bill",
+   "topic": "metrics",
+   "subtopic": "firm-metrics",
+   "q": "How much of the workday do lawyers bill?",
+   "aliases": "billable hours per day utilization industry average clio",
+   "blocks": [
+    [
+     "p",
+     "About a third, in Clio's data. Clio's 2024 Legal Trends Report release puts the industry average at 33% of the workday, or roughly three hours of billable time per day."
+    ],
+    [
+     "p",
+     "Clio also says firms billing above that average spend 12% more on software and 41% more on marketing, with a 21% increase in profitability. That shows an association, not proof that spending causes profit. Clio sells legal software, so treat this as a vendor report. Test your own rate with the [billable hours calculator](/tools/billable-hours-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Clio via PR Newswire: Legal Trends Report release (Oct. 7, 2024)",
+     "url": "https://www.prnewswire.com/news-releases/ai-powered-legal-practices-surge-clios-latest-legal-trends-report-reveals-major-shift-302268966.html"
+    }
+   ]
+  },
+  {
+   "id": "are-more-law-firms-using-flat-fees",
+   "topic": "metrics",
+   "subtopic": "firm-metrics",
+   "q": "Are more law firms using flat fees?",
+   "aliases": "flat fee trend law firms clients prefer flat fees clio",
+   "blocks": [
+    [
+     "p",
+     "Yes, by Clio's measure. Its 2024 Legal Trends Report release says firms are charging 34% more of their cases on a flat-fee basis compared with 2016, though hourly billing still predominates."
+    ],
+    [
+     "ul",
+     [
+      "**Clients:** 71% prefer to pay a flat fee for their entire case, and 51% favor flat fees for individual activities.",
+      "**Billing speed:** firms using flat fees are five times more likely to send bills as soon as they finish the work."
+     ]
+    ],
+    [
+     "p",
+     "Clio sells legal software, so treat this as a vendor report. See how flat fees and advances are handled in the guide to the [retainer fee](/law-firms/retainer-fee/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Clio via PR Newswire: Legal Trends Report release (Oct. 7, 2024)",
+     "url": "https://www.prnewswire.com/news-releases/ai-powered-legal-practices-surge-clios-latest-legal-trends-report-reveals-major-shift-302268966.html"
+    }
+   ]
+  },
+  {
+   "id": "how-much-do-law-firms-spend-on-software",
+   "topic": "metrics",
+   "subtopic": "firm-metrics",
+   "q": "How much do law firms spend on software?",
+   "aliases": "law firm software spending percentage of expenses solo small firm",
+   "blocks": [
+    [
+     "p",
+     "Under 2% of expenses, in Clio's data. Its 2024 Legal Trends Report release gives software spending as a share of overall expenses by firm size."
+    ],
+    [
+     "ul",
+     [
+      "**Solo lawyers:** 0.58%, though their technology spending is growing 56% a year.",
+      "**2 to 4 lawyers:** 1.77%.",
+      "**5 to 19 employees:** 1.37%.",
+      "**20 or more employees:** 1.6%."
+     ]
+    ],
+    [
+     "p",
+     "Clio says software spending has grown an average of 20% a year since 2013, against 9% revenue growth. Clio sells legal software, so treat this as a vendor report. Estimate your own costs with the [legal software cost calculator](/tools/legal-software-cost-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Clio via PR Newswire: Legal Trends Report release (Oct. 7, 2024)",
+     "url": "https://www.prnewswire.com/news-releases/ai-powered-legal-practices-surge-clios-latest-legal-trends-report-reveals-major-shift-302268966.html"
+    }
+   ]
+  },
+  {
+   "id": "how-much-billable-work-could-ai-automate",
+   "topic": "metrics",
+   "subtopic": "firm-metrics",
+   "q": "How much hourly billable work could AI automate?",
+   "aliases": "ai automation billable tasks hourly billing clio 74%",
+   "blocks": [
+    [
+     "p",
+     "Up to 74% of hourly billable tasks, by Clio's estimate. That covers tasks such as information gathering and data analysis."
+    ],
+    [
+     "p",
+     "Clio puts the share at 81% of legal secretaries' and administrative assistants' tasks and 57% of lawyers' tasks. This is an exposure estimate, not a measure of work already automated."
+    ],
+    [
+     "p",
+     "Clio sells legal software, so treat this as a vendor report. See adoption data in these [AI in law firms statistics](/legal-tech/ai-in-law-firms-statistics/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Clio via PR Newswire: Legal Trends Report release (Oct. 7, 2024)",
+     "url": "https://www.prnewswire.com/news-releases/ai-powered-legal-practices-surge-clios-latest-legal-trends-report-reveals-major-shift-302268966.html"
+    }
+   ]
+  },
+  {
+   "id": "do-law-firms-answer-inquiry-emails-well",
+   "topic": "management",
+   "subtopic": "clients",
+   "q": "How well do law firms answer new client emails?",
+   "aliases": "law firm email response time next steps cost information secret shopper",
+   "blocks": [
+    [
+     "p",
+     "Quickly, but often without what the client asked. In Clio's 2024 secret shopper study, 84% of firms that replied to emails did so within eight hours, but just 18% gave clear next steps or cost information."
+    ],
+    [
+     "ul",
+     [
+      "**Phone rates:** only 41% of firms offered rate information.",
+      "**Estimates:** 12% gave cost estimates.",
+      "**Process:** 36% explained the legal process or next steps."
+     ]
+    ],
+    [
+     "p",
+     "Clio sells legal software, so treat this as a vendor report. Build these answers into the [law firm intake process](/law-firms/law-firm-intake-process/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Clio via PR Newswire: Legal Trends Report release (Oct. 7, 2024)",
+     "url": "https://www.prnewswire.com/news-releases/ai-powered-legal-practices-surge-clios-latest-legal-trends-report-reveals-major-shift-302268966.html"
+    }
+   ]
+  },
+  {
+   "id": "can-lawyers-have-their-own-google-business-profile",
+   "topic": "management",
+   "subtopic": "marketing",
+   "q": "Can a lawyer have a separate Google Business Profile from the firm?",
+   "aliases": "google business profile lawyer individual practitioner law firm listing",
+   "blocks": [
+    [
+     "p",
+     "Yes, in some cases. Google treats lawyers as individual practitioners. A lawyer should have a dedicated profile if they work in a public-facing role and can be contacted directly at the verified location during stated hours."
+    ],
+    [
+     "ul",
+     [
+      "**One per lawyer:** a practitioner shouldn't have several profiles for different specializations.",
+      "**Shared office:** the firm keeps its own location profile, and the lawyer's profile title shows only the lawyer's name.",
+      "**Support staff:** should not create their own profiles."
+     ]
+    ],
+    [
+     "p",
+     "Keep names and addresses consistent across listings, as explained in [law firm local SEO listing consistency](/legal-marketing/law-firm-local-seo-listing-consistency/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Google Business Profile Help: Guidelines for representing your business",
+     "url": "https://support.google.com/business/answer/3038177"
+    }
+   ]
+  },
+  {
+   "id": "can-a-law-firm-list-a-virtual-office-on-google",
+   "topic": "management",
+   "subtopic": "marketing",
+   "q": "Can a law firm list a virtual office on Google?",
+   "aliases": "virtual office google business profile coworking law firm address",
+   "blocks": [
+    [
+     "p",
+     "No. Google says a rented mailing address that the business doesn't operate from, a virtual office, isn't eligible for a Business Profile."
+    ],
+    [
+     "p",
+     "An office in a co-working space can be listed only if it has clear signage, receives customers during business hours, and is staffed by your own staff then. For firms with several offices, see [local SEO for law firms with multiple offices](/legal-marketing/local-seo-for-law-firms-multiple-offices/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Google Business Profile Help: Guidelines for representing your business",
+     "url": "https://support.google.com/business/answer/3038177"
+    }
+   ]
+  },
+  {
+   "id": "can-law-firms-offer-incentives-for-reviews",
+   "topic": "management",
+   "subtopic": "marketing",
+   "q": "Can law firms offer incentives for Google reviews?",
+   "aliases": "review incentives discount google reviews law firm policy",
+   "blocks": [
+    [
+     "p",
+     "No. Google's fake engagement policy bars offering incentives such as payment, discounts, or free services in exchange for posting a review or removing a negative one."
+    ],
+    [
+     "ul",
+     [
+      "**Allowed:** asking clients to post about a genuine experience, without incentives or steering the rating.",
+      "**Not allowed:** selectively asking only happy clients, or setting staff quotas for reviews.",
+      "**Conflicts:** reviews from current or former employees count as conflict-of-interest content."
+     ]
+    ],
+    [
+     "p",
+     "Lawyers should also check their state's advertising rules. See a compliant workflow in the [law firm reviews process](/legal-marketing/law-firm-reviews-process/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Google Maps Help: Fake engagement policy",
+     "url": "https://support.google.com/contributionpolicy/answer/7400114"
+    }
+   ]
+  },
+  {
+   "id": "what-is-ledes-98bi",
+   "topic": "in-house",
+   "subtopic": "operations",
+   "q": "What is LEDES 98BI?",
+   "aliases": "ledes 98bi international e-billing format 52 fields",
+   "blocks": [
+    [
+     "p",
+     "LEDES 98BI is the international version of the LEDES e-billing format. LEDES.org says the current version, ratified in January 2020, is an ASCII, pipe-delimited format with 52 fields."
+    ],
+    [
+     "p",
+     "It is based on LEDES 1998B and was revised in 2006 to add fields needed for global e-billing. Check which formats a platform accepts in [legal e-billing software](/legal-tech/legal-ebilling-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "LEDES: LEDES 98BI format",
+     "url": "https://ledes.org/ledes-98bi-format/"
+    }
+   ]
   }
  ]
 }
