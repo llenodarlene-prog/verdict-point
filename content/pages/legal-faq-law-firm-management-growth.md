@@ -10,7 +10,7 @@ parent: /legal-faq/
 parent_label: Legal FAQ
 faq_hub: true
 draft: false
-modified: 2026-11-12
+modified: 2026-12-26
 ---
 
 # Law Firm Management FAQ: Marketing, Intake and Systems

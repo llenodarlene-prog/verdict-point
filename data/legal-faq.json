@@ -2866,6 +2866,167 @@
      "url": "https://www.law.cornell.edu/uscode/text/28/1658"
     }
    ]
+  },
+  {
+   "id": "what-are-outside-counsel-guidelines",
+   "topic": "in-house",
+   "subtopic": "operations",
+   "q": "What are outside counsel guidelines?",
+   "aliases": "outside counsel guidelines billing rules template ai clauses",
+   "blocks": [
+    [
+     "p",
+     "Outside counsel guidelines are the rules a company's legal team gives the law firms it hires. They set out how work is staffed, billed, and reported, and e-billing tools use them to flag invoices that break the rules."
+    ],
+    [
+     "p",
+     "Guidelines are being updated for new issues. Brightflag says its updated sample edition adds 9 new clauses on areas such as AI use, fee arrangements, data standards, and practice-area rules. That is a vendor template, not a legal standard."
+    ],
+    [
+     "p",
+     "See what to include and how to enforce them in [outside counsel guidelines](/legal-business/outside-counsel-guidelines/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Brightflag: Sample outside counsel guidelines",
+     "url": "https://brightflag.com/asset/sample-outside-counsel-guidelines/"
+    },
+    {
+     "label": "Brightflag: Legal bill review",
+     "url": "https://brightflag.com/legal-bill-review/"
+    }
+   ]
+  },
+  {
+   "id": "can-legal-invoices-be-approved-automatically",
+   "topic": "in-house",
+   "subtopic": "operations",
+   "q": "Can legal invoices be approved automatically?",
+   "aliases": "auto approve legal invoices e-billing rules threshold",
+   "blocks": [
+    [
+     "p",
+     "Yes, in some e-billing systems, within rules the legal team sets. Brightflag, for example, says it can be configured to automatically approve invoices that meet set criteria, such as all invoices below $5,000 with no billing guideline violations, and route them to accounts payable."
+    ],
+    [
+     "p",
+     "Everything else still goes to a reviewer. Compare review and approval features in [legal e-billing software](/legal-tech/legal-ebilling-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Brightflag: Legal bill review",
+     "url": "https://brightflag.com/legal-bill-review/"
+    }
+   ]
+  },
+  {
+   "id": "how-are-law-firm-partners-paid-for-tax-purposes",
+   "topic": "metrics",
+   "subtopic": "pay",
+   "q": "How are guaranteed payments to law firm partners reported?",
+   "aliases": "guaranteed payments partner k-1 box 4 law firm partnership tax",
+   "blocks": [
+    [
+     "p",
+     "In a law firm taxed as a partnership, fixed partner draws are often treated as guaranteed payments. The IRS defines them as payments to a partner that are determined without regard to the partnership's income."
+    ],
+    [
+     "ul",
+     [
+      "**Box 4a:** guaranteed payments for services.",
+      "**Box 4b:** guaranteed payments for capital, such as for the use of capital.",
+      "**Box 4c:** total guaranteed payments."
+     ]
+    ],
+    [
+     "p",
+     "These boxes are on Schedule K-1 (Form 1065). Ask a tax adviser about your situation. See how firms split salary and profit in [law firm compensation models](/law-firms/law-firm-compensation-models/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "IRS: Partner's Instructions for Schedule K-1 (Form 1065)",
+     "url": "https://www.irs.gov/instructions/i1065sk1"
+    }
+   ]
+  },
+  {
+   "id": "can-a-law-firm-stop-a-departing-lawyer-competing",
+   "topic": "metrics",
+   "subtopic": "pay",
+   "q": "Can a law firm stop a departing lawyer from practicing nearby?",
+   "aliases": "lawyer non-compete partnership agreement restriction rule 5.6 florida",
+   "blocks": [
+    [
+     "p",
+     "Generally no. In Florida, Rule 4-5.6(a) bars partnership, employment, and similar agreements that restrict a lawyer's right to practice after leaving, except an agreement about retirement benefits."
+    ],
+    [
+     "p",
+     "Rule 4-5.6(b) also bars a practice restriction as part of settling a client dispute. Other states have their own versions, so check your state's rule. See how exit terms fit with pay in [law firm compensation models](/law-firms/law-firm-compensation-models/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "The Florida Bar: Rules Regulating The Florida Bar, Chapter 4",
+     "url": "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf"
+    }
+   ]
+  },
+  {
+   "id": "how-many-law-firms-answer-new-client-inquiries",
+   "topic": "management",
+   "subtopic": "clients",
+   "q": "How many law firms answer new client inquiries?",
+   "aliases": "law firm response rate secret shopper phone email clio",
+   "blocks": [
+    [
+     "p",
+     "Fewer than half, in one test. In Clio's 2024 secret shopper study, released October 7, 2024, only 33% of the 500 law firms emailed responded, down from 40% in 2019."
+    ],
+    [
+     "ul",
+     [
+      "**Phone:** only 40% of firms answered calls, compared with 56% in 2019.",
+      "**Unreachable:** 48% of firms were essentially unreachable by phone."
+     ]
+    ],
+    [
+     "p",
+     "Clio sells legal software, so treat this as a vendor study. See how to respond faster in [law firm speed to lead](/law-firms/law-firm-speed-to-lead/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Clio via PR Newswire: Legal Trends Report release (Oct. 7, 2024)",
+     "url": "https://www.prnewswire.com/news-releases/ai-powered-legal-practices-surge-clios-latest-legal-trends-report-reveals-major-shift-302268966.html"
+    }
+   ]
+  },
+  {
+   "id": "can-law-firms-send-client-details-to-google-analytics",
+   "topic": "management",
+   "subtopic": "systems",
+   "q": "Can a law firm send client details to Google Analytics?",
+   "aliases": "google analytics pii intake form email phone law firm privacy",
+   "blocks": [
+    [
+     "p",
+     "No. Google's policy says no data may be passed to Google that it could use or recognize as personally identifiable information, such as email addresses, personal mobile numbers, and Social Security numbers."
+    ],
+    [
+     "p",
+     "Both the URL path and its parameters must be free of PII. Check that intake form thank-you pages do not put names or emails in the URL. See how to track leads safely in the [law firm intake process](/law-firms/law-firm-intake-process/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Google Analytics Help: Best practices to avoid sending PII",
+     "url": "https://support.google.com/analytics/answer/6366371"
+    }
+   ]
   }
  ]
 }
