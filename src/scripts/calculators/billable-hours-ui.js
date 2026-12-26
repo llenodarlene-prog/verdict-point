@@ -1,6 +1,6 @@
 // Billable hours calculator interface. Formulas live in billable-hours-core.js; this file only reads inputs and writes results.
 // Nothing typed here leaves the browser: no storage, no network requests, and results are written with textContent only.
-import { LIMITS, parseNumber, inRange, elapsedMinutes, calculateTimeEntry, calculateTargetPlan, calculateFirmMetrics, chartRows, parseCalculatorState, serializeCalculatorState } from './billable-hours-core.js';
+import { LIMITS, parseNumber, inRange, elapsedMinutes, calculateTimeEntry, calculateTargetPlan, calculateFirmMetrics, calculateFirmRevenue, chartRows, parseCalculatorState, serializeCalculatorState } from './billable-hours-core.js';
 
 const root = document.querySelector('[data-bhc]');
 if (root) init(root);
@@ -203,7 +203,40 @@ function init(root) {
     return true;
   }
 
-  // ---------- Tool D: Increment chart ----------
+  // ---------- Tool D: Firm revenue planner ----------
+  function calcRevenue(panel) {
+    const v = {
+      attorneys: read(panel, 'att', 'attorneys', { integer: true }), hourlyRate: read(panel, 'rate', 'rate', { label: 'a rate' }),
+      weeklyHours: read(panel, 'whours', 'weeklyHours', { label: 'a number of hours' }), workingWeeks: read(panel, 'weeks', 'workingWeeks', { integer: true }),
+      utilizationRate: read(panel, 'util', 'percent', { label: 'a percentage' }), realizationRate: read(panel, 'realization', 'percent', { label: 'a percentage' }), collectionRate: read(panel, 'collection', 'percent', { label: 'a percentage' })
+    };
+    if (Object.values(v).includes(undefined)) return false;
+    const r = calculateFirmRevenue(v);
+    const cur = 'USD';
+    const items = [
+      ['Available hours', `${fmt(r.availableHours, 0)} hours`, `${fmt(r.availablePerAttorney, 1)} per attorney: ${fmt(v.weeklyHours)} a week × ${v.workingWeeks} weeks.`],
+      ['Billable hours', `${fmt(r.billableHours, 0)} hours`, `${fmt(r.billablePerAttorney, 1)} per attorney at ${pct(v.utilizationRate)} utilization.`],
+      ['Estimated billable revenue', money(r.standardRevenue, cur), 'Billable hours × hourly rate.'],
+      ['Estimated billed revenue', money(r.billedRevenue, cur), 'Billable revenue × realization rate.'],
+      ['Estimated collected revenue', money(r.collectedRevenue, cur), 'Billed revenue × collection rate.'],
+      ['Collected per attorney', money(r.collectedPerAttorney, cur), 'Collected revenue ÷ attorneys.'],
+      ['Each utilization point', money(r.perPoint, cur), 'Change in collected revenue for each 1-point change in utilization.']
+    ];
+    const table = el('table', { class: 'bhc-table' });
+    table.append(el('caption', {}, 'Collected revenue at other utilization rates, with all other inputs unchanged'));
+    const head = el('tr'); for (const h of ['Utilization', 'Billable hours', 'Collected revenue', 'Change']) head.append(el('th', { scope: 'col' }, h));
+    const thead = el('thead'); thead.append(head); const tbody = el('tbody');
+    for (const s of r.scenarios) { const tr = el('tr'); tr.append(el('th', { scope: 'row' }, pct(s.utilization)), el('td', {}, fmt(s.billableHours, 0)), el('td', {}, money(s.collectedRevenue, cur)), el('td', {}, s.change === 0 ? 'Your input' : `${s.change > 0 ? '+' : '−'}${money(Math.abs(s.change), cur)}`)); tbody.append(tr); }
+    table.append(thead, tbody);
+    const vBars = bars('From billable to collected revenue', 'trending-down', [{ label: 'Billable', value: r.standardRevenue, text: money(r.standardRevenue, cur) }, { label: 'Billed', value: r.billedRevenue, text: money(r.billedRevenue, cur), tone: 'gold' }, { label: 'Collected', value: r.collectedRevenue, text: money(r.collectedRevenue, cur), tone: 'accent' }], `Billable ${money(r.standardRevenue, cur)}, billed ${money(r.billedRevenue, cur)}, collected ${money(r.collectedRevenue, cur)}.`);
+    const note = el('p', { class: 'bhc-formula' }, 'Illustrative business planning estimate based only on your assumptions. It is not a forecast, a benchmark, or financial advice.');
+    const wrap = el('div', { class: 'table-wrap', tabindex: '0', role: 'region', 'aria-label': 'Utilization scenarios' }); wrap.append(table);
+    show(panel, [hero('building-bank', 'Estimated collected revenue a year', money(r.collectedRevenue, cur)), vBars, tileGrid(items, ['clock-hour-4', 'clock-check', 'report-money', 'receipt-2', 'wallet', 'users', 'adjustments']), wrap, note],
+      summary('Firm revenue planner', [...items, ...r.scenarios.map(s => [`At ${pct(s.utilization)} utilization`, money(s.collectedRevenue, cur)])], 'Attorneys × weekly hours × weeks × utilization × rate × realization × collection'));
+    return true;
+  }
+
+  // ---------- Tool E: Increment chart ----------
   function calcChart(panel) {
     const custom = read(panel, 'custom', 'customIncrement', { optional: true, integer: true });
     if (custom === undefined) return false;
@@ -235,7 +268,7 @@ function init(root) {
     panel.querySelector('table')?.setAttribute('data-col', col);
   }
 
-  const calculators = { time: calcTime, target: calcTarget, metrics: calcMetrics, chart: calcChart };
+  const calculators = { time: calcTime, target: calcTarget, metrics: calcMetrics, revenue: calcRevenue, chart: calcChart };
   function run(tool, { announce = true, focus = false } = {}) {
     const panel = panels[tool];
     clearErrors(panel);
@@ -292,7 +325,8 @@ function init(root) {
   const examples = {
     time: panel => { restore(defaults.time); setIncrement(panel, 6); field(panel, 'minutes').value = '37'; field(panel, 'rounding').value = 'up'; field(panel, 'rate').value = '350'; },
     target: panel => { field(panel, 'target').value = '1800'; field(panel, 'done').value = '900'; field(panel, 'weeks').value = '48'; field(panel, 'doneweeks').value = '24'; field(panel, 'days').value = '5'; },
-    metrics: panel => { field(panel, 'total').value = '40'; field(panel, 'billable').value = '30'; field(panel, 'rate').value = '350'; field(panel, 'realization').value = '92'; field(panel, 'collection').value = '95'; }
+    metrics: panel => { field(panel, 'total').value = '40'; field(panel, 'billable').value = '30'; field(panel, 'rate').value = '350'; field(panel, 'realization').value = '92'; field(panel, 'collection').value = '95'; },
+    revenue: panel => { field(panel, 'att').value = '5'; field(panel, 'rate').value = '300'; field(panel, 'whours').value = '40'; field(panel, 'weeks').value = '48'; field(panel, 'util').value = '60'; field(panel, 'realization').value = '90'; field(panel, 'collection').value = '95'; }
   };
   function reset(panel, tool) {
     const before = snapshot(panel), state = { increment: timeIncrement, col: chartCol };
@@ -320,6 +354,7 @@ function init(root) {
     if (tool === 'time') Object.assign(s, { method: radio(p, 'method'), minutes: field(p, 'minutes').value, hours: radio(p, 'method') === 'hm' ? field(p, 'hours').value : '', start: field(p, 'start').value, end: field(p, 'end').value, nextday: field(p, 'nextday').checked, break: field(p, 'break').value, increment: timeIncrement === 'custom' ? field(p, 'custom').value : timeIncrement, rounding: field(p, 'rounding').value, rate: field(p, 'rate').value, currency: field(p, 'currency').value });
     if (tool === 'target') Object.assign(s, { target: field(p, 'target').value, done: field(p, 'done').value, weeks: field(p, 'weeks').value, doneweeks: field(p, 'doneweeks').value, days: field(p, 'days').value });
     if (tool === 'metrics') Object.assign(s, { mode: radio(p, 'mode'), total: field(p, 'total').value, billable: field(p, 'billable').value, rate: field(p, 'rate').value, realization: field(p, 'realization').value, collection: field(p, 'collection').value });
+    if (tool === 'revenue') Object.assign(s, { att: field(p, 'att').value, rate: field(p, 'rate').value, whours: field(p, 'whours').value, weeks: field(p, 'weeks').value, util: field(p, 'util').value, realization: field(p, 'realization').value, collection: field(p, 'collection').value });
     if (tool === 'chart') Object.assign(s, { rounding: field(p, 'rounding').value, increment: field(p, 'custom').value });
     if (s.method && s.method !== 'clock') { delete s.start; delete s.end; delete s.nextday; delete s.break; }
     const query = serializeCalculatorState(s);
@@ -342,6 +377,7 @@ function init(root) {
       if (state.mode) p.querySelector(`[name="mode"][value="${state.mode}"]`).checked = true;
       for (const name of ['total', 'billable', 'rate', 'realization', 'collection']) if (state[name] !== undefined) field(p, name).value = String(state[name]);
     }
+    if (tool === 'revenue') for (const name of ['att', 'rate', 'whours', 'weeks', 'util', 'realization', 'collection']) if (state[name] !== undefined) field(panels.revenue, name).value = String(state[name]);
     if (tool === 'chart') { if (state.rounding) field(panels.chart, 'rounding').value = state.rounding; if (state.increment) field(panels.chart, 'custom').value = String(state.increment); }
     return tool;
   }

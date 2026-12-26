@@ -17,7 +17,7 @@ image: /assets/images/posts/best-lawyer-time-tracking-software/featured-lawyer-r
 image_alt: Lawyer at an office desk reviewing a timeline of email, document, meeting, and call entries with check boxes on a monitor
 author: Darlene Aberin
 published: 2026-11-06
-modified: 2026-12-21
+modified: 2026-12-26
 ---
 
 # 10 Best Lawyer Time Tracking Software Tools for Billable Work
@@ -26,7 +26,7 @@ The best lawyer time tracking software depends on where your firm loses time. Wi
 
 Whatever you pick, captured activity shouldn't flow onto a bill unchecked. A lawyer still needs to confirm the matter, the duration, the narrative, and the client's billing rules before any charge goes out.
 
-We checked product facts and prices against official vendor pages on November 5, 2026. Where a page blocks automated readers, we checked a screenshot of the live page supplied by the site owner. We didn't test paid accounts or measure recovered revenue. Sixminute paid for the fifth listing in this guide. Its position reflects that agreement. This article is general information, not legal or billing advice.
+We checked product facts and prices against official vendor pages on November 5, 2026. Blocked pages were checked from owner-supplied screenshots. We didn't test paid accounts or measure recovered revenue. Sixminute paid for the fifth listing in this guide. Its position reflects that agreement. This article is general information, not legal or billing advice.
 
 ## Key Takeaways
 
@@ -56,11 +56,11 @@ The table compares the ten tools on capture method, billing link, and the publis
 
 This list of lawyer time tracking software focuses on the capture step: how a lawyer spots work, assigns it to a matter, writes a usable narrative, and approves the entry.
 
-We checked official pages for passive capture, timers, prompts, mobile entry, privacy, review steps, billing links, LEDES or UTBMS support, and price. We left out general employee-monitoring tools, because legal timekeeping needs matter context and careful handling of client information.
+We checked official pages for passive capture, timers, prompts, mobile entry, privacy, review steps, billing links, LEDES or UTBMS support, and price. We left out general employee-monitoring tools, which lack matter context.
 
 ## Passive Capture, Timers, and Prompts
 
-Lawyer time tracking software records time in one of three ways. A timer works only when the lawyer remembers to start it. A prompt or finder flags activity inside the software, such as a saved note. Passive tools record application activity in the background for review, so their access rules matter most.
+Lawyer time tracking software records time in one of three ways. A timer works only when the lawyer remembers to start it. A finder flags activity inside the software. Passive tools record activity in the background, so their access rules matter most.
 
 ## 1. WiseTime: Best for Private Passive Desktop Capture
 
@@ -207,7 +207,7 @@ Clio, PracticePanther, and Rocket Matter suit firms that want broad practice man
 
 ## Who Can See a Draft Entry
 
-With lawyer time tracking software, ask who can read an entry before release. This table shows what four vendors' help pages say as of December 21, 2026. It is desk research, not a hands-on test.
+With lawyer time tracking software, ask who can read an entry before release. This table shows what four vendors' own pages say as of December 26, 2026. Every cell comes from vendor documentation, not a demo or hands-on test.
 
 | Control | WiseTime | Sixminute | Smokeball AutoTime | MyCase Smart Time Finder |
 |---|---|---|---|---|
@@ -216,6 +216,9 @@ With lawyer time tracking software, ask who can read an entry before release. Th
 | Leaving work out | App and URL exclusions | Not documented | Exclude a pending entry | Hide an activity |
 | After release | Posting is one-way | Entries belong to the firm | Not billed automatically | Locked once on an invoice |
 | Raw data kept | Up to 12 or 24 months by plan | Set with each firm | 31 days of run history | Not documented |
+| Billing hand-off | Cloud Connections to billing systems | Connector built at onboarding | Ready to invoice in Smokeball | Consolidated into MyCase invoices |
+| Admin controls | Admins manage posted-data retention | No role sees drafts | Role-based access | Editable user permissions |
+| Security stated | SSO on Enterprise | AES-256-GCM, Frankfurt hosting | ISO 27001, AES-256, MFA | Not found on pages read |
 
 **Run a six-minute test:** In a demo of lawyer time tracking software, create a fictional matter and a six-minute draft. Open it as the lawyer, then as a billing administrator. Release it, then try to move, edit, delete, and export it. No vendor here documents moving a released entry or its edit history, so ask in writing. Treat demo results as vendor claims until your trial confirms them.
 
@@ -227,15 +230,15 @@ Lawyer time tracking software records time spent on client and internal work, li
 
 ### Is Passive Time Tracking the Same as Employee Monitoring?
 
-Not always. A privacy-focused legal tool can keep activity private until the user reviews and posts it. Check the settings, access rights, and retention period before rollout.
+Not always. A privacy-focused legal tool keeps activity private until the user posts it. Check access rights and retention before rollout.
 
 ### Should Captured Time Go Straight to an Invoice?
 
-No. A lawyer or authorized reviewer should confirm the matter, duration, narrative, billing status, and client rules first. Smokeball, for example, says AutoTime entries are not billed automatically.
+No. A lawyer or authorized reviewer should confirm the matter, duration, narrative, and client rules first.
 
 ### Which Product Is Best for Automatic Capture?
 
-WiseTime captures broad desktop activity in a private timeline. Smokeball AutoTime builds entries from work done inside Smokeball. The better fit depends on where your lawyers do most of their work.
+WiseTime captures broad desktop activity. Smokeball AutoTime captures work inside Smokeball. Pick the one that matches where your lawyers work.
 
 ## Resources
 
