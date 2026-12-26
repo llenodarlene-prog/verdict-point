@@ -91,7 +91,7 @@ Each of those depends on rules you write first. the [outside counsel guidelines]
 
 Brightflag describes itself as legal spend management with e-billing and matter management. Its [bill review page](https://brightflag.com/legal-bill-review/) says its AI can "Review and classify every line item of their legal invoices" and "Flag work that isn't compliant with their outside counsel guidelines."
 
-![Brightflag product tour page for legal spend and invoice review](/assets/images/posts/legal-ebilling-software/brightflag-screenshot-1600.jpg "Brightflag product tour page, captured December 2026.")
+![Brightflag product tour dashboard listing open matters with vendors, task due dates, next events, and spend against budget, using sample data](/assets/images/posts/legal-ebilling-software/brightflag-screenshot-1600.jpg "Brightflag product tour page, captured December 2026.")
 
 Two features stand out for busy teams:
 
