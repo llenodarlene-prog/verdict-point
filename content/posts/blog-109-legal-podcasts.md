@@ -155,7 +155,7 @@ Apple Podcasts lists this weekly show from Legal Talk Network. It features Above
 
 Slate describes [Amicus](https://slate.com/podcasts/amicus) as "a legal podcast with Slate's Dahlia Lithwick" about the Supreme Court and its justices. Its newest episode, dated November 21, 2026, was titled "Move Fast and Fix Things."
 
-![Slate Amicus podcast page with host Dahlia Lithwick](/assets/images/posts/legal-podcasts/amicus-screenshot-1600.jpg "Slate Amicus podcast page, captured November 2026.")
+![Slate Amicus podcast page with host Dahlia Lithwick](/assets/images/posts/legal-podcasts/amicus-screenshot-1600.jpg "Slate Amicus podcast page, captured December 2026.")
 
 **Best for:** Supreme Court coverage for a general audience.
 
