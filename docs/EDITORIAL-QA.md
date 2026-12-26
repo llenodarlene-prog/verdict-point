@@ -24,7 +24,14 @@ Owner standard (Darlene Aberin, 2026-10-21) for Verdict Point, Fin Loom, Stack R
     - **Caption and alt text:** the caption names the tool, what the screen shows, and the capture month, for example "Clio Manage pricing page, captured November 2026." Alt text describes what the screen shows, not just the tool name.
     - **Accuracy:** the screenshot must match the claims in the text. If the vendor changes the page, recapture the screenshot when the post is next updated.
     - **Missing screenshot:** if no legitimate screenshot or press image is available for a featured tool, the post is REVISE until one is added or the owner approves going without it.
-13. **Status:** PASS (all checks complete), REVISE (correctable problems), HOLD (essential evidence missing, contradicted, or unable to support the angle). Style alone never earns PASS. When drafting or rewriting, fix failures before delivery; for audit-only requests, report without rewriting.
+13. **Sponsored placements (owner standard, from the Sixminute correction brief, 2026-12):** any post with a paid listing follows these rules:
+    - **Disclosure first:** a plain sentence before the first paid recommendation names the sponsor and says its position reflects the agreement, for example "Sixminute paid for the fifth listing in this guide. Its position reflects that agreement." A caption alone is not enough.
+    - **Every listing marked:** the comparison table row, any shortlist, and the tool's own section are labeled "Sponsored."
+    - **Evidence stated:** the sponsored section says what Verdict Point reviewed and when, and what it did not test, for example a vendor demo but no client files.
+    - **Links:** every compensated link, including buttons and linked images, carries `rel="sponsored noopener"`. Editorial links to independently chosen sources stay unqualified.
+    - **No conflicting claims:** remove wording that implies independence for the paid position, keep merit assessments evidence-based, and never promise rankings, citations, or AI inclusion.
+    - **Private records:** contracts, fees, terms, and renewal dates stay outside the repository.
+14. **Status:** PASS (all checks complete), REVISE (correctable problems), HOLD (essential evidence missing, contradicted, or unable to support the angle). Style alone never earns PASS. When drafting or rewriting, fix failures before delivery; for audit-only requests, report without rewriting.
 
 ## How It Applies in This Repository
 
