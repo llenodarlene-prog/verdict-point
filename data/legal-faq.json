@@ -16,6 +16,10 @@
     [
      "fees",
      "Fees and Retainers"
+    ],
+    [
+     "trust",
+     "Trust Accounts and Ownership"
     ]
    ]
   },
@@ -94,6 +98,10 @@
      "Choosing Legal Software"
     ],
     [
+     "time",
+     "Time Tracking and Draft Entries"
+    ],
+    [
      "ai",
      "AI in Legal Work"
     ],
@@ -151,6 +159,10 @@
     [
      "court",
      "Court Processes"
+    ],
+    [
+     "discovery",
+     "Discovery"
     ],
     [
      "business",
@@ -2136,6 +2148,885 @@
    ],
    "featured": false,
    "subtopic": "business"
+  },
+  {
+   "id": "which-time-trackers-keep-drafts-private",
+   "topic": "technology",
+   "q": "Which lawyer time trackers keep draft entries private until submission?",
+   "aliases": "private draft time entries timekeeper visibility",
+   "blocks": [
+    [
+     "p",
+     "WiseTime and Sixminute both say unposted drafts stay with the individual timekeeper. WiseTime says the timeline \"cannot be seen by anyone, not even managers or administrators,\" and Sixminute says no other role, including an administrator, can see another person's drafts."
+    ],
+    [
+     "p",
+     "Smokeball and MyCase help pages don't say who can view suggested entries before they're saved. Compare [draft visibility in lawyer time tracking tools](/legal-tech/best-lawyer-time-tracking-software/) before enabling automated capture."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime privacy FAQs",
+     "url": "https://wisetime.com/help/faqs-troubleshooting/privacy-faqs/"
+    },
+    {
+     "label": "Sixminute",
+     "url": "https://sixminute.ai/"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "can-administrators-see-raw-activity",
+   "topic": "technology",
+   "q": "Can an administrator see a lawyer's raw captured activity?",
+   "aliases": "admin manager raw activity timeline monitoring",
+   "blocks": [
+    [
+     "p",
+     "It depends on the product, so ask for the answer in writing. WiseTime says managers can only view team time after members deliberately post it, and that it is not a tool to monitor employees."
+    ],
+    [
+     "p",
+     "Sixminute says time entries stay private until the lawyer reviews and releases them. For products whose help pages are silent, run the [six-minute draft test](/legal-tech/best-lawyer-time-tracking-software/) with a billing administrator's login."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime privacy FAQs",
+     "url": "https://wisetime.com/help/faqs-troubleshooting/privacy-faqs/"
+    },
+    {
+     "label": "Sixminute",
+     "url": "https://sixminute.ai/"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "what-do-time-trackers-capture",
+   "topic": "technology",
+   "q": "Do lawyer time trackers record window titles, URLs, or screenshots?",
+   "aliases": "window titles urls screenshots keystrokes captured",
+   "blocks": [
+    [
+     "p",
+     "WiseTime says it sees only the window title, never content, and users choose whether to record the website URL alongside it. Sixminute says it does not record screens or individual keystrokes."
+    ],
+    [
+     "p",
+     "Platform-based tools, compared in our [time tracking software guide](/legal-tech/best-lawyer-time-tracking-software/), capture actions inside their own software instead. Smokeball AutoTime tracks items such as documents, emails, and tasks, and MyCase Smart Time Finder logs actions such as calls, notes, and uploaded documents."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime privacy FAQs",
+     "url": "https://wisetime.com/help/faqs-troubleshooting/privacy-faqs/"
+    },
+    {
+     "label": "Sixminute",
+     "url": "https://sixminute.ai/"
+    },
+    {
+     "label": "Smokeball AutoTime Basics",
+     "url": "https://support.smokeball.com/hc/en-us/articles/5860708227863-AutoTime-Basics"
+    },
+    {
+     "label": "MyCase Smart Time Finder",
+     "url": "https://supportcenter.mycase.com/en/articles/9369957-smart-time-finder"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "can-lawyers-exclude-apps-from-tracking",
+   "topic": "technology",
+   "q": "Can a lawyer exclude apps or websites from automatic time tracking?",
+   "aliases": "exclude applications websites personal activity exclusion rules",
+   "blocks": [
+    [
+     "p",
+     "WiseTime lets users exclude an application or a website URL, and filter window titles by keyword. Smokeball lets users exclude a pending entry from the next AutoTime run, and MyCase lets users hide Smart Time Finder activities that aren't billable."
+    ],
+    [
+     "p",
+     "These controls work at different levels, so check whether an exclusion stops capture or only hides the result. Our [time tracking comparison](/legal-tech/best-lawyer-time-tracking-software/) lists each tool's documented controls."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime exclusion rules",
+     "url": "https://wisetime.com/help/your-personal-settings/your-exclusion-rules/"
+    },
+    {
+     "label": "Smokeball: edit pending entries",
+     "url": "https://support.smokeball.com/hc/en-us/articles/5860817836695-Edit-Pending-and-Previous-Entries-in-AutoTime"
+    },
+    {
+     "label": "MyCase Smart Time Finder",
+     "url": "https://supportcenter.mycase.com/en/articles/9369957-smart-time-finder"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "what-happens-when-a-draft-is-deleted",
+   "topic": "technology",
+   "q": "What happens to captured activity when a draft entry is deleted?",
+   "aliases": "delete draft trash activity record",
+   "blocks": [
+    [
+     "p",
+     "In WiseTime, a first delete disables the time so it can be restored, and emptying the trash removes it for good. Smokeball says edits to an AutoTime entry are not reflected in Activity, and deleting a time entry in Smokeball Desktop is permanent."
+    ],
+    [
+     "p",
+     "Ask each vendor whether deleting an entry also deletes the raw activity behind it, and use the [draft entry table](/legal-tech/best-lawyer-time-tracking-software/) to compare answers."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime tagging and posting FAQs",
+     "url": "https://wisetime.com/help/faqs-troubleshooting/tagging-posting-faqs/"
+    },
+    {
+     "label": "Smokeball AutoTime Basics",
+     "url": "https://support.smokeball.com/hc/en-us/articles/5860708227863-AutoTime-Basics"
+    },
+    {
+     "label": "Smokeball: edit time entries in Desktop",
+     "url": "https://support.smokeball.com/hc/en-us/articles/15456895867415-Edit-Time-Entries-in-Smokeball-Desktop"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "can-billed-time-entries-be-edited",
+   "topic": "technology",
+   "q": "Can a time entry be edited after it is added to an invoice?",
+   "aliases": "edit delete invoiced billed time entry locked",
+   "blocks": [
+    [
+     "p",
+     "Often not. MyCase says an entry already added to an invoice cannot be edited or deleted, and Smokeball says you cannot delete an entry associated with a finalized invoice."
+    ],
+    [
+     "p",
+     "Plan corrections before invoicing, or learn the credit and write-down process in your [legal billing software](/legal-tech/best-legal-billing-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "MyCase: edit or delete a time entry",
+     "url": "https://supportcenter.mycase.com/en/articles/9369954-how-do-i-edit-or-delete-a-time-or-expense-entry"
+    },
+    {
+     "label": "Smokeball: edit time entries in Desktop",
+     "url": "https://support.smokeball.com/hc/en-us/articles/15456895867415-Edit-Time-Entries-in-Smokeball-Desktop"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "how-do-time-trackers-prevent-duplicates",
+   "topic": "technology",
+   "q": "How do time trackers prevent duplicate entries?",
+   "aliases": "duplicate entries double billing timer",
+   "blocks": [
+    [
+     "p",
+     "MyCase says Smart Time Finder prompts you to review existing entries for the same day and case before creating a new one, to prevent double-billing an activity. Many vendors don't document duplicate checks, so test a timer and a captured entry for the same task in a trial. Our [lawyer time tracking software comparison](/legal-tech/best-lawyer-time-tracking-software/) covers timers and finders."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "MyCase Smart Time Finder",
+     "url": "https://supportcenter.mycase.com/en/articles/9369957-smart-time-finder"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "can-posted-time-be-withdrawn",
+   "topic": "technology",
+   "q": "Can a lawyer take back time after posting it?",
+   "aliases": "unpost withdraw posted time handover",
+   "blocks": [
+    [
+     "p",
+     "Not in WiseTime. Its help pages say posted time cannot be unposted, that posting is a one-way handover to the team, and that it cannot retrieve or delete time already sent to a connected practice management system."
+    ],
+    [
+     "p",
+     "Review the matter and narrative before posting, since the [practice management software](/legal-tech/legal-practice-management-software/) holds the record after that."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime tagging and posting FAQs",
+     "url": "https://wisetime.com/help/faqs-troubleshooting/tagging-posting-faqs/"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "how-long-is-captured-activity-kept",
+   "topic": "technology",
+   "q": "How long do automatic time trackers keep raw activity?",
+   "aliases": "retention period activity data kept",
+   "blocks": [
+    [
+     "p",
+     "WiseTime lets each user set a retention period and deletes anything older, covering posted and unposted activity. Its pricing page lists retention of up to 12 months on Professional and up to two years on Enterprise."
+    ],
+    [
+     "p",
+     "Sixminute says retention depends on the type of information and the arrangement agreed with each firm. Smokeball's AutoTime history view shows the past 31 days of runs, and our [time tracking guide](/legal-tech/best-lawyer-time-tracking-software/) compares these settings."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime personal data retention",
+     "url": "https://wisetime.com/help/your-personal-settings/personal-data-retention/"
+    },
+    {
+     "label": "WiseTime pricing",
+     "url": "https://wisetime.com/pricing/"
+    },
+    {
+     "label": "Sixminute",
+     "url": "https://sixminute.ai/"
+    },
+    {
+     "label": "Smokeball AutoTime history",
+     "url": "https://support.smokeball.com/hc/en-us/articles/5862800969239-AutoTime-History-Preview-Manual-Entry"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "what-data-remains-when-a-timekeeper-leaves",
+   "topic": "technology",
+   "q": "What happens to a timekeeper's data when they leave the firm?",
+   "aliases": "departing user right to be forgotten anonymized",
+   "blocks": [
+    [
+     "p",
+     "WiseTime says a departing user can request the right to be forgotten, which anonymizes their personal data. The time they already posted still counts in team reports."
+    ],
+    [
+     "p",
+     "Ask other vendors in writing what happens to unposted drafts and raw activity when a user is removed, before you [choose a time tracker](/legal-tech/best-lawyer-time-tracking-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime privacy by design",
+     "url": "https://wisetime.com/privacy-by-design/"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "which-time-tracking-features-cost-extra",
+   "topic": "technology",
+   "q": "Which time tracking features need a higher plan?",
+   "aliases": "plan tier add-on license sso api",
+   "blocks": [
+    [
+     "p",
+     "WiseTime's Professional plan needs at least five users, and Enterprise adds single sign-on, API access, and on-premises connection options. MyCase says bulk adding time entries is only available on its Pro and Advanced tiers."
+    ],
+    [
+     "p",
+     "Get the license list in writing, and compare published plans in our [time tracking software guide](/legal-tech/best-lawyer-time-tracking-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "WiseTime pricing",
+     "url": "https://wisetime.com/pricing/"
+    },
+    {
+     "label": "MyCase time tracking",
+     "url": "https://supportcenter.mycase.com/en/articles/9369960-time-tracking"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "are-captured-entries-billed-automatically",
+   "topic": "technology",
+   "q": "Are automatically captured time entries billed automatically?",
+   "aliases": "automatic billing autotime review before invoice",
+   "blocks": [
+    [
+     "p",
+     "Not in the products we checked. Smokeball says AutoTime entries are not automatically billed, WiseTime requires users to post time, and Sixminute says entries stay private until the lawyer releases them. A lawyer should still confirm the matter, duration, and narrative before the entry reaches [legal billing software](/legal-tech/best-legal-billing-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Smokeball AutoTime Basics",
+     "url": "https://support.smokeball.com/hc/en-us/articles/5860708227863-AutoTime-Basics"
+    },
+    {
+     "label": "WiseTime privacy FAQs",
+     "url": "https://wisetime.com/help/faqs-troubleshooting/privacy-faqs/"
+    },
+    {
+     "label": "Sixminute",
+     "url": "https://sixminute.ai/"
+    }
+   ],
+   "featured": false,
+   "subtopic": "time"
+  },
+  {
+   "id": "can-a-flat-fee-go-into-an-operating-account",
+   "topic": "law-firms",
+   "subtopic": "fees",
+   "q": "Can a lawyer put a flat fee straight into the operating account?",
+   "aliases": "flat fee advance deposit operating account trust california",
+   "blocks": [
+    [
+     "p",
+     "In California, yes, but only with written disclosures. California Rule 1.15(b) lets a lawyer deposit a flat fee paid in advance into the firm's operating account if the client is told in writing two things."
+    ],
+    [
+     "ul",
+     [
+      "**Trust option:** the client can require the fee to stay in a trust account until it is earned.",
+      "**Refund right:** the client gets back any unearned part if the work ends early or is not finished."
+     ]
+    ],
+    [
+     "p",
+     "If the flat fee is over $1,000, the client must also sign a writing that agrees to the operating-account deposit. Other states set their own rules, so check yours. See how flat fees and advances differ in this explainer on the [retainer fee](/law-firms/retainer-fee/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 1.15",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.15.pdf"
+    }
+   ]
+  },
+  {
+   "id": "what-is-a-client-trust-account",
+   "topic": "law-firms",
+   "subtopic": "trust",
+   "q": "What is a client trust account?",
+   "aliases": "iolta trust account client funds law firm commingling",
+   "blocks": [
+    [
+     "p",
+     "A client trust account is a separate bank account for money a lawyer holds for someone else. In California, Rule 1.15(a) says client funds, including advances for fees, costs, and expenses, go into an account labeled \"Trust Account\" or similar words."
+    ],
+    [
+     "ul",
+     [
+      "**No mixing:** the firm's own money stays out, except enough to pay bank charges.",
+      "**Shared funds:** the firm's share must be withdrawn at the earliest reasonable time once it becomes fixed.",
+      "**Disputes:** a disputed portion stays in trust until the dispute is resolved."
+     ]
+    ],
+    [
+     "p",
+     "Software can track each client's balance. Compare options in [trust accounting software for lawyers](/legal-tech/trust-accounting-software-for-lawyers/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 1.15",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.15.pdf"
+    }
+   ]
+  },
+  {
+   "id": "how-long-must-lawyers-keep-trust-records",
+   "topic": "law-firms",
+   "subtopic": "trust",
+   "q": "How long must lawyers keep trust account records?",
+   "aliases": "trust records retention five years california rule 1.15",
+   "blocks": [
+    [
+     "p",
+     "In California, at least five years. Rule 1.15(d)(5) requires lawyers to keep records of all funds and property held under the rule for no less than five years after the final distribution of those funds or property."
+    ],
+    [
+     "p",
+     "The same rule requires complete records of client funds and a prompt written accounting to the client. Other states set their own periods. Tools that keep a ledger for each client are compared in [trust accounting software for lawyers](/legal-tech/trust-accounting-software-for-lawyers/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 1.15",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.15.pdf"
+    }
+   ]
+  },
+  {
+   "id": "how-fast-must-a-lawyer-report-client-funds",
+   "topic": "law-firms",
+   "subtopic": "trust",
+   "q": "How quickly must a lawyer tell a client that money arrived?",
+   "aliases": "client funds notice 14 days settlement check received",
+   "blocks": [
+    [
+     "p",
+     "In California, within 14 days, absent good cause. Rule 1.15(d)(1) requires a lawyer to notify the client, or another person with an interest, no later than 14 days after receiving funds, securities, or other property."
+    ],
+    [
+     "p",
+     "The lawyer must also promptly distribute undisputed funds the client is entitled to receive. For how settlement money is split under a contingency agreement, try the [contingency fee calculator](/tools/contingency-fee-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 1.15",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.15.pdf"
+    }
+   ]
+  },
+  {
+   "id": "can-nonlawyers-own-a-law-firm",
+   "topic": "law-firms",
+   "subtopic": "trust",
+   "q": "Can nonlawyers own a law firm?",
+   "aliases": "nonlawyer ownership alternative business structure arizona abs rule 5.4",
+   "blocks": [
+    [
+     "p",
+     "In most places, no. Arizona is an exception. California Rule 5.4(b) bars a lawyer from forming a partnership or other organization with a nonlawyer if any of its activities are the practice of law."
+    ],
+    [
+     "p",
+     "Arizona eliminated its Rule 5.4 and licenses Alternative Business Structures. Its rules took effect January 1, 2021."
+    ],
+    [
+     "ul",
+     [
+      "**Ownership:** nonlawyers may own, manage, or make decisions in an Arizona ABS.",
+      "**Compliance lawyer:** each ABS must appoint at least one Arizona-licensed lawyer to that role.",
+      "**Licensing:** the Arizona Supreme Court grants or denies each application."
+     ]
+    ],
+    [
+     "p",
+     "For how owners and lawyers are paid inside a traditional firm, see these [law firm compensation models](/law-firms/law-firm-compensation-models/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 5.4",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_5.4.pdf"
+    },
+    {
+     "label": "Arizona Supreme Court: Alternative Business Structures",
+     "url": "https://www.azcourts.gov/cld/Alternative-Business-Structure"
+    }
+   ]
+  },
+  {
+   "id": "can-lawyers-share-fees-with-nonlawyers",
+   "topic": "law-firms",
+   "subtopic": "trust",
+   "q": "Can lawyers share fees with nonlawyers?",
+   "aliases": "fee sharing nonlawyer bonus profit sharing staff rule 5.4",
+   "blocks": [
+    [
+     "p",
+     "Generally no, with listed exceptions. California Rule 5.4(a) bars sharing legal fees, directly or indirectly, with a nonlawyer."
+    ],
+    [
+     "ul",
+     [
+      "**Staff plans:** a firm may include nonlawyer employees in a compensation or retirement plan, even one based on profit sharing.",
+      "**Death of a lawyer:** payments over a reasonable period to a lawyer's estate are allowed.",
+      "**Referral services:** fees to a lawyer referral service that meets State Bar standards are allowed."
+     ]
+    ],
+    [
+     "p",
+     "See how firms structure pay for lawyers and staff in [law firm compensation models](/law-firms/law-firm-compensation-models/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "State Bar of California: Rule 5.4",
+     "url": "https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_5.4.pdf"
+    }
+   ]
+  },
+  {
+   "id": "how-long-to-answer-a-federal-complaint",
+   "topic": "process",
+   "subtopic": "court",
+   "q": "How long do you have to answer a federal complaint?",
+   "aliases": "answer complaint 21 days 60 days waiver rule 12",
+   "blocks": [
+    [
+     "p",
+     "Usually 21 days after you are served with the summons and complaint, under Federal Rule of Civil Procedure 12(a)(1)(A)."
+    ],
+    [
+     "ul",
+     [
+      "**Waived service:** 60 days after the waiver request was sent, if you timely waived service under Rule 4(d).",
+      "**Counterclaims:** an answer to a counterclaim or crossclaim is due 21 days after service of that pleading."
+     ]
+    ],
+    [
+     "p",
+     "State courts set their own deadlines. Count the days with the [legal deadline calculator](/tools/legal-deadline-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 12 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_12"
+    }
+   ]
+  },
+  {
+   "id": "what-is-discovery",
+   "topic": "process",
+   "subtopic": "discovery",
+   "q": "What is discovery in a lawsuit?",
+   "aliases": "discovery civil litigation scope initial disclosures rule 26",
+   "blocks": [
+    [
+     "p",
+     "Discovery is the stage where each side gets evidence from the other. In federal court, Rule 26(b)(1) allows discovery of any nonprivileged matter relevant to a claim or defense and proportional to the needs of the case."
+    ],
+    [
+     "p",
+     "Most parties must first make initial disclosures under Rule 26(a)(1)(A):"
+    ],
+    [
+     "ul",
+     [
+      "People likely to have discoverable information.",
+      "Documents and electronically stored information they may use.",
+      "A computation of each category of damages claimed.",
+      "Any insurance agreement that may cover a judgment."
+     ]
+    ],
+    [
+     "p",
+     "Firms often use software to review electronic documents. Compare tools in [ediscovery software](/legal-tech/best-ediscovery-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 26 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_26"
+    }
+   ]
+  },
+  {
+   "id": "how-long-can-a-deposition-last",
+   "topic": "process",
+   "subtopic": "discovery",
+   "q": "How long can a deposition last?",
+   "aliases": "deposition time limit 7 hours 10 depositions rule 30",
+   "blocks": [
+    [
+     "p",
+     "In federal court, one day of seven hours, unless the parties stipulate or the court orders otherwise. That limit is in Rule 30(d)(1)."
+    ],
+    [
+     "p",
+     "Each side also generally needs agreement or court permission to take more than 10 depositions under Rule 30(a)(2)(A)(i). Track deposition dates with [legal calendaring software](/legal-tech/best-legal-calendaring-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 30 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_30"
+    }
+   ]
+  },
+  {
+   "id": "how-many-interrogatories-can-you-serve",
+   "topic": "process",
+   "subtopic": "discovery",
+   "q": "How many interrogatories can you serve?",
+   "aliases": "interrogatories limit 25 subparts rule 33",
+   "blocks": [
+    [
+     "p",
+     "In federal court, no more than 25 written interrogatories on any other party, including all discrete subparts, unless the parties stipulate or the court allows more. The limit is in Rule 33(a)(1)."
+    ],
+    [
+     "p",
+     "The responding party must serve answers and objections within 30 days. Calculate the due date with the [legal deadline calculator](/tools/legal-deadline-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 33 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_33"
+    }
+   ]
+  },
+  {
+   "id": "how-long-to-respond-to-discovery-requests",
+   "topic": "process",
+   "subtopic": "discovery",
+   "q": "How long do you have to respond to discovery requests?",
+   "aliases": "discovery response deadline 30 days document requests interrogatories admissions",
+   "blocks": [
+    [
+     "p",
+     "In federal court, generally 30 days after being served, for the three most common written requests."
+    ],
+    [
+     "ul",
+     [
+      "**Interrogatories:** answers and objections within 30 days (Rule 33(b)(2)).",
+      "**Document requests:** a written response within 30 days (Rule 34(b)(2)(A)).",
+      "**Requests for admission:** a written answer or objection within 30 days (Rule 36(a)(3))."
+     ]
+    ],
+    [
+     "p",
+     "Parties can agree to, or a court can order, different times. Count from the service date with the [legal deadline calculator](/tools/legal-deadline-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 33 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_33"
+    },
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 34 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_34"
+    },
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 36 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_36"
+    }
+   ]
+  },
+  {
+   "id": "what-if-you-miss-a-request-for-admission",
+   "topic": "process",
+   "subtopic": "discovery",
+   "q": "What happens if you miss a request for admission deadline?",
+   "aliases": "request for admission deemed admitted rule 36 missed deadline",
+   "blocks": [
+    [
+     "p",
+     "In federal court, the matter is admitted. Rule 36(a)(3) says a matter is admitted unless, within 30 days after being served, the party serves a written answer or objection."
+    ],
+    [
+     "p",
+     "That can decide facts in the case, so calendar these dates as soon as requests arrive. [Legal docketing software](/legal-tech/legal-docketing-software/) can track them."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Federal Rules of Civil Procedure: Rule 36 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/rules/frcp/rule_36"
+    }
+   ]
+  },
+  {
+   "id": "what-is-the-federal-catch-all-statute-of-limitations",
+   "topic": "process",
+   "subtopic": "court",
+   "q": "What is the default federal statute of limitations?",
+   "aliases": "statute of limitations federal four years 28 usc 1658",
+   "blocks": [
+    [
+     "p",
+     "Four years, for many claims. Under 28 U.S.C. 1658(a), unless another law says otherwise, a civil action under a federal law enacted after that section may not be started more than four years after the cause of action accrues."
+    ],
+    [
+     "p",
+     "Many statutes set their own periods, and state claims follow state law. Track filing dates with the [legal deadline calculator](/tools/legal-deadline-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "28 U.S.C. 1658 (Cornell LII)",
+     "url": "https://www.law.cornell.edu/uscode/text/28/1658"
+    }
+   ]
+  },
+  {
+   "id": "what-are-outside-counsel-guidelines",
+   "topic": "in-house",
+   "subtopic": "operations",
+   "q": "What are outside counsel guidelines?",
+   "aliases": "outside counsel guidelines billing rules template ai clauses",
+   "blocks": [
+    [
+     "p",
+     "Outside counsel guidelines are the rules a company's legal team gives the law firms it hires. They set out how work is staffed, billed, and reported, and e-billing tools use them to flag invoices that break the rules."
+    ],
+    [
+     "p",
+     "Guidelines are being updated for new issues. Brightflag says its updated sample edition adds 9 new clauses on areas such as AI use, fee arrangements, data standards, and practice-area rules. That is a vendor template, not a legal standard."
+    ],
+    [
+     "p",
+     "See what to include and how to enforce them in [outside counsel guidelines](/legal-business/outside-counsel-guidelines/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Brightflag: Sample outside counsel guidelines",
+     "url": "https://brightflag.com/asset/sample-outside-counsel-guidelines/"
+    },
+    {
+     "label": "Brightflag: Legal bill review",
+     "url": "https://brightflag.com/legal-bill-review/"
+    }
+   ]
+  },
+  {
+   "id": "can-legal-invoices-be-approved-automatically",
+   "topic": "in-house",
+   "subtopic": "operations",
+   "q": "Can legal invoices be approved automatically?",
+   "aliases": "auto approve legal invoices e-billing rules threshold",
+   "blocks": [
+    [
+     "p",
+     "Yes, in some e-billing systems, within rules the legal team sets. Brightflag, for example, says it can be configured to automatically approve invoices that meet set criteria, such as all invoices below $5,000 with no billing guideline violations, and route them to accounts payable."
+    ],
+    [
+     "p",
+     "Everything else still goes to a reviewer. Compare review and approval features in [legal e-billing software](/legal-tech/legal-ebilling-software/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Brightflag: Legal bill review",
+     "url": "https://brightflag.com/legal-bill-review/"
+    }
+   ]
+  },
+  {
+   "id": "how-are-law-firm-partners-paid-for-tax-purposes",
+   "topic": "metrics",
+   "subtopic": "pay",
+   "q": "How are guaranteed payments to law firm partners reported?",
+   "aliases": "guaranteed payments partner k-1 box 4 law firm partnership tax",
+   "blocks": [
+    [
+     "p",
+     "In a law firm taxed as a partnership, fixed partner draws are often treated as guaranteed payments. The IRS defines them as payments to a partner that are determined without regard to the partnership's income."
+    ],
+    [
+     "ul",
+     [
+      "**Box 4a:** guaranteed payments for services.",
+      "**Box 4b:** guaranteed payments for capital, such as for the use of capital.",
+      "**Box 4c:** total guaranteed payments."
+     ]
+    ],
+    [
+     "p",
+     "These boxes are on Schedule K-1 (Form 1065). Ask a tax adviser about your situation. See how firms split salary and profit in [law firm compensation models](/law-firms/law-firm-compensation-models/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "IRS: Partner's Instructions for Schedule K-1 (Form 1065)",
+     "url": "https://www.irs.gov/instructions/i1065sk1"
+    }
+   ]
+  },
+  {
+   "id": "can-a-law-firm-stop-a-departing-lawyer-competing",
+   "topic": "metrics",
+   "subtopic": "pay",
+   "q": "Can a law firm stop a departing lawyer from practicing nearby?",
+   "aliases": "lawyer non-compete partnership agreement restriction rule 5.6 florida",
+   "blocks": [
+    [
+     "p",
+     "Generally no. In Florida, Rule 4-5.6(a) bars partnership, employment, and similar agreements that restrict a lawyer's right to practice after leaving, except an agreement about retirement benefits."
+    ],
+    [
+     "p",
+     "Rule 4-5.6(b) also bars a practice restriction as part of settling a client dispute. Other states have their own versions, so check your state's rule. See how exit terms fit with pay in [law firm compensation models](/law-firms/law-firm-compensation-models/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "The Florida Bar: Rules Regulating The Florida Bar, Chapter 4",
+     "url": "https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf"
+    }
+   ]
+  },
+  {
+   "id": "how-many-law-firms-answer-new-client-inquiries",
+   "topic": "management",
+   "subtopic": "clients",
+   "q": "How many law firms answer new client inquiries?",
+   "aliases": "law firm response rate secret shopper phone email clio",
+   "blocks": [
+    [
+     "p",
+     "Fewer than half, in one test. In Clio's 2024 secret shopper study, released October 7, 2024, only 33% of the 500 law firms emailed responded, down from 40% in 2019."
+    ],
+    [
+     "ul",
+     [
+      "**Phone:** only 40% of firms answered calls, compared with 56% in 2019.",
+      "**Unreachable:** 48% of firms were essentially unreachable by phone."
+     ]
+    ],
+    [
+     "p",
+     "Clio sells legal software, so treat this as a vendor study. See how to respond faster in [law firm speed to lead](/law-firms/law-firm-speed-to-lead/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Clio via PR Newswire: Legal Trends Report release (Oct. 7, 2024)",
+     "url": "https://www.prnewswire.com/news-releases/ai-powered-legal-practices-surge-clios-latest-legal-trends-report-reveals-major-shift-302268966.html"
+    }
+   ]
+  },
+  {
+   "id": "can-law-firms-send-client-details-to-google-analytics",
+   "topic": "management",
+   "subtopic": "systems",
+   "q": "Can a law firm send client details to Google Analytics?",
+   "aliases": "google analytics pii intake form email phone law firm privacy",
+   "blocks": [
+    [
+     "p",
+     "No. Google's policy says no data may be passed to Google that it could use or recognize as personally identifiable information, such as email addresses, personal mobile numbers, and Social Security numbers."
+    ],
+    [
+     "p",
+     "Both the URL path and its parameters must be free of PII. Check that intake form thank-you pages do not put names or emails in the URL. See how to track leads safely in the [law firm intake process](/law-firms/law-firm-intake-process/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "Google Analytics Help: Best practices to avoid sending PII",
+     "url": "https://support.google.com/analytics/answer/6366371"
+    }
+   ]
   }
  ]
 }

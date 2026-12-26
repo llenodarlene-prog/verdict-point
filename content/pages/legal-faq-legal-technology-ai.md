@@ -10,7 +10,7 @@ parent: /legal-faq/
 parent_label: Legal FAQ
 faq_hub: true
 draft: false
-modified: 2026-11-06
+modified: 2026-12-21
 ---
 
 # Legal Technology FAQ: Software, AI and Legal Research
