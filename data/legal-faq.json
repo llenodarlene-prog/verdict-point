@@ -3311,14 +3311,18 @@
    "blocks": [
     [
      "p",
-     "Most, in Clio's survey data. Its 2024 Legal Trends Report release says 79% of legal professionals now use AI tools in their daily work, up from 19% in 2023."
+     "Most, in Clio data. Clio says 79% of legal professionals it surveyed for its 2024 Legal Trends Report use AI in some capacity, up from 19% in 2023."
     ],
     [
      "p",
-     "Clio sells legal software, so treat this as a vendor report, and note that \"using AI\" covers many kinds of tools. See more adoption figures in these [AI in law firms statistics](/legal-tech/ai-in-law-firms-statistics/)."
+     "That figure counts any use, not daily use, and covers many kinds of tools. Clio sells legal software, so treat this as a vendor report. See more adoption figures in these [AI in law firms statistics](/legal-tech/ai-in-law-firms-statistics/)."
     ]
    ],
    "sources": [
+    {
+     "label": "Clio: Highlights from the 2024 Legal Trends Report",
+     "url": "https://www.clio.com/blog/highlights-from-2024-legal-trends-report/"
+    },
     {
      "label": "Clio via PR Newswire: Legal Trends Report release (Oct. 7, 2024)",
      "url": "https://www.prnewswire.com/news-releases/ai-powered-legal-practices-surge-clios-latest-legal-trends-report-reveals-major-shift-302268966.html"
