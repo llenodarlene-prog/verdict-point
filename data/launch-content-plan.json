@@ -1956,7 +1956,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks in house counsel as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal-business/in-house-counsel/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/general-counsel/; /legal-business/legal-process-outsourcing/; /legal-business/compliance-obligations-register/; /legal-business/legal-risk-management/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/general-counsel/; /legal-business/legal-process-outsourcing/; /legal-business/compliance-obligations-register/; /legal-business/legal-risk-management/; /legal-business/legal-operations/",
     "seo_title": "In House Counsel: Role, Client, and Outside-Counsel Work",
     "meta_description": "What in house counsel do: who the client is, common titles, contracts and compliance work, outside counsel management, reporting lines, and pay data.",
     "launch_silo": "Legal Careers & Compensation",
@@ -1970,7 +1970,8 @@
       "/legal-business/general-counsel/",
       "/legal-business/legal-process-outsourcing/",
       "/legal-business/compliance-obligations-register/",
-      "/legal-business/legal-risk-management/"
+      "/legal-business/legal-risk-management/",
+      "/legal-business/legal-operations/"
     ]
   },
   {
@@ -4390,7 +4391,7 @@
     "intent_rationale": "Ubersuggest marks outside counsel guidelines as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/legal-business/outside-counsel-guidelines/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /legal-tech/legal-ebilling-software/; /legal-business/general-counsel/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /legal-tech/legal-ebilling-software/; /legal-business/general-counsel/; /legal-business/legal-operations/",
     "seo_title": "\"Outside Counsel Guidelines: What to Include in 2026\"",
     "meta_description": "Build outside counsel guidelines firms can follow: staffing, rates, budgets, LEDES and UTBMS invoices, expenses, and a workable exception process.",
     "launch_silo": "Payments & Billing",
@@ -4401,7 +4402,8 @@
     "internal_link_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/legal-tech/legal-ebilling-software/",
-      "/legal-business/general-counsel/"
+      "/legal-business/general-counsel/",
+      "/legal-business/legal-operations/"
     ]
   },
   {
@@ -5070,6 +5072,49 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-website-statistics/",
       "/legal-marketing/law-firm-seo/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Legal Operations: How to Build an Operating Model for an In-House Legal Team",
+    "primary_keyword": "legal operations",
+    "secondary_keywords": "what is legal operations; legal operations manager; CLOC Core 12; legal operations management",
+    "cluster": "Legal Business",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 7 (rewritten 2026-12-28). Ubersuggest 2026-12-28: legal operations 720 U.S. monthly volume, SD 35, CPC 15.42.",
+    "data_source_plan": "Template draft rewritten by Claude; CLOC Core 12 and CLOC Compass pages checked live 2026-12-28. No survey data used.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "In-house teams want to know what legal ops covers and how to start.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/legal-business/legal-operations/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal-business/in-house-counsel/; /legal-business/outside-counsel-guidelines/; /legal-tech/legal-ebilling-software/",
+    "seo_title": "Legal Operations: A 2027 Operating Model for Legal Teams",
+    "meta_description": "Legal operations for 2027: what it covers, how to use the CLOC Core 12 and its four maturity stages, an ownership map, and where a small team should start.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "139",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/",
+      "/legal-tech/legal-ebilling-software/"
     ]
   }
 ]

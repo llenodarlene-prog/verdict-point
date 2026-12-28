@@ -1,0 +1,246 @@
+{
+  "tracker_id": "Blog:139",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 7) rewritten by Claude; CLOC Core 12 and CLOC Compass pages checked live 2026-12-28.",
+  "research_brief": {
+    "purpose": "Explain legal operations and give in-house teams a starting operating model.",
+    "audience": "US general counsel, in-house lawyers and legal ops staff",
+    "publication_year": "2027",
+    "data_period": "CLOC pages as of 2026-12-28",
+    "scope_limitations": "No survey or benchmark data; ownership map and measures are illustrative; Core 12 summaries are Verdict Point paraphrases."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "legal operations",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "legal operations",
+        "type": "short-tail",
+        "volume": 720,
+        "difficulty": 35,
+        "cpc": 15.42,
+        "intent": "Informational",
+        "ranking_url": "https://cloc.org/cloc-core-12/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal operations manager",
+        "type": "long-tail",
+        "volume": 590,
+        "difficulty": 23,
+        "cpc": 4.91,
+        "intent": "Informational",
+        "ranking_url": "https://cloc.org/cloc-core-12/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is legal operations",
+        "type": "question",
+        "volume": 140,
+        "difficulty": 34,
+        "cpc": 21.33,
+        "intent": "Informational",
+        "ranking_url": "https://cloc.org/cloc-core-12/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal operations management",
+        "type": "problem",
+        "volume": 480,
+        "difficulty": 34,
+        "cpc": 4.52,
+        "intent": "Informational",
+        "ranking_url": "https://cloc.org/cloc-core-12/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal operations software",
+        "type": "commercial",
+        "volume": 90,
+        "difficulty": 38,
+        "cpc": 100.35,
+        "intent": "Informational",
+        "ranking_url": "https://cloc.org/cloc-core-12/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://cloc.org/cloc-core-12/",
+      "title": "CLOC Core 12",
+      "publisher": "Corporate Legal Operations Consortium (CLOC)",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "List of 12 functions",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Industry association framework; full assessment is members-only."
+    },
+    {
+      "url": "https://cloc.org/compass/",
+      "title": "CLOC Compass",
+      "publisher": "Corporate Legal Operations Consortium (CLOC)",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Four maturity stages Reactive, Emerging, Developing, Leading; Core 12 Maturity Assessment Playbook; members-only beta",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Industry association framework; full assessment is members-only."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Legal Operations: How to Build an Operating Model for an In-House Legal Team",
+    "seo_title": "Legal Operations: A 2027 Operating Model for Legal Teams",
+    "meta_description": "Legal operations for 2027: what it covers, how to use the CLOC Core 12 and its four maturity stages, an ownership map, and where a small team should start.",
+    "slug": "/legal-business/legal-operations/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/",
+      "/legal-tech/legal-ebilling-software/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

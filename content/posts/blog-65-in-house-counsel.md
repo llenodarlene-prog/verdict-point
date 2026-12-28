@@ -11,7 +11,7 @@ primary_keyword: in house counsel
 cluster: Legal Business
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/general-counsel/; /legal-business/legal-process-outsourcing/; /legal-business/compliance-obligations-register/; /legal-business/legal-risk-management/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/general-counsel/; /legal-business/legal-process-outsourcing/; /legal-business/compliance-obligations-register/; /legal-business/legal-risk-management/; /legal-business/legal-operations/
 research_record: content/research/blog-65.json
 image: /assets/images/posts/in-house-counsel/corporate-counsel-reviewing-legal-department-dashboard-1600.jpg
 image_alt: Corporate lawyer reviewing a legal department dashboard on a monitor while a colleague takes notes
@@ -103,7 +103,7 @@ The lawyer works with product, engineering, marketing, security, and procurement
 
 Legal operations covers the systems and processes that help a department deliver work. It can include intake, matter management, e-billing, budgets, vendors, data, knowledge, and technology.
 
-Some departments have dedicated operations professionals. In a smaller team, in house counsel may own these tasks alongside legal work. Clear intake and matter records help the department explain volume, priorities, and outside spending.
+Some departments have dedicated operations professionals. In a smaller team, in house counsel may own these tasks alongside legal work. Clear intake and matter records help the department explain volume, priorities, and outside spending. A step-by-step operating model is laid out in this guide to [legal operations](/legal-business/legal-operations/).
 
 ## How the Role Differs from Law-Firm Practice
 
