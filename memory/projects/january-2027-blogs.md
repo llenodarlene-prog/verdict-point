@@ -37,4 +37,5 @@ Featured images: all 31 owner images (AI-generated illustrations, 1600x900) save
 - Day 13 → blog 145 /law-firms/alternative-fee-arrangements/ (PR #251, draft, stacked).
 - Day 14 → blog 146 /law-firms/legal-project-management/ (PR #252, draft, stacked).
 - Day 15 → blog 147 /legal/paralegal-certification/ (PR #253, draft, stacked). 33,100/mo keyword. NFPA bot-blocked.
-- All eighteen still need competitor audits + claims/fact_check/qa before draft:false.
+- Day 16 → blog 148 /legal-marketing/law-firm-newsletter/ (PR #254, draft, stacked). eCFR: use official API with --compressed; GovInfo for U.S. Code.
+- All nineteen still need competitor audits + claims/fact_check/qa before draft:false.
