@@ -102,7 +102,7 @@ The same page describes Smart Time Finder, which tracks activity inside MyCase t
 
 Clio's pricing page shows its Starter plan from $49 per user per month. Higher plans list prices on request. Time entries, billing, payments, and matter records sit in one system.
 
-![Clio pricing page headed Legal practice management plans that scale with your firm, with Starter from $49 per user](/assets/images/posts/legal-practice-management-software/clio-screenshot-1600.jpg "Clio pricing page, captured November 2026.")
+![Clio pricing page with Starter from $49 per user, and Core, Signature, and Elite each showing a Get pricing button](/assets/images/posts/legal-practice-management-software/clio-screenshot-1600.jpg "Clio pricing page, captured December 2026.")
 
 **Best fit:** Firms that want time, matters, invoices, and payments in one place.
 

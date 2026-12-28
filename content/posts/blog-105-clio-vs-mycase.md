@@ -65,7 +65,7 @@ Price is where the two platforms differ most. One publishes every tier, and the 
 
 Clio's practice management pricing tab shows four plans. Starter, labeled Clio Manage, starts at $49 per user. It covers contacts, matters, documents, time and expense tracking, online payments by card, eCheck, Apple Pay, or Google Pay, and trust and operating account reconciliation.
 
-![Clio pricing page headed Legal practice management plans that scale with your firm, with Starter from $49 per user](/assets/images/posts/clio-vs-mycase/clio-pricing-screenshot-1600.jpg "Clio pricing page, captured November 2026.")
+![Clio pricing page with Starter from $49 per user, and Core, Signature, and Elite each showing a Get pricing button](/assets/images/posts/clio-vs-mycase/clio-pricing-screenshot-1600.jpg "Clio pricing page, captured December 2026.")
 
 Core, Signature, and Elite each show a "Get pricing" button instead of a price. Elite bundles Clio Manage with Clio Grow, its client intake product, and the card carries a "Save over 17%" label. Clio also links to a custom quote for larger firms. Our breakdown of [Clio total cost](/legal-tech/clio-legal-software-total-cost/) shows how to budget around those quotes.
 

@@ -74,7 +74,7 @@ Prices are per user per month. The page says annual billing saves $120 per user 
 
 Clio's pricing page, as captured on November 25, 2026, shows a "Practice management" tab with Starter labeled Clio Manage at "STARTING AT $49/USER." The header reads, "AI included on plans from Core up. Get 24/5 live support, plus training and data migration." It also shows "7-DAY FREE TRIAL, NO CREDIT CARD."
 
-![Clio pricing page headed Legal practice management plans that scale with your firm, with Starter from $49 per user](/assets/images/posts/clio-vs-practicepanther/clio-screenshot-1600.jpg "Clio pricing page, captured November 2026.")
+![Clio pricing page with Starter from $49 per user, and Core, Signature, and Elite each showing a Get pricing button](/assets/images/posts/clio-vs-practicepanther/clio-screenshot-1600.jpg "Clio pricing page, captured December 2026.")
 
 Our earlier [Clio vs MyCase](/legal-tech/clio-vs-mycase/) comparison found that Clio's Core, Signature, and Elite plans showed a "Get pricing" button rather than a price. Our breakdown of [Clio's total cost](/legal-tech/clio-legal-software-total-cost/) explains how to budget around quoted tiers.
 
