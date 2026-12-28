@@ -11,7 +11,7 @@ primary_keyword: types of lawyers
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/
 research_record: content/research/blog-62.json
 image: /assets/images/posts/types-of-lawyers/lawyers-from-several-practice-areas-library-meeting-1600.jpg
 image_alt: Group of lawyers reviewing documents together around a table in a law library
@@ -184,7 +184,7 @@ Comparing types of lawyers this way avoids mixing unrelated labels. In-house des
 
 BLS reports a $159,670 median annual lawyer wage for May 2025. Its wage measure excludes self-employed workers and owners or partners of unincorporated businesses. It does not provide a comparable salary for each specialty listed here. For counts of firms and employees by size, see [legal industry statistics by firm size](/legal/legal-industry-statistics-firm-size/).
 
-The same profile projects 5% employment growth over 2025–2035. It projects about 28,700 annual openings across the decade, including replacement needs. Those figures cannot establish that each practice area grows at that rate.
+The same profile projects 5% employment growth over 2025–2035. It projects about 28,700 annual openings across the decade, including replacement needs. Those figures cannot establish that each practice area grows at that rate. The full projection, with other legal occupations, is in this [lawyer job outlook](/legal/lawyer-job-outlook/).
 
 Use the figures as occupational context. Compare a specific role with compatible employer and location evidence before assessing compensation. Avoid ranking specialties using a mixture of job advertisements and unrelated salary surveys.
 
