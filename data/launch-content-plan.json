@@ -119,7 +119,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Legal Technology Statistics\". Reader needs a defined dataset or measurement method. Intent is inferred from the query; no positive volume estimate is available.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/legal-tech/legal-technology-statistics/",
-    "internal_link_targets_launch_set": "/legal-tech/ai-in-law-firms-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /legal-tech/everlaw-ediscovery-document-review/; /legal-tech/harvey-legal-ai-pilot/; /legal-tech/best-legal-calendaring-software/; /legal-tech/best-lawyer-time-tracking-software/; /legal-tech/best-legal-billing-software/; /legal-tech/best-legal-accounting-software/; /legal-tech/best-law-firm-document-management-software/; /legal-tech/best-legal-document-automation-software/; /legal-tech/best-legal-contract-management-software/; /legal-tech/best-legal-crm-software/; /legal-tech/best-ediscovery-software/; /legal-tech/relativity-ediscovery-hosting/; /legal-tech/lexisnexis-legal-ai-source-checking/; /legal-tech/docusign-alternatives/; /legal-tech/docusign-vs-adobe-sign/; /legal-tech/ai-tools-for-lawyers/; /legal-tech/clio-vs-mycase/; /legal-tech/lexis-vs-westlaw/; /legal-tech/ai-contract-management-software/; /legal-tech/document-assembly-software/; /legal-tech/legal-intake-software/; /legal-tech/billing-software-for-small-law-firms/; /legal-tech/legal-docketing-software/; /legal-tech/clio-vs-practicepanther/; /legal-tech/virtual-receptionist-for-law-firms/; /legal-business/remote-online-notarization-platform/; /legal-business/contract-management-software-for-small-business/; /legal-tech/trust-accounting-software-for-lawyers/; /legal-tech/best-legal-transcription-software/; /legal-tech/legal-ebilling-software/; /legal-tech/trial-presentation-software/",
+    "internal_link_targets_launch_set": "/legal-tech/ai-in-law-firms-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /legal-tech/everlaw-ediscovery-document-review/; /legal-tech/harvey-legal-ai-pilot/; /legal-tech/best-legal-calendaring-software/; /legal-tech/best-lawyer-time-tracking-software/; /legal-tech/best-legal-billing-software/; /legal-tech/best-legal-accounting-software/; /legal-tech/best-law-firm-document-management-software/; /legal-tech/best-legal-document-automation-software/; /legal-tech/best-legal-contract-management-software/; /legal-tech/best-legal-crm-software/; /legal-tech/best-ediscovery-software/; /legal-tech/relativity-ediscovery-hosting/; /legal-tech/lexisnexis-legal-ai-source-checking/; /legal-tech/docusign-alternatives/; /legal-tech/docusign-vs-adobe-sign/; /legal-tech/ai-tools-for-lawyers/; /legal-tech/clio-vs-mycase/; /legal-tech/lexis-vs-westlaw/; /legal-tech/ai-contract-management-software/; /legal-tech/document-assembly-software/; /legal-tech/legal-intake-software/; /legal-tech/billing-software-for-small-law-firms/; /legal-tech/legal-docketing-software/; /legal-tech/clio-vs-practicepanther/; /legal-tech/virtual-receptionist-for-law-firms/; /legal-business/remote-online-notarization-platform/; /legal-business/contract-management-software-for-small-business/; /legal-tech/trust-accounting-software-for-lawyers/; /legal-tech/best-legal-transcription-software/; /legal-tech/legal-ebilling-software/; /legal-tech/trial-presentation-software/; /legal-business/legal-industry-trends/",
     "seo_title": null,
     "meta_description": null,
     "launch_silo": "Legal Technology Adoption",
@@ -161,7 +161,8 @@
       "/legal-tech/trust-accounting-software-for-lawyers/",
       "/legal-tech/best-legal-transcription-software/",
       "/legal-tech/legal-ebilling-software/",
-      "/legal-tech/trial-presentation-software/"
+      "/legal-tech/trial-presentation-software/",
+      "/legal-business/legal-industry-trends/"
     ]
   },
   {
@@ -450,7 +451,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Law Firm Profitability Statistics by Practice Size\". Reader needs a defined dataset or measurement method. Intent is inferred from the query; no positive volume estimate is available.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/law-firms/law-firm-profitability-statistics/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /legal-business/outside-counsel-guidelines/; /law-firms/law-firm-succession-planning/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /legal-business/outside-counsel-guidelines/; /law-firms/law-firm-succession-planning/; /legal-business/legal-industry-trends/",
     "seo_title": null,
     "meta_description": null,
     "launch_silo": "Law Firm Economics",
@@ -469,7 +470,8 @@
       "/law-firms/legal-podcasts/",
       "/law-firms/law-firm-compensation-models/",
       "/legal-business/outside-counsel-guidelines/",
-      "/law-firms/law-firm-succession-planning/"
+      "/law-firms/law-firm-succession-planning/",
+      "/legal-business/legal-industry-trends/"
     ]
   },
   {
@@ -4807,6 +4809,48 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal-business/in-house-counsel/",
       "/legal-business/outside-counsel-guidelines/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Legal Industry Trends: The 2027 Outlook for Demand, AI and Margins",
+    "primary_keyword": "legal industry trends",
+    "secondary_keywords": "legal industry outlook; legal market outlook; law firm AI spending; law firm collection cycle",
+    "cluster": "Legal Business",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 1 (checked 2026-12-28). Ubersuggest 2026-12-28: legal industry trends 70 U.S. monthly volume, SD 40, CPC 21.85.",
+    "data_source_plan": "Owner-supplied draft revised by Claude; Thomson Reuters 2026 State of the US Legal Market, TRI LFFI Q3 2026 analysis, Citi Hildebrandt 2027 advisory and Citi press release checked live 2026-12-28. Clio Legal Trends page blocked by bot check, so Clio figures removed.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Firm leaders want a dated, sourced read on where demand, costs and AI spending are heading.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/legal-business/legal-industry-trends/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /law-firms/law-firm-profitability-statistics/; /legal-tech/legal-technology-statistics/",
+    "seo_title": "Legal Industry Trends: 2027 Outlook on Demand, AI and Costs",
+    "meta_description": "Legal industry trends for 2027: what 2025 results, Q3 2026 demand data and the Citi Hildebrandt advisory say about AI spend, collections and firm margins.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "133",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/law-firms/law-firm-profitability-statistics/",
+      "/legal-tech/legal-technology-statistics/"
     ]
   }
 ]

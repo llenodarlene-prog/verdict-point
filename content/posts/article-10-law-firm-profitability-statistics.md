@@ -11,7 +11,7 @@ primary_keyword: law firm profitability statistics
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Hub
-approved_internal_links: /law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-succession-planning/; /legal-business/outside-counsel-guidelines/
+approved_internal_links: /law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-succession-planning/; /legal-business/outside-counsel-guidelines/; /legal-business/legal-industry-trends/
 research_record: content/research/article-10.json
 image: /assets/images/posts/law-firm-profitability-statistics/featured-partners-reviewing-charts-1600.jpg
 image_alt: Four lawyers around a conference table as one points to bar and donut charts on a laptop
@@ -41,7 +41,7 @@ Public benchmarks are also shaped by the firms included in each dataset. Large a
 
 ## What the Latest Profit Growth Figure Means
 
-The [2026 State of the US Legal Market](https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026) says the average monitored firm achieved 13% profit growth during 2025. It also reports 7.3% worked rate growth. Both measures describe year-over-year change, not a universal profit margin.
+The [2026 State of the US Legal Market](https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026) says the average monitored firm achieved 13% profit growth during 2025. It also reports 7.3% worked rate growth. Both measures describe year-over-year change, not a universal profit margin. How those 2025 results feed into forecasts for the coming year is covered in this review of [legal industry trends](/legal-business/legal-industry-trends/).
 
 Profit growth can result from higher rates, more demand, better productivity, lower costs, or a change in owner compensation. The mix matters. Rate-led growth may be difficult to repeat when clients resist another increase.
 
