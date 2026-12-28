@@ -1,5 +1,6 @@
 ---
 title: Legal
+seo_title: Legal Industry Data: Courts, Careers, and Lawyers
 description: Macro legal-industry coverage: regulation, courts, workforce, careers, industry-wide data and professional trends
 slug: /legal/
 type: page
