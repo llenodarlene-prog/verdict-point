@@ -1,6 +1,6 @@
 ---
 title: Legal Marketing
-description: SEO, PPC, websites, content, social, referrals, conversion
+description: Law firm marketing guides: SEO, PPC, local search, online reviews, intake, attribution, websites, and agency comparisons, built on checked sources.
 slug: /legal-marketing/
 type: page
 schema: CollectionPage

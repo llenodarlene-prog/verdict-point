@@ -1,7 +1,7 @@
 ---
 title: Prejudgment Interest Calculator
 seo_title: "Prejudgment Interest Calculator: Simple or Compound Interest"
-description: Calculate simple or annually compounded prejudgment interest on a claim from the date the loss began to the date of judgment, at the rate your state or court sets.
+description: Calculate simple or annually compounded prejudgment interest on a claim from the date of loss to judgment, at the rate your state or court sets.
 slug: /tools/prejudgment-interest-calculator/
 type: page
 schema: WebPage

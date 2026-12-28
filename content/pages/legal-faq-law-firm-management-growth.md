@@ -1,7 +1,7 @@
 ---
 title: Law Firm Management FAQ: Marketing, Intake and Systems
 seo_title: Law Firm Management FAQ: Marketing, Intake and Systems
-description: Straight answers on running a law firm: marketing budgets, intake, speed to lead, online reviews, local SEO for several offices, and practice management software.
+description: Straight answers on running a law firm: marketing budgets, intake, speed to lead, online reviews, Google Business Profiles, and practice software.
 slug: /legal-faq/law-firm-management-growth/
 type: page
 schema: WebPage

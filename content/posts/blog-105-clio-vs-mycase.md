@@ -1,7 +1,7 @@
 ---
 title: "Clio vs MyCase: Which Practice Management Platform Fits Your Firm?"
 seo_title: "Clio vs MyCase: Pricing, Plans, and AI Compared (2026)"
-description: Compare Clio vs MyCase on published pricing, plan tiers, billing, client portals, document automation, and AI features, using official pages checked in November 2026.
+description: Compare Clio vs MyCase on pricing, plan tiers, billing, client portals, document automation, and AI features, using official pages checked November 2026.
 slug: /legal-tech/clio-vs-mycase/
 type: blog
 schema: BlogPosting

@@ -1,7 +1,7 @@
 ---
 title: "Legal Docketing Software: How Rules-Based Deadline Tools Work"
 seo_title: "Legal Docketing Software: Court Rules Deadline Tools"
-description: Learn how legal docketing software calculates court deadlines from rules, and compare LawToolBox and CalendarRules by coverage, calendar sync, rule updates, and pricing terms.
+description: How legal docketing software calculates court deadlines, comparing LawToolBox and CalendarRules on rule coverage, calendar sync, updates, and pricing.
 slug: /legal-tech/legal-docketing-software/
 type: blog
 schema: BlogPosting
