@@ -1,0 +1,257 @@
+{
+  "tracker_id": "Blog:142",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 10) rewritten by Claude; USPTO MPEP 2506 and USPTO trademark maintenance pages checked live 2026-12-28. No vendor tested.",
+  "research_brief": {
+    "purpose": "Explain the U.S. IP deadlines docketing software must handle and how to evaluate tools.",
+    "audience": "US IP attorneys, paralegals and docketing staff",
+    "publication_year": "2027",
+    "data_period": "USPTO pages as of 2026-12-28",
+    "scope_limitations": "U.S. utility patents and trademarks only; foreign, design and plant rules not covered; no product tested."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "ip docketing software",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "ip docketing software",
+        "type": "short-tail",
+        "volume": 70,
+        "difficulty": 36,
+        "cpc": 30.68,
+        "intent": "Commercial",
+        "ranking_url": "https://www.uspto.gov/web/offices/pac/mpep/s2506.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "patent docketing software",
+        "type": "long-tail",
+        "volume": 90,
+        "difficulty": 30,
+        "cpc": 33.14,
+        "intent": "Commercial",
+        "ranking_url": "https://www.uspto.gov/web/offices/pac/mpep/s2506.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best patent docketing software",
+        "type": "commercial",
+        "volume": 30,
+        "difficulty": 22,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.uspto.gov/web/offices/pac/mpep/s2506.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "patent docketing software cost",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.uspto.gov/web/offices/pac/mpep/s2506.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "ip docketing software reviews",
+        "type": "question",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.uspto.gov/web/offices/pac/mpep/s2506.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.uspto.gov/web/offices/pac/mpep/s2506.html",
+      "title": "MPEP 2506 Times for Submitting Maintenance Fee Payments",
+      "publisher": "U.S. Patent and Trademark Office",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Windows 3-3.5, 7-7.5, 11-11.5 years; grace through 4th, 8th, 12th anniversaries; weekend rule; reissue follows original",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "U.S. rules only; fee amounts not covered."
+    },
+    {
+      "url": "https://www.uspto.gov/trademarks/basics/maintaining-registration",
+      "title": "Maintaining a trademark registration",
+      "publisher": "U.S. Patent and Trademark Office",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Sections 8, 15, 8+15, 8+9 timing; expiry or cancellation",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "U.S. rules only; fee amounts not covered."
+    },
+    {
+      "url": "https://www.uspto.gov/trademarks/maintain/keeping-your-registration-alive",
+      "title": "Keeping your registration alive",
+      "publisher": "U.S. Patent and Trademark Office",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Six-month grace period with additional fee",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "U.S. rules only; fee amounts not covered."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "IP Docketing Software: Patent and Trademark Deadline Controls That Hold Up",
+    "seo_title": "IP Docketing Software: Patent and Trademark Deadline Guide",
+    "meta_description": "IP docketing software guide for 2027: USPTO patent fee windows and grace periods, trademark Section 8, 9 and 15 dates, and a test plan for buyers.",
+    "slug": "/legal-tech/ip-docketing-software/",
+    "search_intent": "Navigational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/legal-docketing-software/",
+      "/legal-tech/best-legal-calendaring-software/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

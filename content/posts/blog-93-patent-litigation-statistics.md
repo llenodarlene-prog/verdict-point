@@ -11,7 +11,7 @@ primary_keyword: patent litigation statistics
 cluster: Legal
 launch_silo: Legal Industry & Economics
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/medical-malpractice-statistics/; /legal/law-school-acceptance-rates/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/medical-malpractice-statistics/; /legal/law-school-acceptance-rates/; /legal-tech/ip-docketing-software/
 research_record: content/research/blog-93.json
 image: /assets/images/posts/patent-litigation-statistics/featured-prototype-blueprints-1600.jpg
 image_alt: Metal engineering prototype beside technical blueprints and a stack of sealed folders, with a branching diagram on the wall
@@ -147,7 +147,7 @@ Patent disputes can pass through several forums, and each stage produces its own
 
 One dispute can appear at several stages. A defendant sued in district court may also file a PTAB petition. Adding court cases and petitions together would count that dispute twice.
 
-The timing also differs by stage. A PTAB petition filed in one fiscal year may get its institution decision in the next. A district court case filed in 2025 may not reach judgment for years. So a single year of patent litigation statistics mixes disputes that started at very different times.
+The timing also differs by stage. A PTAB petition filed in one fiscal year may get its institution decision in the next. A district court case filed in 2025 may not reach judgment for years. Patent owners also carry office deadlines through all of this, such as maintenance fees, which this guide to [IP docketing software](/legal-tech/ip-docketing-software/) covers. So a single year of patent litigation statistics mixes disputes that started at very different times.
 
 For trend work, pick one stage and one series, then follow it over several years. Switching between stages from year to year produces a trend line that measures nothing consistent.
 
