@@ -1190,7 +1190,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Building a Consistent Process for Law Firm Reviews\". Reader needs an explanation of the named business, process or behavior. A prior or newly returned volume estimate exists; it does not establish rankability.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication. Compare with VerdictPoint row 69 (\"law firm online reviews\"). Intended distinction: Building a Consistent Process for Law Firm Reviews. Merge into that page if the SERP and evidence do not support this separate scope.",
     "url_slug": "/legal-marketing/law-firm-reviews-process/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/mycase-legal-software/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/mycase-legal-software/; /legal-marketing/attorney-advertising-rules/",
     "seo_title": "Law Firm Reviews: Build a Consistent Request Process",
     "meta_description": "Build a law firm reviews process with neutral invitations, clear eligibility rules, no Google review incentives, and privacy-aware approval.",
     "launch_silo": "Legal Marketing Measurement",
@@ -1201,7 +1201,8 @@
     "internal_link_targets": [
       "/law-firms/law-firm-client-acquisition-statistics/",
       "/legal-marketing/law-firm-website-statistics/",
-      "/legal-tech/mycase-legal-software/"
+      "/legal-tech/mycase-legal-software/",
+      "/legal-marketing/attorney-advertising-rules/"
     ]
   },
   {
@@ -4564,7 +4565,7 @@
     "intent_rationale": "Ubersuggest marks law firm ppc as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/legal-marketing/law-firm-ppc/",
-    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-marketing-attribution/; /legal-marketing/law-firm-seo-metrics/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-marketing-attribution/; /legal-marketing/law-firm-seo-metrics/; /legal-marketing/attorney-advertising-rules/",
     "seo_title": "\"Law Firm PPC: Measure Cost per Signed Case in 2026\"",
     "meta_description": "Run law firm PPC on cost per signed case, not cost per click, with worked campaign math, Google Ads conversion settings, and advertising rules to check first.",
     "launch_silo": "Legal Marketing Measurement",
@@ -4575,7 +4576,8 @@
     "internal_link_targets": [
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-marketing-attribution/",
-      "/legal-marketing/law-firm-seo-metrics/"
+      "/legal-marketing/law-firm-seo-metrics/",
+      "/legal-marketing/attorney-advertising-rules/"
     ]
   },
   {
@@ -5248,6 +5250,48 @@
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/legal-docketing-software/",
       "/legal-tech/best-legal-calendaring-software/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Attorney Advertising Rules: What Lawyers Can and Cannot Say in 2027",
+    "primary_keyword": "attorney advertising rules",
+    "secondary_keywords": "lawyer advertising rules; attorney advertising rules by state; lawyer solicitation rules; Rule 7.1 misleading",
+    "cluster": "Legal Marketing",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 11 (rewritten 2026-12-28). Ubersuggest 2026-12-28: attorney advertising rules 70 U.S. monthly volume, SD 37; lawyer advertising rules 70, SD 32.",
+    "data_source_plan": "Template draft rewritten by Claude from Washington RPC 7.1, 7.2 (reserved) and 7.3 with comments (courts.wa.gov PDFs), checked live 2026-12-28. ABA, Florida Bar and FTC pages bot-blocked.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Lawyers and marketers want to know what ads can say and how solicitation and referral rules work.",
+    "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
+    "url_slug": "/legal-marketing/attorney-advertising-rules/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /legal-marketing/law-firm-reviews-process/",
+    "seo_title": "Attorney Advertising Rules: What Lawyers Can Say in 2027",
+    "meta_description": "Attorney advertising rules for 2027: misleading claims, past results, specialist claims, firm names, solicitation and paid referrals, with state examples.",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "143",
+    "internal_link_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-ppc/",
+      "/legal-marketing/law-firm-reviews-process/"
     ]
   }
 ]

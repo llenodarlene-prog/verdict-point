@@ -1,0 +1,257 @@
+{
+  "tracker_id": "Blog:143",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 11) rewritten by Claude from Washington RPC 7.1, 7.2 and 7.3 PDFs (courts.wa.gov), checked live 2026-12-28. ABA, Florida Bar chapter 4 PDF and FTC pages returned bot checks; not bypassed.",
+  "research_brief": {
+    "purpose": "Explain attorney advertising rules using one state's full rule text and comments.",
+    "audience": "US lawyers and law firm marketers",
+    "publication_year": "2027",
+    "data_period": "Washington rules as of 2026-12-28 (RPC 7.3 amended April 29, 2025)",
+    "scope_limitations": "Washington used as example; other states differ; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "attorney advertising rules",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "attorney advertising rules",
+        "type": "short-tail",
+        "volume": 70,
+        "difficulty": 37,
+        "cpc": 26.53,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "lawyer advertising rules",
+        "type": "long-tail",
+        "volume": 70,
+        "difficulty": 32,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "attorney advertising rules by state",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "texas attorney advertising rules",
+        "type": "commercial",
+        "volume": 20,
+        "difficulty": 26,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "aba attorney advertising rules",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "title": "RPC 7.1 Communications Concerning a Lawyer's Services",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2021",
+      "published_at": "2021-01-26",
+      "accessed_at": "2026-12-28",
+      "scope": "Rule text; comments 1-3, 6, 8, 10-14 on misleading truths, results, comparisons, specialization, firm names",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Washington only; other states vary."
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+      "title": "RPC 7.3 Solicitation of Clients",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2025",
+      "published_at": "2025-04-29",
+      "accessed_at": "2026-12-28",
+      "scope": "7.3(a)(1)-(4), 7.3(b)(1)-(5); comments 1, 10-14",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Washington only; other states vary."
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_02_00.pdf",
+      "title": "RPC 7.2 [Reserved]",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2021",
+      "published_at": "2021-01-26",
+      "accessed_at": "2026-12-28",
+      "scope": "Shows 7.2 reserved; paid-recommendation rule now in 7.3(b)",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Washington only; other states vary."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Attorney Advertising Rules: What Lawyers Can and Cannot Say in 2027",
+    "seo_title": "Attorney Advertising Rules: What Lawyers Can Say in 2027",
+    "meta_description": "Attorney advertising rules for 2027: misleading claims, past results, specialist claims, firm names, solicitation and paid referrals, with state examples.",
+    "slug": "/legal-marketing/attorney-advertising-rules/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-ppc/",
+      "/legal-marketing/law-firm-reviews-process/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
