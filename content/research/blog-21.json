@@ -1,0 +1,234 @@
+{
+  "tracker_id": "Blog:21",
+  "status": "scaffolded",
+  "research_question": "Owned-page scope: Evaluating Legal AI Before Procurement. Planned sources and method: Procurement documents and reproducible accuracy tests; include staff review time. Build a source-labelled comparison covering legal AI procurement and AI legal software evaluation; record dates, definitions and sample limits. Sources are proposed, not verified findings.",
+  "research_brief": {
+    "purpose": "",
+    "audience": "",
+    "publication_year": "",
+    "data_period": "",
+    "scope_limitations": ""
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "legal ai",
+    "intent": "Commercial Investigation",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      },
+      {
+        "name": "Ahrefs",
+        "status": "historical",
+        "retrieved_at": "Not stated in tracker; prior Ahrefs result retained with original attribution (volume 4,200, KD 70)"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "legal ai",
+        "type": "short-tail",
+        "volume": 18100,
+        "difficulty": 12,
+        "cpc": 31.62,
+        "intent": "Commercial",
+        "ranking_url": "https://briefpoint.ai/legal-ai/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is the best legal ai",
+        "type": "long-tail",
+        "volume": 90,
+        "difficulty": 34,
+        "cpc": 73.59,
+        "intent": "Commercial",
+        "ranking_url": "https://briefpoint.ai/legal-ai/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal ai software",
+        "type": "commercial",
+        "volume": 1000,
+        "difficulty": 65,
+        "cpc": 88.72,
+        "intent": "Commercial",
+        "ranking_url": "https://briefpoint.ai/legal-ai/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal ai hallucinations",
+        "type": "problem",
+        "volume": 20,
+        "difficulty": 17,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://briefpoint.ai/legal-ai/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is legal ai",
+        "type": "question",
+        "volume": 30,
+        "difficulty": 14,
+        "cpc": 58.4,
+        "intent": "Informational",
+        "ranking_url": "https://briefpoint.ai/legal-ai/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "",
+      "title": "",
+      "publisher": "",
+      "source_type": "",
+      "year": "",
+      "published_at": "",
+      "accessed_at": "",
+      "scope": "",
+      "method": "",
+      "limitations": "",
+      "verified": false
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Legal AI: How to Evaluate Tools Before You Buy",
+    "seo_title": "Legal AI: How to Evaluate Tools Before You Buy",
+    "meta_description": "Legal AI explained for buyers: what the tools do, how to test accuracy and citations, protect client data, compare pricing, and count staff review time.",
+    "slug": "/legal-tech/legal-ai/",
+    "search_intent": "Commercial Investigation",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/ai-tools-for-lawyers/",
+      "/legal-tech/free-legal-ai/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
