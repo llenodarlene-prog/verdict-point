@@ -1,0 +1,257 @@
+{
+  "tracker_id": "Blog:141",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 9) rewritten by Claude; Washington RPC 5.6 and 5.1 PDFs and IRS Publication 541 checked live 2026-12-28; ABA rule page bot-blocked.",
+  "research_brief": {
+    "purpose": "Give law firm partners a clause-by-clause review checklist and the ethics limits that apply.",
+    "audience": "US law firm partners and founders",
+    "publication_year": "2027",
+    "data_period": "Rule text as of 2026-12-28",
+    "scope_limitations": "Washington used as the example state; other states vary; not legal or tax advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm partnership agreement",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law firm partnership agreement",
+        "type": "short-tail",
+        "volume": 50,
+        "difficulty": 13,
+        "cpc": 12.72,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_06_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "sample law firm partnership agreement",
+        "type": "commercial",
+        "volume": 50,
+        "difficulty": 18,
+        "cpc": 10.27,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_06_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm partnership agreement pdf",
+        "type": "long-tail",
+        "volume": 30,
+        "difficulty": 30,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_06_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "small law firm partnership agreement",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 36,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_06_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "model law firm partnership agreement",
+        "type": "question",
+        "volume": 10,
+        "difficulty": 11,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_06_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_06_00.pdf",
+      "title": "RPC 5.6 Restrictions on Right to Practice",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2006",
+      "published_at": "2006-09-01",
+      "accessed_at": "2026-12-28",
+      "scope": "Rule text and comments 1-4, retirement exception, Rule 1.17 sale exception",
+      "method": "Opened and read the live text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One state's rule text; other states vary."
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_01_00.pdf",
+      "title": "RPC 5.1 Responsibilities of Partners, Managers, and Supervisory Lawyers",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2006",
+      "published_at": "2006-09-01",
+      "accessed_at": "2026-12-28",
+      "scope": "5.1(a) and (c) text",
+      "method": "Opened and read the live text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One state's rule text; other states vary."
+    },
+    {
+      "url": "https://www.irs.gov/publications/p541",
+      "title": "Publication 541, Partnerships",
+      "publisher": "Internal Revenue Service",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Agreement includes modifications; oral or written; local law fills gaps; guaranteed payments",
+      "method": "Opened and read the live text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One state's rule text; other states vary."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Law Firm Partnership Agreement: Clauses to Review in 2027",
+    "seo_title": "Law Firm Partnership Agreement: Clauses to Review in 2027",
+    "meta_description": "Law firm partnership agreement guide for 2027: governance, capital, pay, withdrawal and retirement clauses, plus how Rules 5.6 and 5.1 shape them.",
+    "slug": "/law-firms/law-firm-partnership-agreement/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-succession-planning/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

@@ -4308,7 +4308,7 @@
     "intent_rationale": "Ubersuggest marks law firm succession planning as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/law-firms/law-firm-succession-planning/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/; /law-firms/legal-malpractice-insurance/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/; /law-firms/legal-malpractice-insurance/; /law-firms/law-firm-partnership-agreement/",
     "seo_title": "\"Law Firm Succession Planning Checklist for 2026\"",
     "meta_description": "A law firm succession planning checklist built on Oregon, Texas, and Florida bar guidance: assisting attorneys, trust accounts, access, and client notice.",
     "launch_silo": "Law Firm Economics",
@@ -4320,7 +4320,8 @@
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-compensation-models/",
       "/legal-tech/trust-accounting-software-for-lawyers/",
-      "/law-firms/legal-malpractice-insurance/"
+      "/law-firms/legal-malpractice-insurance/",
+      "/law-firms/law-firm-partnership-agreement/"
     ]
   },
   {
@@ -4351,7 +4352,7 @@
     "intent_rationale": "Ubersuggest marks law firm compensation models as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/law-firms/law-firm-compensation-models/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-business-plan/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-partnership-agreement/",
     "seo_title": "\"Law Firm Compensation Models for Partners, Explained\"",
     "meta_description": "Compare law firm compensation models for partners, from lockstep and formula to committee and hybrid, with a worked example splitting one profit pool.",
     "launch_silo": "Law Firm Economics",
@@ -4362,7 +4363,8 @@
     "internal_link_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-succession-planning/",
-      "/law-firms/law-firm-business-plan/"
+      "/law-firms/law-firm-business-plan/",
+      "/law-firms/law-firm-partnership-agreement/"
     ]
   },
   {
@@ -5160,6 +5162,48 @@
       "/legal/how-many-lawyers-in-the-us/",
       "/legal/what-is-a-law-clerk/",
       "/legal/corporate-lawyer-salary/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Law Firm Partnership Agreement: Clauses to Review in 2027",
+    "primary_keyword": "law firm partnership agreement",
+    "secondary_keywords": "sample law firm partnership agreement; law firm partnership agreement pdf; lawyer non-compete Rule 5.6; partner withdrawal clause",
+    "cluster": "Law Firms",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 9 (rewritten 2026-12-28). Ubersuggest 2026-12-28: law firm partnership agreement 50 U.S. monthly volume, SD 13; sample law firm partnership agreement 50, SD 18.",
+    "data_source_plan": "Template draft rewritten by Claude; Washington RPC 5.6 and 5.1 (courts.wa.gov PDFs) and IRS Publication 541 checked live 2026-12-28. ABA Model Rule page bot-blocked.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Firm partners want to know which clauses to include and what ethics rules limit.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/law-firms/law-firm-partnership-agreement/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-succession-planning/",
+    "seo_title": "Law Firm Partnership Agreement: Clauses to Review in 2027",
+    "meta_description": "Law firm partnership agreement guide for 2027: governance, capital, pay, withdrawal and retirement clauses, plus how Rules 5.6 and 5.1 shape them.",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "141",
+    "internal_link_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-succession-planning/"
     ]
   }
 ]
