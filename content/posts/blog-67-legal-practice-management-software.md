@@ -74,7 +74,7 @@ The Rocket Matter page also says plans start at $49 in its FAQ. Its visible plan
 
 Clio's public pricing page could not be opened for this review, so we do not quote a price or plan list. Ask Clio for a written quote that names the tier, the included storage, security features, accounting, and training. For a fuller budget model, see [Clio legal software costs](/legal-tech/clio-legal-software-total-cost/).
 
-![Clio pricing page headed Legal practice management plans that scale with your firm, with Starter from $49 per user](/assets/images/posts/legal-practice-management-software/clio-screenshot-1600.jpg "Clio pricing page, captured November 2026.")
+![Clio pricing page with Starter from $49 per user, and Core, Signature, and Elite each showing a Get pricing button](/assets/images/posts/legal-practice-management-software/clio-screenshot-1600.jpg "Clio pricing page, captured December 2026.")
 
 Portability deserves the same attention. Ask Clio to state in writing which records the firm can export, in which formats, and for how long after cancellation. That answer helps a buyer frame a written export test.
 
