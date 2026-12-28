@@ -1,0 +1,257 @@
+{
+  "tracker_id": "Blog:149",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 17) rewritten by Claude; Washington RPC 1.17 and 5.4 PDFs and IRS Form 8594 instructions checked live 2026-12-28.",
+  "research_brief": {
+    "purpose": "Explain law firm valuation methods, sale rules and tax allocation.",
+    "audience": "US law firm owners, buyers and partners",
+    "publication_year": "2027",
+    "data_period": "Sources as of 2026-12-28",
+    "scope_limitations": "Multiples invented; Washington used as example state; not legal, tax or valuation advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm valuation",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law firm valuation",
+        "type": "short-tail",
+        "volume": 70,
+        "difficulty": 28,
+        "cpc": 11.65,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm valuation rule of thumb",
+        "type": "question",
+        "volume": 30,
+        "difficulty": 21,
+        "cpc": 0.06,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm valuation services",
+        "type": "commercial",
+        "volume": 20,
+        "difficulty": 8,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm valuation methods",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 11,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm valuation multiples",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 11,
+        "cpc": 8.035,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+      "title": "RPC 1.17 Sale of Law Practice",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2015",
+      "published_at": "2015-04-14",
+      "accessed_at": "2026-12-28",
+      "scope": "(b)-(d), comments 1, 6, 7, 8",
+      "method": "Opened and read the live text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One state or federal tax form only."
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_04_00.pdf",
+      "title": "RPC 5.4",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "5.4(a) fee sharing with nonlawyers",
+      "method": "Opened and read the live text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One state or federal tax form only."
+    },
+    {
+      "url": "https://www.irs.gov/instructions/i8594",
+      "title": "Instructions for Form 8594",
+      "publisher": "Internal Revenue Service",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Who must file; Classes I-VII; residual method",
+      "method": "Opened and read the live text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One state or federal tax form only."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Law Firm Valuation: Methods, Ethics Rules and Due Diligence for 2027",
+    "seo_title": "Law Firm Valuation: 2027 Methods, Ethics and Due Diligence",
+    "meta_description": "Law firm valuation for 2027: normalize earnings, test multiples, follow sale-of-practice rules on client notice and fees, and allocate goodwill for tax.",
+    "slug": "/law-firms/law-firm-valuation/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/law-firm-compensation-models/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

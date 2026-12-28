@@ -454,7 +454,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Law Firm Profitability Statistics by Practice Size\". Reader needs a defined dataset or measurement method. Intent is inferred from the query; no positive volume estimate is available.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/law-firms/law-firm-profitability-statistics/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /legal-business/outside-counsel-guidelines/; /law-firms/law-firm-succession-planning/; /legal-business/legal-industry-trends/; /law-firms/law-firm-business-plan/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /legal-business/outside-counsel-guidelines/; /law-firms/law-firm-succession-planning/; /legal-business/legal-industry-trends/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-valuation/",
     "seo_title": null,
     "meta_description": null,
     "launch_silo": "Law Firm Economics",
@@ -475,7 +475,8 @@
       "/legal-business/outside-counsel-guidelines/",
       "/law-firms/law-firm-succession-planning/",
       "/legal-business/legal-industry-trends/",
-      "/law-firms/law-firm-business-plan/"
+      "/law-firms/law-firm-business-plan/",
+      "/law-firms/law-firm-valuation/"
     ]
   },
   {
@@ -6980,7 +6981,7 @@
     "intent_rationale": "Ubersuggest marks law firm succession planning as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/law-firms/law-firm-succession-planning/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/; /law-firms/legal-malpractice-insurance/; /law-firms/law-firm-partnership-agreement/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/; /law-firms/legal-malpractice-insurance/; /law-firms/law-firm-partnership-agreement/; /law-firms/law-firm-valuation/",
     "seo_title": "\"Law Firm Succession Planning Checklist for 2026\"",
     "meta_description": "A law firm succession planning checklist built on Oregon, Texas, and Florida bar guidance: assisting attorneys, trust accounts, access, and client notice.",
     "launch_silo": "Law Firm Economics",
@@ -6993,7 +6994,8 @@
       "/law-firms/law-firm-compensation-models/",
       "/legal-tech/trust-accounting-software-for-lawyers/",
       "/law-firms/legal-malpractice-insurance/",
-      "/law-firms/law-firm-partnership-agreement/"
+      "/law-firms/law-firm-partnership-agreement/",
+      "/law-firms/law-firm-valuation/"
     ]
   },
   {
@@ -8173,6 +8175,48 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-reviews-process/",
       "/legal-marketing/law-firm-marketing-attribution/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Law Firm Valuation: Methods, Ethics Rules and Due Diligence for 2027",
+    "primary_keyword": "law firm valuation",
+    "secondary_keywords": "law firm valuation methods; law firm valuation multiples; sale of law practice; law firm goodwill",
+    "cluster": "Law Firms",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 17 (rewritten 2026-12-28). Ubersuggest 2026-12-28: law firm valuation 70 U.S. monthly volume, SD 28, CPC 11.65.",
+    "data_source_plan": "Template draft rewritten by Claude; Washington RPC 1.17 and 5.4 PDFs and IRS Form 8594 instructions checked live 2026-12-28. Multiples invented for illustration.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Owners, buyers and partners want valuation methods and the sale rules.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/law-firms/law-firm-valuation/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-compensation-models/",
+    "seo_title": "Law Firm Valuation: 2027 Methods, Ethics and Due Diligence",
+    "meta_description": "Law firm valuation for 2027: normalize earnings, test multiples, follow sale-of-practice rules on client notice and fees, and allocate goodwill for tax.",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "149",
+    "internal_link_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/law-firm-compensation-models/"
     ]
   }
 ]
