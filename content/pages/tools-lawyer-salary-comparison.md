@@ -54,6 +54,14 @@ For pay at large firms and in companies, see the [BigLaw salary scale](/law-firm
 
 $159,670 in May 2025, according to BLS.
 
+### How Much Does a Lawyer Get Paid a Year?
+
+BLS put the median lawyer salary at $159,670 a year in May 2025. The lowest-paid 10% earned under $78,360 and the highest-paid 10% over $351,600. BLS reports medians, not averages, so half of lawyers earn more and half earn less than $159,670.
+
+### How Do Lawyers Get Paid?
+
+Employed lawyers usually earn a salary. Firms charge clients in other ways, such as hourly fees, flat fees, contingency fees, and retainers, explained in the [law firm business model FAQ](/legal-faq/law-firms-business-models/).
+
 ### How Much Do Paralegals Make?
 
 The median for paralegals and legal assistants was $62,890 in May 2025.
