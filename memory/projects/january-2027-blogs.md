@@ -24,4 +24,5 @@ Featured images: all 31 owner images (AI-generated illustrations, 1600x900) save
 - Visual evidence pack: original Verdict Point charts + manifest in sources/jan-2027-visual-evidence/. Third-party screenshots kept out of Git (rights unverified per owner's manifest); Cornell LII captures not used.
 - Day 1 → blog 133 /legal-business/legal-industry-trends/ (PR #239, draft, stacked on #238). Clio Legal Trends page bot-blocked; Clio figures removed.
 - Day 2 → blog 134 /law-firms/law-firm-business-plan/ (PR #240, draft, stacked). Tool pages cannot be approved link targets.
-- All five still need competitor audits + claims/fact_check/qa before draft:false.
+- Day 3 → blog 135 /legal/nextgen-bar-exam/ (PR #241, draft, stacked). Recheck NCBE adoption table before publishing.
+- All six still need competitor audits + claims/fact_check/qa before draft:false.
