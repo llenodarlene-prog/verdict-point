@@ -1,0 +1,257 @@
+{
+  "tracker_id": "Blog:146",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 14) rewritten by Claude; Thomson Reuters Institute article of 2024-12-20, CLOC Core 12 and Washington RPC 1.5(b) checked live 2026-12-28.",
+  "research_brief": {
+    "purpose": "Give lawyers a practical legal project management method with a matter charter and change control.",
+    "audience": "US law firm lawyers, managers and practice support staff",
+    "publication_year": "2027",
+    "data_period": "TRI article December 20, 2024 citing 2024 LPM Compensation and Roles Survey",
+    "scope_limitations": "Survey figures describe respondents only; example hypothetical; no software ranked."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "legal project management",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "legal project management",
+        "type": "short-tail",
+        "volume": 140,
+        "difficulty": 35,
+        "cpc": 21.04,
+        "intent": "Informational",
+        "ranking_url": "https://www.thomsonreuters.com/en/institute/articles/legal-project-management-shaping-future-success",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal project management software",
+        "type": "commercial",
+        "volume": 70,
+        "difficulty": 35,
+        "cpc": 197.14,
+        "intent": "Informational",
+        "ranking_url": "https://www.thomsonreuters.com/en/institute/articles/legal-project-management-shaping-future-success",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is legal project management",
+        "type": "question",
+        "volume": 30,
+        "difficulty": 33,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.thomsonreuters.com/en/institute/articles/legal-project-management-shaping-future-success",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal project management templates",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.thomsonreuters.com/en/institute/articles/legal-project-management-shaping-future-success",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal project management certification",
+        "type": "long-tail",
+        "volume": 70,
+        "difficulty": 20,
+        "cpc": 13.87,
+        "intent": "Informational",
+        "ranking_url": "https://www.thomsonreuters.com/en/institute/articles/legal-project-management-shaping-future-success",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.thomsonreuters.com/en/institute/articles/legal-project-management-shaping-future-success",
+      "title": "The strategic rise of legal project management",
+      "publisher": "Thomson Reuters Institute",
+      "source_type": "Primary or official page",
+      "year": "2024",
+      "published_at": "2024-12-20",
+      "accessed_at": "2026-12-28",
+      "scope": "2024 LPM survey: more than one-third bill for LPM time; nearly half client-facing; AFA support",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Survey respondents or single framework only."
+    },
+    {
+      "url": "https://cloc.org/cloc-core-12/",
+      "title": "CLOC Core 12",
+      "publisher": "CLOC",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Project/Program Management is one of 12 functions",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Survey respondents or single framework only."
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "title": "RPC 1.5 Fees",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2025",
+      "published_at": "2025-04-29",
+      "accessed_at": "2026-12-28",
+      "scope": "1.5(b) communicate scope and basis of fee",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Survey respondents or single framework only."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Legal Project Management: Matter Budgets, Roles and Milestones",
+    "seo_title": "Legal Project Management: Matter Budgets, Roles, Milestones",
+    "meta_description": "Legal project management for 2027: build a matter charter, set milestones and owners, budget by phase, control scope changes, and report against the plan.",
+    "slug": "/law-firms/legal-project-management/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/legal-tech/legal-practice-management-software/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
