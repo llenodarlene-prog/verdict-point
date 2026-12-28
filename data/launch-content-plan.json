@@ -451,7 +451,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Law Firm Profitability Statistics by Practice Size\". Reader needs a defined dataset or measurement method. Intent is inferred from the query; no positive volume estimate is available.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/law-firms/law-firm-profitability-statistics/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /legal-business/outside-counsel-guidelines/; /law-firms/law-firm-succession-planning/; /legal-business/legal-industry-trends/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /legal-business/outside-counsel-guidelines/; /law-firms/law-firm-succession-planning/; /legal-business/legal-industry-trends/; /law-firms/law-firm-business-plan/",
     "seo_title": null,
     "meta_description": null,
     "launch_silo": "Law Firm Economics",
@@ -471,7 +471,8 @@
       "/law-firms/law-firm-compensation-models/",
       "/legal-business/outside-counsel-guidelines/",
       "/law-firms/law-firm-succession-planning/",
-      "/legal-business/legal-industry-trends/"
+      "/legal-business/legal-industry-trends/",
+      "/law-firms/law-firm-business-plan/"
     ]
   },
   {
@@ -4339,7 +4340,7 @@
     "intent_rationale": "Ubersuggest marks law firm compensation models as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/law-firms/law-firm-compensation-models/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-business-plan/",
     "seo_title": "\"Law Firm Compensation Models for Partners, Explained\"",
     "meta_description": "Compare law firm compensation models for partners, from lockstep and formula to committee and hybrid, with a worked example splitting one profit pool.",
     "launch_silo": "Law Firm Economics",
@@ -4349,7 +4350,8 @@
     "content_number": "121",
     "internal_link_targets": [
       "/law-firms/law-firm-profitability-statistics/",
-      "/law-firms/law-firm-succession-planning/"
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/law-firm-business-plan/"
     ]
   },
   {
@@ -4851,6 +4853,47 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/law-firms/law-firm-profitability-statistics/",
       "/legal-tech/legal-technology-statistics/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Law Firm Business Plan: A 2027 Template With Budget, Staffing and Cash Scenarios",
+    "primary_keyword": "law firm business plan",
+    "secondary_keywords": "law firm business plan template; law firm business plan example; small law firm business plan; law firm cash flow forecast",
+    "cluster": "Law Firms",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 2 (checked 2026-12-28). Ubersuggest 2026-12-28: law firm business plan 590 U.S. monthly volume, SD 24, CPC 20.18.",
+    "data_source_plan": "Owner-supplied draft revised by Claude; NYC Bar business plan resource and Thomson Reuters 2026 report checked live 2026-12-28. Clio Legal Trends page bot-blocked, Clio claims removed. Scenario math rechecked.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Firm owners want a practical plan template tied to cash, staffing and scenarios.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/law-firms/law-firm-business-plan/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/",
+    "seo_title": "Law Firm Business Plan: 2027 Template, Budget and Scenarios",
+    "meta_description": "Law firm business plan for 2027: a template that separates billing from cash, sizes staff to real capacity, and tests three worked budget scenarios.",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "134",
+    "internal_link_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/"
     ]
   }
 ]

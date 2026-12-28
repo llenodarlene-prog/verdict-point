@@ -11,7 +11,7 @@ primary_keyword: law firm compensation models
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-business-plan/
 research_record: content/research/blog-121.json
 image: /assets/images/posts/law-firm-compensation-models/featured-partners-charts-table-1600.jpg
 image_alt: Three partners study printed bar charts, pie charts, and an organization chart spread across a marble conference table
@@ -49,7 +49,7 @@ Guaranteed payments matter in hybrid pay plans. Publication 541 says the partner
 
 Many firms now have two partner tiers. Non-equity partners usually earn a salary plus a bonus and do not share the profit pool. Spell out how a non-equity partner moves to equity and what capital they must contribute.
 
-Then define the pool. Start with cash collected, not hours billed. Subtract salaries, rent, technology, and other costs. Set aside reserves for planned spending. What remains is the distributable pool.
+Then define the pool. Start with cash collected, not hours billed. Subtract salaries, rent, technology, and other costs. Set aside reserves for planned spending. What remains is the distributable pool. A [law firm business plan](/law-firms/law-firm-business-plan/) with monthly cash scenarios shows how large that pool is likely to be.
 
 **Illustrative example:** A firm collects $3,000,000. Costs are $2,100,000. It reserves $150,000 for new systems and working capital. The pool is $750,000. That figure is very different from gross billings or cash held in trust, which belongs to clients.
 

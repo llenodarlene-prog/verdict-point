@@ -1,0 +1,244 @@
+{
+  "tracker_id": "Blog:134",
+  "status": "scaffolded",
+  "research_question": "Owner January draft (day 2) revised by Claude; NYC Bar business plan guide and Thomson Reuters 2026 report checked live 2026-12-28; Clio blocked by bot check and removed; scenario arithmetic rechecked.",
+  "research_brief": {
+    "purpose": "Give small and midsize firm owners a business plan template built on cash, capacity and scenarios.",
+    "audience": "US law firm owners and managing partners",
+    "publication_year": "2027",
+    "data_period": "Sources current as of 2026-12-28",
+    "scope_limitations": "Scenario figures are hypothetical; accounting and tax treatment need professional review."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm business plan",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law firm business plan",
+        "type": "short-tail",
+        "volume": 590,
+        "difficulty": 24,
+        "cpc": 20.18,
+        "intent": "Commercial",
+        "ranking_url": "https://www.nycbar.org/member-committee-career-services/small-law-firm-center-overview/small-firm-resources/writing-a-business-plan-for-law-firm-law-firm-business-plan-sample/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm business plan template",
+        "type": "long-tail",
+        "volume": 40,
+        "difficulty": 28,
+        "cpc": 13.68,
+        "intent": "Commercial",
+        "ranking_url": "https://www.nycbar.org/member-committee-career-services/small-law-firm-center-overview/small-firm-resources/writing-a-business-plan-for-law-firm-law-firm-business-plan-sample/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm business plan example",
+        "type": "problem",
+        "volume": 30,
+        "difficulty": 20,
+        "cpc": 6.56,
+        "intent": "Commercial",
+        "ranking_url": "https://www.nycbar.org/member-committee-career-services/small-law-firm-center-overview/small-firm-resources/writing-a-business-plan-for-law-firm-law-firm-business-plan-sample/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how to write a law firm business plan",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.nycbar.org/member-committee-career-services/small-law-firm-center-overview/small-firm-resources/writing-a-business-plan-for-law-firm-law-firm-business-plan-sample/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "immigration law firm business plan",
+        "type": "commercial",
+        "volume": 40,
+        "difficulty": 17,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.nycbar.org/member-committee-career-services/small-law-firm-center-overview/small-firm-resources/writing-a-business-plan-for-law-firm-law-firm-business-plan-sample/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.nycbar.org/member-committee-career-services/small-law-firm-center-overview/small-firm-resources/writing-a-business-plan-for-law-firm-law-firm-business-plan-sample/",
+      "title": "Writing a Business Plan for Law Firm",
+      "publisher": "New York City Bar Association",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Plan components: executive summary, market analysis, finance, marketing strategy; update regularly",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Guidance or publisher dataset only."
+    },
+    {
+      "url": "https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026",
+      "title": "2026 Report on the State of the US Legal Market",
+      "publisher": "Thomson Reuters Institute",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-01-07",
+      "accessed_at": "2026-12-28",
+      "scope": "Record 2025 demand; intense expense growth from technology and talent",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Guidance or publisher dataset only."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Law Firm Business Plan: A 2027 Template With Budget, Staffing and Cash Scenarios",
+    "seo_title": "Law Firm Business Plan: 2027 Template, Budget and Scenarios",
+    "meta_description": "Law firm business plan for 2027: a template that separates billing from cash, sizes staff to real capacity, and tests three worked budget scenarios.",
+    "slug": "/law-firms/law-firm-business-plan/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

@@ -515,7 +515,8 @@
       "/law-firms/law-firm-compensation-models/",
       "/legal-business/outside-counsel-guidelines/",
       "/law-firms/law-firm-succession-planning/",
-      "/legal-business/legal-industry-trends/"
+      "/legal-business/legal-industry-trends/",
+      "/law-firms/law-firm-business-plan/"
     ],
     "natural_anchor_concepts": [
       {
@@ -537,6 +538,10 @@
       {
         "target": "/legal-business/legal-industry-trends/",
         "concept": "legal industry trends"
+      },
+      {
+        "target": "/law-firms/law-firm-business-plan/",
+        "concept": "law firm business plan"
       }
     ],
     "reciprocal_inbound_from": [
@@ -3989,7 +3994,8 @@
     "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
     "approved_outbound_targets": [
       "/law-firms/law-firm-profitability-statistics/",
-      "/law-firms/law-firm-succession-planning/"
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/law-firm-business-plan/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3999,6 +4005,10 @@
       {
         "target": "/law-firms/law-firm-succession-planning/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/law-firms/law-firm-business-plan/",
+        "concept": "law firm business plan"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4422,5 +4432,38 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "133"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Business Plan: A 2027 Template With Budget, Staffing and Cash Scenarios",
+    "url_slug": "/law-firms/law-firm-business-plan/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 335,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-compensation-models/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "134"
   }
 ]
