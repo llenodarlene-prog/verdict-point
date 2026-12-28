@@ -29,4 +29,5 @@ Featured images: all 31 owner images (AI-generated illustrations, 1600x900) save
 - Day 5 → blog 137 /law-firms/legal-malpractice-insurance/ (PR #243, draft, stacked). Template draft; fully rewritten from Oregon PLF + TLI.
 - Day 6 → blog 138 /legal-marketing/law-firm-website-design/ (PR #244, draft, stacked). Overlap with website statistics resolved: distinct.
 - Day 7 → blog 139 /legal-business/legal-operations/ (PR #245, draft, stacked). Template draft; rewritten from CLOC pages.
-- All ten still need competitor audits + claims/fact_check/qa before draft:false.
+- Day 8 → blog 140 /legal/lawyer-job-outlook/ (PR #246, draft, stacked). BLS www blocks bots; data.bls.gov projections table works.
+- All eleven still need competitor audits + claims/fact_check/qa before draft:false.
