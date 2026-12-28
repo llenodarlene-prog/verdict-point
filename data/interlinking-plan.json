@@ -2883,7 +2883,8 @@
       "/legal/patent-litigation-statistics/",
       "/legal/us-divorce-statistics/",
       "/legal/types-of-lawyers/",
-      "/legal/nextgen-bar-exam/"
+      "/legal/nextgen-bar-exam/",
+      "/legal/bar-exam-pass-rates/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2905,6 +2906,10 @@
       {
         "target": "/legal/nextgen-bar-exam/",
         "concept": "NextGen bar exam"
+      },
+      {
+        "target": "/legal/bar-exam-pass-rates/",
+        "concept": "bar exam pass rates"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3143,7 +3148,8 @@
       "/legal/employment-discrimination-statistics/",
       "/legal/us-bankruptcy-statistics/",
       "/legal/law-school-acceptance-rates/",
-      "/legal/lawyer-job-outlook/"
+      "/legal/lawyer-job-outlook/",
+      "/legal/bar-exam-pass-rates/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3165,6 +3171,10 @@
       {
         "target": "/legal/lawyer-job-outlook/",
         "concept": "lawyer job outlook"
+      },
+      {
+        "target": "/legal/bar-exam-pass-rates/",
+        "concept": "bar exam pass rates"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -5200,5 +5210,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "149"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Bar Exam Pass Rates: July 2026 Results by State and What They Mean for 2027",
+    "url_slug": "/legal/bar-exam-pass-rates/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Industry & Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 7,
+    "publish_order": 70,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/law-school-acceptance-rates/",
+      "/legal/how-many-lawyers-in-the-us/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/law-school-acceptance-rates/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/how-many-lawyers-in-the-us/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/law-school-acceptance-rates/",
+      "/legal/how-many-lawyers-in-the-us/"
+    ],
+    "placement_guidance": "Owner-approved statistics batch (2026-11-10): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-10",
+    "content_number": "150"
   }
 ]

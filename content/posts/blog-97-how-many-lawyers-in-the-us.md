@@ -11,7 +11,7 @@ primary_keyword: how many lawyers are in the us
 cluster: Legal
 launch_silo: Legal Industry & Economics
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/employment-discrimination-statistics/; /legal/us-bankruptcy-statistics/; /legal/law-school-acceptance-rates/; /legal/lawyer-job-outlook/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/employment-discrimination-statistics/; /legal/us-bankruptcy-statistics/; /legal/law-school-acceptance-rates/; /legal/lawyer-job-outlook/; /legal/bar-exam-pass-rates/
 research_record: content/research/blog-97.json
 image: /assets/images/posts/how-many-lawyers-in-the-us/featured-lawyers-on-us-map-1600.jpg
 image_alt: Hundreds of professionals in business attire standing across a gold-outlined map of the United States, looking up
@@ -151,7 +151,7 @@ You may see different answers to how many lawyers are in the US. Here is why.
 
 ## The Pipeline Into the Profession
 
-New lawyers come from law schools, so admissions data hint at where the count is heading. AccessLex reports that law schools awarded 36,340 J.D. degrees in 2025. LSAC reports that 82,487 people applied to law school in the 2026 cycle, up 7.9% from the year before.
+New lawyers come from law schools, so admissions data hint at where the count is heading. AccessLex reports that law schools awarded 36,340 J.D. degrees in 2025. LSAC reports that 82,487 people applied to law school in the 2026 cycle, up 7.9% from the year before. Graduates still have to pass the bar, and recent [bar exam pass rates](/legal/bar-exam-pass-rates/) vary widely by state.
 
 Not every graduate becomes a resident active lawyer. Some never take the bar, some work outside law, and some are licensed in more than one state. Still, a larger pipeline usually means more licensed lawyers a few years later. The ABA itself linked the 2025 rise to the large 2024 graduating class.
 
