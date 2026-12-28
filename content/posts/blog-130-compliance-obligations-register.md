@@ -13,6 +13,8 @@ launch_silo: Legal Careers & Compensation
 silo_role: Supporting
 approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal-business/in-house-counsel/; /legal-business/outside-counsel-guidelines/
 research_record: content/research/blog-130.json
+image: /assets/images/posts/compliance-obligations-register/featured-risk-heat-map-checklist-1600.jpg
+image_alt: Laptop showing a color-coded risk heat map beside a checked compliance checklist, a shield with a check mark, scales of justice, and law books
 ai_exceptions: 
 ai_exception_reason: 
 author: Darlene Aberin
