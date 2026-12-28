@@ -92,3 +92,7 @@ References: [OpenAI crawler controls](https://developers.openai.com/api/docs/bot
 ## Site-specific publishing checklist
 
 @docs/SEARCH-PUBLISHING-SOP.md
+
+## Working memory
+
+Read `memory/MEMORY.md` at the start of each session. It holds the owner's standing rules, active priorities and open items. Update it when priorities change. Never store private or commercial data there; this repository is public.
