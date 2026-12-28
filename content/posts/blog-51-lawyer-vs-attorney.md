@@ -176,6 +176,10 @@ If you manage a firm, apply that approach to hiring and biography reviews. If yo
 
 ## Frequently Asked Questions
 
+### Is a Lawyer the Same Thing as an Attorney?
+
+In ordinary US usage, yes. Cornell's legal dictionary treats lawyer and attorney-at-law as names for the same person authorized to practice law. What matters is whether that person is currently licensed in the relevant jurisdiction, not which title they use.
+
 ### Does Lawyer vs Attorney Determine Who Can Appear in Court?
 
 No. The lawyer vs attorney label does not decide court access. Check the person's relevant authorization and the court's admission rules rather than inferring permission from the preferred title.
