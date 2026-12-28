@@ -11,7 +11,7 @@ primary_keyword: ediscovery software
 cluster: Legal Tech
 launch_silo: Legal Technology Adoption
 silo_role: Supporting
-approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/best-legal-calendaring-software/; /law-firms/finding-an-expert-witness/
+approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/best-legal-calendaring-software/; /law-firms/finding-an-expert-witness/; /legal-tech/legal-hold-software/
 research_record: content/research/blog-79.json
 image: /assets/images/posts/best-ediscovery-software/featured-review-team-data-flow-1600.jpg
 image_alt: Legal review team at monitors while a wall display shows scattered documents passing through a filter into three sorted groups
@@ -182,7 +182,7 @@ The suite suits organizations linking legal holds to data governance and review.
 
 **Best fit:** Corporate legal teams that want holds, collection, and review in one place.
 
-**Test:** Issue a test hold, collect from one custodian, and trace the data into review.
+**Test:** Issue a test hold, collect from one custodian, and trace the data into review. For the notice side on its own, see this guide to [legal hold software](/legal-tech/legal-hold-software/).
 
 ## 10. Nuix Discover: Best for Flexible Deployment
 

@@ -1,0 +1,257 @@
+{
+  "tracker_id": "Blog:136",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 4) rewritten by Claude; FRCP 37(e) with 2015 committee note and two Microsoft Learn Purview pages checked live 2026-12-28. No vendor tested.",
+  "research_brief": {
+    "purpose": "Explain what legal hold software does and give buyers a test plan.",
+    "audience": "US litigators, in-house legal and IT staff",
+    "publication_year": "2027",
+    "data_period": "Sources current as of 2026-12-28",
+    "scope_limitations": "Federal rule only; state preservation law varies; no product tested; Microsoft custodian communications page is the 21Vianet-hosted version describing the same feature set."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "legal hold software",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "legal hold software",
+        "type": "short-tail",
+        "volume": 170,
+        "difficulty": 31,
+        "cpc": 220,
+        "intent": "Commercial",
+        "ranking_url": "https://www.law.cornell.edu/rules/frcp/rule_37",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best legal hold software",
+        "type": "commercial",
+        "volume": 10,
+        "difficulty": 13,
+        "cpc": 91.9,
+        "intent": "Commercial",
+        "ranking_url": "https://www.law.cornell.edu/rules/frcp/rule_37",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal hold software vendors",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 21,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.law.cornell.edu/rules/frcp/rule_37",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal hold software comparison",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.law.cornell.edu/rules/frcp/rule_37",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is legal hold software",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.law.cornell.edu/rules/frcp/rule_37",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_37",
+      "title": "Rule 37. Failure to Make Disclosures or to Cooperate in Discovery; Sanctions",
+      "publisher": "Cornell Law School Legal Information Institute",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "37(e) text and 2015 committee note: reasonable steps, not perfection; routine good-faith operation",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Federal courts only"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/purview/ediscovery-create-holds",
+      "title": "Create and manage eDiscovery holds",
+      "publisher": "Microsoft",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Hold locations, infinite vs query-based, date range, up to 24 hours to take effect",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Licensing not covered here"
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/purview/ediscovery-managing-custodian-communications",
+      "title": "Custodian communications in eDiscovery (Premium)",
+      "publisher": "Microsoft",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Issuance, reissuance, release notices, reminders, escalations; classic experiences retired August 31, 2025",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Page applies to 21Vianet-hosted tenants; feature description used only"
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Legal Hold Software: How It Works and What to Test Before You Buy",
+    "seo_title": "Legal Hold Software: How It Works and What to Test (2027)",
+    "meta_description": "Legal hold software for 2027: what it automates, what Rule 37(e) expects, how Microsoft Purview holds work, and a test plan to run before you buy.",
+    "slug": "/legal-tech/legal-hold-software/",
+    "search_intent": "Navigational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/everlaw-ediscovery-document-review/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

@@ -853,7 +853,8 @@
       "/legal-tech/ai-in-law-firms-statistics/",
       "/legal-tech/relativity-ediscovery-hosting/",
       "/legal-tech/harvey-legal-ai-pilot/",
-      "/legal-tech/lexisnexis-legal-ai-source-checking/"
+      "/legal-tech/lexisnexis-legal-ai-source-checking/",
+      "/legal-tech/legal-hold-software/"
     ],
     "natural_anchor_concepts": [
       {
@@ -875,6 +876,10 @@
       {
         "target": "/legal-tech/lexisnexis-legal-ai-source-checking/",
         "concept": "existing phrase about lexisnexis legal ai"
+      },
+      {
+        "target": "/legal-tech/legal-hold-software/",
+        "concept": "legal hold software"
       }
     ],
     "reciprocal_inbound_from": [
@@ -2345,7 +2350,8 @@
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/best-legal-calendaring-software/",
-      "/law-firms/finding-an-expert-witness/"
+      "/law-firms/finding-an-expert-witness/",
+      "/legal-tech/legal-hold-software/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2359,6 +2365,10 @@
       {
         "target": "/law-firms/finding-an-expert-witness/",
         "concept": "finding an expert witness"
+      },
+      {
+        "target": "/legal-tech/legal-hold-software/",
+        "concept": "legal hold software"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4513,5 +4523,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "135"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Hold Software: How It Works and What to Test Before You Buy",
+    "url_slug": "/legal-tech/legal-hold-software/",
+    "cluster": "Legal Tech",
+    "launch_silo": "Legal Technology Adoption",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 59,
+    "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
+    "approved_outbound_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/everlaw-ediscovery-document-review/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-tech/legal-technology-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/best-ediscovery-software/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/everlaw-ediscovery-document-review/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/everlaw-ediscovery-document-review/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-04): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-04",
+    "content_number": "136"
   }
 ]
