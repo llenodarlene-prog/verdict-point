@@ -1,0 +1,269 @@
+{
+  "tracker_id": "Blog:147",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 15) rewritten by Claude from NALA certification, eligibility (three category pages), about-the-CP-exam and testing-fees pages, checked live 2026-12-28. NFPA PACE page bot-blocked; not described.",
+  "research_brief": {
+    "purpose": "Explain certificate vs certification and NALA CP eligibility, exam and costs.",
+    "audience": "US paralegals and paralegal students",
+    "publication_year": "2027",
+    "data_period": "NALA pages as of 2026-12-28",
+    "scope_limitations": "One national credential detailed; state and other credentials not described; renewal rules not verified so not stated."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "paralegal certification",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "paralegal certification",
+        "type": "short-tail",
+        "volume": 33100,
+        "difficulty": 39,
+        "cpc": 13.62,
+        "intent": "Informational",
+        "ranking_url": "https://nala.org/certification/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "nala paralegal certification",
+        "type": "long-tail",
+        "volume": 1000,
+        "difficulty": 23,
+        "cpc": 14.65,
+        "intent": "Informational",
+        "ranking_url": "https://nala.org/certification/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "paralegal certification cost",
+        "type": "commercial",
+        "volume": 720,
+        "difficulty": 32,
+        "cpc": 8.76,
+        "intent": "Informational",
+        "ranking_url": "https://nala.org/certification/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how long does it take to get a paralegal certification",
+        "type": "question",
+        "volume": 880,
+        "difficulty": 28,
+        "cpc": 7.83,
+        "intent": "Informational",
+        "ranking_url": "https://nala.org/certification/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "paralegal certification vs degree",
+        "type": "problem",
+        "volume": 90,
+        "difficulty": 15,
+        "cpc": 16.38,
+        "intent": "Informational",
+        "ranking_url": "https://nala.org/certification/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://nala.org/certification/",
+      "title": "Certification",
+      "publisher": "NALA, The Paralegal Association",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Certificate vs certification distinction",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Credentialing body's own pages; fees change."
+    },
+    {
+      "url": "https://nala.org/eligibility-requirements-for-certification/",
+      "title": "Eligibility Requirements for Certification",
+      "publisher": "NALA, The Paralegal Association",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Categories 1-3 (via linked category pages), 60-day documentation window, $50 preliminary review",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Credentialing body's own pages; fees change."
+    },
+    {
+      "url": "https://nala.org/about-the-cp-exam/",
+      "title": "About the CP Exam",
+      "publisher": "NALA, The Paralegal Association",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Knowledge 3 hours 120 questions; Skills 2 hours essay Feb/Apr/Jul/Oct; 3 attempts in 365 days; 90-day waits",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Credentialing body's own pages; fees change."
+    },
+    {
+      "url": "https://nala.org/testing-fees/",
+      "title": "Testing Fees",
+      "publisher": "NALA, The Paralegal Association",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Application, retake, Prometric, refund fees; 25% military discount; VA payment",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Credentialing body's own pages; fees change."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Paralegal Certification: Eligibility, Exam and Costs for 2027",
+    "seo_title": "Paralegal Certification: 2027 Eligibility, Exam and Costs",
+    "meta_description": "Paralegal certification for 2027: certificate vs certification, NALA CP eligibility categories, the Knowledge and Skills exams, fees, retakes and costs.",
+    "slug": "/legal/paralegal-certification/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/paralegal-salary/",
+      "/legal/what-does-a-paralegal-do/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

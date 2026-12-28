@@ -1407,7 +1407,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks what does a paralegal do as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-20.",
     "url_slug": "/legal/what-does-a-paralegal-do/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal/paralegal-salary/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal/paralegal-salary/; /legal/paralegal-certification/",
     "seo_title": "What Does a Paralegal Do? Duties, Limits, and Supervision",
     "meta_description": "What does a paralegal do in a law firm? Delegated research, drafting, and case support under lawyer supervision, plus the limits on legal advice and fees.",
     "launch_silo": "Legal Careers & Compensation",
@@ -1418,7 +1418,8 @@
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/lawyer-vs-attorney/",
-      "/legal/paralegal-salary/"
+      "/legal/paralegal-salary/",
+      "/legal/paralegal-certification/"
     ]
   },
   {
@@ -1490,7 +1491,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks paralegal salary as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-20.",
     "url_slug": "/legal/paralegal-salary/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/what-does-a-paralegal-do/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/what-does-a-paralegal-do/; /legal/paralegal-certification/",
     "seo_title": "Paralegal Salary by State and Employer: May 2025 BLS Data",
     "meta_description": "Paralegal salary data from BLS: a $62,890 national median in May 2025, state and metro medians, employer-sector pay, and what the figures exclude.",
     "launch_silo": "Legal Careers & Compensation",
@@ -1500,7 +1501,8 @@
     "content_number": "54",
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
-      "/legal/what-does-a-paralegal-do/"
+      "/legal/what-does-a-paralegal-do/",
+      "/legal/paralegal-certification/"
     ]
   },
   {
@@ -5425,6 +5427,48 @@
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-billing-statistics/",
       "/legal-tech/legal-practice-management-software/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Paralegal Certification: Eligibility, Exam and Costs for 2027",
+    "primary_keyword": "paralegal certification",
+    "secondary_keywords": "nala paralegal certification; paralegal certification exam; paralegal certification cost; certified paralegal",
+    "cluster": "Legal Business",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 15 (rewritten 2026-12-28). Ubersuggest 2026-12-28: paralegal certification 33,100 U.S. monthly volume, SD 39, CPC 13.62.",
+    "data_source_plan": "Template draft rewritten by Claude from NALA pages (certification, eligibility and three category pages, about the CP exam, testing fees), checked live 2026-12-28. NFPA PACE page bot-blocked; not described.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Paralegals and students want eligibility, exam format and costs.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/legal/paralegal-certification/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/paralegal-salary/; /legal/what-does-a-paralegal-do/",
+    "seo_title": "Paralegal Certification: 2027 Eligibility, Exam and Costs",
+    "meta_description": "Paralegal certification for 2027: certificate vs certification, NALA CP eligibility categories, the Knowledge and Skills exams, fees, retakes and costs.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "147",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/paralegal-salary/",
+      "/legal/what-does-a-paralegal-do/"
     ]
   }
 ]

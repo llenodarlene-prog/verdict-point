@@ -1483,7 +1483,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/lawyer-vs-attorney/",
-      "/legal/paralegal-salary/"
+      "/legal/paralegal-salary/",
+      "/legal/paralegal-certification/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1497,6 +1498,10 @@
       {
         "target": "/legal/paralegal-salary/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal/paralegal-certification/",
+        "concept": "paralegal certification"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1547,7 +1552,8 @@
     "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
-      "/legal/what-does-a-paralegal-do/"
+      "/legal/what-does-a-paralegal-do/",
+      "/legal/paralegal-certification/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1557,6 +1563,10 @@
       {
         "target": "/legal/what-does-a-paralegal-do/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal/paralegal-certification/",
+        "concept": "paralegal certification"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -5056,5 +5066,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "146"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Paralegal Certification: Eligibility, Exam and Costs for 2027",
+    "url_slug": "/legal/paralegal-certification/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 331,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/paralegal-salary/",
+      "/legal/what-does-a-paralegal-do/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/paralegal-salary/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/what-does-a-paralegal-do/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/paralegal-salary/",
+      "/legal/what-does-a-paralegal-do/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "147"
   }
 ]
