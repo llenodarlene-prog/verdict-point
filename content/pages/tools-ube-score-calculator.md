@@ -10,12 +10,12 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-12-08
+modified: 2026-12-28
 ---
 
 # UBE Score Calculator
 
-The Uniform Bar Exam combines three parts into one total score. This calculator estimates that total from your scaled scores and checks it against each jurisdiction's minimum passing score and transfer limit.
+The Uniform Bar Exam combines three parts into one total score. This bar exam score calculator estimates that total from your scaled scores and checks it against each jurisdiction's minimum passing score and transfer limit.
 
 ```tool
 ube-score

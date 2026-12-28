@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-12-16
+modified: 2026-12-28
 ---
 
 # Post-Judgment Interest Calculator for Federal Judgments
@@ -84,7 +84,11 @@ Yes, for federal civil judgments under 28 U.S.C. 1961. Interest is computed dail
 
 ### Does This Calculator Work for State Court Judgments?
 
-No. States set their own rates and rules. Use the statute or court rule for the state where the judgment was entered.
+No. States set their own rates and rules. Texas, for example, ties its post-judgment rate to the prime rate with a 5% floor and a 15% ceiling under [Texas Finance Code 304.003](https://statutes.capitol.texas.gov/Docs/FI/htm/FI.304.htm). Use the statute or court rule for the state where the judgment was entered.
+
+### What Does 28 U.S.C. 1961 Cover?
+
+It sets interest on money judgments in civil cases recovered in a federal district court. Interest runs from the date the judgment is entered, at the weekly average 1-year constant maturity Treasury yield for the calendar week before the judgment, computed daily and compounded annually.
 
 ### Does the Calculator Store My Figures?
 
@@ -97,3 +101,4 @@ The method comes from the statute and the court guidance below, opened and check
 - [28 U.S.C. 1961, Interest](https://www.law.cornell.edu/uscode/text/28/1961), Legal Information Institute, Cornell Law School
 - [Post Judgment Interest Rate](https://www.uscourts.gov/court-programs/fees/post-judgment-interest-rate), Administrative Office of the U.S. Courts
 - [H.15 Selected Interest Rates](https://www.federalreserve.gov/releases/h15/), Board of Governors of the Federal Reserve System
+- [Texas Finance Code chapter 304](https://statutes.capitol.texas.gov/Docs/FI/htm/FI.304.htm), section 304.003, checked December 28, 2026, for the state example in the FAQ

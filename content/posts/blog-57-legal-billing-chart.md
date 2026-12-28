@@ -22,7 +22,7 @@ modified: 2026-11-14
 
 # Legal Billing Chart for Minutes and Tenths of an Hour
 
-A legal billing chart converts recorded minutes into the time units used for an invoice. In a six-minute system, one unit equals 0.1 hour. However, exact elapsed time and rounded billing time describe different quantities.
+A legal billing chart, sometimes called an attorney billing chart, converts recorded minutes into the time units used for an invoice. In a six-minute system, one unit equals 0.1 hour. However, exact elapsed time and rounded billing time describe different quantities.
 
 For example, 15 minutes equals exactly 0.25 hour. An upward six-minute conversion produces 0.3 hour. Knowing which measure appears on the statement matters before multiplying it by an hourly rate.
 
