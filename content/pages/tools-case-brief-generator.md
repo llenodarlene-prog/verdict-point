@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-12-07
+modified: 2026-12-28
 ---
 
 # Case Brief Generator
@@ -47,6 +47,8 @@ The generator's example uses a made-up contract case. The buyer paid, and the se
 - **Nothing is stored.** Text stays in your browser. Copy or print before closing the page.
 
 If you are preparing for law school, the [LSAT score calculator](/tools/lsat-score-calculator/) may also help.
+
+To find and read the full opinion before you brief it, compare tools in [legal research software](/legal-tech/legal-research-software/).
 
 ## Frequently Asked Questions
 

@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-25
+modified: 2026-12-28
 ---
 
 # Law School Scholarship Calculator
@@ -40,6 +40,8 @@ Each ABA-approved law school publishes data on conditional scholarships, includi
 - **Outcomes** such as bar passage and jobs matter too.
 
 Estimate loan payments with the [law school debt calculator](/tools/law-school-debt-calculator/).
+
+Admission odds shape how much leverage you have when you ask for more aid. Compare schools with these [law school acceptance rates](/legal/law-school-acceptance-rates/).
 
 ## Frequently Asked Questions
 

@@ -66,6 +66,10 @@
     [
      "lawyers-clerks",
      "Lawyers and Law Clerks"
+    ],
+    [
+     "bar-exam",
+     "Bar Exam"
     ]
    ]
   },
@@ -3380,6 +3384,95 @@
     {
      "label": "Google Scholar Search Help",
      "url": "https://scholar.google.com/intl/en/scholar/help.html"
+    }
+   ]
+  },
+  {
+   "id": "what-ube-score-do-you-need-to-pass",
+   "topic": "careers",
+   "subtopic": "bar-exam",
+   "q": "What UBE score do you need to pass?",
+   "aliases": "ube passing score minimum score by state 260 266 270",
+   "blocks": [
+    [
+     "p",
+     "It depends on the jurisdiction. UBE scores run on a 400-point scale, and the minimum passing scores NCBE lists range from 260 to 270."
+    ],
+    [
+     "ul",
+     [
+      "**260:** Alabama, Minnesota, Missouri, New Mexico, North Dakota, Oklahoma, Utah, and Iowa for July 2026 and later legacy UBE exams.",
+      "**266:** includes Connecticut, DC, Illinois, Maryland, New Jersey, New York, and Washington.",
+      "**270:** includes Arizona, Colorado, Massachusetts, North Carolina, Ohio, Pennsylvania, and Texas."
+     ]
+    ],
+    [
+     "p",
+     "NCBE says most jurisdictions will move from the legacy UBE to the NextGen UBE between July 2026 and July 2028, so check your jurisdiction. Estimate your total and see which minimums it meets with the [UBE score calculator](/tools/ube-score-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "NCBE: UBE minimum scores",
+     "url": "https://www.ncbex.org/exams/ube/score-portability/minimum-scores"
+    },
+    {
+     "label": "NCBE: Uniform Bar Examination",
+     "url": "https://www.ncbex.org/exams/ube"
+    }
+   ]
+  },
+  {
+   "id": "how-is-the-ube-weighted",
+   "topic": "careers",
+   "subtopic": "bar-exam",
+   "q": "How is the UBE scored and weighted?",
+   "aliases": "ube weighting mbe mee mpt 50 30 20 percent 400 point scale",
+   "blocks": [
+    [
+     "p",
+     "The UBE has three parts: the Multistate Bar Examination (MBE), the Multistate Essay Examination (MEE), and two Multistate Performance Test (MPT) tasks. NCBE says the MBE is weighted 50%, the MEE 30%, and the MPT 20%."
+    ],
+    [
+     "p",
+     "Total scores are reported on a 400-point scale. NCBE scores the MBE, and each jurisdiction grades the MEE and MPT. Combine scaled scores with the [UBE score calculator](/tools/ube-score-calculator/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "NCBE: Uniform Bar Examination",
+     "url": "https://www.ncbex.org/exams/ube"
+    }
+   ]
+  },
+  {
+   "id": "what-is-the-cloc-core-12",
+   "topic": "in-house",
+   "subtopic": "operations",
+   "q": "What is the CLOC Core 12?",
+   "aliases": "cloc core 12 legal operations competencies framework",
+   "blocks": [
+    [
+     "p",
+     "The Core 12 is a framework from CLOC, the Corporate Legal Operations Consortium, that names 12 functional areas of legal operations."
+    ],
+    [
+     "ul",
+     [
+      "Business Intelligence; Financial Management; Firm & Vendor Management; Information Governance.",
+      "Knowledge Management; Organization Optimization & Health; Practice Operations; Project/Program Management.",
+      "Service Delivery Models; Strategic Planning; Technology; Training & Development."
+     ]
+    ],
+    [
+     "p",
+     "Teams use it to see which areas they cover and where to build next. See how legal operations fits the department in the guide to [in-house counsel](/legal-business/in-house-counsel/)."
+    ]
+   ],
+   "sources": [
+    {
+     "label": "CLOC: Core 12",
+     "url": "https://cloc.org/cloc-core-12/"
     }
    ]
   }

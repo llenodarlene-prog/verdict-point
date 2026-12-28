@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-12-07
+modified: 2026-12-28
 ---
 
 # Document Review Cost Calculator
@@ -45,6 +45,8 @@ Hosting and processing are separate costs. Use the [eDiscovery cost calculator](
 - **Your inputs only.** No outside rate or speed data is built in.
 - **Privilege logging, redaction, and production** take extra time not modeled here.
 - **Technology-assisted review** can change the math. Treat it as a higher culling rate or a faster pace.
+
+Review platforms price hosting and processing differently, which changes the per-document cost. Compare vendors in [eDiscovery software](/legal-tech/best-ediscovery-software/).
 
 ## Frequently Asked Questions
 
