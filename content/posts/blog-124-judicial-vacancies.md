@@ -1,7 +1,7 @@
 ---
 title: "Judicial Vacancies in the United States: Current Numbers and Trends"
 seo_title: "Judicial Vacancies 2026: Current Federal Numbers"
-description: Federal judicial vacancies stood at 19 of 890 authorized judgeships on December 14, 2026, down from 41 in January. See the court breakdown, emergencies, and how to read the data.
+description: Federal judicial vacancies stood at 19 of 890 authorized judgeships on December 14, 2026, down from 41 in January. See the court breakdown and emergencies.
 slug: /legal/judicial-vacancies/
 type: blog
 schema: BlogPosting

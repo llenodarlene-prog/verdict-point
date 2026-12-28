@@ -1,7 +1,7 @@
 ---
 title: How Many Lawyers Are in the US? 2026 Lawyer Statistics
 seo_title: How Many Lawyers Are in the US? 2025 ABA Count
-description: How many lawyers are in the US? The ABA counted 1,374,720 resident active lawyers in 2025. See state counts, ten-year growth, regions, and what the count measures.
+description: How many lawyers are in the US? The ABA counted 1,374,720 resident active lawyers in 2025. See state counts, ten-year growth, and what the count measures.
 slug: /legal/how-many-lawyers-in-the-us/
 type: blog
 schema: BlogPosting

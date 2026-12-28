@@ -1,7 +1,7 @@
 ---
 title: 10 Best AI Tools for Lawyers by Task, Risk, and Firm Size
 seo_title: 10 Best AI Tools for Lawyers by Task and Risk in 2026
-description: Compare ten AI tools for lawyers across legal research, contract drafting, eDiscovery, and general productivity, with security claims and prices checked November 2026.
+description: Compare ten AI tools for lawyers for research, drafting, eDiscovery, and productivity, with security claims and prices checked November 2026.
 slug: /legal-tech/ai-tools-for-lawyers/
 type: blog
 schema: BlogPosting

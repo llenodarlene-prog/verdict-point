@@ -1,7 +1,7 @@
 ---
 title: In-House Counsel FAQ: Legal Departments and Operations
 seo_title: In-House Counsel FAQ: GC Roles, LPO and Contracts
-description: Straight answers about in-house legal work: in-house counsel, general counsel, outside counsel, legal operations, outsourcing, and contract lifecycle management.
+description: Straight answers on in-house legal work: in-house and general counsel, outside counsel, legal operations, outsourcing, e-billing, and contracts.
 slug: /legal-faq/in-house-legal-operations/
 type: page
 schema: WebPage

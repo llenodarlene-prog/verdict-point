@@ -1,7 +1,7 @@
 ---
 title: How to Choose a Remote Online Notarization Platform
 seo_title: Remote Online Notarization Platform Guide for 2026
-description: Compare a remote online notarization platform by price per session, identity checks, document retention, and closing support, with four vendors checked on official pages.
+description: Compare a remote online notarization platform by price per session, identity checks, document retention, and closing support, with four vendors checked.
 slug: /legal-business/remote-online-notarization-platform/
 type: blog
 schema: BlogPosting

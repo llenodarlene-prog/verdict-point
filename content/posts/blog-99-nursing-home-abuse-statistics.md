@@ -1,7 +1,7 @@
 ---
 title: Nursing Home Abuse Statistics: Deficiencies and Enforcement
 seo_title: Nursing Home Abuse Statistics: Inspections and SFF Data
-description: Nursing home abuse statistics from federal oversight data: 645 Special Focus Facilities, 6,296 complaint surveys, 64% relapse after graduation, and CMS citation data.
+description: Nursing home abuse statistics from federal oversight data: 645 Special Focus Facilities, 6,296 complaint surveys, 64% relapse, and CMS citation data.
 slug: /legal/nursing-home-abuse-statistics/
 type: blog
 schema: BlogPosting
