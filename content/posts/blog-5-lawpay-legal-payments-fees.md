@@ -1,7 +1,7 @@
 ---
 title: LawPay Legal Payments: Fees and Collection Costs
-seo_title: LawPay Legal Payments: Fees and Collection Costs
-description: What lawpay legal payments cost per card, eCheck, and Pay Later transaction, which monthly charges apply, and how to model fees on a $1,000 invoice.
+seo_title: LawPay Legal Payments: Fees, Card Rates, and Pricing
+description: LawPay legal payments fees explained: card, eCheck, and Pay Later costs, monthly charges, and a worked fee example on a $1,000 invoice.
 slug: /legal-tech/lawpay-legal-payments-fees/
 type: blog
 schema: BlogPosting

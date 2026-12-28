@@ -1,7 +1,7 @@
 ---
 title: Car Accident Statistics: Fatal Crashes, Deaths, and Risk Measures
-seo_title: Car Accident Statistics: 2025 and 2024 NHTSA Data
-description: Car accident statistics from NHTSA: an estimated 36,640 traffic deaths in 2025, down 6.7%, and final 2024 counts of 36,297 fatal crashes and 39,254 deaths.
+seo_title: Car Accident Statistics: 36,640 Deaths in 2025 (NHTSA)
+description: Car accident statistics from NHTSA: an estimated 36,640 traffic deaths in 2025, down 6.7%, plus final 2024 counts of fatal crashes and deaths.
 slug: /legal/car-accident-statistics/
 type: blog
 schema: BlogPosting
