@@ -1,0 +1,269 @@
+{
+  "tracker_id": "Blog:135",
+  "status": "scaffolded",
+  "research_question": "Owner January draft (day 3) revised by Claude; four NCBE NextGen pages checked live 2026-12-28 (adoption table updated December 7, 2026).",
+  "research_brief": {
+    "purpose": "Help bar applicants confirm NextGen dates, jurisdiction rollout, scoring and format.",
+    "audience": "US law students and bar applicants",
+    "publication_year": "2027",
+    "data_period": "NCBE pages as of 2026-12-28; adoption table updated 2026-12-07",
+    "scope_limitations": "Jurisdiction rules change; recheck NCBE and the admitting jurisdiction before publication and before applying."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "nextgen bar exam",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "nextgen bar exam",
+        "type": "short-tail",
+        "volume": 2400,
+        "difficulty": 32,
+        "cpc": 2.28,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/exams/nextgen",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "nextgen bar exam states",
+        "type": "long-tail",
+        "volume": 110,
+        "difficulty": 34,
+        "cpc": 14.27,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/exams/nextgen",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is the nextgen bar exam",
+        "type": "question",
+        "volume": 140,
+        "difficulty": 22,
+        "cpc": 0.1,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/exams/nextgen",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "is the nextgen bar exam easier",
+        "type": "problem",
+        "volume": 140,
+        "difficulty": 20,
+        "cpc": 2.69,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/exams/nextgen",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "nextgen bar exam prep",
+        "type": "commercial",
+        "volume": 70,
+        "difficulty": 31,
+        "cpc": 3.23,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/exams/nextgen",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.ncbex.org/exams/nextgen",
+      "title": "NextGen UBE",
+      "publisher": "National Conference of Bar Examiners",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-28",
+      "scope": "Dates Feb 23-24 and Jul 27-28 2027, Feb 22-23 2028; July 2026 and July 2027 groups; 500-750 scale",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Jurisdiction details change; confirm with the admitting authority."
+    },
+    {
+      "url": "https://www.ncbex.org/exams/nextgen/nextgen-ube-scores-score-portability/nextgen-ube-adoption-jurisdiction",
+      "title": "NextGen UBE Adoption By Jurisdiction",
+      "publisher": "National Conference of Bar Examiners",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-28",
+      "scope": "Table updated December 7, 2026; February 2028 and July 2028 groups",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Jurisdiction details change; confirm with the admitting authority."
+    },
+    {
+      "url": "https://www.ncbex.org/exams/nextgen/preparing-nextgen-ube",
+      "title": "Preparing for the NextGen UBE",
+      "publisher": "National Conference of Bar Examiners",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-28",
+      "scope": "Three 3-hour sections over 1.5 days; own laptops; Windows 11 or macOS 15; Wi-Fi 5; family law and trusts and estates in skills questions",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Jurisdiction details change; confirm with the admitting authority."
+    },
+    {
+      "url": "https://www.ncbex.org/exams/nextgen/minimum-passing-scores",
+      "title": "Minimum Passing Scores",
+      "publisher": "National Conference of Bar Examiners",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-28",
+      "scope": "Oregon 615 for July 2026, 620 after",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Jurisdiction details change; confirm with the admitting authority."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "NextGen Bar Exam: 2027 Dates, State Rollout, Scores and Applicant Checklist",
+    "seo_title": "NextGen Bar Exam: 2027 Dates, States, Scores and Format",
+    "meta_description": "NextGen bar exam guide for 2027: official February and July dates, which states start in July 2027, the 500 to 750 score scale, format and laptop rules.",
+    "slug": "/legal/nextgen-bar-exam/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/law-school-acceptance-rates/",
+      "/legal/lawyer-vs-attorney/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

@@ -1413,7 +1413,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/what-does-a-paralegal-do/",
-      "/legal/corporate-lawyer-salary/"
+      "/legal/corporate-lawyer-salary/",
+      "/legal/nextgen-bar-exam/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1427,6 +1428,10 @@
       {
         "target": "/legal/corporate-lawyer-salary/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal/nextgen-bar-exam/",
+        "concept": "NextGen bar exam"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -2787,7 +2792,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/patent-litigation-statistics/",
       "/legal/us-divorce-statistics/",
-      "/legal/types-of-lawyers/"
+      "/legal/types-of-lawyers/",
+      "/legal/nextgen-bar-exam/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2805,6 +2811,10 @@
       {
         "target": "/legal/types-of-lawyers/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal/nextgen-bar-exam/",
+        "concept": "NextGen bar exam"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4465,5 +4475,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "134"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "NextGen Bar Exam: 2027 Dates, State Rollout, Scores and Applicant Checklist",
+    "url_slug": "/legal/nextgen-bar-exam/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 336,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/law-school-acceptance-rates/",
+      "/legal/lawyer-vs-attorney/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/law-school-acceptance-rates/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/lawyer-vs-attorney/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/law-school-acceptance-rates/",
+      "/legal/lawyer-vs-attorney/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "135"
   }
 ]
