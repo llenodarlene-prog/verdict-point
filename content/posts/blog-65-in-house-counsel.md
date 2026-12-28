@@ -11,7 +11,7 @@ primary_keyword: in house counsel
 cluster: Legal Business
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/general-counsel/; /legal-business/legal-process-outsourcing/; /legal-business/compliance-obligations-register/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/general-counsel/; /legal-business/legal-process-outsourcing/; /legal-business/compliance-obligations-register/; /legal-business/legal-risk-management/
 research_record: content/research/blog-65.json
 image: /assets/images/posts/in-house-counsel/corporate-counsel-reviewing-legal-department-dashboard-1600.jpg
 image_alt: Corporate lawyer reviewing a legal department dashboard on a monitor while a colleague takes notes
@@ -79,7 +79,7 @@ The legal team often coordinates with finance, executive leadership, auditors, a
 
 An internal lawyer may interpret regulations, assess a new product, help design controls, or respond to a regulator. The work can involve privacy, anti-corruption, consumer protection, industry rules, trade, or workplace obligations.
 
-Counsel does not operate every compliance control. The lawyer helps the company understand requirements, allocate responsibility, document decisions, and escalate exceptions. Compliance, risk, audit, security, and operations may own related processes. A [compliance obligations register](/legal-business/compliance-obligations-register/) keeps those assignments, controls, and evidence in one place.
+Counsel does not operate every compliance control. The lawyer helps the company understand requirements, allocate responsibility, document decisions, and escalate exceptions. Compliance, risk, audit, security, and operations may own related processes. A [compliance obligations register](/legal-business/compliance-obligations-register/) keeps those assignments, controls, and evidence in one place. Ranking uncertain exposures is a related job, covered in this method for [legal risk management](/legal-business/legal-risk-management/).
 
 ### Employment and Workforce Matters
 

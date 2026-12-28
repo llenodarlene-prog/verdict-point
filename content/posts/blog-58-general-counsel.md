@@ -11,7 +11,7 @@ primary_keyword: general counsel
 cluster: Legal Business
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/contract-lifecycle-management/; /legal-business/compliance-obligations-register/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/contract-lifecycle-management/; /legal-business/compliance-obligations-register/; /legal-business/legal-risk-management/
 research_record: content/research/blog-58.json
 image: /assets/images/posts/general-counsel/legal-executive-walking-factory-mezzanine-1600.jpg
 image_alt: Two executives in conversation walking along a glass mezzanine above a manufacturing floor
@@ -62,7 +62,7 @@ The following matrix is an editorial planning framework. It proposes questions a
 
 Use each row to start a discussion with the responsible leaders. For example, identify who can sign a supplier agreement after legal review. Do not assume that reviewing the document also grants authority to commit the company.
 
-Likewise, distinguish responsibility for legal advice on compliance from ownership of every operational control. Ask who performs the control, monitors exceptions, and reports problems. A vague assignment to ensure compliance leaves those practical questions unanswered. Recording each duty, owner, and control test in a [compliance obligations register](/legal-business/compliance-obligations-register/) answers them in writing.
+Likewise, distinguish responsibility for legal advice on compliance from ownership of every operational control. Ask who performs the control, monitors exceptions, and reports problems. A vague assignment to ensure compliance leaves those practical questions unanswered. Recording each duty, owner, and control test in a [compliance obligations register](/legal-business/compliance-obligations-register/) answers them in writing. Uncertain exposures, such as disputes or contract terminations, belong in a separate process for [legal risk management](/legal-business/legal-risk-management/) with its own scoring and escalation rules.
 
 ## Identify the Client Before Addressing Conflicts
 
