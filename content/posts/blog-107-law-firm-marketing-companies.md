@@ -1,7 +1,7 @@
 ---
 title: 10 Best Law Firm Marketing Companies by Service Model
 seo_title: 10 Best Law Firm Marketing Companies by Service Model
-description: Compare ten law firm marketing companies by service model, from full-service agencies to directories and DIY website platforms, with prices and terms checked November 2026.
+description: Compare ten law firm marketing companies by service model, from full-service agencies to directories and DIY sites, with prices checked November 2026.
 slug: /legal-marketing/law-firm-marketing-companies/
 type: blog
 schema: BlogPosting

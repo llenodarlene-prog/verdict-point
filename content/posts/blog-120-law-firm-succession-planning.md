@@ -1,7 +1,7 @@
 ---
 title: "Law Firm Succession Planning: A Practical Checklist for Owners and Partners"
 seo_title: "Law Firm Succession Planning Checklist for 2026"
-description: A law firm succession planning checklist built on bar guidance from Oregon, Texas, and Florida, covering assisting attorneys, trust accounts, access, and client notice.
+description: A law firm succession planning checklist built on Oregon, Texas, and Florida bar guidance: assisting attorneys, trust accounts, access, and client notice.
 slug: /law-firms/law-firm-succession-planning/
 type: blog
 schema: BlogPosting

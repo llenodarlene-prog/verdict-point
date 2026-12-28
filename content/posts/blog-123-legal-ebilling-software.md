@@ -1,7 +1,7 @@
 ---
 title: "Legal eBilling Software: How Corporate Legal Departments Review Outside Counsel Invoices"
 seo_title: "Legal eBilling Software for Corporate Legal Departments"
-description: See how legal ebilling software checks outside counsel invoices against rates and guidelines, with Brightflag and Wolters Kluwer Passport features checked on official pages.
+description: How legal ebilling software checks outside counsel invoices against rates and guidelines, with Brightflag and Wolters Kluwer Passport checked.
 slug: /legal-tech/legal-ebilling-software/
 type: blog
 schema: BlogPosting

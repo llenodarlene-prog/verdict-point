@@ -1,7 +1,7 @@
 ---
 title: "Trial Presentation Software: OnCue, TrialDirector, TrialPad, and Sanction Compared"
 seo_title: "Trial Presentation Software Compared for 2026 Trials"
-description: Compare trial presentation software by price, platform, exhibit control, and deposition video sync, with OnCue, TrialDirector, TrialPad, and Sanction checked on official pages.
+description: Compare trial presentation software by price, platform, exhibit control, and video sync, with OnCue, TrialDirector, TrialPad, and Sanction checked.
 slug: /legal-tech/trial-presentation-software/
 type: blog
 schema: BlogPosting

@@ -1,7 +1,7 @@
 ---
 title: "Outside Counsel Guidelines: What Corporate Legal Departments Should Include"
 seo_title: "Outside Counsel Guidelines: What to Include in 2026"
-description: Build outside counsel guidelines that law firms can follow, with sections on staffing, rates, budgets, LEDES and UTBMS invoices, expenses, and a workable exception process.
+description: Build outside counsel guidelines firms can follow: staffing, rates, budgets, LEDES and UTBMS invoices, expenses, and a workable exception process.
 slug: /legal-business/outside-counsel-guidelines/
 type: blog
 schema: BlogPosting

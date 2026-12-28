@@ -1,7 +1,7 @@
 ---
 title: LLC Name Generator
 seo_title: "LLC Name Generator: Name Ideas With the Right LLC Ending"
-description: Generate LLC name ideas from your keywords and location, with a required LLC ending added and restricted words flagged before you search your state's name database.
+description: Generate LLC name ideas from your keywords and location, with a required LLC ending added and restricted words flagged before you search your state.
 slug: /tools/llc-name-generator/
 type: page
 schema: WebPage

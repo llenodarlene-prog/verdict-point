@@ -1,7 +1,7 @@
 ---
 title: "Court Backlog Statistics: Federal Pending Cases, Delays, and Clearance Rates"
 seo_title: "Court Backlog Statistics: Federal Courts in 2026"
-description: Federal court backlog statistics for the year ending September 30, 2026: district and appeals filings, terminations, pending cases, median times, and clearance rates.
+description: Federal court backlog statistics for the year ending September 30, 2026: filings, terminations, pending cases, median times, and clearance rates.
 slug: /legal/court-backlog-statistics/
 type: blog
 schema: BlogPosting

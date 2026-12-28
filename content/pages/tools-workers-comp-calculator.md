@@ -1,7 +1,7 @@
 ---
 title: Workers Comp Calculator
 seo_title: "Workers Comp Calculator: Florida, Georgia, and Texas"
-description: Estimate workers' comp temporary disability checks in Florida, Georgia, or Texas from your average weekly wage, with each state's weekly limits and week caps applied.
+description: Estimate workers' comp temporary disability checks in Florida, Georgia, or Texas from your average weekly wage, with each state's limits and caps applied.
 slug: /tools/workers-comp-calculator/
 type: page
 schema: WebPage

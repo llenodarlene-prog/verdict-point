@@ -1,7 +1,7 @@
 ---
 title: "Document Assembly Software for Lawyers: From Questionnaire to Final Draft"
 seo_title: "Document Assembly Software for Law Firms: 2026 Guide"
-description: Compare document assembly software for law firms by price, questionnaires, Word templates, and conditional logic, with Gavel, Knackly, and HotDocs checked on official pages.
+description: Compare document assembly software for law firms by price, questionnaires, Word templates, and conditional logic, with Gavel, Knackly, and HotDocs checked.
 slug: /legal-tech/document-assembly-software/
 type: blog
 schema: BlogPosting

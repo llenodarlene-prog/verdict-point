@@ -1,7 +1,7 @@
 ---
 title: 15 Best Legal Podcasts for Lawyers and Law Firm Leaders
 seo_title: 15 Best Legal Podcasts for Lawyers and Firm Leaders
-description: Fifteen legal podcasts for lawyers and firm leaders, grouped by practice management, legal tech, marketing, litigation, and news, with episodes checked November 2026.
+description: Fifteen legal podcasts for lawyers and firm leaders, grouped by practice management, legal tech, marketing, litigation, and news, checked November 2026.
 slug: /law-firms/legal-podcasts/
 type: blog
 schema: BlogPosting

@@ -1,7 +1,7 @@
 ---
 title: AI in Law Firms Statistics
 seo_title: AI in Law Firms Statistics: Use, Training, and Pricing
-description: AI in law firms statistics for 2026, covering personal use, firm adoption, training gaps, unauthorized tools, and client pricing pressure, with each source's limits.
+description: AI in law firms statistics for 2026: personal use, firm adoption, training gaps, unauthorized tools, and client pricing pressure, with source limits.
 slug: /legal-tech/ai-in-law-firms-statistics/
 type: article
 schema: Article

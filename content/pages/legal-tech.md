@@ -1,6 +1,6 @@
 ---
 title: Legal Tech
-description: AI, legal software, eDiscovery, automation, cybersecurity
+description: Legal technology guides and comparisons: practice management, AI tools, billing, time tracking, eDiscovery, document management, and e-signature software.
 slug: /legal-tech/
 type: page
 schema: CollectionPage

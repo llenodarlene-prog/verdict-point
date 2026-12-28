@@ -1,7 +1,7 @@
 ---
 title: "Law Firm Compensation Models: How Partner Pay Systems Work"
 seo_title: "Law Firm Compensation Models for Partners, Explained"
-description: Compare law firm compensation models for partners, including lockstep, formula, committee, and hybrid systems, with a worked example that splits one profit pool four ways.
+description: Compare law firm compensation models for partners, from lockstep and formula to committee and hybrid, with a worked example splitting one profit pool.
 slug: /law-firms/law-firm-compensation-models/
 type: blog
 schema: BlogPosting
