@@ -1589,7 +1589,8 @@
       "/legal-tech/clio-legal-software-total-cost/",
       "/legal-tech/mycase-legal-software/",
       "/law-firms/legal-billing-chart/",
-      "/law-firms/law-firm-profitability-statistics/"
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/legal-malpractice-insurance/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1603,6 +1604,10 @@
       {
         "target": "/law-firms/legal-billing-chart/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/law-firms/legal-malpractice-insurance/",
+        "concept": "legal malpractice insurance"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3980,7 +3985,8 @@
     "approved_outbound_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-compensation-models/",
-      "/legal-tech/trust-accounting-software-for-lawyers/"
+      "/legal-tech/trust-accounting-software-for-lawyers/",
+      "/law-firms/legal-malpractice-insurance/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3994,6 +4000,10 @@
       {
         "target": "/legal-tech/trust-accounting-software-for-lawyers/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/law-firms/legal-malpractice-insurance/",
+        "concept": "legal malpractice insurance"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4561,5 +4571,43 @@
     "placement_guidance": "Owner-approved additions (2026-11-04): links as placed in the edited draft.",
     "qa_status": "Added by owner approval 2026-11-04",
     "content_number": "136"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Malpractice Insurance: How Coverage Works and What to Check at Renewal",
+    "url_slug": "/law-firms/legal-malpractice-insurance/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/retainer-fee/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-succession-planning/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/retainer-fee/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/retainer-fee/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "137"
   }
 ]

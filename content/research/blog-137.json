@@ -1,0 +1,269 @@
+{
+  "tracker_id": "Blog:137",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 5) rewritten by Claude; Oregon PLF pages and TLI policy comparison checked live 2026-12-28. ABA source blocked, Idaho page 404, NAIC glossary bot-blocked; general state-rule statements kept non-specific.",
+  "research_brief": {
+    "purpose": "Explain how legal malpractice insurance terms work and what to check at renewal.",
+    "audience": "US lawyers and small firm owners",
+    "publication_year": "2027",
+    "data_period": "Oregon PLF 2027 plan figures; TLI comparison as of 2026-12-28",
+    "scope_limitations": "Two published examples only; not insurance advice; no quotes compared; state requirements must be checked locally."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "legal malpractice insurance",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "legal malpractice insurance",
+        "type": "short-tail",
+        "volume": 1600,
+        "difficulty": 31,
+        "cpc": 102.57,
+        "intent": "Commercial",
+        "ranking_url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "cost of legal malpractice insurance",
+        "type": "commercial",
+        "volume": 320,
+        "difficulty": 21,
+        "cpc": 60.43,
+        "intent": "Commercial",
+        "ranking_url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how much is legal malpractice insurance",
+        "type": "question",
+        "volume": 320,
+        "difficulty": 20,
+        "cpc": 19.83,
+        "intent": "Commercial",
+        "ranking_url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal malpractice insurance for solo practitioners",
+        "type": "long-tail",
+        "volume": 90,
+        "difficulty": 25,
+        "cpc": 125.43,
+        "intent": "Commercial",
+        "ranking_url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what states require legal malpractice insurance",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+      "title": "Do I need coverage?",
+      "publisher": "Oregon State Bar Professional Liability Fund",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Mandatory for private practice with Oregon principal office; $3,500 2027 assessment; annual exemption",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Single program or insurer; policy forms can be endorsed."
+    },
+    {
+      "url": "https://www.osbplf.org/coverage/what-is-my-coverage.html",
+      "title": "What is my coverage?",
+      "publisher": "Oregon State Bar Professional Liability Fund",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "$300,000 per claim and aggregate; $75,000 expense allowance; ERC tail",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Single program or insurer; policy forms can be endorsed."
+    },
+    {
+      "url": "https://osbplf.org/coverage/retirement.html",
+      "title": "Retirement",
+      "publisher": "Oregon State Bar Professional Liability Fund",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Tail coverage at no cost after leaving private practice",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Single program or insurer; policy forms can be endorsed."
+    },
+    {
+      "url": "https://www.tlie.org/policies",
+      "title": "Legal Malpractice Policies",
+      "publisher": "Texas Lawyers' Insurance Exchange",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Premier vs Essential: limits, deductibles, defense allowance, grievance defense, prior acts",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Single program or insurer; policy forms can be endorsed."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Legal Malpractice Insurance: How Coverage Works and What to Check at Renewal",
+    "seo_title": "Legal Malpractice Insurance: 2027 Coverage and Renewal Guide",
+    "meta_description": "Legal malpractice insurance for 2027: how limits, defense costs, retroactive dates and tail coverage work, with Oregon PLF and Texas policy examples.",
+    "slug": "/law-firms/legal-malpractice-insurance/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/retainer-fee/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
