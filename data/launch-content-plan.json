@@ -1648,7 +1648,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks general counsel as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-20.",
     "url_slug": "/legal-business/general-counsel/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/contract-lifecycle-management/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/contract-lifecycle-management/; /legal-business/compliance-obligations-register/",
     "seo_title": "General Counsel: Role, Reporting Lines, and First 90 Days",
     "meta_description": "What a general counsel does: the organization as client, scope beyond legal advice, how the role compares with chief legal officer, and a first-90-day plan.",
     "launch_silo": "Legal Careers & Compensation",
@@ -1659,7 +1659,8 @@
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/corporate-lawyer-salary/",
-      "/legal-business/contract-lifecycle-management/"
+      "/legal-business/contract-lifecycle-management/",
+      "/legal-business/compliance-obligations-register/"
     ]
   },
   {
@@ -1947,7 +1948,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks in house counsel as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal-business/in-house-counsel/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/general-counsel/; /legal-business/legal-process-outsourcing/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/general-counsel/; /legal-business/legal-process-outsourcing/; /legal-business/compliance-obligations-register/",
     "seo_title": "In House Counsel: Role, Client, and Outside-Counsel Work",
     "meta_description": "What in house counsel do: who the client is, common titles, contracts and compliance work, outside counsel management, reporting lines, and pay data.",
     "launch_silo": "Legal Careers & Compensation",
@@ -1959,7 +1960,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/corporate-lawyer-salary/",
       "/legal-business/general-counsel/",
-      "/legal-business/legal-process-outsourcing/"
+      "/legal-business/legal-process-outsourcing/",
+      "/legal-business/compliance-obligations-register/"
     ]
   },
   {
@@ -4675,6 +4677,48 @@
     "internal_link_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/best-legal-transcription-software/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Compliance Obligations Register: A 2027 Template for In-House Teams",
+    "primary_keyword": "compliance obligations register",
+    "secondary_keywords": "legal obligations register; legal compliance register template; corporate compliance register",
+    "cluster": "Legal Business",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 18 (retargeted research repair, checked 2026-12-28). Ubersuggest 2026-12-28: compliance obligations register 10 U.S. monthly volume, SD 28; legal compliance register template 10, SD 5.",
+    "data_source_plan": "Owner-supplied draft revised by Claude; DOJ Justice Manual 9-28.800 and CLOC Core 12 checked live 2026-12-28.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Readers want a template and method, not a list of laws.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/legal-business/compliance-obligations-register/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal-business/in-house-counsel/; /legal-business/outside-counsel-guidelines/",
+    "seo_title": "Compliance Obligations Register: 2027 Template and Controls",
+    "meta_description": "Build a compliance obligations register for 2027: fields, applicability checks, control tests, owners, evidence, and a worked example for in-house teams.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "130",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/"
     ]
   }
 ]
