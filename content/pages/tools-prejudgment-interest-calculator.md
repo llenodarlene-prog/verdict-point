@@ -27,6 +27,17 @@ This calculator does not supply a rate. Prejudgment interest is usually set by a
 
 Interest after judgment works differently. In federal court, [28 U.S.C. § 1961](https://www.law.cornell.edu/uscode/text/28/1961) sets post-judgment interest at "the weekly average 1-year constant maturity Treasury yield" for the week before judgment. It is "computed daily to the date of payment" and "compounded annually."
 
+## Two State Examples
+
+Rules differ widely, so these two statutes show the range rather than a national default. Read the full rule for your claim before you enter a rate.
+
+| State | Rate | Start and method | Source |
+|---|---|---|---|
+| New York | 9% a year, except 2% in consumer debt cases where a natural person is the defendant | This section sets the rate only; check the rule on when interest starts for your claim | [CPLR 5004](https://www.nysenate.gov/legislation/laws/CVP/5004) |
+| Texas (wrongful death, personal injury, property damage) | Equals the postjudgment rate at judgment: the prime rate, with a 5% floor and a 15% ceiling | Earlier of 180 days after written notice of the claim or the date suit is filed; simple interest, no compounding | [Tex. Fin. Code ch. 304](https://statutes.capitol.texas.gov/Docs/FI/htm/FI.304.htm) |
+
+For the Texas example, choose simple interest and start the count on the earlier of those two dates. Texas ends the period on the day before judgment.
+
 ## How the Math Works
 
 1. **Days** run from the start date to the end date.
@@ -44,8 +55,6 @@ A $50,000 claim at 9% simple interest from March 1, 2024 to December 1, 2026 run
 - **Leap years** are not adjusted; the tool uses a 365-day year.
 
 After judgment, use the [post-judgment interest calculator](/tools/post-judgment-interest-calculator/) to track interest until the debt is paid.
-
-Interest after a federal judgment is entered follows different rules. Run those numbers with the [post-judgment interest calculator](/tools/post-judgment-interest-calculator/).
 
 ## Frequently Asked Questions
 
@@ -65,5 +74,7 @@ Post-judgment interest runs after the judgment is entered. In federal court it f
 
 - [28 U.S.C. § 1961, Interest](https://www.law.cornell.edu/uscode/text/28/1961), reviewed December 16, 2026
 - [U.S. Courts: Post-Judgment Interest Rate](https://www.uscourts.gov/court-programs/fees/post-judgment-interest-rate), reviewed December 16, 2026
+- [New York CPLR 5004, Rate of interest](https://www.nysenate.gov/legislation/laws/CVP/5004), reviewed December 28, 2026
+- [Texas Finance Code chapter 304, Interest](https://statutes.capitol.texas.gov/Docs/FI/htm/FI.304.htm), sections 304.003, 304.103, and 304.104, reviewed December 28, 2026
 
 Simple interest = principal × rate × days ÷ 365. Compound mode compounds annually and applies simple interest to the remaining days.
