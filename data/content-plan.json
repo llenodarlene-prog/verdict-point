@@ -408,7 +408,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Law Firm Billing Statistics and Uncollected Work\". Reader needs a defined dataset or measurement method. Intent is inferred from the query; no positive volume estimate is available.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/law-firms/law-firm-billing-statistics/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/legal-podcasts/; /law-firms/litigation-funding/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/legal-podcasts/; /law-firms/litigation-funding/; /law-firms/alternative-fee-arrangements/",
     "seo_title": null,
     "meta_description": null,
     "launch_silo": "Law Firm Economics",
@@ -422,7 +422,8 @@
       "/legal-tech/smokeball-legal-software-time-capture/",
       "/legal-tech/lawpay-legal-payments-fees/",
       "/law-firms/legal-podcasts/",
-      "/law-firms/litigation-funding/"
+      "/law-firms/litigation-funding/",
+      "/law-firms/alternative-fee-arrangements/"
     ]
   },
   {
@@ -4276,7 +4277,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks legal billing chart as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-20.",
     "url_slug": "/law-firms/legal-billing-chart/",
-    "internal_link_targets_launch_set": "/law-firms/retainer-fee/; /legal-tech/smokeball-legal-software-time-capture/; /law-firms/law-firm-profitability-statistics/",
+    "internal_link_targets_launch_set": "/law-firms/retainer-fee/; /legal-tech/smokeball-legal-software-time-capture/; /law-firms/law-firm-profitability-statistics/; /law-firms/alternative-fee-arrangements/",
     "seo_title": "Legal Billing Chart: Convert Minutes to Tenths of an Hour",
     "meta_description": "A legal billing chart converting minutes to tenths of an hour, with exact versus rounded time, worked fee examples, and court rules on aggregating short tasks.",
     "launch_silo": "Payments & Billing",
@@ -4287,7 +4288,8 @@
     "internal_link_targets": [
       "/law-firms/retainer-fee/",
       "/legal-tech/smokeball-legal-software-time-capture/",
-      "/law-firms/law-firm-profitability-statistics/"
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/alternative-fee-arrangements/"
     ]
   },
   {
@@ -7996,6 +7998,49 @@
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-billing-statistics/",
       "/law-firms/retainer-fee/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Alternative Fee Arrangements: Fixed, Capped and Hybrid Fees Compared",
+    "primary_keyword": "alternative fee arrangements",
+    "secondary_keywords": "law firm alternative fee arrangements; flat fee agreement; capped fee; hybrid fee",
+    "cluster": "Law Firms",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 13 (rewritten 2026-12-28). Ubersuggest 2026-12-28: alternative fee arrangements 70 U.S. monthly volume, SD 33; law firm alternative fee arrangements 40, SD 17.",
+    "data_source_plan": "Template draft rewritten by Claude; Washington RPC 1.5 (amended April 29, 2025) and RPC 1.15A PDFs checked live 2026-12-28. ABA page blocked. Worked examples hypothetical.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Lawyers want to compare fee models and know the rules for writing them.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/law-firms/alternative-fee-arrangements/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/",
+    "seo_title": "Alternative Fee Arrangements: Fixed, Capped and Hybrid Fees",
+    "meta_description": "Alternative fee arrangements for 2027: fixed, capped, hybrid and contingency fees compared, a worked scope example, and the fee rules that shape each one.",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "145",
+    "internal_link_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/retainer-fee/",
+      "/law-firms/legal-billing-chart/"
     ]
   }
 ]

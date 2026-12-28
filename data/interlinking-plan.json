@@ -465,7 +465,8 @@
       "/legal-tech/smokeball-legal-software-time-capture/",
       "/legal-tech/lawpay-legal-payments-fees/",
       "/law-firms/legal-podcasts/",
-      "/law-firms/litigation-funding/"
+      "/law-firms/litigation-funding/",
+      "/law-firms/alternative-fee-arrangements/"
     ],
     "natural_anchor_concepts": [
       {
@@ -487,6 +488,10 @@
       {
         "target": "/law-firms/litigation-funding/",
         "concept": "litigation funding"
+      },
+      {
+        "target": "/law-firms/alternative-fee-arrangements/",
+        "concept": "alternative fee arrangements"
       }
     ],
     "reciprocal_inbound_from": [
@@ -1650,7 +1655,8 @@
       "/law-firms/retainer-fee/",
       "/legal-tech/smokeball-legal-software-time-capture/",
       "/legal-tech/clio-legal-software-total-cost/",
-      "/law-firms/law-firm-profitability-statistics/"
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/alternative-fee-arrangements/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1664,6 +1670,10 @@
       {
         "target": "/legal-tech/clio-legal-software-total-cost/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/law-firms/alternative-fee-arrangements/",
+        "concept": "alternative fee arrangements"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4955,5 +4965,48 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "144"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Alternative Fee Arrangements: Fixed, Capped and Hybrid Fees Compared",
+    "url_slug": "/law-firms/alternative-fee-arrangements/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/retainer-fee/",
+      "/law-firms/legal-billing-chart/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-billing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/retainer-fee/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/legal-billing-chart/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/legal-billing-chart/",
+      "/law-firms/law-firm-billing-statistics/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "145"
   }
 ]

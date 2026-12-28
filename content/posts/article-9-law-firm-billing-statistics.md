@@ -11,7 +11,7 @@ primary_keyword: law firm billing statistics
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/legal-podcasts/; /law-firms/litigation-funding/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/legal-podcasts/; /law-firms/litigation-funding/; /law-firms/alternative-fee-arrangements/
 research_record: content/research/article-9.json
 image: /assets/images/posts/law-firm-billing-statistics/featured-billing-report-timer-1600.jpg
 image_alt: A lawyer studying a printed billing report while a laptop shows a timer, an invoice icon, and charts
@@ -166,7 +166,7 @@ The report should also show denominators. A 100% collection rate based on one in
 
 ## Adjust the Scorecard for the Fee Model
 
-Hourly work fits utilization and realization measures most directly. Other arrangements need added context. A flat-fee practice can track matter stages, staff time, scope changes, and collected revenue per matter. The aim is to understand whether delivery matched the price.
+Hourly work fits utilization and realization measures most directly. Other arrangements need added context. A flat-fee practice can track matter stages, staff time, scope changes, and collected revenue per matter. The aim is to understand whether delivery matched the price. Fixed, capped and hybrid models are compared in this guide to [alternative fee arrangements](/law-firms/alternative-fee-arrangements/).
 
 Contingency work may remain open for long periods without an invoice. A traditional monthly collection rate may offer little insight. Firms can monitor case stage, invested time, advanced costs, expected duration, and resolved-case outcomes instead. Some contingency practices use outside capital, covered in this guide to [litigation funding](/law-firms/litigation-funding/).
 
