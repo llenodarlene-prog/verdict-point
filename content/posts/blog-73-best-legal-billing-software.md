@@ -66,7 +66,7 @@ Clio's pricing page shows its Starter plan from $49 per user per month. The Core
 
 Clio blocks automated readers, so we checked its pricing from a screenshot of the live page. Confirm payment processing rates in your own agreement, since we couldn't read them from Clio's pages.
 
-![Clio Manage pricing page with Starter marked starting at $49 per user, and Core, Signature, and Elite each showing a Get pricing button](/assets/images/posts/legal-practice-management-software/clio-screenshot-1600.jpg "Clio pricing page, captured November 2026.")
+![Clio pricing page headed Legal practice management plans that scale with your firm, with Starter from $49 per user](/assets/images/posts/legal-practice-management-software/clio-screenshot-1600.jpg "Clio pricing page, captured November 2026.")
 
 **Best fit:** Firms that want billing, matters, documents, and client messages in one system.
 
