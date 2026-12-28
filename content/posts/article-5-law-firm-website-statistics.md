@@ -12,7 +12,7 @@ secondary_keywords: law firm website conversion; attorney website user experienc
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Supporting
-approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-seo-statistics/; /law-firms/law-firm-client-acquisition-statistics/; /legal-tech/mycase-legal-software/
+approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-seo-statistics/; /law-firms/law-firm-client-acquisition-statistics/; /legal-tech/mycase-legal-software/; /legal-marketing/law-firm-website-design/
 research_record: content/research/article-5.json
 source_document: https://docs.google.com/document/d/1qRXGX8wRWIR7yq5loSZRU4J7XXNQOoY1CBxHDYkPkok/edit?usp=drivesdk
 image: /assets/images/posts/lawpay-legal-payments-fees/payment-terminal-laptop-marble-desk-1600.jpg
@@ -150,7 +150,7 @@ Next, freeze definitions before comparing pages or channels. A qualified inquiry
 
 Then join records at the least detailed level that still answers the question. Aggregate by month, source, and landing-page group when person-level joins create risk. Hide small cells that could reveal sensitive information.
 
-Finally, keep operating context beside the numbers. Note website redesigns, phone-routing changes, staff shortages, and campaign launches. Each can move results without any change in demand.
+Finally, keep operating context beside the numbers. Note website redesigns, phone-routing changes, staff shortages, and campaign launches. Each can move results without any change in demand. If a redesign is planned, this buyer guide to [law firm website design](/legal-marketing/law-firm-website-design/) lists requirements to set before launch.
 
 When volume is low, build law firm website statistics from page groups instead of single URLs. Practice pages, location pages, and reference articles serve different needs. Grouping gives a steadier view without hiding the page type.
 
