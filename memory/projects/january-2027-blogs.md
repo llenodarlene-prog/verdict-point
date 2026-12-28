@@ -33,4 +33,5 @@ Featured images: all 31 owner images (AI-generated illustrations, 1600x900) save
 - Day 9 → blog 141 /law-firms/law-firm-partnership-agreement/ (PR #247, draft, stacked). WA court rule PDFs work when ABA is blocked.
 - Day 10 → blog 142 /legal-tech/ip-docketing-software/ (PR #248, draft, stacked). USPTO MPEP pages load fine.
 - Day 11 → blog 143 /legal-marketing/attorney-advertising-rules/ (PR #249, draft, stacked). Florida Bar PDF and FTC now bot-blocked; WA RPC PDFs used.
-- All fourteen still need competitor audits + claims/fact_check/qa before draft:false.
+- Day 12 → blog 144 /law-firms/litigation-funding/ (PR #250, draft, stacked). W.D. La. SO 1.75 text has no signing date; D. Del. PDF is scanned.
+- All fifteen still need competitor audits + claims/fact_check/qa before draft:false.
