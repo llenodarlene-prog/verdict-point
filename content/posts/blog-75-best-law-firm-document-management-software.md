@@ -99,7 +99,7 @@ Clio's pricing page starts at $49 per user per month. Its documents page promise
 
 These tools may cover a small firm when documents already belong to Clio matters. Firms that need ethical walls or advanced records management should compare a dedicated DMS.
 
-![Clio documents page text promising unlimited storage, version history, permissions you control, and AI file summaries with citations](/assets/images/posts/best-law-firm-document-management-software/clio-documents-screenshot-1600.jpg "Clio legal documents page, captured November 2026.")
+![Clio documents tab for a sample matter, with Clio, Dropbox, Google Drive, and OneDrive sources and a file type filter](/assets/images/posts/best-law-firm-document-management-software/clio-documents-screenshot-1600.jpg "Clio legal documents product image, supplied December 2026.")
 
 **Best fit:** Clio firms that value one matter record and simple document access.
 

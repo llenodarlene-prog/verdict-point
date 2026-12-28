@@ -77,7 +77,7 @@ Clio's Grow page says the product responds to inquiries, screens for fit and con
 
 Pricing goes through Clio's sales team. Ask which Clio plans include Grow and which need it as an add-on.
 
-![Clio Grow page saying it responds to inquiries, screens for fit and conflicts, books consultations, and turns leads into clients](/assets/images/posts/best-legal-crm-software/clio-grow-screenshot-1600.jpg "Clio Grow page, captured November 2026.")
+![Clio Grow page headed Win the right business, saying it responds to inquiries, screens for conflicts, and books consultations](/assets/images/posts/best-legal-crm-software/clio-grow-screenshot-1600.jpg "Clio Grow page, captured November 2026.")
 
 **Best fit:** Firms already on Clio that want leads to flow into matters without retyping.
 

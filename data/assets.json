@@ -1730,7 +1730,7 @@
     "width": 1600,
     "height": 900,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/pricing/, captured by the site owner and supplied 2026-11-03",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/pricing/, captured by the site owner and supplied 2026-11-25; reused here 2026-12-28 to replace an image that did not load",
     "alt_guidance": "Clio Manage pricing page with Starter marked starting at $49 per user, and Core, Signature, and Elite each showing a Get pricing button"
   },
   {
@@ -1740,7 +1740,7 @@
     "width": 800,
     "height": 450,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/pricing/, captured by the site owner and supplied 2026-11-03",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/pricing/, captured by the site owner and supplied 2026-11-25; reused here 2026-12-28 to replace an image that did not load",
     "alt_guidance": "Clio Manage pricing page with Starter marked starting at $49 per user, and Core, Signature, and Elite each showing a Get pricing button"
   },
   {
@@ -1750,7 +1750,7 @@
     "width": 1600,
     "height": 900,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/pricing/, captured by the site owner and supplied 2026-11-03",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/pricing/, captured by the site owner and supplied 2026-11-25; reused here 2026-12-28 to replace an image that did not load",
     "alt_guidance": "Clio Manage pricing page with Starter marked starting at $49 per user, and Core, Signature, and Elite each showing a Get pricing button"
   },
   {
@@ -1760,7 +1760,7 @@
     "width": 800,
     "height": 450,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/pricing/, captured by the site owner and supplied 2026-11-03",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/pricing/, captured by the site owner and supplied 2026-11-25; reused here 2026-12-28 to replace an image that did not load",
     "alt_guidance": "Clio Manage pricing page with Starter marked starting at $49 per user, and Core, Signature, and Elite each showing a Get pricing button"
   },
   {
@@ -1788,20 +1788,22 @@
     "title": "Lawyerz homepage introducing Libra",
     "use": "Blog 68 tool screenshot",
     "width": 1600,
-    "height": 900,
+    "height": 781,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://lawyerz.com/, captured by the site owner and supplied 2026-11-03",
-    "alt_guidance": "Lawyerz homepage panel introducing Libra, with sections for asking the AI lawyer, legal AI agents, document generation, and lawyer search"
+    "rights_source": "Owner-supplied editorial screenshot of a public vendor page, https://lawyerz.com/, supplied 2026-12-28, cropped to remove an install prompt",
+    "alt_guidance": "Lawyerz homepage panel introducing Libra, with sections for asking the AI lawyer, legal AI agents, document generation, and lawyer search",
+    "captured_at": "2026-12-28"
   },
   {
     "path": "/assets/images/posts/free-legal-ai/lawyerz-libra-screenshot-800.jpg",
     "title": "Lawyerz homepage introducing Libra",
     "use": "Blog 68 tool screenshot",
     "width": 800,
-    "height": 450,
+    "height": 390,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://lawyerz.com/, captured by the site owner and supplied 2026-11-03",
-    "alt_guidance": "Lawyerz homepage panel introducing Libra, with sections for asking the AI lawyer, legal AI agents, document generation, and lawyer search"
+    "rights_source": "Owner-supplied editorial screenshot of a public vendor page, https://lawyerz.com/, supplied 2026-12-28, cropped to remove an install prompt",
+    "alt_guidance": "Lawyerz homepage panel introducing Libra, with sections for asking the AI lawyer, legal AI agents, document generation, and lawyer search",
+    "captured_at": "2026-12-28"
   },
   {
     "path": "/assets/images/posts/legal-research-software/lexis-plus-screenshot-1600.jpg",
@@ -2486,20 +2488,22 @@
     "title": "Clio legal documents page",
     "use": "Blog 75 tool screenshot",
     "width": 1600,
-    "height": 900,
+    "height": 1204,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/features/legal-documents/, captured by the site owner and supplied 2026-11-04",
-    "alt_guidance": "Clio documents page text promising unlimited storage, version history, permissions you control, and AI file summaries with citations"
+    "rights_source": "Owner-supplied product image from Clio's public legal documents page, https://www.clio.com/features/legal-documents/, supplied 2026-12-28",
+    "alt_guidance": "Clio documents tab for a sample matter, with Clio, Dropbox, Google Drive, and OneDrive sources and a file type filter",
+    "captured_at": "2026-12-28"
   },
   {
     "path": "/assets/images/posts/best-law-firm-document-management-software/clio-documents-screenshot-800.jpg",
     "title": "Clio legal documents page",
     "use": "Blog 75 tool screenshot",
     "width": 800,
-    "height": 450,
+    "height": 602,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/features/legal-documents/, captured by the site owner and supplied 2026-11-04",
-    "alt_guidance": "Clio documents page text promising unlimited storage, version history, permissions you control, and AI file summaries with citations"
+    "rights_source": "Owner-supplied product image from Clio's public legal documents page, https://www.clio.com/features/legal-documents/, supplied 2026-12-28",
+    "alt_guidance": "Clio documents tab for a sample matter, with Clio, Dropbox, Google Drive, and OneDrive sources and a file type filter",
+    "captured_at": "2026-12-28"
   },
   {
     "path": "/assets/images/posts/best-law-firm-document-management-software/mycase-drive-screenshot-1600.jpg",
@@ -2956,7 +2960,7 @@
     "width": 1600,
     "height": 900,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/grow/, captured by the site owner and supplied 2026-11-04",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/grow/, captured by the site owner and supplied 2026-11-25; reused here 2026-12-28 to replace an image that did not load",
     "alt_guidance": "Clio Grow page saying it responds to inquiries, screens for fit and conflicts, books consultations, and turns leads into clients"
   },
   {
@@ -2966,7 +2970,7 @@
     "width": 800,
     "height": 450,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/grow/, captured by the site owner and supplied 2026-11-04",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/grow/, captured by the site owner and supplied 2026-11-25; reused here 2026-12-28 to replace an image that did not load",
     "alt_guidance": "Clio Grow page saying it responds to inquiries, screens for fit and conflicts, books consultations, and turns leads into clients"
   },
   {
@@ -5014,7 +5018,7 @@
     "width": 1600,
     "height": 900,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/pricing/, captured by the site owner and supplied 2026-11-03",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/pricing/, captured by the site owner and supplied 2026-11-25; reused here 2026-12-28 to replace an image that did not load",
     "alt_guidance": "Clio Manage pricing page with Starter from $49 per user and Core, Signature, and Elite each showing Get pricing"
   },
   {
@@ -5024,7 +5028,7 @@
     "width": 800,
     "height": 450,
     "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/pricing/, captured by the site owner and supplied 2026-11-03",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.clio.com/pricing/, captured by the site owner and supplied 2026-11-25; reused here 2026-12-28 to replace an image that did not load",
     "alt_guidance": "Clio Manage pricing page with Starter from $49 per user and Core, Signature, and Elite each showing Get pricing"
   },
   {
