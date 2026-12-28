@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-12-07
+modified: 2026-12-28
 ---
 
 # Legal AI Savings Calculator
@@ -43,6 +43,8 @@ For a list of tools to evaluate, see [AI tools for lawyers](/legal-tech/ai-tools
 - **Your inputs only.** Time saved is your estimate. Measure it in a pilot.
 - **Review time** to check AI output should be netted out of hours saved.
 - **Data and ethics review** of a tool is a real cost that may belong in setup.
+
+Before you count the savings, compare what each product does and costs in [AI tools for lawyers](/legal-tech/ai-tools-for-lawyers/).
 
 ## Frequently Asked Questions
 

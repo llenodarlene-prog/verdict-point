@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-12-16
+modified: 2026-12-28
 ---
 
 # Prejudgment Interest Calculator
@@ -44,6 +44,8 @@ A $50,000 claim at 9% simple interest from March 1, 2024 to December 1, 2026 run
 - **Leap years** are not adjusted; the tool uses a 365-day year.
 
 After judgment, use the [post-judgment interest calculator](/tools/post-judgment-interest-calculator/) to track interest until the debt is paid.
+
+Interest after a federal judgment is entered follows different rules. Run those numbers with the [post-judgment interest calculator](/tools/post-judgment-interest-calculator/).
 
 ## Frequently Asked Questions
 
