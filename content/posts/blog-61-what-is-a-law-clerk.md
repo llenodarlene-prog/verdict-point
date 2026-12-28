@@ -1,7 +1,7 @@
 ---
 title: What Is a Law Clerk and What Does the Role Involve
-seo_title: What Is a Law Clerk? Judicial and Law Office Roles Explained
-description: What a law clerk does in a judge's chambers or a law office, how term and career clerkships differ, qualifications, pay data, and how to apply.
+seo_title: Law Clerk: What They Do, Pay, and How to Become One
+description: What a law clerk does for a judge or a law firm, term vs career clerkships, qualifications, pay data, and how to apply for a clerkship.
 slug: /legal/what-is-a-law-clerk/
 type: blog
 schema: BlogPosting

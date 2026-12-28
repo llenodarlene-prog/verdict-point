@@ -1,7 +1,7 @@
 ---
 title: Contingency Fee Calculator: Attorney Fee and Client Net
-seo_title: Contingency Fee Calculator: Attorney Fee, Costs, and Client Net
-description: Break a settlement into the attorney's contingency fee, case costs, liens, and the client's net, with costs taken out before or after the fee is calculated.
+seo_title: Contingency Fee Calculator: Your Net Settlement After Fees
+description: Enter a settlement and fee percentage to see the lawyer's fee, case costs, liens, and what you keep, with costs taken out before or after the fee.
 slug: /tools/contingency-fee-calculator/
 type: page
 schema: WebPage
