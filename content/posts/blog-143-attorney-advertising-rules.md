@@ -114,7 +114,7 @@ This is the line to watch in paid lead programs. Paying for an ad placement is a
 
 ### Why Rule Numbers Differ Between States
 
-Rule numbers are not consistent across states, which trips up firms that market in several places. Washington's [RPC 7.2](https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_02_00.pdf) is now marked "Reserved," with amendments listed through January 26, 2021. Its comment to RPC 7.3 says the rule on paying others for recommendations was derived from former Washington RPC 7.2(b). In another state, the same topic may still sit in Rule 7.2 or use different numbering entirely. Search your state's rules by topic, not just by number.
+Rule numbers are not consistent across states, which trips up firms that market in several places. Washington's [RPC 7.2](https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_02_00.pdf) is now marked "Reserved," with amendments listed through January 26, 2021. Its comment to RPC 7.3 says the rule on paying others for recommendations was derived from former Washington RPC 7.2(b). In another state, the same topic may still sit in Rule 7.2 or use different numbering entirely. Search your state's rules by topic, not just by number. Then read the comments, which often hold the practical detail.
 
 ## Reviews and Testimonials
 
