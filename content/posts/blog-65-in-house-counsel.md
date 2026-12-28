@@ -229,6 +229,14 @@ The answers show whether the position is a specialist seat, a broad generalist r
 
 No. In house counsel covers lawyers employed inside an organization. General counsel usually means the department's senior lawyer, although company titles vary.
 
+### What Does Outside Counsel Mean?
+
+Outside counsel is an external law firm or lawyer a company hires for a matter, as opposed to the lawyers it employs. Companies use outside counsel for capacity, specialist knowledge, local licensing, independence, or court work, while the in-house team directs the matter.
+
+### Is Inside Counsel the Same as In-House Counsel?
+
+Generally, yes. Some organizations say inside counsel or in-house lawyer for the lawyers they employ. Job titles inside a legal department vary, so read the role description.
+
 ### Who Is the Client of a Company Lawyer?
 
 The organization is the client under ABA Model Rule 1.13. Officers, directors, and employees act for it but are not automatically individual clients.
