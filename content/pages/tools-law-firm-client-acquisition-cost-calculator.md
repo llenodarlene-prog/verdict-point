@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-11-25
+modified: 2026-12-28
 ---
 
 # Law Firm Client Acquisition Cost Calculator
@@ -43,6 +43,8 @@ A blended CAC can hide one channel that costs far more than the others. Run the 
 - **Fee revenue is not profit.** Compare CAC with the margin on each matter.
 
 Compare providers in our list of [law firm marketing companies](/legal-marketing/law-firm-marketing-companies/).
+
+For benchmarks on where new clients come from, see these [law firm client acquisition statistics](/law-firms/law-firm-client-acquisition-statistics/). To lower the cost per client, tighten the [law firm intake process](/law-firms/law-firm-intake-process/) that turns leads into signed matters.
 
 ## Frequently Asked Questions
 

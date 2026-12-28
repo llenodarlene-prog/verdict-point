@@ -10,7 +10,7 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-12-08
+modified: 2026-12-28
 ---
 
 # Lawyer Salary Comparison
@@ -45,6 +45,8 @@ A lawyer earning $145,000 at a law firm is 9.2% below the national lawyer median
 - **Medians, not averages.** Half of workers earn more and half earn less than the median.
 
 Thinking about the cost of getting there? Try the [law school debt calculator](/tools/law-school-debt-calculator/).
+
+For pay at large firms and in companies, see the [BigLaw salary scale](/law-firms/biglaw-salary-scale/) and this breakdown of [corporate lawyer salary](/legal/corporate-lawyer-salary/).
 
 ## Frequently Asked Questions
 

@@ -10,7 +10,7 @@ parent: /legal-faq/
 parent_label: Legal FAQ
 faq_hub: true
 draft: false
-modified: 2026-11-01
+modified: 2026-12-28
 ---
 
 # Legal Careers FAQ: Paralegals, Legal Assistants and Law Clerks
