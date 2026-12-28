@@ -259,7 +259,8 @@ for (const page of parsed) {
   if (excludedDraftRoutes.size) renderedBody = renderedBody.replace(/<a href="(\/[^"#?]*)(?:[#?][^"]*)?"[^>]*>([\s\S]*?)<\/a>/g, (link, href, text) => excludedDraftRoutes.has(href) ? `<span class="pending-link">${text}</span>` : link);
   const title = metadata.seo_title || metadata.title;
   // An approved SEO title that already names the brand is used as written, without a repeated suffix.
-  const fullTitle = title.includes(site.name) ? title : `${title} | ${site.name}`;
+  // The brand suffix is added only when the full title stays within 60 characters, so search results do not truncate it.
+  const fullTitle = title.includes(site.name) || `${title} | ${site.name}`.length > 60 ? title : `${title} | ${site.name}`;
   const html = replace(base, {
     GOOGLE_TAG: googleTag, LANG: site.locale || 'en-US', TITLE: escapeHtml(fullTitle), DESCRIPTION: escapeHtml(metadata.description), ROBOTS: metadata.noindex === true ? 'noindex,nofollow' : robots,
     CANONICAL: url, OG_TYPE: article ? 'article' : 'website', SCHEMA: JSON.stringify(schema).replaceAll('<', '\\u003c'), FONT_LINKS: fontLinks, CSS_VERSION: assetVersion.css, JS_VERSION: assetVersion.js,

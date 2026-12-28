@@ -1,5 +1,6 @@
 ---
 title: Law Firms
+seo_title: Law Firm Guides: Billing, Intake, Pay, and Profitability
 description: Firm-level economics, operations, hiring, intake, billing, profitability, client experience and management
 slug: /law-firms/
 type: page
