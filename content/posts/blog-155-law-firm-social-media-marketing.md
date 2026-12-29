@@ -99,7 +99,7 @@ Paying for a social ad is generally fine under that exception. Paying a person t
 
 Online reviews are a real confidentiality risk. A negative review invites a defensive reply. But a public reply can reveal information about the client's matter.
 
-Washington's [RPC 1.6](https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf) protects information relating to the representation of a client. Its exceptions are narrow. One permits disclosure to establish a defense in a controversy between lawyer and client, or to respond to allegations "in any proceeding" concerning the representation. Comment 10 explains that the right to respond arises when an assertion of complicity has been made. Whether that exception reaches a public review reply is a question for your state's rules and ethics opinions. The safer route is to say nothing about the matter at all.
+Washington's RPC 1.6 protects information relating to the representation of a client. Its exceptions are narrow. One permits disclosure to establish a defense in a controversy between lawyer and client, or to respond to allegations "in any proceeding" concerning the representation. Comment 10 explains that the right to respond arises when an assertion of complicity has been made. Whether that exception reaches a public review reply is a question for your state's rules and ethics opinions. The safer route is to say nothing about the matter at all.
 
 A safer reply pattern:
 
