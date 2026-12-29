@@ -1,0 +1,257 @@
+{
+  "tracker_id": "Blog:151",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 21) rewritten by Claude; Washington RPC 7.3, 7.1 and 1.5 PDFs (checked live 2026-12-28) used for referral, solicitation and fee-split rules.",
+  "research_brief": {
+    "purpose": "Give law firms a business development system and the referral and solicitation rules that limit it.",
+    "audience": "US law firm partners and business development staff",
+    "publication_year": "2027",
+    "data_period": "Washington rules as of 2026-12-28",
+    "scope_limitations": "Washington used as example; funnel counts hypothetical; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm business development",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-29",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-29"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law firm business development",
+        "type": "short-tail",
+        "volume": 140,
+        "difficulty": 19,
+        "cpc": 5.25,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm business development plan",
+        "type": "long-tail",
+        "volume": 20,
+        "difficulty": 13,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm business development strategy",
+        "type": "commercial",
+        "volume": 10,
+        "difficulty": 18,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm business development training",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is law firm business development",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+      "title": "RPC 7.3 Solicitation of Clients",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2025",
+      "published_at": "2025-04-29",
+      "accessed_at": "2026-12-28",
+      "scope": "7.3(a) solicitation limits; 7.3(b)(1)-(5) referral payment exceptions; comment 11 agents",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Washington only."
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "title": "RPC 7.1",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2021",
+      "published_at": "2021-01-26",
+      "accessed_at": "2026-12-28",
+      "scope": "Misleading communications; results",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Washington only."
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "title": "RPC 1.5",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2025",
+      "published_at": "2025-04-29",
+      "accessed_at": "2026-12-28",
+      "scope": "1.5(e) fee division",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Washington only."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Law Firm Business Development: Client Plans Beyond PPC and SEO",
+    "seo_title": "Law Firm Business Development: Client Plans Beyond PPC",
+    "meta_description": "Law firm business development for 2027: define target matters, build account plans, manage referrals within ethics rules, and measure signed work.",
+    "slug": "/legal-marketing/law-firm-business-development/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-marketing-attribution/",
+      "/law-firms/law-firm-profitability-statistics/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
