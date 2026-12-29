@@ -166,7 +166,7 @@ Lawyers can pay the reasonable cost of advertising. Paying someone outside the f
 
 ### Do attorney advertising rules apply to social media?
 
-Yes. Washington's comment says RPC 7.1 governs all communications about a lawyer's services, whatever the medium. A workflow for reviewing posts, replies and paid creator content is in the guide to [law firm social media marketing]('+U+').
+Yes. Washington's comment says RPC 7.1 governs all communications about a lawyer's services, whatever the medium. A workflow for reviewing posts, replies and paid creator content is in the guide to [law firm social media marketing](/legal-marketing/law-firm-social-media-marketing/).
 
 ### Are disclaimers required on lawyer ads?
 
