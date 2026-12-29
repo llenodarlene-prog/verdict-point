@@ -4453,7 +4453,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks law clerk as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal/what-is-a-law-clerk/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/what-does-a-paralegal-do/; /legal/lawyer-vs-attorney/; /legal/types-of-lawyers/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/what-does-a-paralegal-do/; /legal/lawyer-vs-attorney/; /legal/types-of-lawyers/; /legal/law-clerk-salary/",
     "seo_title": "Law Clerk: What They Do, Pay, and How to Become One",
     "meta_description": "What a law clerk does for a judge or a law firm, term vs career clerkships, qualifications, pay data, and how to apply for a clerkship.",
     "launch_silo": "Legal Careers & Compensation",
@@ -4465,7 +4465,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/what-does-a-paralegal-do/",
       "/legal/lawyer-vs-attorney/",
-      "/legal/types-of-lawyers/"
+      "/legal/types-of-lawyers/",
+      "/legal/law-clerk-salary/"
     ]
   },
   {
@@ -7833,7 +7834,7 @@
     "intent_rationale": "Students and lawyers want the official outlook and what it means.",
     "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
     "url_slug": "/legal/lawyer-job-outlook/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/what-is-a-law-clerk/; /legal/corporate-lawyer-salary/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/what-is-a-law-clerk/; /legal/corporate-lawyer-salary/; /legal/law-clerk-salary/",
     "seo_title": "Lawyer Job Outlook: 2025 to 2035 Projections for 2027",
     "meta_description": "Lawyer job outlook for 2027: BLS projects 4.7% growth to 904,300 jobs by 2035 and 28,700 openings a year. How lawyers compare with other legal jobs.",
     "launch_silo": "Legal Careers & Compensation",
@@ -7845,7 +7846,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/how-many-lawyers-in-the-us/",
       "/legal/what-is-a-law-clerk/",
-      "/legal/corporate-lawyer-salary/"
+      "/legal/corporate-lawyer-salary/",
+      "/legal/law-clerk-salary/"
     ]
   },
   {
@@ -8393,6 +8395,48 @@
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/ai-tools-for-lawyers/",
       "/legal-tech/free-legal-ai/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Law Clerk Salary for 2027 Planning: Federal Pay Grades, Locality and Benefits",
+    "primary_keyword": "law clerk salary",
+    "secondary_keywords": "federal law clerk salary; judicial law clerk salary; career law clerk salary; law clerk salary nyc",
+    "cluster": "Legal",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 24 (rewritten 2026-12-29). Ubersuggest 2026-12-29: law clerk salary 1,600 U.S. monthly volume, SD 27. Overlap with /legal/what-is-a-law-clerk/ checked: that page explains the role; this page answers the salary query.",
+    "data_source_plan": "Template draft rewritten by Claude; OSCAR qualifications, salary and benefits page, JSP 2026 pay tables (Rest of U.S., New York, Washington D.C.) and O*NET 23-1012.00 checked live 2026-12-29.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Applicants want to know what law clerks are paid and how grade, location and appointment type change it.",
+    "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
+    "url_slug": "/legal/law-clerk-salary/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/what-is-a-law-clerk/; /legal/lawyer-job-outlook/",
+    "seo_title": "Law Clerk Salary 2027: Federal JSP Pay, Locality, Benefits",
+    "meta_description": "Law clerk salary explained: 2026 federal JSP pay by grade and city, how judges set starting grades, term vs career benefits, and the $64,920 median.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "154",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/what-is-a-law-clerk/",
+      "/legal/lawyer-job-outlook/"
     ]
   }
 ]

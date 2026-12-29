@@ -11,7 +11,7 @@ primary_keyword: lawyer job outlook
 cluster: Legal Business
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/what-is-a-law-clerk/; /legal/corporate-lawyer-salary/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/what-is-a-law-clerk/; /legal/corporate-lawyer-salary/; /legal/law-clerk-salary/
 research_record: content/research/blog-140.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -81,7 +81,7 @@ Source: BLS Employment Projections, 2025 to 2035, checked December 28, 2026. Fig
 
 Two patterns stand out. First, lawyers have the largest projected job gain in the legal group. Second, paralegal employment is projected to be flat, yet it has more annual openings than lawyers because of high replacement needs. A flat projection does not mean no jobs.
 
-Judicial law clerk roles are small in number but turn over quickly, with 1,500 openings a year on a base of 14,000 jobs. Clerkships can be fixed-term positions, which adds turnover. More on that path is in this guide to [what a law clerk does](/legal/what-is-a-law-clerk/).
+Judicial law clerk roles are small in number but turn over quickly, with 1,500 openings a year on a base of 14,000 jobs. Clerkships can be fixed-term positions, which adds turnover. More on that path is in this guide to [what a law clerk does](/legal/what-is-a-law-clerk/), and federal pay grades are set out in the [law clerk salary tables](/legal/law-clerk-salary/).
 
 ## What the Projections Do Not Tell You
 
