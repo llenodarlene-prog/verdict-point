@@ -11,7 +11,7 @@ primary_keyword: law firm valuation
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-compensation-models/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-financial-management/
 research_record: content/research/blog-149.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -133,7 +133,7 @@ The instructions direct use of the residual method. In a typical law firm sale, 
 
 Before signing, a buyer should review:
 
-1. **Financials.** Three to five years of statements, tax returns and collections.
+1. **Financials.** Three to five years of statements, tax returns and collections. Clean records start with sound [law firm financial management](/law-firms/law-firm-financial-management/).
 2. **Client concentration.** Revenue by client and by referral source.
 3. **Matter list.** Open matters, stages, expected fees and deadlines, at an aggregated level until clients are notified.
 4. **Receivables and work in progress.** Age, collectability and who keeps them.
