@@ -1,0 +1,272 @@
+{
+  "tracker_id": "Blog:155",
+  "status": "scaffolded",
+  "research_question": "How can a law firm run social media marketing that follows advertising, solicitation, confidentiality and endorsement rules?",
+  "research_brief": {
+    "purpose": "Give a rules-first social media workflow: audience and platform choice, content types, review replies, paid creators and measurement.",
+    "audience": "US law firm marketers and lawyers",
+    "publication_year": "2027",
+    "data_period": "Washington RPC and 16 CFR 255 as of 2026-12-29",
+    "scope_limitations": "Washington rules as example; state rules differ; no platform performance data; sample calendar is hypothetical; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm social media marketing",
+    "intent": "Commercial Investigation",
+    "serp_checked_at": "2026-12-29",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-29"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "social media for lawyers",
+        "type": "short-tail",
+        "volume": 1000,
+        "difficulty": 52,
+        "cpc": 19.86,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm social media marketing",
+        "type": "long-tail",
+        "volume": 170,
+        "difficulty": 30,
+        "cpc": 67.47,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm social media marketing agency",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "lawyer social media ethics",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best social media for lawyers",
+        "type": "question",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "title": "RPC 7.1 Communications Concerning a Lawyer's Services",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2021",
+      "published_at": "2021-01-26",
+      "accessed_at": "2026-12-29",
+      "scope": "Misleading communications; comments 1 and 3 on all communications and results",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule"
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+      "title": "RPC 7.3 Solicitation of Clients",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2025",
+      "published_at": "2025-04-29",
+      "accessed_at": "2026-12-29",
+      "scope": "Solicitation limits, payments for recommendations, comments 10 and 11",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule"
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf",
+      "title": "RPC 1.6 Confidentiality of Information",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2018",
+      "published_at": "2018-09-01",
+      "accessed_at": "2026-12-29",
+      "scope": "Confidentiality and the narrow defense exception, comment 10",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule"
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255",
+      "title": "16 CFR Part 255 Guides Concerning the Use of Endorsements and Testimonials in Advertising",
+      "publisher": "Federal Trade Commission (eCFR)",
+      "source_type": "Primary or official page",
+      "year": "2023",
+      "published_at": "2023-07-26",
+      "accessed_at": "2026-12-29",
+      "scope": "255.1(a) honest opinion; 255.5(a) material connection disclosure; advertiser monitoring",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Read via eCFR official API; administrative interpretations"
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Law Firm Social Media Marketing in 2027: A Rules-First Workflow",
+    "seo_title": "Law Firm Social Media Marketing in 2027: A Rules-First Guide",
+    "meta_description": "Law firm social media marketing: pick platforms by audience, a four-type content mix, review replies, paid creator disclosure, and a pre-posting check.",
+    "slug": "/legal-marketing/law-firm-social-media-marketing/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "social media for lawyers",
+      "lawyer social media ethics"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-social-media-statistics/",
+      "/legal-marketing/attorney-advertising-rules/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

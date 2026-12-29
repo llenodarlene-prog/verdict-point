@@ -11,7 +11,7 @@ primary_keyword: law firm social media statistics
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Supporting
-approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-marketing/law-firm-seo-statistics/
+approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-marketing/law-firm-seo-statistics/; /legal-marketing/law-firm-social-media-marketing/
 ai_exceptions: actually
 ai_exception_reason: The word appears only inside the cited Illinois Commission on Professionalism URL, which cannot be changed.
 research_record: content/research/article-7.json
@@ -103,7 +103,7 @@ Paid social buys delivery to a selected audience. Organic social relies on follo
 
 A paid campaign can use campaign links, set dates, audience criteria, and defined creative. Organic content may build familiarity over months. Combining both channels hides those differences.
 
-The report should also separate firm pages from attorney accounts. A lawyer's professional network may produce engagement that never appears on the firm page. The ownership and consent rules can differ as well.
+The report should also separate firm pages from attorney accounts. A lawyer's professional network may produce engagement that never appears on the firm page. The ownership and consent rules can differ as well. A [rules-first social media workflow for law firms](/legal-marketing/law-firm-social-media-marketing/) covers staff accounts and review steps.
 
 A clean channel table uses distinct rows for each source.
 
