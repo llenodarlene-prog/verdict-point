@@ -3425,7 +3425,8 @@
       "/legal-tech/legal-research-software/",
       "/legal-tech/best-ediscovery-software/",
       "/legal-tech/free-legal-ai/",
-      "/legal-tech/harvey-legal-ai-pilot/"
+      "/legal-tech/harvey-legal-ai-pilot/",
+      "/legal-tech/attorney-client-privilege-ai/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3447,6 +3448,10 @@
       {
         "target": "/legal-tech/harvey-legal-ai-pilot/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-tech/attorney-client-privilege-ai/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3677,7 +3682,8 @@
       "/legal-tech/best-legal-contract-management-software/",
       "/legal-business/contract-lifecycle-management/",
       "/legal-business/contract-management-software-for-small-business/",
-      "/legal-tech/ai-tools-for-lawyers/"
+      "/legal-tech/ai-tools-for-lawyers/",
+      "/legal-tech/attorney-client-privilege-ai/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3699,6 +3705,10 @@
       {
         "target": "/legal-tech/ai-tools-for-lawyers/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-tech/attorney-client-privilege-ai/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -5344,5 +5354,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "152"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Attorney-Client Privilege and AI: A 2027 Risk-Control Checklist",
+    "url_slug": "/legal-tech/attorney-client-privilege-ai/",
+    "cluster": "Legal Tech",
+    "launch_silo": "Legal Technology Adoption",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 59,
+    "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
+    "approved_outbound_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/ai-tools-for-lawyers/",
+      "/legal-tech/free-legal-ai/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-tech/legal-technology-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/ai-tools-for-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/free-legal-ai/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-tech/ai-tools-for-lawyers/",
+      "/legal-tech/ai-contract-management-software/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-04): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-04",
+    "content_number": "153"
   }
 ]

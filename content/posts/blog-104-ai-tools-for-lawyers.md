@@ -11,7 +11,7 @@ primary_keyword: ai tools for lawyers
 cluster: Legal Tech
 launch_silo: Legal Technology Adoption
 silo_role: Supporting
-approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/legal-research-software/; /legal-tech/best-ediscovery-software/; /legal-tech/free-legal-ai/; /legal-tech/harvey-legal-ai-pilot/
+approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/legal-research-software/; /legal-tech/best-ediscovery-software/; /legal-tech/free-legal-ai/; /legal-tech/harvey-legal-ai-pilot/; /legal-tech/attorney-client-privilege-ai/
 research_record: content/research/blog-104.json
 image: /assets/images/posts/ai-tools-for-lawyers/featured-ai-legal-workspace-1600.jpg
 image_alt: Laptop with a scales-of-justice chip linked to icons for research, drafting, document review, and security, beside a Lady Justice statue
@@ -200,7 +200,7 @@ A short pilot shows whether AI tools for lawyers save time on your actual work. 
 
 * **Pick one task:** Choose a single workflow, such as first-pass review or clause drafting, and measure it.
 * **Use closed matters first:** Test on finished work where you already know the right answer.
-* **Get the data terms in writing:** Confirm what the vendor stores, for how long, and whether it trains on your data.
+* **Get the data terms in writing:** Confirm what the vendor stores, for how long, and whether it trains on your data. Those answers drive the confidentiality and [attorney-client privilege controls for AI use](/legal-tech/attorney-client-privilege-ai/).
 * **Check every citation:** Treat any case or statute from an AI tool as unverified until a lawyer opens it.
 * **Record the results:** Note time saved and errors found, so the decision rests on your numbers, not a vendor claim.
 
