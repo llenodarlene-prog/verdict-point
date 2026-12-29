@@ -40,4 +40,5 @@ Featured images: all 31 owner images (AI-generated illustrations, 1600x900) save
 - Day 16 → blog 148 /legal-marketing/law-firm-newsletter/ (PR #254, draft, stacked). eCFR: use official API with --compressed; GovInfo for U.S. Code.
 - Day 17 → blog 149 /law-firms/law-firm-valuation/ (PR #255, draft, stacked).
 - Day 20 → blog 150 /legal/bar-exam-pass-rates/ (PR #256, draft, stacked). Overlap with UBE calculator resolved: distinct.
-- All twenty-one still need competitor audits + claims/fact_check/qa before draft:false.
+- Day 21 → blog 151 /legal-marketing/law-firm-business-development/ (PR #257, draft, stacked).
+- All twenty-two still need competitor audits + claims/fact_check/qa before draft:false.
