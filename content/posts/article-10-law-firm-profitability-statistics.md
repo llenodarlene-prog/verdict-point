@@ -11,7 +11,7 @@ primary_keyword: law firm profitability statistics
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Hub
-approved_internal_links: /law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-succession-planning/; /legal-business/outside-counsel-guidelines/; /legal-business/legal-industry-trends/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-valuation/
+approved_internal_links: /law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-succession-planning/; /legal-business/outside-counsel-guidelines/; /legal-business/legal-industry-trends/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-valuation/; /law-firms/law-firm-mergers/
 research_record: content/research/article-10.json
 image: /assets/images/posts/law-firm-profitability-statistics/featured-partners-reviewing-charts-1600.jpg
 image_alt: Four lawyers around a conference table as one points to bar and donut charts on a laptop
@@ -74,7 +74,7 @@ Those findings are useful evidence about the commercial legal market covered by 
 
 A benchmark becomes misleading when its source population disappears from the sentence. Reports should name the segment, geographic scope, period, and calculation. They should also identify whether the number is an average or a median. Law firm profitability statistics without a segment label can mislead.
 
-Firm size alone does not solve the problem. Two ten-lawyer firms may have very different economics because one handles contingency matters and the other bills recurring business work. Practice type and fee model can matter as much as headcount.
+Firm size alone does not solve the problem. Two ten-lawyer firms may have very different economics because one handles contingency matters and the other bills recurring business work. Practice type and fee model can matter as much as headcount, which is one reason [law firm mergers](/law-firms/law-firm-mergers/) can change economics in unexpected ways.
 
 ## 2026 Data Should Not Be Relabeled as 2027 Data
 

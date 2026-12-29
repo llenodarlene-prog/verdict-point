@@ -454,7 +454,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Law Firm Profitability Statistics by Practice Size\". Reader needs a defined dataset or measurement method. Intent is inferred from the query; no positive volume estimate is available.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/law-firms/law-firm-profitability-statistics/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /legal-business/outside-counsel-guidelines/; /law-firms/law-firm-succession-planning/; /legal-business/legal-industry-trends/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-valuation/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /legal-business/outside-counsel-guidelines/; /law-firms/law-firm-succession-planning/; /legal-business/legal-industry-trends/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-valuation/; /law-firms/law-firm-mergers/",
     "seo_title": null,
     "meta_description": null,
     "launch_silo": "Law Firm Economics",
@@ -476,7 +476,8 @@
       "/law-firms/law-firm-succession-planning/",
       "/legal-business/legal-industry-trends/",
       "/law-firms/law-firm-business-plan/",
-      "/law-firms/law-firm-valuation/"
+      "/law-firms/law-firm-valuation/",
+      "/law-firms/law-firm-mergers/"
     ]
   },
   {
@@ -4369,7 +4370,7 @@
     "intent_rationale": "Ubersuggest marks law firm compensation models as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/law-firms/law-firm-compensation-models/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-partnership-agreement/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-partnership-agreement/; /law-firms/law-firm-mergers/",
     "seo_title": "\"Law Firm Compensation Models for Partners, Explained\"",
     "meta_description": "Compare law firm compensation models for partners, from lockstep and formula to committee and hybrid, with a worked example splitting one profit pool.",
     "launch_silo": "Law Firm Economics",
@@ -4381,7 +4382,8 @@
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-succession-planning/",
       "/law-firms/law-firm-business-plan/",
-      "/law-firms/law-firm-partnership-agreement/"
+      "/law-firms/law-firm-partnership-agreement/",
+      "/law-firms/law-firm-mergers/"
     ]
   },
   {
@@ -5645,6 +5647,48 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-marketing-attribution/",
       "/law-firms/law-firm-profitability-statistics/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Law Firm Mergers: Integration Costs, Conflicts and Client Risk in 2027",
+    "primary_keyword": "law firm mergers",
+    "secondary_keywords": "law firm mergers and acquisitions; recent law firm mergers; law firm merger conflicts; law firm integration",
+    "cluster": "Law Firms",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 22 (rewritten 2026-12-29). Ubersuggest 2026-12-29: law firm mergers 260 U.S. monthly volume, SD 23.",
+    "data_source_plan": "Template draft rewritten by Claude; Citi Hildebrandt 2027 press release (checked 2026-12-28), Harris Beach Murtha combination announcement (September 1, 2026) and Washington RPC 1.7 and 1.10 PDFs checked live 2026-12-29.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Firm leaders want to understand merger drivers, conflict rules and integration.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/law-firms/law-firm-mergers/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-succession-planning/",
+    "seo_title": "Law Firm Mergers: 2027 Integration, Conflicts, Client Risk",
+    "meta_description": "Law firm mergers for 2027: why firms combine, the conflict rules that can block a deal, an integration checklist, partner economics, and what to measure.",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "152",
+    "internal_link_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-succession-planning/"
     ]
   }
 ]

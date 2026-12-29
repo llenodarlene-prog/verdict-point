@@ -11,7 +11,7 @@ primary_keyword: law firm compensation models
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-partnership-agreement/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-partnership-agreement/; /law-firms/law-firm-mergers/
 research_record: content/research/blog-121.json
 image: /assets/images/posts/law-firm-compensation-models/featured-partners-charts-table-1600.jpg
 image_alt: Three partners study printed bar charts, pie charts, and an organization chart spread across a marble conference table
@@ -178,7 +178,7 @@ Start with strategy, not the formula. Ask what the firm needs most over the next
 
 Then test each option against your own data. Run last year's numbers through two or three law firm compensation models and compare each partner's result. Large swings show where partners will push back. Share the scenarios before the vote, not after.
 
-Finally, plan the transition. Moving from lockstep to a formula can cut some partners' pay sharply in one year. Many firms phase a change over two or three years, or set a floor and a cap for the first cycle. Write the phase-in into the agreement so it does not depend on goodwill.
+Finally, plan the transition. Moving from lockstep to a formula can cut some partners' pay sharply in one year. Many firms phase a change over two or three years, or set a floor and a cap for the first cycle. Write the phase-in into the agreement so it does not depend on goodwill. The same planning applies when two firms combine, as this guide to [law firm mergers](/law-firms/law-firm-mergers/) explains.
 
 ## Common Mistakes in Partner Pay Systems
 
