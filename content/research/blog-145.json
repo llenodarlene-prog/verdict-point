@@ -1,0 +1,246 @@
+{
+  "tracker_id": "Blog:145",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 13) rewritten by Claude; Washington RPC 1.5 and 1.15A PDFs checked live 2026-12-28. Worked examples hypothetical and arithmetic rechecked.",
+  "research_brief": {
+    "purpose": "Compare alternative fee models and explain the fee rules that shape them.",
+    "audience": "US lawyers and law firm owners",
+    "publication_year": "2027",
+    "data_period": "Washington rules as of 2026-12-28 (RPC 1.5 amended April 29, 2025)",
+    "scope_limitations": "Washington used as the example state; other states differ; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "alternative fee arrangements",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "alternative fee arrangements",
+        "type": "short-tail",
+        "volume": 70,
+        "difficulty": 33,
+        "cpc": 4.61,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm alternative fee arrangements",
+        "type": "commercial",
+        "volume": 40,
+        "difficulty": 17,
+        "cpc": 29.99,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "lawyer alternative fee arrangements",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "flat fee lawyer",
+        "type": "problem",
+        "volume": 480,
+        "difficulty": 11,
+        "cpc": 13.92,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "flat fee lawyer meaning",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "title": "RPC 1.5 Fees",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2025",
+      "published_at": "2025-04-29",
+      "accessed_at": "2026-12-28",
+      "scope": "1.5(a) factors, (b) communication, (c) contingency writing, (d) prohibitions, (e) division, (f) retainer and flat fee",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Washington only."
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_15A_00.pdf",
+      "title": "RPC 1.15A Safeguarding Property",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "1.15A(c)(2) advance fees in trust except as provided in 1.5(f)",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Washington only."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Alternative Fee Arrangements: Fixed, Capped and Hybrid Fees Compared",
+    "seo_title": "Alternative Fee Arrangements: Fixed, Capped and Hybrid Fees",
+    "meta_description": "Alternative fee arrangements for 2027: fixed, capped, hybrid and contingency fees compared, a worked scope example, and the fee rules that shape each one.",
+    "slug": "/law-firms/alternative-fee-arrangements/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/retainer-fee/",
+      "/law-firms/legal-billing-chart/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
