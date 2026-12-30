@@ -8304,5 +8304,45 @@
     "rights_status": "approved",
     "rights_source": "Original Verdict Point chart supplied by the site owner (visual evidence pack, 2026-12-28); figures checked against the 2026 study abstract (PubMed 42702271) and NC State Bar summary",
     "alt_guidance": "Bar chart of 2025 survey findings: 47.5% high or very high work burnout, 21.6% moderate or higher depression, 20.4% anxiety and 18.9% stress symptoms"
+  },
+  {
+    "path": "/assets/images/posts/law-firm-management/featured-law-firm-management-1600.jpg",
+    "title": "Blog 159 featured image",
+    "use": "Blog 159 featured image",
+    "width": 1600,
+    "height": 888,
+    "rights_status": "approved",
+    "rights_source": "AI-generated editorial illustration supplied by the site owner (owner upload, 2026-12-28); bottom 12 px border cropped; not a real product or data",
+    "alt_guidance": "Four colleagues review charts on a clipboard together at a conference table with coffee cups"
+  },
+  {
+    "path": "/assets/images/posts/law-firm-management/featured-law-firm-management-800.jpg",
+    "title": "Blog 159 featured image",
+    "use": "Blog 159 featured image",
+    "width": 800,
+    "height": 444,
+    "rights_status": "approved",
+    "rights_source": "AI-generated editorial illustration supplied by the site owner (owner upload, 2026-12-28); bottom 12 px border cropped; not a real product or data",
+    "alt_guidance": "Four colleagues review charts on a clipboard together at a conference table with coffee cups"
+  },
+  {
+    "path": "/assets/images/posts/law-firm-management/weekly-management-scorecard-chart-1600.jpg",
+    "title": "Blog 159 image",
+    "use": "Blog 159 image",
+    "width": 1600,
+    "height": 1000,
+    "rights_status": "approved",
+    "rights_source": "Original Verdict Point chart supplied by the site owner (visual evidence pack, 2026-12-28); invented sample values and thresholds",
+    "alt_guidance": "Weekly law firm management scorecard showing aged intake, aged WIP, collections and signed matters with sample values, triggers and accountable actions"
+  },
+  {
+    "path": "/assets/images/posts/law-firm-management/weekly-management-scorecard-chart-800.jpg",
+    "title": "Blog 159 image",
+    "use": "Blog 159 image",
+    "width": 800,
+    "height": 500,
+    "rights_status": "approved",
+    "rights_source": "Original Verdict Point chart supplied by the site owner (visual evidence pack, 2026-12-28); invented sample values and thresholds",
+    "alt_guidance": "Weekly law firm management scorecard showing aged intake, aged WIP, collections and signed matters with sample values, triggers and accountable actions"
   }
 ]

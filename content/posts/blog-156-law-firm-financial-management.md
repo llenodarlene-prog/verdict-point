@@ -11,7 +11,7 @@ primary_keyword: law firm financial management
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /law-firms/law-firm-business-plan/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-management/
 research_record: content/research/blog-156.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -167,7 +167,7 @@ A one-page weekly dashboard is the core tool of law firm financial management. I
 | Payroll and tax due | Next 30 days of fixed obligations | Shows whether cash covers commitments |
 | Forecast low point | Lowest balance in the 13-week forecast | Early warning |
 
-Assign an owner to each number and note the accounting basis. If a figure comes from a report that has not been reconciled, say so.
+Assign an owner to each number and note the accounting basis. The same owner-and-trigger approach runs the wider [weekly law firm management scorecard](/law-firms/law-firm-management/). If a figure comes from a report that has not been reconciled, say so.
 
 ## Practical Ways to Close the Cash Gap
 

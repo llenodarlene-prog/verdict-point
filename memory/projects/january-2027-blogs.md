@@ -48,4 +48,5 @@ Featured images: all 31 owner images (AI-generated illustrations, 1600x900) save
 - Day 27 → blog 156 /law-firms/law-firm-financial-management/ (PR #262, draft, stacked). TR LFFI Q3 2026, WA RPC 1.15A, IRS Pub 538; owner chart. Overlap with article-9/10 checked.
 - Day 28 → blog 157 /legal-tech/court-reporting-software/ (PR #263, draft, stacked). 28 USC 753, FRCP 28/30; owner workflow chart; vendor-neutral (no screenshots needed).
 - Day 29 → blog 158 /legal/lawyer-burnout/ (PR #264, draft, stacked). Krill & Anker 2026 JAD (PubMed abstract), NC State Bar summary, WHO ICD-11; owner chart verified.
-- All twenty-nine still need competitor audits + claims/fact_check/qa before draft:false.
+- Day 30 → blog 159 /law-firms/law-firm-management/ (PR #265, draft, stacked). WA RPC 5.1/1.3, TR LFFI, NC Bar summary; owner scorecard chart. Overlap with blog-156 checked.
+- All thirty still need competitor audits + claims/fact_check/qa before draft:false.
