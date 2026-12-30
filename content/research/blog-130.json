@@ -1,0 +1,255 @@
+{
+  "tracker_id": "Blog:130",
+  "status": "scaffolded",
+  "research_question": "Owner-supplied draft revised by Claude; DOJ Justice Manual 9-28.800 and CLOC Core 12 checked live 2026-12-28.",
+  "research_brief": {
+    "purpose": "Give in-house teams a usable method for building a compliance obligations register: fields, applicability, controls, evidence and review.",
+    "audience": "In-house counsel, legal operations and compliance staff at US companies",
+    "publication_year": "2027",
+    "data_period": "Guidance current as of 2026-12-28 (Justice Manual 9-28.800 updated January 2026)",
+    "scope_limitations": "US-oriented method, not a list of laws that apply to any company; jurisdiction- and industry-specific duties need qualified legal review."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "compliance obligations register",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "compliance obligations register",
+        "type": "short-tail",
+        "volume": 10,
+        "difficulty": 28,
+        "cpc": 8.5,
+        "intent": "Informational",
+        "ranking_url": "https://umbrex.com/resources/frameworks/regulatory-frameworks/regulatory-obligations-register-framework/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal compliance register template",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://umbrex.com/resources/frameworks/regulatory-frameworks/regulatory-obligations-register-framework/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "iso 14001 compliance obligations register",
+        "type": "commercial",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://umbrex.com/resources/frameworks/regulatory-frameworks/regulatory-obligations-register-framework/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal obligations register",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 12,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://umbrex.com/resources/frameworks/regulatory-frameworks/regulatory-obligations-register-framework/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "health and safety compliance register template",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://umbrex.com/resources/frameworks/regulatory-frameworks/regulatory-obligations-register-framework/",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations",
+      "title": "Justice Manual 9-28.000, Principles of Federal Prosecution of Business Organizations",
+      "publisher": "U.S. Department of Justice",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-28",
+      "scope": "Section 9-28.800 compliance program questions and paper-program language",
+      "method": "Opened and read the live page on 2026-12-28 (Claude fact-check).",
+      "limitations": "Guidance, not a statement of every legal duty; check current version before release.",
+      "verified": true
+    },
+    {
+      "url": "https://cloc.org/cloc-core-12/",
+      "title": "CLOC Core 12",
+      "publisher": "Corporate Legal Operations Consortium",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-28",
+      "scope": "Core 12 functional areas",
+      "method": "Opened and read the live page on 2026-12-28 (Claude fact-check).",
+      "limitations": "Guidance, not a statement of every legal duty; check current version before release.",
+      "verified": true
+    },
+    {
+      "url": "https://cloc.org/cloc-core-12/information-governance/",
+      "title": "CLOC Core 12: Information Governance",
+      "publisher": "Corporate Legal Operations Consortium",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-28",
+      "scope": "Information governance description",
+      "method": "Opened and read the live page on 2026-12-28 (Claude fact-check).",
+      "limitations": "Guidance, not a statement of every legal duty; check current version before release.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Compliance Obligations Register: A 2027 Template for In-House Teams",
+    "seo_title": "Compliance Obligations Register: 2027 Template and Controls",
+    "meta_description": "Build a compliance obligations register for 2027: fields, applicability checks, control tests, owners, evidence, and a worked example for in-house teams.",
+    "slug": "/legal-business/compliance-obligations-register/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
