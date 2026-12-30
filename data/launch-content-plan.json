@@ -763,7 +763,7 @@
     "intent_rationale": "Commercial Investigation is an editorial classification for \"Everlaw eDiscovery for Collaborative Document Review\". Reader is evaluating a product, provider or purchase requirement. A prior or newly returned volume estimate exists; it does not establish rankability.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/legal-tech/everlaw-ediscovery-document-review/",
-    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/ai-in-law-firms-statistics/; /legal-tech/relativity-ediscovery-hosting/; /legal-tech/harvey-legal-ai-pilot/; /legal-tech/lexisnexis-legal-ai-source-checking/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/ai-in-law-firms-statistics/; /legal-tech/relativity-ediscovery-hosting/; /legal-tech/harvey-legal-ai-pilot/; /legal-tech/lexisnexis-legal-ai-source-checking/; /legal-tech/legal-hold-software/",
     "seo_title": null,
     "meta_description": null,
     "launch_silo": "eDiscovery & Legal AI",
@@ -776,7 +776,8 @@
       "/legal-tech/ai-in-law-firms-statistics/",
       "/legal-tech/relativity-ediscovery-hosting/",
       "/legal-tech/harvey-legal-ai-pilot/",
-      "/legal-tech/lexisnexis-legal-ai-source-checking/"
+      "/legal-tech/lexisnexis-legal-ai-source-checking/",
+      "/legal-tech/legal-hold-software/"
     ]
   },
   {
@@ -2462,7 +2463,7 @@
     "intent_rationale": "Ubersuggest marks ediscovery software as navigational.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-04.",
     "url_slug": "/legal-tech/best-ediscovery-software/",
-    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-legal-calendaring-software/; /law-firms/finding-an-expert-witness/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-legal-calendaring-software/; /law-firms/finding-an-expert-witness/; /legal-tech/legal-hold-software/",
     "seo_title": "10 Best eDiscovery Software Platforms for 2026",
     "meta_description": "Compare ten ediscovery software platforms by processing, review, AI, deployment, pricing model, and fit for small firms and enterprise legal teams.",
     "launch_silo": "Legal Technology Adoption",
@@ -2473,7 +2474,8 @@
     "internal_link_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/best-legal-calendaring-software/",
-      "/law-firms/finding-an-expert-witness/"
+      "/law-firms/finding-an-expert-witness/",
+      "/legal-tech/legal-hold-software/"
     ]
   },
   {
@@ -4938,6 +4940,48 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/law-school-acceptance-rates/",
       "/legal/lawyer-vs-attorney/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Legal Hold Software: How It Works and What to Test Before You Buy",
+    "primary_keyword": "legal hold software",
+    "secondary_keywords": "legal hold notice; litigation hold software; Rule 37(e) preservation; Microsoft Purview legal hold",
+    "cluster": "Legal Tech",
+    "intent": "Navigational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 4 (rewritten 2026-12-28). Ubersuggest 2026-12-28: legal hold software 170 U.S. monthly volume, SD 31, CPC 220.",
+    "data_source_plan": "Rewritten by Claude from a template draft; FRCP 37(e) and 2015 committee note (Cornell LII) and Microsoft Purview hold and custodian communications docs checked live 2026-12-28. No vendor tested.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Navigational",
+    "intent_rationale": "Legal and IT teams want to know what legal hold software does and how to evaluate it.",
+    "no_data_publish_decision": "Publish: owner approved 2026-11-04.",
+    "url_slug": "/legal-tech/legal-hold-software/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-ediscovery-software/; /legal-tech/everlaw-ediscovery-document-review/",
+    "seo_title": "Legal Hold Software: How It Works and What to Test (2027)",
+    "meta_description": "Legal hold software for 2027: what it automates, what Rule 37(e) expects, how Microsoft Purview holds work, and a test plan to run before you buy.",
+    "launch_silo": "Legal Technology Adoption",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "136",
+    "internal_link_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/everlaw-ediscovery-document-review/"
     ]
   }
 ]
