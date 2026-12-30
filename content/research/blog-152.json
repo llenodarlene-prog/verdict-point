@@ -1,0 +1,269 @@
+{
+  "tracker_id": "Blog:152",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 22) rewritten by Claude; Citi Hildebrandt 2027 press release, Harris Beach Murtha September 1, 2026 announcement and Washington RPC 1.7 and 1.10 PDFs checked live.",
+  "research_brief": {
+    "purpose": "Explain law firm merger drivers, conflict rules, integration and partner economics.",
+    "audience": "US law firm leaders",
+    "publication_year": "2027",
+    "data_period": "Citi advisory December 2026; HBM announcement September 2026; rules as of 2026-12-29",
+    "scope_limitations": "Survey figures describe Citi respondents; HBM statements are the firm's own; Washington rules as example; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm mergers",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-29",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-29"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law firm mergers",
+        "type": "short-tail",
+        "volume": 260,
+        "difficulty": 23,
+        "cpc": 9.895,
+        "intent": "Informational",
+        "ranking_url": "https://www.citigroup.com/global/news/press-release/2026/citi-hildebrandt-report-examines-ai-acceleration-reveals-law-firm-challenges-opportunities",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm mergers and acquisitions",
+        "type": "long-tail",
+        "volume": 260,
+        "difficulty": 35,
+        "cpc": 0.46,
+        "intent": "Informational",
+        "ranking_url": "https://www.citigroup.com/global/news/press-release/2026/citi-hildebrandt-report-examines-ai-acceleration-reveals-law-firm-challenges-opportunities",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "recent law firm mergers",
+        "type": "commercial",
+        "volume": 30,
+        "difficulty": 33,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.citigroup.com/global/news/press-release/2026/citi-hildebrandt-report-examines-ai-acceleration-reveals-law-firm-challenges-opportunities",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm mergers reasons",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.citigroup.com/global/news/press-release/2026/citi-hildebrandt-report-examines-ai-acceleration-reveals-law-firm-challenges-opportunities",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how long do law firm mergers take",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.citigroup.com/global/news/press-release/2026/citi-hildebrandt-report-examines-ai-acceleration-reveals-law-firm-challenges-opportunities",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.citigroup.com/global/news/press-release/2026/citi-hildebrandt-report-examines-ai-acceleration-reveals-law-firm-challenges-opportunities",
+      "title": "Citi Hildebrandt Report Examines the Acceleration of AI",
+      "publisher": "Citi",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-10",
+      "accessed_at": "2026-12-29",
+      "scope": "Consolidation expected; 88% plan lateral acquisitions; 59% lateral success rate",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Survey population, firm's own statements, or one state's rules."
+    },
+    {
+      "url": "https://www.harrisbeachmurtha.com/news/harris-beach-murtha-completes-successful-combination-with-peabody-arnold/",
+      "title": "Harris Beach Murtha Completes Successful Combination with Peabody & Arnold",
+      "publisher": "Harris Beach Murtha",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-09-01",
+      "accessed_at": "2026-12-29",
+      "scope": "Nearly 40 attorneys and 25 professionals; June 29 announcement; IT, HR, admin integration; 300+ attorneys, 19 offices, five states",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Survey population, firm's own statements, or one state's rules."
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_10_00.pdf",
+      "title": "RPC 1.10",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-29",
+      "accessed_at": "2026-12-29",
+      "scope": "Imputation of conflicts",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Survey population, firm's own statements, or one state's rules."
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_07_00.pdf",
+      "title": "RPC 1.7",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-29",
+      "accessed_at": "2026-12-29",
+      "scope": "Concurrent conflicts and informed consent",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Survey population, firm's own statements, or one state's rules."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Law Firm Mergers: Integration Costs, Conflicts and Client Risk in 2027",
+    "seo_title": "Law Firm Mergers: 2027 Integration, Conflicts, Client Risk",
+    "meta_description": "Law firm mergers for 2027: why firms combine, the conflict rules that can block a deal, an integration checklist, partner economics, and what to measure.",
+    "slug": "/law-firms/law-firm-mergers/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-succession-planning/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
