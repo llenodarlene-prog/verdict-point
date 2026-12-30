@@ -1713,7 +1713,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks contract lifecycle management as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-20.",
     "url_slug": "/legal-business/contract-lifecycle-management/",
-    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/document-management-software-law-firms/; /legal-business/general-counsel/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/document-management-software-law-firms/; /legal-business/general-counsel/; /legal/mediation-vs-arbitration/",
     "seo_title": "Contract Lifecycle Management: Stages, Owners, and Renewals",
     "meta_description": "Contract lifecycle management from request to renewal: stages, ownership after signature, notice deadlines, and how to judge CLM software against real work.",
     "launch_silo": "Legal Technology Adoption",
@@ -1724,7 +1724,8 @@
     "internal_link_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/document-management-software-law-firms/",
-      "/legal-business/general-counsel/"
+      "/legal-business/general-counsel/",
+      "/legal/mediation-vs-arbitration/"
     ]
   },
   {
@@ -1840,7 +1841,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks types of lawyers as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal/types-of-lawyers/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/mediation-vs-arbitration/",
     "seo_title": "Types of Lawyers: 15 Practice Areas and What They Do",
     "meta_description": "Fifteen types of lawyers by practice area, from corporate and litigation to immigration and tax, plus how employment settings and workforce data fit in.",
     "launch_silo": "Legal Careers & Compensation",
@@ -1855,7 +1856,8 @@
       "/legal/us-divorce-statistics/",
       "/legal/patent-litigation-statistics/",
       "/legal/lawyer-job-outlook/",
-      "/legal/lawyer-burnout/"
+      "/legal/lawyer-burnout/",
+      "/legal/mediation-vs-arbitration/"
     ]
   },
   {
@@ -6041,6 +6043,49 @@
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/retainer-fee/",
       "/law-firms/alternative-fee-arrangements/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Mediation vs Arbitration: Cost, Process and Enforceability",
+    "primary_keyword": "mediation vs arbitration",
+    "secondary_keywords": "mediation vs arbitration vs litigation; divorce mediation vs arbitration; binding arbitration; arbitration award vacate",
+    "cluster": "Legal",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Approved second-slot topic (VP-B05) 2026-12-30. Ubersuggest 2026-12-30: mediation vs arbitration 5,400 U.S. monthly volume, SD 10. No overlapping page.",
+    "data_source_plan": "9 U.S.C. 2, 9, 10, 12; FRE 408; 28 U.S.C. 652; Wex mediation (Cornell LII) read live 2026-12-30. FINRA overview blocked and not used.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Readers deciding between dispute processes or drafting a clause want who decides, enforceability, cost drivers and appeal limits.",
+    "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
+    "url_slug": "/legal/mediation-vs-arbitration/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/types-of-lawyers/; /legal-business/contract-lifecycle-management/; /legal/us-divorce-statistics/",
+    "seo_title": "Mediation vs Arbitration: Cost, Process and Enforceability",
+    "meta_description": "Mediation vs arbitration explained: who decides, when awards bind under the FAA, the narrow grounds to vacate, confidentiality, cost and tiered clauses.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "161",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/types-of-lawyers/",
+      "/legal-business/contract-lifecycle-management/",
+      "/legal/us-divorce-statistics/"
     ]
   }
 ]
