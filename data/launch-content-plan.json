@@ -1107,7 +1107,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Mapping the Law Firm Intake Process\". Reader needs an explanation of the named business, process or behavior. A prior or newly returned volume estimate exists; it does not establish rankability.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/law-firms/law-firm-intake-process/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-client-acquisition-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-client-acquisition-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/legal-project-management/",
     "seo_title": "Law Firm Intake: Map Every Inquiry-to-Engagement Step",
     "meta_description": "Map law firm intake from first contact to engagement with clear ownership, minimum necessary information, conflict-review checkpoints, and useful reporting.",
     "launch_silo": "Client Acquisition & Economics",
@@ -1118,7 +1118,8 @@
     "internal_link_targets": [
       "/law-firms/law-firm-client-acquisition-statistics/",
       "/legal-tech/clio-legal-software-total-cost/",
-      "/legal-tech/mycase-legal-software/"
+      "/legal-tech/mycase-legal-software/",
+      "/law-firms/legal-project-management/"
     ]
   },
   {
@@ -2050,7 +2051,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks legal practice management software as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal-tech/legal-practice-management-software/",
-    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/legal-research-software/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/legal-research-software/; /law-firms/legal-project-management/",
     "seo_title": "Legal Practice Management Software: 7 Small-Firm Options",
     "meta_description": "Legal practice management software for small firms: seven platforms, public prices checked October 2026, total cost math, workflow tests, and exit terms.",
     "launch_silo": "Practice Management Software",
@@ -2061,7 +2062,8 @@
     "internal_link_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/clio-legal-software-total-cost/",
-      "/legal-tech/legal-research-software/"
+      "/legal-tech/legal-research-software/",
+      "/law-firms/legal-project-management/"
     ]
   },
   {
@@ -5381,6 +5383,48 @@
       "/law-firms/law-firm-billing-statistics/",
       "/law-firms/retainer-fee/",
       "/law-firms/legal-billing-chart/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Legal Project Management: Matter Budgets, Roles and Milestones",
+    "primary_keyword": "legal project management",
+    "secondary_keywords": "what is legal project management; legal project management software; legal project manager; matter charter",
+    "cluster": "Law Firms",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 14 (rewritten 2026-12-28). Ubersuggest 2026-12-28: legal project management 140 U.S. monthly volume, SD 35, CPC 21.04.",
+    "data_source_plan": "Template draft rewritten by Claude; Thomson Reuters Institute LPM article (December 20, 2024), CLOC Core 12 and Washington RPC 1.5(b) checked live 2026-12-28. Worked example hypothetical.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Lawyers and firm managers want a practical method for planning and budgeting matters.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/law-firms/legal-project-management/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /legal-tech/legal-practice-management-software/",
+    "seo_title": "Legal Project Management: Matter Budgets, Roles, Milestones",
+    "meta_description": "Legal project management for 2027: build a matter charter, set milestones and owners, budget by phase, control scope changes, and report against the plan.",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "146",
+    "internal_link_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/legal-tech/legal-practice-management-software/"
     ]
   }
 ]

@@ -7924,5 +7924,45 @@
     "rights_status": "approved",
     "rights_source": "Original Verdict Point chart supplied by the site owner (visual evidence pack, 2026-12-28); hypothetical figures",
     "alt_guidance": "Table comparing a fixed fee, capped hourly fee and hybrid fee at 90 and 150 hours of work"
+  },
+  {
+    "path": "/assets/images/posts/legal-project-management/featured-legal-project-management-1600.jpg",
+    "title": "Blog 146 image",
+    "use": "Blog 146 image",
+    "width": 1600,
+    "height": 900,
+    "rights_status": "approved",
+    "rights_source": "AI-generated editorial illustration supplied by the site owner (owner upload, 2026-12-28); not a real product or data",
+    "alt_guidance": "Clipboard checklist, scales of justice shield, calendar and law books beside a workflow strip of document, search, check and database icons"
+  },
+  {
+    "path": "/assets/images/posts/legal-project-management/featured-legal-project-management-800.jpg",
+    "title": "Blog 146 image",
+    "use": "Blog 146 image",
+    "width": 800,
+    "height": 450,
+    "rights_status": "approved",
+    "rights_source": "AI-generated editorial illustration supplied by the site owner (owner upload, 2026-12-28); not a real product or data",
+    "alt_guidance": "Clipboard checklist, scales of justice shield, calendar and law books beside a workflow strip of document, search, check and database icons"
+  },
+  {
+    "path": "/assets/images/posts/legal-project-management/discovery-milestones-chart-1600.jpg",
+    "title": "Blog 146 image",
+    "use": "Blog 146 image",
+    "width": 1600,
+    "height": 1000,
+    "rights_status": "approved",
+    "rights_source": "Original Verdict Point process diagram supplied by the site owner (visual evidence pack, 2026-12-28)",
+    "alt_guidance": "Six discovery project milestones from preservation through collection, review, production, dispute handling and change control"
+  },
+  {
+    "path": "/assets/images/posts/legal-project-management/discovery-milestones-chart-800.jpg",
+    "title": "Blog 146 image",
+    "use": "Blog 146 image",
+    "width": 800,
+    "height": 500,
+    "rights_status": "approved",
+    "rights_source": "Original Verdict Point process diagram supplied by the site owner (visual evidence pack, 2026-12-28)",
+    "alt_guidance": "Six discovery project milestones from preservation through collection, review, production, dispute handling and change control"
   }
 ]

@@ -35,4 +35,5 @@ Featured images: all 31 owner images (AI-generated illustrations, 1600x900) save
 - Day 11 → blog 143 /legal-marketing/attorney-advertising-rules/ (PR #249, draft, stacked). Florida Bar PDF and FTC now bot-blocked; WA RPC PDFs used.
 - Day 12 → blog 144 /law-firms/litigation-funding/ (PR #250, draft, stacked). W.D. La. SO 1.75 text has no signing date; D. Del. PDF is scanned.
 - Day 13 → blog 145 /law-firms/alternative-fee-arrangements/ (PR #251, draft, stacked).
-- All sixteen still need competitor audits + claims/fact_check/qa before draft:false.
+- Day 14 → blog 146 /law-firms/legal-project-management/ (PR #252, draft, stacked).
+- All seventeen still need competitor audits + claims/fact_check/qa before draft:false.
