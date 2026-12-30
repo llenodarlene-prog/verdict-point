@@ -11,7 +11,7 @@ primary_keyword: law firm profitability statistics
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Hub
-approved_internal_links: /law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-succession-planning/; /legal-business/outside-counsel-guidelines/; /legal-business/legal-industry-trends/
+approved_internal_links: /law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-succession-planning/; /legal-business/outside-counsel-guidelines/; /legal-business/legal-industry-trends/; /law-firms/law-firm-business-plan/
 research_record: content/research/article-10.json
 image: /assets/images/posts/law-firm-profitability-statistics/featured-partners-reviewing-charts-1600.jpg
 image_alt: Four lawyers around a conference table as one points to bar and donut charts on a laptop
@@ -164,7 +164,7 @@ This example does not show a healthy or unhealthy universal margin. A firm must 
 
 ## Test Changes One Driver at a Time
 
-A forecast becomes difficult to interpret when demand, rates, headcount, realization, and costs all change together. Build a base case first. Then test one driver at a time before combining scenarios.
+A forecast becomes difficult to interpret when demand, rates, headcount, realization, and costs all change together. Build a base case first. Then test one driver at a time before combining scenarios. A worked [law firm business plan](/law-firms/law-firm-business-plan/) shows three such scenarios for a small firm.
 
 For example, model a rate increase with the existing realization rate. Next, test lower realization if discounting rises. The difference shows how much of the planned price change may survive billing.
 
