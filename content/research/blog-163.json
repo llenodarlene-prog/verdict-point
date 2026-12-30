@@ -1,0 +1,330 @@
+{
+  "tracker_id": "Blog:163",
+  "status": "scaffolded",
+  "research_question": "How do legal separation and divorce differ, and how should a married person choose between them?",
+  "research_brief": {
+    "purpose": "Compare legal separation and divorce on outcomes, procedure, taxes and fit, using California as a worked state example.",
+    "audience": "US adults considering separation or divorce",
+    "publication_year": "2027",
+    "data_period": "Court guidance and IRS rules as read 2026-12-30; CDC provisional 2023 divorce data",
+    "scope_limitations": "State law varies; California used as example; not legal or tax advice; benefit plan rules vary."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "legal separation vs divorce",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "legal separation vs divorce",
+        "type": "short-tail",
+        "volume": 4400,
+        "difficulty": 12,
+        "cpc": 3.14,
+        "intent": "Informational",
+        "ranking_url": "https://selfhelp.courts.ca.gov/legal-separation",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "california legal separation vs divorce",
+        "type": "long-tail",
+        "volume": 590,
+        "difficulty": 14,
+        "cpc": 3.21,
+        "intent": "Informational",
+        "ranking_url": "https://selfhelp.courts.ca.gov/legal-separation",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is legal separation vs divorce",
+        "type": "question",
+        "volume": 320,
+        "difficulty": 20,
+        "cpc": 0.68,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/wex/legal_separation",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "cost of legal separation vs divorce",
+        "type": "commercial",
+        "volume": 170,
+        "difficulty": 16,
+        "cpc": 7.02,
+        "intent": "Informational",
+        "ranking_url": "https://selfhelp.courts.ca.gov/divorce",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "benefits legal separation vs divorce",
+        "type": "problem",
+        "volume": 110,
+        "difficulty": 22,
+        "cpc": 0.95,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/wex/legal_separation",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://selfhelp.courts.ca.gov/legal-separation",
+      "title": "Legal separation",
+      "publisher": "Judicial Council of California",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Stay married; no remarriage; residency 6 months/3 months vs none; no 6-month wait; amend to divorce",
+      "limitations": "California only; page undated, accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://selfhelp.courts.ca.gov/divorce",
+      "title": "Divorce",
+      "publisher": "Judicial Council of California",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Four steps; at least 6 months; legal separation same steps",
+      "limitations": "California only; page undated",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.ca.gov/1241.htm",
+      "title": "Summary dissolution",
+      "publisher": "Judicial Council of California",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Eligibility: under 5 years, no minor children, no real property, property under $57,000",
+      "limitations": "California only; page undated",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/publications/p501",
+      "title": "Publication 501, Dependents, Standard Deduction, and Filing Information",
+      "publisher": "Internal Revenue Service",
+      "year": "2026",
+      "published_at": "2026-04-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Considered unmarried under divorce or separate maintenance decree; head of household tests",
+      "limitations": "For 2025 returns; page last reviewed 2026-04-30",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/wex/legal_separation",
+      "title": "Wex: legal separation",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2023",
+      "published_at": "2023-07-01",
+      "accessed_at": "2026-12-30",
+      "scope": "Definition; spousal rights retained; religious and insurance reasons",
+      "limitations": "Encyclopedia entry reviewed July 2023",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/wex/divorce",
+      "title": "Wex: divorce",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2022",
+      "published_at": "2022-09-01",
+      "accessed_at": "2026-12-30",
+      "scope": "Absolute vs limited divorce; conversion divorce; property division factors; alimony types",
+      "limitations": "Encyclopedia entry reviewed September 2022",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/wex/no-fault_divorce",
+      "title": "Wex: no-fault divorce",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2020",
+      "published_at": "2020-09-01",
+      "accessed_at": "2026-12-30",
+      "scope": "All states recognize no-fault divorce; terminology",
+      "limitations": "Encyclopedia entry reviewed September 2020",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.cdc.gov/nchs/fastats/marriage-divorce.htm",
+      "title": "FastStats: Marriage and divorce",
+      "publisher": "CDC National Center for Health Statistics",
+      "year": "2023",
+      "published_at": "2023-12-31",
+      "accessed_at": "2026-12-30",
+      "scope": "672,502 divorces; 2.4 per 1,000; 45 states and DC",
+      "limitations": "Provisional 2023 data; page undated",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Legal Separation vs Divorce: Key Differences and How to Choose",
+    "seo_title": "Legal Separation vs Divorce: Key Differences",
+    "meta_description": "Legal separation vs divorce explained: remarriage, property, support, residency, waiting periods and taxes, with California as the example.",
+    "slug": "/legal/legal-separation-vs-divorce/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "california legal separation vs divorce",
+      "what is legal separation vs divorce",
+      "cost of legal separation vs divorce",
+      "benefits legal separation vs divorce"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/us-divorce-statistics/",
+      "/legal/types-of-lawyers/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

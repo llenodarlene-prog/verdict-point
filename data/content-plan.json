@@ -4501,7 +4501,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks types of lawyers as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal/types-of-lawyers/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/mediation-vs-arbitration/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/legal-separation-vs-divorce/; /legal/mediation-vs-arbitration/",
     "seo_title": "Types of Lawyers: 15 Practice Areas and What They Do",
     "meta_description": "Fifteen types of lawyers by practice area, from corporate and litigation to immigration and tax, plus how employment settings and workforce data fit in.",
     "launch_silo": "Legal Careers & Compensation",
@@ -4517,6 +4517,7 @@
       "/legal/patent-litigation-statistics/",
       "/legal/lawyer-job-outlook/",
       "/legal/lawyer-burnout/",
+      "/legal/legal-separation-vs-divorce/",
       "/legal/mediation-vs-arbitration/"
     ]
   },
@@ -5744,7 +5745,7 @@
     "intent_rationale": "Statistics query; readers want sourced figures for divorce statistics.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-10.",
     "url_slug": "/legal/us-divorce-statistics/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/medical-malpractice-statistics/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/medical-malpractice-statistics/; /legal/legal-separation-vs-divorce/",
     "seo_title": "US Divorce Statistics: 2024 CDC Rates and Trends",
     "meta_description": "Divorce statistics from the CDC: 662,950 divorces and a 2.3 rate per 1,000 people in 2024. See the 25-year trend, which states are missing, and the 50% myth.",
     "launch_silo": "Legal Industry & Economics",
@@ -5755,7 +5756,8 @@
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/law-school-acceptance-rates/",
-      "/legal/medical-malpractice-statistics/"
+      "/legal/medical-malpractice-statistics/",
+      "/legal/legal-separation-vs-divorce/"
     ]
   },
   {
@@ -8790,6 +8792,48 @@
       "/legal-business/best-llc-formation-services/",
       "/legal-business/texas-llc-formation-services/",
       "/legal-business/wyoming-llc-formation-services/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Legal Separation vs Divorce: Key Differences and How to Choose",
+    "primary_keyword": "legal separation vs divorce",
+    "secondary_keywords": "california legal separation vs divorce; what is legal separation vs divorce; cost of legal separation vs divorce; benefits legal separation vs divorce",
+    "cluster": "Legal",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "High",
+    "linkable": "High",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Approved second-slot topic 2026-12-30. Ubersuggest 2026-12-30: legal separation vs divorce 4,400 U.S. monthly volume, SD 12. Distinct from divorce statistics page (data intent).",
+    "data_source_plan": "California Courts self-help (legal separation, divorce, summary dissolution), IRS Publication 501, Cornell Wex (legal separation, divorce, no-fault divorce), CDC FastStats, read live 2026-12-30. California Family Code on leginfo blocked by a bot check and not used.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Married people weighing separation or divorce want the practical differences, state procedure, taxes and how to choose.",
+    "no_data_publish_decision": "Publish: owner approved 2026-11-10.",
+    "url_slug": "/legal/legal-separation-vs-divorce/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/us-divorce-statistics/; /legal/types-of-lawyers/",
+    "seo_title": "Legal Separation vs Divorce: Key Differences",
+    "meta_description": "Legal separation vs divorce explained: remarriage, property, support, residency, waiting periods and taxes, with California as the example.",
+    "launch_silo": "Legal Industry & Economics",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "163",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/us-divorce-statistics/",
+      "/legal/types-of-lawyers/"
     ]
   }
 ]

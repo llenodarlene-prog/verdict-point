@@ -1906,6 +1906,7 @@
       "/legal/patent-litigation-statistics/",
       "/legal/lawyer-job-outlook/",
       "/legal/lawyer-burnout/",
+      "/legal/legal-separation-vs-divorce/",
       "/legal/mediation-vs-arbitration/"
     ],
     "natural_anchor_concepts": [
@@ -1927,6 +1928,10 @@
       },
       {
         "target": "/legal/lawyer-burnout/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/legal-separation-vs-divorce/",
         "concept": "descriptive phrase placed in the draft"
       },
       {
@@ -2981,7 +2986,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/law-school-acceptance-rates/",
-      "/legal/medical-malpractice-statistics/"
+      "/legal/medical-malpractice-statistics/",
+      "/legal/legal-separation-vs-divorce/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2995,6 +3001,10 @@
       {
         "target": "/legal/medical-malpractice-statistics/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal/legal-separation-vs-divorce/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -5829,5 +5839,43 @@
     "placement_guidance": "Owner-approved additions (2026-11-08): links as placed in the edited draft.",
     "qa_status": "Added by owner approval 2026-11-08",
     "content_number": "162"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Separation vs Divorce: Key Differences and How to Choose",
+    "url_slug": "/legal/legal-separation-vs-divorce/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Industry & Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 7,
+    "publish_order": 71,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/us-divorce-statistics/",
+      "/legal/types-of-lawyers/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/us-divorce-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/us-divorce-statistics/",
+      "/legal/types-of-lawyers/"
+    ],
+    "placement_guidance": "Owner-approved statistics batch (2026-11-10): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-10",
+    "content_number": "163"
   }
 ]
