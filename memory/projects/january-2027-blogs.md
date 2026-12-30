@@ -31,4 +31,5 @@ Featured images: all 31 owner images (AI-generated illustrations, 1600x900) save
 - Day 7 → blog 139 /legal-business/legal-operations/ (PR #245, draft, stacked). Template draft; rewritten from CLOC pages.
 - Day 8 → blog 140 /legal/lawyer-job-outlook/ (PR #246, draft, stacked). BLS www blocks bots; data.bls.gov projections table works.
 - Day 9 → blog 141 /law-firms/law-firm-partnership-agreement/ (PR #247, draft, stacked). WA court rule PDFs work when ABA is blocked.
-- All twelve still need competitor audits + claims/fact_check/qa before draft:false.
+- Day 10 → blog 142 /legal-tech/ip-docketing-software/ (PR #248, draft, stacked). USPTO MPEP pages load fine.
+- All thirteen still need competitor audits + claims/fact_check/qa before draft:false.

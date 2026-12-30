@@ -5806,7 +5806,7 @@
     "intent_rationale": "Statistics query; readers want sourced figures for patent litigation statistics.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-10.",
     "url_slug": "/legal/patent-litigation-statistics/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/medical-malpractice-statistics/; /legal/law-school-acceptance-rates/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/medical-malpractice-statistics/; /legal/law-school-acceptance-rates/; /legal-tech/ip-docketing-software/",
     "seo_title": "Patent Litigation Statistics: 2025 Courts and PTAB",
     "meta_description": "Patent litigation statistics: 4,075 federal patent cases in 2025, up 23%, and PTAB institution falling from 68% to 41%. See the data, periods, and limits.",
     "launch_silo": "Legal Industry & Economics",
@@ -5817,7 +5817,8 @@
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/medical-malpractice-statistics/",
-      "/legal/law-school-acceptance-rates/"
+      "/legal/law-school-acceptance-rates/",
+      "/legal-tech/ip-docketing-software/"
     ]
   },
   {
@@ -6666,7 +6667,7 @@
     "intent_rationale": "Ubersuggest marks legal docketing software as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-26.",
     "url_slug": "/legal-tech/legal-docketing-software/",
-    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-legal-calendaring-software/; /legal-tech/legal-practice-management-software/; /law-firms/finding-an-expert-witness/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-legal-calendaring-software/; /legal-tech/legal-practice-management-software/; /law-firms/finding-an-expert-witness/; /legal-tech/ip-docketing-software/",
     "seo_title": "\"Legal Docketing Software: Court Rules Deadline Tools\"",
     "meta_description": "How legal docketing software calculates court deadlines, comparing LawToolBox and CalendarRules on rule coverage, calendar sync, updates, and pricing.",
     "launch_silo": "Legal Technology Adoption",
@@ -6678,7 +6679,8 @@
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/best-legal-calendaring-software/",
       "/legal-tech/legal-practice-management-software/",
-      "/law-firms/finding-an-expert-witness/"
+      "/law-firms/finding-an-expert-witness/",
+      "/legal-tech/ip-docketing-software/"
     ]
   },
   {
@@ -7864,6 +7866,48 @@
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-compensation-models/",
       "/law-firms/law-firm-succession-planning/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "IP Docketing Software: Patent and Trademark Deadline Controls That Hold Up",
+    "primary_keyword": "ip docketing software",
+    "secondary_keywords": "patent docketing software; best patent docketing software; patent maintenance fee deadlines; trademark maintenance deadlines",
+    "cluster": "Legal Tech",
+    "intent": "Navigational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 10 (rewritten 2026-12-28). Ubersuggest 2026-12-28: ip docketing software 70 U.S. monthly volume, SD 36; patent docketing software 90, SD 30. Distinct from /legal-tech/legal-docketing-software/ (court deadlines).",
+    "data_source_plan": "Template draft rewritten by Claude; USPTO MPEP 2506 and two USPTO trademark maintenance pages checked live 2026-12-28. No vendor tested.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Navigational",
+    "intent_rationale": "IP practices want to know what deadlines software must handle and how to evaluate it.",
+    "no_data_publish_decision": "Publish: owner approved 2026-11-04.",
+    "url_slug": "/legal-tech/ip-docketing-software/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/legal-docketing-software/; /legal-tech/best-legal-calendaring-software/",
+    "seo_title": "IP Docketing Software: Patent and Trademark Deadline Guide",
+    "meta_description": "IP docketing software guide for 2027: USPTO patent fee windows and grace periods, trademark Section 8, 9 and 15 dates, and a test plan for buyers.",
+    "launch_silo": "Legal Technology Adoption",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "142",
+    "internal_link_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/legal-docketing-software/",
+      "/legal-tech/best-legal-calendaring-software/"
     ]
   }
 ]
