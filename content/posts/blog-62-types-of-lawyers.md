@@ -11,7 +11,7 @@ primary_keyword: types of lawyers
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/legal-separation-vs-divorce/
 research_record: content/research/blog-62.json
 image: /assets/images/posts/types-of-lawyers/lawyers-from-several-practice-areas-library-meeting-1600.jpg
 image_alt: Group of lawyers reviewing documents together around a table in a law library
@@ -81,7 +81,7 @@ Ask whether the work emphasizes counseling, negotiation, investigation, or litig
 
 ### 5 Family Lawyers
 
-Family lawyers work on legal issues involving family relationships. The ABA Family Law Section covers adoption, [divorce](/legal/us-divorce-statistics/), parentage, and related subjects.
+Family lawyers work on legal issues involving family relationships. The ABA Family Law Section covers adoption, [divorce](/legal/us-divorce-statistics/), parentage, and related subjects. They also advise clients weighing [legal separation or divorce](/legal/legal-separation-vs-divorce/).
 
 Possible assignments include reviewing proposed agreements or preparing material for a family-court proceeding. The relevant jurisdiction and circumstances determine the legal requirements. A general description cannot establish an outcome for an individual family.
 
