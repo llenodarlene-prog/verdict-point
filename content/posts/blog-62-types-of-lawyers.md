@@ -11,7 +11,7 @@ primary_keyword: types of lawyers
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/legal-separation-vs-divorce/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/legal-separation-vs-divorce/; /legal/mediation-vs-arbitration/
 research_record: content/research/blog-62.json
 image: /assets/images/posts/types-of-lawyers/lawyers-from-several-practice-areas-library-meeting-1600.jpg
 image_alt: Group of lawyers reviewing documents together around a table in a law library
@@ -59,7 +59,7 @@ For career research, ask whether the role emphasizes advisory work, drafting, or
 
 Commercial litigators handle business disputes. The ABA Litigation Section includes business and commercial cases within its civil-litigation subjects.
 
-An illustrative assignment could involve assessing a contract dispute and preparing the record for a hearing. The work may include research, factual analysis, and written arguments. Settlement discussions and procedural preparation can also form part of a dispute assignment.
+An illustrative assignment could involve assessing a contract dispute and preparing the record for a hearing. The work may include research, factual analysis, and written arguments. Settlement discussions and procedural preparation can also form part of a dispute assignment. Some disputes go to [mediation vs arbitration](/legal/mediation-vs-arbitration/) instead of court.
 
 Do not treat litigation as a promise of constant courtroom appearances. Ask which stage the employer handles and what junior lawyers prepare. A trial role and a document-heavy discovery role can sit within the same field.
 

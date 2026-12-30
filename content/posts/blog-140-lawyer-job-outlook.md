@@ -32,7 +32,7 @@ This guide explains what those numbers mean for someone entering or moving withi
 
 - **Lawyer jobs are projected to grow 4.7%.** BLS projects 863,700 jobs in 2025 and 904,300 in 2035.
 - **About 28,700 openings a year.** Openings include replacement needs, so they far exceed net new jobs. Workload also shapes careers, as the 2026 study on [lawyer burnout](/legal/lawyer-burnout/) shows.
-- **The median wage was $159,670 in 2025.** That is the BLS median annual wage for lawyers.
+- **The median wage was $159,670 in 2025.** That is the BLS median annual wage for lawyers, as reported on [O*NET's lawyer profile](https://www.onetonline.org/link/summary/23-1011.00).
 - **Paralegal jobs are projected to stay flat.** BLS projects a 0.3% decline, but about 40,800 openings a year.
 - **Judges and judicial law clerks grow more slowly.** Both are projected to grow 2.8%.
 - **National projections hide local differences.** City, practice area and employer type matter more for any one job search.

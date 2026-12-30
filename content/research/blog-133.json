@@ -139,11 +139,11 @@
   ],
   "statistics": [
     {
-      "claim": "The 2027 Citi Hildebrandt Client Advisory, published December 10, 2026, expects growth in M&A and transactional work, private capital, litigation, projects and infrastructure, cybersecurity and AI-related work, and bankruptcy and restructuring. That is a forward-looking assessment, not evidence that these practices have already grown in 2027. Its real value is as a set of planning assumptions...",
-      "source_url": "https://www.citiglobalwealth.com/atwork/insights/citi-hildebrandt-client-advisory",
+      "claim": "The legal market has not entered 2027 from a standing start. The 2026 Report on the State of the US Legal Market described unusually strong 2025 performance. Thomson Reuters reported 13% average law-firm profit growth and 7.3% worked-rate growth for the market covered by its analysis. Those are historical figures from the report's population and period, not the entire profession's 2027...",
+      "source_url": "https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026",
       "data_year": "2026",
       "geography": "United States",
-      "population": "Dec 10, 2026: 2027 growth areas, consolidation",
+      "population": "Jan 7, 2026: 13% profit growth, 7.3% worked-rate growth in 2025",
       "sample": "Not applicable",
       "denominator": "Not applicable",
       "unit": "As stated in the source",
@@ -406,7 +406,7 @@
     "2 of 5 audited pages show no update date.",
     "2 of 5 audited pages carry commercial calls to action."
   ],
-  "value_add": "Cites primary sources in the body text (Citi: 2027 Citi Hildebrandt Client Advisory; Thomson Reuters Institute: 2026 Report on the State of the US Legal Market; Citi: Citi Hildebrandt press release) and adds an owner-supplied original chart, a labeled hypothetical worked example, comparison tables.",
+  "value_add": "Cites primary sources in the body text (Thomson Reuters Institute: 2026 Report on the State of the US Legal Market; Citi: Citi Hildebrandt press release; Thomson Reuters Institute: LFFI Q3 analysis) and adds an owner-supplied original chart, a labeled hypothetical worked example, comparison tables.",
   "plan": {
     "reader_title": "Legal Industry Trends: The 2027 Outlook for Demand, AI and Margins",
     "seo_title": "Legal Industry Trends: 2027 Outlook on Demand, AI and Costs",
@@ -430,7 +430,6 @@
       "Frequently Asked Questions"
     ],
     "evidence_map": [
-      "The 2027 Citi Hildebrandt Client Advisory, published December 10, 2026, expects growth in M&A and transactional work, private capital, litig -> https://www.citiglobalwealth.com/atwork/insights/citi-hildebrandt-client-advisory",
       "The legal market has not entered 2027 from a standing start. The 2026 Report on the State of the US Legal Market described unusually strong  -> https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026",
       "Citi reported that dedicated AI spending rose from 0.11% of firm revenue in 2024 to 0.25% in 2025 (about $5.6 million per firm) for the firm -> https://www.citigroup.com/global/news/press-release/2026/citi-hildebrandt-report-examines-ai-acceleration-reveals-law-firm-challenges-opportunities",
       "The Citi advisory expects activity in transactional work, private capital, litigation, infrastructure, AI and cybersecurity. The Thomson Reu -> https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom"
@@ -445,7 +444,6 @@
       "/legal-tech/legal-technology-statistics/"
     ],
     "external_link_opportunities": [
-      "https://www.citiglobalwealth.com/atwork/insights/citi-hildebrandt-client-advisory",
       "https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026",
       "https://www.citigroup.com/global/news/press-release/2026/citi-hildebrandt-report-examines-ai-acceleration-reveals-law-firm-challenges-opportunities",
       "https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom"
@@ -462,11 +460,6 @@
     ]
   },
   "claims": [
-    {
-      "statement": "The 2027 Citi Hildebrandt Client Advisory, published December 10, 2026, expects growth in M&A and transactional work, private capital, litigation, projects and infrastructure, cybersecurity and AI-related work, and bankruptcy and restructuring. That is a forward-looking assessment, not evidence that these practices have already grown in 2027. Its real value is as a set of planning assumptions...",
-      "source_url": "https://www.citiglobalwealth.com/atwork/insights/citi-hildebrandt-client-advisory",
-      "verified": true
-    },
     {
       "statement": "The legal market has not entered 2027 from a standing start. The 2026 Report on the State of the US Legal Market described unusually strong 2025 performance. Thomson Reuters reported 13% average law-firm profit growth and 7.3% worked-rate growth for the market covered by its analysis. Those are historical figures from the report's population and period, not the entire profession's 2027...",
       "source_url": "https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026",
