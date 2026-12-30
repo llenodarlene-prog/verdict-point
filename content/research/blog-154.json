@@ -1,0 +1,321 @@
+{
+  "tracker_id": "Blog:154",
+  "status": "scaffolded",
+  "research_question": "What do law clerks earn, and how do grade, locality and appointment type change federal law clerk pay?",
+  "research_brief": {
+    "purpose": "Explain federal law clerk pay by JSP grade and locality, benefits by appointment type, and how the national median differs.",
+    "audience": "US law students, graduates and clerkship applicants",
+    "publication_year": "2027",
+    "data_period": "JSP tables effective January 12, 2026; O*NET wages 2025; OSCAR page as of 2026-12-29",
+    "scope_limitations": "Federal chambers clerks only for pay tables; three of many locality tables shown; 2027 tables not used; no state or firm averages; not financial advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law clerk salary",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-29",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-29"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law clerk salary",
+        "type": "short-tail",
+        "volume": 1600,
+        "difficulty": 27,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://oscar.uscourts.gov/qualifications_salary_benefits",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "federal judicial law clerk salary",
+        "type": "long-tail",
+        "volume": 30,
+        "difficulty": 30,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.uscourts.gov/careers/compensation/judiciary-salary-plan-pay-rates",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law clerk salary nyc",
+        "type": "commercial",
+        "volume": 50,
+        "difficulty": 25,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.uscourts.gov/sites/default/files/document/jsp_new_york_2026.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "career law clerk salary",
+        "type": "problem",
+        "volume": 30,
+        "difficulty": 36,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://oscar.uscourts.gov/qualifications_salary_benefits",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is law clerk salary",
+        "type": "question",
+        "volume": 110,
+        "difficulty": 29,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.onetonline.org/link/summary/23-1012.00",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "federal law clerk salary",
+        "type": "long-tail",
+        "volume": 720,
+        "difficulty": 27,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.uscourts.gov/careers/compensation/judiciary-salary-plan-pay-rates",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "judicial law clerk salary",
+        "type": "long-tail",
+        "volume": 720,
+        "difficulty": 23,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.onetonline.org/link/summary/23-1012.00",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://oscar.uscourts.gov/qualifications_salary_benefits",
+      "title": "Qualifications, Salary, and Benefits",
+      "publisher": "OSCAR (U.S. Courts)",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-29",
+      "accessed_at": "2026-12-29",
+      "scope": "JSP starting grades, judge sets grade and step, appointment types and benefits, CL levels for staff attorneys",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Page undated; accessed date recorded as published_at"
+    },
+    {
+      "url": "https://www.uscourts.gov/careers/compensation/judiciary-salary-plan-pay-rates",
+      "title": "Judiciary Salary Plan Pay Rates",
+      "publisher": "U.S. Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-01-12",
+      "accessed_at": "2026-12-29",
+      "scope": "Index of 2026 locality tables",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Tables change annually"
+    },
+    {
+      "url": "https://www.uscourts.gov/sites/default/files/document/jsp_rest_of_the_us_2026.pdf",
+      "title": "JSP Rest of the U.S. 2026",
+      "publisher": "U.S. Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-01-12",
+      "accessed_at": "2026-12-29",
+      "scope": "Grades 11-14 steps 1-10, 17.06% locality",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One locality"
+    },
+    {
+      "url": "https://www.uscourts.gov/sites/default/files/document/jsp_new_york_2026.pdf",
+      "title": "JSP New York 2026",
+      "publisher": "U.S. Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-01-12",
+      "accessed_at": "2026-12-29",
+      "scope": "Grades 11-14, 37.95% locality",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One locality"
+    },
+    {
+      "url": "https://www.uscourts.gov/sites/default/files/document/jsp_washington_2026.pdf",
+      "title": "JSP Washington 2026",
+      "publisher": "U.S. Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-01-12",
+      "accessed_at": "2026-12-29",
+      "scope": "Grades 11-14, 33.94% locality",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One locality"
+    },
+    {
+      "url": "https://www.onetonline.org/link/summary/23-1012.00",
+      "title": "Judicial Law Clerks 23-1012.00",
+      "publisher": "O*NET OnLine",
+      "source_type": "Primary or official page",
+      "year": "2025",
+      "published_at": "2025-12-31",
+      "accessed_at": "2026-12-29",
+      "scope": "2025 median $64,920; 14,000 employed; 1,500 projected openings",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Broad occupation incl. state and local courts; data year recorded as published date"
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Law Clerk Salary for 2027 Planning: Federal Pay Grades, Locality and Benefits",
+    "seo_title": "Law Clerk Salary 2027: Federal JSP Pay, Locality, Benefits",
+    "meta_description": "Law clerk salary explained: 2026 federal JSP pay by grade and city, how judges set starting grades, term vs career benefits, and the $64,920 median.",
+    "slug": "/legal/law-clerk-salary/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "federal law clerk salary",
+      "judicial law clerk salary",
+      "career law clerk salary"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/what-is-a-law-clerk/",
+      "/legal/lawyer-job-outlook/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
