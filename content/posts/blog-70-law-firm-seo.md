@@ -11,7 +11,7 @@ primary_keyword: law firm seo
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Supporting
-approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-seo-practice-area-pages/; /legal-marketing/law-firm-seo-metrics/; /legal-marketing/law-firm-seo-companies/
+approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-seo-practice-area-pages/; /legal-marketing/law-firm-seo-metrics/; /legal-marketing/law-firm-seo-companies/; /legal-marketing/law-firm-website-design/
 research_record: content/research/blog-70.json
 image: /assets/images/posts/law-firm-seo/marketing-strategy-review-law-office-1600.jpg
 image_alt: Lawyer presenting a search and location strategy board to a colleague in a law office
@@ -101,7 +101,7 @@ slow templates and intrusive popups;
 
 incorrect titles, headings, and status codes.
 
-Google says page experience can affect search performance. Its documentation also warns that good page experience alone does not guarantee top rankings.
+Google says page experience can affect search performance. Its documentation also warns that good page experience alone does not guarantee top rankings. Speed and accessibility targets for a rebuild are set out in this guide to [law firm website design](/legal-marketing/law-firm-website-design/).
 
 ### Audit the Google Business Profile
 

@@ -236,7 +236,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Law Firm Website Statistics on Visits and Inquiries\". Reader needs a defined dataset or measurement method. Intent is inferred from the query; no positive volume estimate is available.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/legal-marketing/law-firm-website-statistics/",
-    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-seo-statistics/; /law-firms/law-firm-client-acquisition-statistics/; /legal-tech/mycase-legal-software/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-seo-statistics/; /law-firms/law-firm-client-acquisition-statistics/; /legal-tech/mycase-legal-software/; /legal-marketing/law-firm-website-design/",
     "seo_title": null,
     "meta_description": null,
     "launch_silo": "Legal Marketing Measurement",
@@ -248,7 +248,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-seo-statistics/",
       "/law-firms/law-firm-client-acquisition-statistics/",
-      "/legal-tech/mycase-legal-software/"
+      "/legal-tech/mycase-legal-software/",
+      "/legal-marketing/law-firm-website-design/"
     ]
   },
   {
@@ -4830,7 +4831,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks law firm seo as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal-marketing/law-firm-seo/",
-    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-seo-practice-area-pages/; /legal-marketing/law-firm-seo-metrics/; /legal-marketing/law-firm-seo-companies/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-seo-practice-area-pages/; /legal-marketing/law-firm-seo-metrics/; /legal-marketing/law-firm-seo-companies/; /legal-marketing/law-firm-website-design/",
     "seo_title": "Law Firm SEO: A 90-Day Plan for Small Firms",
     "meta_description": "A law firm SEO plan for small firms: 90 days of baseline checks, page architecture, evidence-based content, local trust signals, and inquiry tracking.",
     "launch_silo": "Legal Marketing Measurement",
@@ -4842,7 +4843,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-seo-practice-area-pages/",
       "/legal-marketing/law-firm-seo-metrics/",
-      "/legal-marketing/law-firm-seo-companies/"
+      "/legal-marketing/law-firm-seo-companies/",
+      "/legal-marketing/law-firm-website-design/"
     ]
   },
   {
@@ -7686,6 +7688,48 @@
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-succession-planning/",
       "/law-firms/retainer-fee/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Law Firm Website Design: A Buyer Guide to Speed, Accessibility and Client Inquiries",
+    "primary_keyword": "law firm website design",
+    "secondary_keywords": "best law firm website design; small law firm website design; law firm website design cost; ADA website law firm",
+    "cluster": "Legal Marketing",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 6 (rewritten 2026-12-28). Ubersuggest 2026-12-28: law firm website design 1,600 U.S. monthly volume, SD 38, CPC 101.64. Overlap with /legal-marketing/law-firm-website-statistics/ checked: distinct buyer/design intent.",
+    "data_source_plan": "Template draft rewritten by Claude; Google web.dev Web Vitals, W3C WCAG 2.2 new criteria and DOJ ADA web guidance checked live 2026-12-28. No agency ranked; no site audited.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Firm owners hiring a designer want requirements, standards and a test plan.",
+    "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
+    "url_slug": "/legal-marketing/law-firm-website-design/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-marketing/law-firm-seo/",
+    "seo_title": "Law Firm Website Design: 2027 Speed and Accessibility Guide",
+    "meta_description": "Law firm website design for 2027: Core Web Vitals targets, WCAG 2.2 and ADA guidance, an RFP checklist, and how to test a site before you accept it.",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "138",
+    "internal_link_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-website-statistics/",
+      "/legal-marketing/law-firm-seo/"
     ]
   }
 ]
