@@ -11,7 +11,7 @@ primary_keyword: law firm reviews
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/mycase-legal-software/; /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-online-reviews-response/; /legal-marketing/attorney-advertising-rules/
+approved_internal_links: /law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/mycase-legal-software/; /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-online-reviews-response/; /legal-marketing/attorney-advertising-rules/; /legal-marketing/law-firm-newsletter/
 research_record: content/research/blog-17.json
 image: /assets/images/posts/law-firm-reviews-process/professional-reviews-message-laptop-desk-1600.jpg
 image_alt: Professional in a white blouse reading a message on a laptop at a wooden desk in a glass-walled office
@@ -203,7 +203,7 @@ Keep evidence of the approved configuration. That gives the next reviewer someth
 
 The result should be a defensible selection process, rather than a larger contact export. Minimize the data used for the audit while retaining enough evidence to explain the decision.
 
-Keep the invitation separate from routine payment and document-release messages. Combining them can make feedback feel like part of an obligation, even when the words say it is optional. Review the complete communication sequence from the recipient's perspective, including reminders and any follow-up sent by the vendor.
+Keep the invitation separate from routine payment and document-release messages, and from marketing email such as a [law firm newsletter](/legal-marketing/law-firm-newsletter/). Combining them can make feedback feel like part of an obligation, even when the words say it is optional. Review the complete communication sequence from the recipient's perspective, including reminders and any follow-up sent by the vendor.
 
 ## Frequently Asked Questions
 

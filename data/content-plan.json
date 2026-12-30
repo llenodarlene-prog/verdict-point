@@ -2713,7 +2713,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Building a Consistent Process for Law Firm Reviews\". Reader needs an explanation of the named business, process or behavior. A prior or newly returned volume estimate exists; it does not establish rankability.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication. Compare with VerdictPoint row 69 (\"law firm online reviews\"). Intended distinction: Building a Consistent Process for Law Firm Reviews. Merge into that page if the SERP and evidence do not support this separate scope.",
     "url_slug": "/legal-marketing/law-firm-reviews-process/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/mycase-legal-software/; /legal-marketing/attorney-advertising-rules/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/mycase-legal-software/; /legal-marketing/attorney-advertising-rules/; /legal-marketing/law-firm-newsletter/",
     "seo_title": "Law Firm Reviews: Build a Consistent Request Process",
     "meta_description": "Build a law firm reviews process with neutral invitations, clear eligibility rules, no Google review incentives, and privacy-aware approval.",
     "launch_silo": "Legal Marketing Measurement",
@@ -2725,7 +2725,8 @@
       "/law-firms/law-firm-client-acquisition-statistics/",
       "/legal-marketing/law-firm-website-statistics/",
       "/legal-tech/mycase-legal-software/",
-      "/legal-marketing/attorney-advertising-rules/"
+      "/legal-marketing/attorney-advertising-rules/",
+      "/legal-marketing/law-firm-newsletter/"
     ]
   },
   {
@@ -7276,7 +7277,7 @@
     "intent_rationale": "Ubersuggest marks law firm marketing attribution as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/legal-marketing/law-firm-marketing-attribution/",
-    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /law-firms/law-firm-intake-process/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /law-firms/law-firm-intake-process/; /legal-marketing/law-firm-newsletter/",
     "seo_title": "\"Law Firm Marketing Attribution: Leads to Signed Clients\"",
     "meta_description": "Set up law firm marketing attribution that ties ads, calls, and referrals to signed clients, using Google Ads and Analytics rules and a worked example.",
     "launch_silo": "Legal Marketing Measurement",
@@ -7287,7 +7288,8 @@
     "internal_link_targets": [
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-ppc/",
-      "/law-firms/law-firm-intake-process/"
+      "/law-firms/law-firm-intake-process/",
+      "/legal-marketing/law-firm-newsletter/"
     ]
   },
   {
@@ -8129,6 +8131,48 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/paralegal-salary/",
       "/legal/what-does-a-paralegal-do/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Law Firm Newsletter: Content, Email Rules and Measurement for 2027",
+    "primary_keyword": "law firm newsletter",
+    "secondary_keywords": "law firm newsletter examples; law firm newsletter ideas; CAN-SPAM law firm; email newsletter for lawyers",
+    "cluster": "Legal Marketing",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 16 (rewritten 2026-12-28). Ubersuggest 2026-12-28: law firm newsletter 320 U.S. monthly volume, SD 24, CPC 29.08.",
+    "data_source_plan": "Template draft rewritten by Claude; 15 U.S.C. 7704 (GovInfo) and 16 CFR Part 316 (eCFR official API) checked 2026-12-28; Washington RPC 7.1 previously verified. FTC guide page bot-blocked.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Firms want newsletter content ideas plus the email and ethics rules that apply.",
+    "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
+    "url_slug": "/legal-marketing/law-firm-newsletter/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-reviews-process/; /legal-marketing/law-firm-marketing-attribution/",
+    "seo_title": "Law Firm Newsletter: 2027 Content, Email Rules, Measurement",
+    "meta_description": "Law firm newsletter guide for 2027: what to send, CAN-SPAM rules on opt-outs, addresses and ad labels, lawyer advertising limits, and what to measure.",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "148",
+    "internal_link_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-reviews-process/",
+      "/legal-marketing/law-firm-marketing-attribution/"
     ]
   }
 ]

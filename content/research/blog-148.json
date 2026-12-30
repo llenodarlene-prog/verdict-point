@@ -1,0 +1,257 @@
+{
+  "tracker_id": "Blog:148",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 16) rewritten by Claude; 15 U.S.C. 7704 from GovInfo and 16 CFR Part 316 via the eCFR official API checked 2026-12-28; FTC guide page bot-blocked.",
+  "research_brief": {
+    "purpose": "Give law firms newsletter content guidance and the federal email and ethics rules that apply.",
+    "audience": "US law firm owners and marketers",
+    "publication_year": "2027",
+    "data_period": "Statute (2023 edition on GovInfo) and CFR as of 2026-12-01",
+    "scope_limitations": "Federal email rules plus one state's ethics rule as example; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm newsletter",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law firm newsletter",
+        "type": "short-tail",
+        "volume": 320,
+        "difficulty": 24,
+        "cpc": 29.08,
+        "intent": "Commercial",
+        "ranking_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm newsletter examples",
+        "type": "long-tail",
+        "volume": 30,
+        "difficulty": 16,
+        "cpc": 8.335,
+        "intent": "Commercial",
+        "ranking_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm newsletter templates",
+        "type": "commercial",
+        "volume": 10,
+        "difficulty": 26,
+        "cpc": 7.55,
+        "intent": "Commercial",
+        "ranking_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm newsletter ideas",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how to start a law firm newsletter",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm",
+      "title": "15 U.S.C. 7704",
+      "publisher": "U.S. Government Publishing Office (GovInfo)",
+      "source_type": "Primary or official page",
+      "year": "2023",
+      "published_at": "2023-01-01",
+      "accessed_at": "2026-12-28",
+      "scope": "(a)(1) headers, (a)(2) subject lines, (a)(3) 30-day opt-out mechanism, (a)(4) 10 business days, (a)(5) identifier, notice, postal address; consent exception",
+      "method": "Retrieved and read the official text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Federal law only; state rules separate."
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-316",
+      "title": "16 CFR Part 316 CAN-SPAM Rule",
+      "publisher": "eCFR (retrieved via official API)",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-01",
+      "accessed_at": "2026-12-28",
+      "scope": "316.2(p) postal address; 316.3 primary purpose; 316.5 no opt-out fees or extra steps",
+      "method": "Retrieved and read the official text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Federal law only; state rules separate."
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "title": "RPC 7.1",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2021",
+      "published_at": "2021-01-26",
+      "accessed_at": "2026-12-28",
+      "scope": "False or misleading communications; results comment",
+      "method": "Retrieved and read the official text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Federal law only; state rules separate."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Law Firm Newsletter: Content, Email Rules and Measurement for 2027",
+    "seo_title": "Law Firm Newsletter: 2027 Content, Email Rules, Measurement",
+    "meta_description": "Law firm newsletter guide for 2027: what to send, CAN-SPAM rules on opt-outs, addresses and ad labels, lawyer advertising limits, and what to measure.",
+    "slug": "/legal-marketing/law-firm-newsletter/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-reviews-process/",
+      "/legal-marketing/law-firm-marketing-attribution/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

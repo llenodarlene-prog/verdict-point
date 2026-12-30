@@ -1283,7 +1283,8 @@
       "/legal-tech/mycase-legal-software/",
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-online-reviews-response/",
-      "/legal-marketing/attorney-advertising-rules/"
+      "/legal-marketing/attorney-advertising-rules/",
+      "/legal-marketing/law-firm-newsletter/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1301,6 +1302,10 @@
       {
         "target": "/legal-marketing/attorney-advertising-rules/",
         "concept": "attorney advertising rules"
+      },
+      {
+        "target": "/legal-marketing/law-firm-newsletter/",
+        "concept": "law firm newsletter"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4325,7 +4330,8 @@
     "approved_outbound_targets": [
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-ppc/",
-      "/law-firms/law-firm-intake-process/"
+      "/law-firms/law-firm-intake-process/",
+      "/legal-marketing/law-firm-newsletter/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4339,6 +4345,10 @@
       {
         "target": "/law-firms/law-firm-intake-process/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-newsletter/",
+        "concept": "law firm newsletter"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -5104,5 +5114,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "147"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Newsletter: Content, Email Rules and Measurement for 2027",
+    "url_slug": "/legal-marketing/law-firm-newsletter/",
+    "cluster": "Legal Marketing",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 50,
+    "primary_silo_hub": "/legal-marketing/law-firm-marketing-statistics/",
+    "approved_outbound_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-reviews-process/",
+      "/legal-marketing/law-firm-marketing-attribution/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-marketing/law-firm-marketing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-reviews-process/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-marketing-attribution/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-marketing/law-firm-marketing-attribution/",
+      "/legal-marketing/law-firm-reviews-process/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "148"
   }
 ]
