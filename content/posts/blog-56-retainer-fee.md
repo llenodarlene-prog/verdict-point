@@ -11,7 +11,7 @@ primary_keyword: retainer fee
 cluster: Law Firms
 launch_silo: Payments & Billing
 silo_role: Supporting
-approved_internal_links: /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/legal-billing-chart/; /law-firms/law-firm-profitability-statistics/
+approved_internal_links: /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/legal-billing-chart/; /law-firms/law-firm-profitability-statistics/; /law-firms/legal-malpractice-insurance/; /law-firms/litigation-funding/; /law-firms/legal-fee-agreement/
 research_record: content/research/blog-56.json
 image: /assets/images/posts/retainer-fee/retainer-agreement-ledger-folder-calculator-1600.jpg
 image_alt: Open folder holding an engagement letter and a ledger sheet beside a pen and calculator on a stone desk
@@ -22,7 +22,7 @@ modified: 2026-11-14
 
 # Retainer Fee Types and Billing Examples
 
-A retainer fee can describe different payments in a lawyer-client relationship. An advance funds future legal work. A true availability payment compensates the lawyer for reserving availability instead. The agreement and applicable professional rules determine how those arrangements operate.
+A retainer fee can describe different payments in a lawyer-client relationship. An advance funds future legal work. A true availability payment compensates the lawyer for reserving availability instead. The agreement and applicable professional rules determine how those arrangements operate. When a third party pays for the case instead, the rules on [litigation funding](/law-firms/litigation-funding/) apply.
 
 The label alone does not explain when the lawyer earns the money or whether a refund applies. Start by identifying what the payment buys, then examine the billing and account terms.
 
@@ -31,7 +31,7 @@ This discussion separates ABA model rules from specific California examples. The
 ## Key Takeaways
 
 - **Payment Purpose:** An advance for future work differs from a payment solely for the lawyer's availability.
-- **Scope:** A deposit amount does not explain which services the engagement covers or establish a total budget.
+- **Scope:** A deposit amount does not explain which services the engagement covers or establish a total budget. A full [legal fee agreement](/law-firms/legal-fee-agreement/) sets out scope, exclusions and refunds.
 - **Account Handling:** Applicable rules and the arrangement's substance determine treatment, rather than the heading on an invoice.
 - **Billing Records:** Follow the opening balance, earned charges, incurred expenses, replenishments, and any refund separately.
 
@@ -55,7 +55,7 @@ Avoid treating hourly billing and an initial deposit as mutually exclusive choic
 
 [ABA Model Rule 1.15(c)](https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_1_15_safekeeping_property/) places advance fees and expenses in a client trust account. Under that model provision, withdrawals follow earned fees or incurred expenses. It does not authorize treating every initial payment as immediate operating income.
 
-Model Rule 1.15(e) separately addresses disputed funds. It calls for keeping the disputed property separate while distributing portions without a dispute. A billing disagreement therefore needs more attention than merely applying an invoice against a displayed balance.
+Model Rule 1.15(e) separately addresses disputed funds. It calls for keeping the disputed property separate while distributing portions without a dispute. A billing disagreement therefore needs more attention than merely applying an invoice against a displayed balance. Fee disputes are also an area where [legal malpractice insurance](/law-firms/legal-malpractice-insurance/) coverage is often limited.
 
 These are model provisions. Before deciding how a particular payment should move, check the governing jurisdiction's rules and the engagement terms. The California provisions below illustrate why the details matter.
 
@@ -156,6 +156,10 @@ Before paying a retainer fee, ask for a plain explanation of its purpose and the
 
 ## Frequently Asked Questions
 
+### What Is the Definition of a Retainer Fee?
+
+The term is used loosely. In the strict sense, Washington's RPC 1.5(f)(1) defines a retainer as "a fee that a client pays to a lawyer to be available to the client during a specified period or on a specified matter, in addition to and apart from any compensation for legal services performed." In everyday use, people also call an advance deposit for future work a retainer.
+
 ### Is an Advance the Total Price of the Case?
 
 A retainer fee paid as an advance does not establish a total price. Check the agreement's scope, billing basis, and additional-payment terms.
@@ -185,6 +189,7 @@ The original rules, official explanations, and product documentation support the
 - [California current Rules of Professional Conduct chapter one](https://www.calbar.ca.gov/legal-professionals/rules/rules-professional-conduct/current-rules-professional-conduct/chapter-1-lawyer-client-relationship)
 - [California Rule 1.15](https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.15.pdf)
 - [California Rule 1.16](https://www.calbar.ca.gov/Portals/0/documents/rules/Rule_1.16.pdf)
+- [Washington RPC 1.5, Fees (PDF)](https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf)
 - [California Formal Opinion 2026-210](https://www.calbar.ca.gov/sites/default/files/2026-05/CAL_2026-210-Flat-Fees-and-Termination.pdf)
 - [Clio trust-management documentation](https://www.clio.com/features/trust-account-management-software/)
 - [MyCase trust account history instructions](https://supportcenter.mycase.com/en/articles/9370200-where-can-i-see-the-full-history-of-my-law-firm-s-trust-account)

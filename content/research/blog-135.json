@@ -1,0 +1,463 @@
+{
+  "tracker_id": "Blog:135",
+  "status": "planned",
+  "research_question": "Owner January draft (day 3) revised by Claude; four NCBE NextGen pages checked live 2026-12-28 (adoption table updated December 7, 2026).",
+  "research_brief": {
+    "purpose": "Help bar applicants confirm NextGen dates, jurisdiction rollout, scoring and format.",
+    "audience": "US law students and bar applicants",
+    "publication_year": "2027",
+    "data_period": "NCBE pages as of 2026-12-28; adoption table updated 2026-12-07",
+    "scope_limitations": "Jurisdiction rules change; recheck NCBE and the admitting jurisdiction before publication and before applying."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "nextgen bar exam",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "nextgen bar exam",
+        "type": "short-tail",
+        "volume": 2400,
+        "difficulty": 32,
+        "cpc": 2.28,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/exams/nextgen",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "nextgen bar exam states",
+        "type": "long-tail",
+        "volume": 110,
+        "difficulty": 34,
+        "cpc": 14.27,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/exams/nextgen",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is the nextgen bar exam",
+        "type": "question",
+        "volume": 140,
+        "difficulty": 22,
+        "cpc": 0.1,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/exams/nextgen",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "is the nextgen bar exam easier",
+        "type": "problem",
+        "volume": 140,
+        "difficulty": 20,
+        "cpc": 2.69,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/exams/nextgen",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "nextgen bar exam prep",
+        "type": "commercial",
+        "volume": 70,
+        "difficulty": 31,
+        "cpc": 3.23,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/exams/nextgen",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.ncbex.org/exams/nextgen",
+      "title": "NextGen UBE",
+      "publisher": "National Conference of Bar Examiners",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-28",
+      "scope": "Dates Feb 23-24 and Jul 27-28 2027, Feb 22-23 2028; July 2026 and July 2027 groups; 500-750 scale",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Jurisdiction details change; confirm with the admitting authority.",
+      "verified": true
+    },
+    {
+      "url": "https://www.ncbex.org/exams/nextgen/nextgen-ube-scores-score-portability/nextgen-ube-adoption-jurisdiction",
+      "title": "NextGen UBE Adoption By Jurisdiction",
+      "publisher": "National Conference of Bar Examiners",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-28",
+      "scope": "Table updated December 7, 2026; February 2028 and July 2028 groups",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Jurisdiction details change; confirm with the admitting authority.",
+      "verified": true
+    },
+    {
+      "url": "https://www.ncbex.org/exams/nextgen/preparing-nextgen-ube",
+      "title": "Preparing for the NextGen UBE",
+      "publisher": "National Conference of Bar Examiners",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-28",
+      "scope": "Three 3-hour sections over 1.5 days; own laptops; Windows 11 or macOS 15; Wi-Fi 5; family law and trusts and estates in skills questions",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Jurisdiction details change; confirm with the admitting authority.",
+      "verified": true
+    },
+    {
+      "url": "https://www.ncbex.org/exams/nextgen/minimum-passing-scores",
+      "title": "Minimum Passing Scores",
+      "publisher": "National Conference of Bar Examiners",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-28",
+      "scope": "Oregon 615 for July 2026, 620 after",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Jurisdiction details change; confirm with the admitting authority.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "The National Conference of Bar Examiners (NCBE) has published official NextGen UBE dates and information and a jurisdiction-by-jurisdiction adoption table. The adoption table reviewed for this guide was last updated December 7, 2026. Individual jurisdictions can change operational details, so applicants should treat this as a dated planning guide rather than a substitute for their admission...",
+      "source_url": "https://www.ncbex.org/exams/nextgen",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Dates Feb 23-24 and Jul 27-28 2027, Feb 22-23 2028; July 2026 and July 2027 groups; 500-750 scale",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Jurisdiction details change; confirm with the admitting authority.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "The University of Chicago The Law School",
+      "url": "https://www.law.uchicago.edu/nextgen-uniform-bar-exam",
+      "publisher": "law.uchicago.edu",
+      "format": "Article or guide",
+      "updated_at": "2025-11-12",
+      "headings": [
+        "About the NextGen UBE",
+        "Transition to the NextGen Uniform Bar Exam",
+        "Legacy UBE vs. NextGen UBE: Similarities and Differences",
+        "First Administration of NextGen UBE"
+      ],
+      "coverage": [
+        "About the NextGen UBE",
+        "Transition to the NextGen Uniform Bar Exam",
+        "Legacy UBE vs. NextGen UBE: Similarities and Differences",
+        "First Administration of NextGen UBE"
+      ],
+      "sources": [
+        "ncbex.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "3 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2025-11-12 in page metadata",
+        "Links to primary or official sources: ncbex.org"
+      ],
+      "covered_well": "Sections on About the NextGen UBE; Transition to the NextGen Uniform Bar Exam; Legacy UBE vs. NextGen UBE: Similarities and Differences; First Administration of NextGen UBE",
+      "gaps": "Observed: no worked example in its headings; short treatment (about 767 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "THE NEXTGEN BAR EXAM IS COMING: WHAT YOU NEED TO KNOW",
+      "url": "https://udayton.edu/law/online-llm/articles/next-gen-bar-exam.php",
+      "publisher": "udayton.edu",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "The NextGen Bar Exam is Coming: What You Need to Know",
+        "Introduction to the NextGen Uniform Bar Exam",
+        "Key Changes in the Exam Structure",
+        "FAQs and Common Concerns",
+        "Next Steps as the NextGen UBE Approaches"
+      ],
+      "coverage": [
+        "The NextGen Bar Exam is Coming: What You Need to Know",
+        "Introduction to the NextGen Uniform Bar Exam",
+        "Key Changes in the Exam Structure",
+        "FAQs and Common Concerns",
+        "Next Steps as the NextGen UBE Approaches"
+      ],
+      "sources": [
+        "ncbex.org",
+        "nextgenbarexam.ncbex.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "2 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "2 external domains linked from the main content",
+        "2 primary or official domains"
+      ],
+      "trust_signals": [
+        "Links to primary or official sources: ncbex.org, nextgenbarexam.ncbex.org"
+      ],
+      "covered_well": "Sections on The NextGen Bar Exam is Coming: What You Need to Know; Introduction to the NextGen Uniform Bar Exam; Key Changes in the Exam Structure; FAQs and Common Concerns",
+      "gaps": "Observed: no visible update date; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "What is the NextGen Bar Exam?",
+      "url": "https://barbri.com/resources/what-is-the-nextgen-bar-exam",
+      "publisher": "barbri.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "What Lies Ahead?",
+        "Why NextGen?",
+        "How Will the NextGen Uniform Bar Exam Be Different?",
+        "Subjects Tested",
+        "Exam Length + Frequency",
+        "Question Types",
+        "We’ve Got You Covered for NextGen Bar Prep",
+        "Unlock the Full Article"
+      ],
+      "coverage": [
+        "What Lies Ahead?",
+        "Why NextGen?",
+        "How Will the NextGen Uniform Bar Exam Be Different?",
+        "Subjects Tested",
+        "Exam Length + Frequency"
+      ],
+      "sources": [
+        "thebarexaminer.ncbex.org",
+        "nextgenbarexam.ncbex.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "32 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "3 external domains linked from the main content",
+        "2 primary or official domains"
+      ],
+      "trust_signals": [
+        "Links to primary or official sources: thebarexaminer.ncbex.org, nextgenbarexam.ncbex.org"
+      ],
+      "covered_well": "Sections on What Lies Ahead?; Why NextGen?; How Will the NextGen Uniform Bar Exam Be Different?; Subjects Tested",
+      "gaps": "Observed: no visible update date; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "NextGen Bar Exam: What’s Changing in 2026",
+      "url": "https://quimbee.com/resources/nextgen-bar-exam-what-s-changing-in-2026",
+      "publisher": "quimbee.com",
+      "format": "Article or guide",
+      "updated_at": "2023-12-18",
+      "headings": [
+        "What Is the NextGen Bar Exam?",
+        "Is Your State Adopting NextGen?",
+        "What Is the NextGen Bar Exam?",
+        "Out with the old, in with the new",
+        "Subjects tested",
+        "Less memorization required",
+        "Research skills tested",
+        "Professional responsibility tested",
+        "Is Your State Adopting NextGen?",
+        "States that will adopt NextGen",
+        "States that have declined NextGen for now",
+        "Taking the NextGen Bar Exam"
+      ],
+      "coverage": [
+        "What Is the NextGen Bar Exam?",
+        "Is Your State Adopting NextGen?",
+        "What Is the NextGen Bar Exam?",
+        "Out with the old, in with the new",
+        "Subjects tested"
+      ],
+      "sources": [
+        "meetings.hubspot.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "8 images",
+        "8 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2023-12-18 in page metadata"
+      ],
+      "covered_well": "Sections on What Is the NextGen Bar Exam?; Is Your State Adopting NextGen?; What Is the NextGen Bar Exam?; Out with the old, in with the new",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "The Bar Exam: Past, Present, and NextGen",
+      "url": "https://bostonbar.org/journal/the-bar-exam-past-present-and-nextgen/",
+      "publisher": "bostonbar.org",
+      "format": "Article or guide",
+      "updated_at": "2024-05-20",
+      "headings": [
+        "SHARE",
+        "Related Links",
+        "More to Explore"
+      ],
+      "coverage": [
+        "SHARE",
+        "Related Links",
+        "More to Explore"
+      ],
+      "sources": [
+        "ncbex.org",
+        "reports.ncbex.org",
+        "nextgenbarexam.ncbex.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "5 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "4 external domains linked from the main content",
+        "3 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2024-05-20 in page metadata",
+        "Links to primary or official sources: ncbex.org, reports.ncbex.org, nextgenbarexam.ncbex.org"
+      ],
+      "covered_well": "Sections on SHARE; Related Links; More to Explore",
+      "gaps": "Observed: no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "1 of 5 audited pages link to no primary rule, statute or official data source.",
+    "5 of 5 audited pages show no worked example in their headings.",
+    "2 of 5 audited pages show no update date.",
+    "0 of 5 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (National Conference of Bar Examiners: NextGen UBE; National Conference of Bar Examiners: Preparing for the NextGen UBE; National Conference of Bar Examiners: Minimum Passing Scores) and adds comparison tables.",
+  "plan": {
+    "reader_title": "NextGen Bar Exam: 2027 Dates, State Rollout, Scores and Applicant Checklist",
+    "seo_title": "NextGen Bar Exam: 2027 Dates, States, Scores and Format",
+    "meta_description": "NextGen bar exam guide for 2027: official February and July dates, which states start in July 2027, the 500 to 750 score scale, format and laptop rules.",
+    "slug": "/legal/nextgen-bar-exam/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "nextgen bar exam states",
+      "what is the nextgen bar exam",
+      "nextgen bar exam format",
+      "nextgen bar exam vs ube"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "When Is the NextGen UBE Administered in 2027?",
+      "Which Jurisdictions Begin NextGen in July 2027?",
+      "What Is Different About the NextGen Exam?",
+      "Passing Scores Are Not Uniform Across Jurisdictions",
+      "A Practical 2027 Registration Timeline",
+      "How Should Students Prepare Differently?",
+      "Why Comparing Pass Rates Across the Transition Is Difficult",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The National Conference of Bar Examiners (NCBE) has published official NextGen UBE dates and information and a jurisdiction-by-jurisdiction  -> https://www.ncbex.org/exams/nextgen",
+      "The NextGen UBE is administered over one and a half days. The NCBE preparation guide describes three three-hour sections, with two on the fi -> https://www.ncbex.org/exams/nextgen/preparing-nextgen-ube",
+      "The NextGen UBE is designed to assess foundational legal concepts alongside practical lawyering skills, including research, writing, issue i -> https://www.ncbex.org/exams/nextgen/preparing-nextgen-ube",
+      "Passing-score requirements are not a single nationwide cutoff. The official NCBE passing-score page lists jurisdiction decisions and identif -> https://www.ncbex.org/exams/nextgen/minimum-passing-scores"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/nextgen-bar-exam/featured-nextgen-bar-exam-1600.jpg"
+    ],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/law-school-acceptance-rates/",
+      "/legal/lawyer-vs-attorney/"
+    ],
+    "external_link_opportunities": [
+      "https://www.ncbex.org/exams/nextgen",
+      "https://www.ncbex.org/exams/nextgen/preparing-nextgen-ube",
+      "https://www.ncbex.org/exams/nextgen/minimum-passing-scores"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "The National Conference of Bar Examiners (NCBE) has published official NextGen UBE dates and information and a jurisdiction-by-jurisdiction adoption table. The adoption table reviewed for this guide was last updated December 7, 2026. Individual jurisdictions can change operational details, so applicants should treat this as a dated planning guide rather than a substitute for their admission...",
+      "source_url": "https://www.ncbex.org/exams/nextgen",
+      "verified": true
+    },
+    {
+      "statement": "The NextGen UBE is administered over one and a half days. The NCBE preparation guide describes three three-hour sections, with two on the first day and one on the second. Jurisdictions with separate local-law components can impose additional requirements.",
+      "source_url": "https://www.ncbex.org/exams/nextgen/preparing-nextgen-ube",
+      "verified": true
+    },
+    {
+      "statement": "The NextGen UBE is designed to assess foundational legal concepts alongside practical lawyering skills, including research, writing, issue identification, analysis, client counseling and negotiation. Its assessments combine multiple-choice questions, integrated question sets and performance tasks. NCBE's exam preparation materials explain the structure and available preparation resources.",
+      "source_url": "https://www.ncbex.org/exams/nextgen/preparing-nextgen-ube",
+      "verified": true
+    },
+    {
+      "statement": "Passing-score requirements are not a single nationwide cutoff. The official NCBE passing-score page lists jurisdiction decisions and identifies rules that have not yet been announced. Oregon shows how this works in practice. NCBE notes that the Oregon Supreme Court set the July 2026 NextGen pass score at 615, and the pass score for administrations after July 2026 at 620. NCBE also cautions...",
+      "source_url": "https://www.ncbex.org/exams/nextgen/minimum-passing-scores",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "5 of 6 candidate pages loaded for live audit on 2026-12-30; 1 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

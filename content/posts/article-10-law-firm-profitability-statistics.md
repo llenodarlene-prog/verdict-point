@@ -11,7 +11,7 @@ primary_keyword: law firm profitability statistics
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Hub
-approved_internal_links: /law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-succession-planning/; /legal-business/outside-counsel-guidelines/
+approved_internal_links: /law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-succession-planning/; /legal-business/outside-counsel-guidelines/; /legal-business/legal-industry-trends/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-valuation/; /law-firms/law-firm-mergers/
 research_record: content/research/article-10.json
 image: /assets/images/posts/law-firm-profitability-statistics/featured-partners-reviewing-charts-1600.jpg
 image_alt: Four lawyers around a conference table as one points to bar and donut charts on a laptop
@@ -41,7 +41,7 @@ Public benchmarks are also shaped by the firms included in each dataset. Large a
 
 ## What the Latest Profit Growth Figure Means
 
-The [2026 State of the US Legal Market](https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026) says the average monitored firm achieved 13% profit growth during 2025. It also reports 7.3% worked rate growth. Both measures describe year-over-year change, not a universal profit margin.
+The [2026 State of the US Legal Market](https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026) says the average monitored firm achieved 13% profit growth during 2025. It also reports 7.3% worked rate growth. Both measures describe year-over-year change, not a universal profit margin. How those 2025 results feed into forecasts for the coming year is covered in this review of [legal industry trends](/legal-business/legal-industry-trends/).
 
 Profit growth can result from higher rates, more demand, better productivity, lower costs, or a change in owner compensation. The mix matters. Rate-led growth may be difficult to repeat when clients resist another increase.
 
@@ -74,7 +74,7 @@ Those findings are useful evidence about the commercial legal market covered by 
 
 A benchmark becomes misleading when its source population disappears from the sentence. Reports should name the segment, geographic scope, period, and calculation. They should also identify whether the number is an average or a median. Law firm profitability statistics without a segment label can mislead.
 
-Firm size alone does not solve the problem. Two ten-lawyer firms may have very different economics because one handles contingency matters and the other bills recurring business work. Practice type and fee model can matter as much as headcount.
+Firm size alone does not solve the problem. Two ten-lawyer firms may have very different economics because one handles contingency matters and the other bills recurring business work. Practice type and fee model can matter as much as headcount, which is one reason [law firm mergers](/law-firms/law-firm-mergers/) can change economics in unexpected ways.
 
 ## 2026 Data Should Not Be Relabeled as 2027 Data
 
@@ -114,7 +114,7 @@ The related [law firm billing statistics](/law-firms/law-firm-billing-statistics
 
 ## Build a Profit Bridge From Revenue to Distributable Profit
 
-Useful law firm profitability statistics require a bridge between revenue and the final profit measure. The bridge makes cost assumptions visible and prevents leaders from comparing incompatible numbers. A profit bridge turns law firm profitability statistics into a firm-level view.
+Useful law firm profitability statistics require a bridge between revenue and the final profit measure. The bridge makes cost assumptions visible and prevents leaders from comparing incompatible numbers. The same discipline underlies [law firm valuation](/law-firms/law-firm-valuation/), which starts from normalized earnings. A profit bridge turns law firm profitability statistics into a firm-level view.
 
 A practical internal model can begin with collected revenue. The firm then subtracts direct matter costs, lawyer and staff costs, occupancy, technology, insurance, marketing, finance, and other overhead. Partner compensation needs its own stated treatment.
 
@@ -164,7 +164,7 @@ This example does not show a healthy or unhealthy universal margin. A firm must 
 
 ## Test Changes One Driver at a Time
 
-A forecast becomes difficult to interpret when demand, rates, headcount, realization, and costs all change together. Build a base case first. Then test one driver at a time before combining scenarios.
+A forecast becomes difficult to interpret when demand, rates, headcount, realization, and costs all change together. Build a base case first. Then test one driver at a time before combining scenarios. A worked [law firm business plan](/law-firms/law-firm-business-plan/) shows three such scenarios for a small firm.
 
 For example, model a rate increase with the existing realization rate. Next, test lower realization if discounting rises. The difference shows how much of the planned price change may survive billing.
 

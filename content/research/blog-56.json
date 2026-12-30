@@ -182,6 +182,19 @@
       "method": "Opened and read the live page on 2026-10-20 (Claude fact-check); fact-check sign-off by Darlene Aberin.",
       "limitations": "Can change without notice; not legal advice.",
       "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "title": "RPC 1.5 Fees",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "1.5(f)(1) definition of a retainer as an availability fee",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule; accessed date used",
+      "verified": true
     }
   ],
   "statistics": [
@@ -413,7 +426,10 @@
       "/legal-tech/clio-legal-software-total-cost/",
       "/legal-tech/mycase-legal-software/",
       "/law-firms/legal-billing-chart/",
-      "/law-firms/law-firm-profitability-statistics/"
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/legal-malpractice-insurance/",
+      "/law-firms/litigation-funding/",
+      "/law-firms/legal-fee-agreement/"
     ],
     "external_link_opportunities": [
       "https://www.calbar.ca.gov/legal-professionals/rules/rules-professional-conduct/current-rules-professional-conduct/chapter-1-lawyer-client-relationship",

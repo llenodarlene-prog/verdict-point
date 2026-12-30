@@ -11,7 +11,7 @@ primary_keyword: law firm billing statistics
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/legal-podcasts/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/legal-podcasts/; /law-firms/litigation-funding/; /law-firms/alternative-fee-arrangements/; /law-firms/law-firm-financial-management/
 research_record: content/research/article-9.json
 image: /assets/images/posts/law-firm-billing-statistics/featured-billing-report-timer-1600.jpg
 image_alt: A lawyer studying a printed billing report while a laptop shows a timer, an invoice icon, and charts
@@ -39,7 +39,7 @@ The latest public benchmarks help firms locate those delays. Clio's 2026 KPIs pr
 
 ## How Work Moves Through the Billing Funnel
 
-Billing performance is a sequence, not one percentage. Time must be recorded, approved, invoiced, paid, and deposited. A delay at any stage reduces the cash available for payroll and other costs.
+Billing performance is a sequence, not one percentage. Time must be recorded, approved, invoiced, paid, and deposited. A delay at any stage reduces the cash available for payroll and other costs. A [13-week cash forecast for law firms](/law-firms/law-firm-financial-management/) shows how those delays affect the weeks ahead.
 
 Clio's [2026 billing KPIs](https://www.clio.com/resources/legal-trends/benchmarks/) provide three operating rates. Utilization compares billable work with the working day. Realization compares the invoiced value with recorded billable value. Collection compares collected value with invoiced value.
 
@@ -166,9 +166,9 @@ The report should also show denominators. A 100% collection rate based on one in
 
 ## Adjust the Scorecard for the Fee Model
 
-Hourly work fits utilization and realization measures most directly. Other arrangements need added context. A flat-fee practice can track matter stages, staff time, scope changes, and collected revenue per matter. The aim is to understand whether delivery matched the price.
+Hourly work fits utilization and realization measures most directly. Other arrangements need added context. A flat-fee practice can track matter stages, staff time, scope changes, and collected revenue per matter. The aim is to understand whether delivery matched the price. Fixed, capped and hybrid models are compared in this guide to [alternative fee arrangements](/law-firms/alternative-fee-arrangements/).
 
-Contingency work may remain open for long periods without an invoice. A traditional monthly collection rate may offer little insight. Firms can monitor case stage, invested time, advanced costs, expected duration, and resolved-case outcomes instead.
+Contingency work may remain open for long periods without an invoice. A traditional monthly collection rate may offer little insight. Firms can monitor case stage, invested time, advanced costs, expected duration, and resolved-case outcomes instead. Some contingency practices use outside capital, covered in this guide to [litigation funding](/law-firms/litigation-funding/).
 
 Subscription and recurring work create another pattern. Leaders can compare contracted value, active clients, payment status, service demand, and renewal. They should still keep unpaid balances visible, even when automatic billing is used.
 

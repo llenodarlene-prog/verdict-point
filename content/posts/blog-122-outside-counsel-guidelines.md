@@ -11,7 +11,7 @@ primary_keyword: outside counsel guidelines
 cluster: Legal Business
 launch_silo: Payments & Billing
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /legal-tech/legal-ebilling-software/; /legal-business/general-counsel/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /legal-tech/legal-ebilling-software/; /legal-business/general-counsel/; /legal-business/legal-operations/
 research_record: content/research/blog-122.json
 image: /assets/images/posts/outside-counsel-guidelines/featured-legal-team-binder-review-1600.jpg
 image_alt: In-house legal team gathered at a conference table as a senior lawyer reads a tabbed binder beside invoices and charts
@@ -41,7 +41,7 @@ Guidelines turn a company's expectations into shared rules. Without them, every 
 
 Well-written outside counsel guidelines help both sides. The firm knows what will be paid before it staffs the matter. The legal department can compare firms on the same terms. Finance gets bills it can match to budgets.
 
-Legal operations groups treat this as core work. The CLOC framework's firm and vendor management area calls for negotiating "rates and pricing models that create positive incentives" and improving "transparency and accountability through structured business reviews."
+[Legal operations](/legal-business/legal-operations/) groups treat this as core work. The CLOC framework's firm and vendor management area calls for negotiating "rates and pricing models that create positive incentives" and improving "transparency and accountability through structured business reviews."
 
 Guidelines must not ask counsel to compromise professional judgment. They govern business terms, not legal strategy.
 

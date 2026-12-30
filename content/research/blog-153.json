@@ -1,0 +1,367 @@
+{
+  "tracker_id": "Blog:153",
+  "status": "scaffolded",
+  "research_question": "How should lawyers manage confidentiality duties and attorney-client privilege when using generative AI tools?",
+  "research_brief": {
+    "purpose": "Separate the ethics duty of confidentiality from evidentiary privilege and give AI risk controls for each.",
+    "audience": "US lawyers and law firm managers",
+    "publication_year": "2027",
+    "data_period": "California guidance approved May 14, 2026; Washington RPC and FRE 502 as of 2026-12-29",
+    "scope_limitations": "California guidance is non-binding and California-specific; Washington rules used as an example; FRE 502 covers federal proceedings; no hands-on tool test; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "attorney-client privilege and ai",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-29",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-29"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "attorney client privilege",
+        "type": "short-tail",
+        "volume": 8100,
+        "difficulty": 35,
+        "cpc": 3.86,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/rules/fre/rule_502",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "attorney client privilege and ai",
+        "type": "long-tail",
+        "volume": 30,
+        "difficulty": 12,
+        "cpc": 15.8,
+        "intent": "Informational",
+        "ranking_url": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/ethics/Generative-AI-Practical-Guidance.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "chatgpt attorney client privilege",
+        "type": "commercial",
+        "volume": 30,
+        "difficulty": 9,
+        "cpc": 48.32,
+        "intent": "Informational",
+        "ranking_url": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/ethics/Generative-AI-Practical-Guidance.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "waiver of attorney client privilege",
+        "type": "problem",
+        "volume": 210,
+        "difficulty": 25,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/rules/fre/rule_502",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is attorney client privilege",
+        "type": "question",
+        "volume": 1000,
+        "difficulty": 41,
+        "cpc": 0.37,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/rules/fre/rule_502",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "attorney client privilege ai",
+        "type": "long-tail",
+        "volume": 40,
+        "difficulty": 12,
+        "cpc": 30.32,
+        "intent": "Informational",
+        "ranking_url": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/ethics/Generative-AI-Practical-Guidance.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/ethics/Generative-AI-Practical-Guidance.pdf",
+      "title": "Practical Guidance for the Use of Generative Artificial Intelligence in the Practice of Law",
+      "publisher": "State Bar of California",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-05-14",
+      "accessed_at": "2026-12-29",
+      "scope": "Confidentiality, competence, agentic AI, supervision, communication and billing guidance",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Non-binding guidance applying California rules",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf",
+      "title": "RPC 1.6 Confidentiality of Information",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2018",
+      "published_at": "2018-09-01",
+      "accessed_at": "2026-12-29",
+      "scope": "Reasonable efforts to prevent inadvertent or unauthorized disclosure",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule; used as example",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_01_00.pdf",
+      "title": "RPC 1.1 Competence",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2016",
+      "published_at": "2016-09-01",
+      "accessed_at": "2026-12-29",
+      "scope": "Comment 8 on benefits and risks of relevant technology",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule; used as example",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_03_00.pdf",
+      "title": "RPC 5.3 Responsibilities Regarding Nonlawyer Assistants",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2006",
+      "published_at": "2006-09-01",
+      "accessed_at": "2026-12-29",
+      "scope": "Supervisory duties for nonlawyer assistants",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule; used as example",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/rules/fre/rule_502",
+      "title": "Rule 502. Attorney-Client Privilege and Work Product; Limitations on Waiver",
+      "publisher": "Cornell Legal Information Institute",
+      "source_type": "Primary or official page",
+      "year": "2008",
+      "published_at": "2008-09-19",
+      "accessed_at": "2026-12-29",
+      "scope": "502(b) inadvertent disclosure, 502(d) orders, 502(e) agreements, 502(g) definition",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Federal proceedings; state privilege law varies",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "The confidentiality duty is broad. Washington's RPC 1.6 says a lawyer \"shall make reasonable efforts to prevent the inadvertent or unauthorized disclosure of, or unauthorized access to, information relating to the representation of a client.\" That covers far more than conversations with the client. It reaches information from any source, not just what the client said.",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf",
+      "data_year": "2018",
+      "geography": "Washington State, United States",
+      "population": "Reasonable efforts to prevent inadvertent or unauthorized disclosure",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "One state's rule; used as example",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Legal privilege in the age of AI: what lawyers and clients risk in the prompt box",
+      "url": "https://www.aoshearman.com/en/insights/legal-privilege-in-the-age-of-ai-what-lawyers-and-clients-risk-in-the-prompt-box",
+      "publisher": "aoshearman.com",
+      "format": "Article or guide",
+      "updated_at": "2026-10-26",
+      "headings": [
+        "FROM OUR BLOG",
+        "The basics of legal privilege",
+        "AI and the attorney-client privilege",
+        "AI and the work product doctrine",
+        "AI as a client’s source of legal advice",
+        "Practical takeaways",
+        "Conclusion",
+        "Interested in this content?"
+      ],
+      "coverage": [
+        "FROM OUR BLOG",
+        "The basics of legal privilege",
+        "AI and the attorney-client privilege",
+        "AI and the work product doctrine",
+        "AI as a client’s source of legal advice"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "3 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-10-26 in page metadata"
+      ],
+      "covered_well": "Sections on FROM OUR BLOG; The basics of legal privilege; AI and the attorney-client privilege; AI and the work product doctrine",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Careless Generative AI Use Puts Attorney-Client Privilege at Risk",
+      "url": "https://news.bloomberglaw.com/bloomberg-law-analysis/careless-generative-ai-use-puts-attorney-client-privilege-at-risk",
+      "publisher": "news.bloomberglaw.com",
+      "format": "Article or guide",
+      "updated_at": "2025-01-21",
+      "headings": [
+        "Generative AI Tools",
+        "In-House Challenges",
+        "Author Information",
+        "Learn more about Bloomberg Law or Log In to keep reading:",
+        "See Breaking News in Context",
+        "Already a subscriber?"
+      ],
+      "coverage": [
+        "Generative AI Tools",
+        "In-House Challenges",
+        "Author Information",
+        "Learn more about Bloomberg Law or Log In to keep reading:",
+        "See Breaking News in Context"
+      ],
+      "sources": [
+        "wiley.law"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2025-01-21 in page metadata"
+      ],
+      "covered_well": "Sections on Generative AI Tools; In-House Challenges; Author Information; Learn more about Bloomberg Law or Log In to keep reading:",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "2 of 2 audited pages link to no primary rule, statute or official data source.",
+    "2 of 2 audited pages show no worked example in their headings.",
+    "0 of 2 audited pages show no update date.",
+    "0 of 2 audited pages carry commercial calls to action.",
+    "Search results for this keyword on 2026-12-30 point to United States v. Heppner (S.D.N.Y. 2026), reported as holding that a defendant's chatbot exchanges were not privileged; not yet verified from the opinion itself, and the draft does not cover it and needs a verified primary-source citation before release."
+  ],
+  "value_add": "Cites primary sources in the body text (Washington Courts: RPC 1.6 Confidentiality of Information; State Bar of California: Practical Guidance for the Use of Generative Artificial Intelligence in the Practice of Law; Washington Courts: RPC 1.1 Competence) and adds a labeled hypothetical worked example, a checklist, comparison tables.",
+  "plan": {
+    "reader_title": "Attorney-Client Privilege and AI: A 2027 Risk-Control Checklist",
+    "seo_title": "Attorney-Client Privilege and AI: 2027 Risk Checklist",
+    "meta_description": "Attorney-client privilege and AI explained: confidentiality vs privilege, vendor terms, consent, agentic tools, FRE 502 waiver and an 8-step checklist.",
+    "slug": "/legal-tech/attorney-client-privilege-ai/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "attorney client privilege ai",
+      "ai confidentiality for lawyers",
+      "generative ai legal ethics",
+      "fre 502 waiver"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Two Different Questions: Confidentiality and Privilege",
+      "What California's 2026 Guidance Says",
+      "Competence: You Must Understand the Tool",
+      "The Risk-Control Checklist",
+      "Waiver and Inadvertent Disclosure Under FRE 502",
+      "Worked Example: One Firm, Three Uses",
+      "Billing for AI Work",
+      "Where Firm Adoption Stands",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The confidentiality duty is broad. Washington's RPC 1.6 says a lawyer \"shall make reasonable efforts to prevent the inadvertent or unauthori -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf",
+      "The State Bar of California's practical guidance is one of the most detailed public documents on this topic. The document says it was approv -> https://www.calbar.ca.gov/sites/default/files/portals/0/documents/ethics/Generative-AI-Practical-Guidance.pdf",
+      "Washington's RPC 1.1 comment 8 says that to maintain competence, a lawyer should keep abreast of changes in the law and its practice, \"inclu -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_01_00.pdf",
+      "What if a privileged document goes somewhere it should not? In federal proceedings, FRE 502 sets the rules. -> https://www.law.cornell.edu/rules/fre/rule_502"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/attorney-client-privilege-ai/featured-attorney-client-privilege-ai-1600.jpg"
+    ],
+    "internal_links": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/ai-tools-for-lawyers/",
+      "/legal-tech/free-legal-ai/"
+    ],
+    "external_link_opportunities": [
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf",
+      "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/ethics/Generative-AI-Practical-Guidance.pdf",
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_01_00.pdf",
+      "https://www.law.cornell.edu/rules/fre/rule_502"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "The confidentiality duty is broad. Washington's RPC 1.6 says a lawyer \"shall make reasonable efforts to prevent the inadvertent or unauthorized disclosure of, or unauthorized access to, information relating to the representation of a client.\" That covers far more than conversations with the client. It reaches information from any source, not just what the client said.",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf",
+      "verified": true
+    },
+    {
+      "statement": "The State Bar of California's practical guidance is one of the most detailed public documents on this topic. The document says it was approved by the State Bar Board of Trustees on May 14, 2026, and that it replaces the original November 2023 version. It also says it addresses agentic AI at the request of the California Supreme Court.",
+      "source_url": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/ethics/Generative-AI-Practical-Guidance.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Washington's RPC 1.1 comment 8 says that to maintain competence, a lawyer should keep abreast of changes in the law and its practice, \"including the benefits and risks associated with relevant technology.\" California's guidance describes two related duties. First, gain a reasonable understanding of the system's capabilities, data sources, limitations and material risks before using it for...",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_01_00.pdf",
+      "verified": true
+    },
+    {
+      "statement": "What if a privileged document goes somewhere it should not? In federal proceedings, FRE 502 sets the rules.",
+      "source_url": "https://www.law.cornell.edu/rules/fre/rule_502",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "2 of 6 candidate pages loaded for live audit on 2026-12-30; 4 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

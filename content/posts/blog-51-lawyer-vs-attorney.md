@@ -11,7 +11,7 @@ primary_keyword: lawyer vs attorney
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/what-does-a-paralegal-do/; /legal/corporate-lawyer-salary/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/what-does-a-paralegal-do/; /legal/corporate-lawyer-salary/; /legal/nextgen-bar-exam/
 research_record: content/research/blog-51.json
 image: /assets/images/posts/lawyer-vs-attorney/attorneys-walking-government-building-corridor-1600.jpg
 image_alt: Two legal professionals reviewing a folder while walking along a glass corridor with a domed government building outside
@@ -29,7 +29,7 @@ Cornell's legal dictionary says a lawyer is also called an attorney or attorney-
 ## Key Takeaways
 
 - **Common Usage Overlaps:** US legal authorities use both titles for professionals authorized to practice law.
-- **Education and Licensing Differ:** A law degree does not establish someone's current permission to represent clients.
+- **Education and Licensing Differ:** A law degree does not establish someone's current permission to represent clients. Most states are moving to the [NextGen bar exam](/legal/nextgen-bar-exam/) for that licensing step.
 - **Court Admission Needs a Separate Check:** The relevant court's rules determine who may appear before it.
 - **Job Responsibilities Vary:** Litigation, contracts and company legal work require different experience, regardless of the preferred title.
 - **Official Records Provide Stronger Evidence:** Check the relevant licensing authority instead of relying on a directory badge.

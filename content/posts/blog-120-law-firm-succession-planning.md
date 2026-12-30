@@ -11,7 +11,7 @@ primary_keyword: law firm succession planning
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/; /law-firms/legal-malpractice-insurance/; /law-firms/law-firm-partnership-agreement/; /law-firms/law-firm-valuation/
 research_record: content/research/blog-120.json
 image: /assets/images/posts/law-firm-succession-planning/featured-partners-review-binder-1600.jpg
 image_alt: Senior lawyer and younger colleague review a ring binder and checklist at a desk in a book-lined office
@@ -41,7 +41,7 @@ Owners often treat succession as a retirement topic. It is really two plans.
 
 A **continuity plan** keeps clients safe during an interruption. It names who steps in, what that person may do, and how they get access. It must work on a day you cannot answer the phone.
 
-An **exit plan** handles ownership. It covers selling the practice, buying out a partner, and paying for goodwill. It can take years and involves price, tax, and partner agreements.
+An **exit plan** handles ownership. It covers selling the practice, buying out a partner, and paying for goodwill. It can take years and involves price, tax, and partner agreements. Pricing the practice is covered in this guide to [law firm valuation](/law-firms/law-firm-valuation/).
 
 A profitable firm can have a strong exit plan and still leave clients exposed. If no one can open the case management system or sign a trust check, money and deadlines are stuck. Start with continuity.
 
@@ -147,7 +147,7 @@ The duty behind a continuity plan is simple. Model Rule 1.3 says "A lawyer shall
 
 ## Tie the Plan to Your Partnership Agreement
 
-In a multi-lawyer firm, succession also touches money between partners. Departure, death, and disability terms belong in the partnership or operating agreement. So do buyout formulas and retirement payments.
+In a multi-lawyer firm, succession also touches money between partners. Departure, death, and disability terms belong in the partnership or operating agreement. So do buyout formulas and retirement payments. A clause-by-clause checklist is in this guide to the [law firm partnership agreement](/law-firms/law-firm-partnership-agreement/).
 
 Florida's rules show the kind of limits that apply. Rule 4-5.6 bars partnership agreements that restrict a lawyer's right to practice after leaving, "except an agreement concerning benefits upon retirement." Rule 4-5.4 allows an agreement to pay money "over a reasonable period of time after the lawyer's death" to the lawyer's estate.
 
@@ -183,7 +183,7 @@ Most plans fail in the same few ways.
 * **One person holds every password.** If that person is you, the plan fails when you do.
 * **An outdated backup.** The named lawyer retired two years ago.
 * **No calendar owner.** Deadlines live in your head or a personal calendar.
-* **Forgotten bills.** Rent, payroll, malpractice premiums, and software subscriptions still come due.
+* **Forgotten bills.** Rent, payroll, malpractice premiums, and software subscriptions still come due. Tail coverage needs its own decision, covered in this guide to [legal malpractice insurance](/law-firms/legal-malpractice-insurance/).
 
 Review the plan after any partner change, bank change, software switch, or staff departure.
 

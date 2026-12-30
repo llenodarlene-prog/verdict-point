@@ -1,0 +1,468 @@
+{
+  "tracker_id": "Blog:132",
+  "status": "planned",
+  "research_question": "Owner January draft (day 25) retargeted and revised by Claude; NIST CSRC glossary, DOJ JM 9-28.800 and CLOC Core 12 checked live 2026-12-28.",
+  "research_brief": {
+    "purpose": "Give in-house legal teams a practical legal risk management method built on a risk register.",
+    "audience": "US in-house counsel, legal operations and compliance staff",
+    "publication_year": "2027",
+    "data_period": "Sources current as of 2026-12-28",
+    "scope_limitations": "Management method, not legal advice; scoring examples are hypothetical; industry and jurisdiction duties need qualified review."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "legal risk management",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "legal risk management",
+        "type": "short-tail",
+        "volume": 90,
+        "difficulty": 35,
+        "cpc": 16.53,
+        "intent": "Informational",
+        "ranking_url": "https://csrc.nist.gov/glossary/term/risk_register",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal risk register",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 19,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://csrc.nist.gov/glossary/term/risk_register",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal risk management plan",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 8,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://csrc.nist.gov/glossary/term/risk_register",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is legal risk management",
+        "type": "question",
+        "volume": 10,
+        "difficulty": 6,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://csrc.nist.gov/glossary/term/risk_register",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal risk management software",
+        "type": "commercial",
+        "volume": 40,
+        "difficulty": 17,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://csrc.nist.gov/glossary/term/risk_register",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://csrc.nist.gov/glossary/term/risk_register",
+      "title": "Risk Register (glossary)",
+      "publisher": "NIST CSRC",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-28",
+      "scope": "Definition: a repository of risk information including the data understood about risks over time",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Framework or guidance reference, not a legal requirement for every company.",
+      "verified": true
+    },
+    {
+      "url": "https://csrc.nist.gov/glossary/term/risk_response",
+      "title": "risk response (glossary)",
+      "publisher": "NIST CSRC",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-28",
+      "scope": "Accepting, avoiding, mitigating, sharing, or transferring risk",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Framework or guidance reference, not a legal requirement for every company.",
+      "verified": true
+    },
+    {
+      "url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations",
+      "title": "Justice Manual 9-28.000",
+      "publisher": "U.S. Department of Justice",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-28",
+      "scope": "9-28.800 three compliance program questions",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Framework or guidance reference, not a legal requirement for every company.",
+      "verified": true
+    },
+    {
+      "url": "https://cloc.org/cloc-core-12/",
+      "title": "CLOC Core 12",
+      "publisher": "CLOC",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-28",
+      "scope": "Financial Management, Firm & Vendor Management, Information Governance",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Framework or guidance reference, not a legal requirement for every company.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "CLOC's Core 12 functions can help identify which legal-operations capability owns the process, such as firm/vendor management, information governance or financial management. It does not supply numeric likelihood scores for the company.",
+      "source_url": "https://cloc.org/cloc-core-12/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Financial Management, Firm & Vendor Management, Information Governance",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Framework or guidance reference, not a legal requirement for every company.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Risk management for in-house counsel: A practical guide",
+      "url": "https://legal.thomsonreuters.com/blog/legal-team-and-risk-management-what-you-need-to-know/",
+      "publisher": "legal.thomsonreuters.com",
+      "format": "Article or guide",
+      "updated_at": "2026-08-14",
+      "headings": [
+        "Report",
+        "What is risk?",
+        "Types of risk",
+        "CoCounsel",
+        "Step one: Get looped in",
+        "Step two: What you need to know",
+        "Step three: Be aware",
+        "Step four: Quantify the risk",
+        "Step five: Report it",
+        "Next steps",
+        "Related blog"
+      ],
+      "coverage": [
+        "Report",
+        "What is risk?",
+        "Types of risk",
+        "CoCounsel",
+        "Step one: Get looped in"
+      ],
+      "sources": [
+        "sturppy.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "4 images",
+        "15 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2026-08-14 in page metadata"
+      ],
+      "covered_well": "Sections on Report; What is risk?; Types of risk; CoCounsel",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "The Ultimate Guide To Minimizing Legal Risk And Maximizing Growth",
+      "url": "https://www.metricstream.com/learn/legal-risk.html",
+      "publisher": "metricstream.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "Introduction",
+        "Key Takeaways",
+        "What is Legal Risk?",
+        "Potential Consequences of Legal Risk",
+        "Financial",
+        "Reputational",
+        "Operational",
+        "Common Legal Risks",
+        "Regulatory Compliance",
+        "Contractual Disputes",
+        "Employment Law Violations",
+        "Data Privacy and Cybersecurity Breaches"
+      ],
+      "coverage": [
+        "Introduction",
+        "Key Takeaways",
+        "What is Legal Risk?",
+        "Potential Consequences of Legal Risk",
+        "Financial"
+      ],
+      "sources": [
+        "eeoc.gov"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "24 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "8 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Links to primary or official sources: eeoc.gov"
+      ],
+      "covered_well": "Sections on Introduction; Key Takeaways; What is Legal Risk?; Potential Consequences of Legal Risk",
+      "gaps": "Observed: no visible update date; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "BUSINESS LAW, ETHICS, AND SUSTAINABILITY",
+      "url": "https://pressbooks.uiowa.edu/introtolaw/chapter/law-and-risk-management",
+      "publisher": "pressbooks.uiowa.edu",
+      "format": "Article or guide",
+      "updated_at": "2022-08-15",
+      "headings": [
+        "1.1 Introduction",
+        "1.2 An Approach to Evaluating Risk",
+        "1.3 Legal Consequences",
+        "1.4 Attitudes Towards Risk",
+        "1.5 A Model for Evaluating Legal Risk",
+        "1.6 Mitigating and Managing Legal Risk",
+        "LICENSE",
+        "SHARE THIS BOOK"
+      ],
+      "coverage": [
+        "1.1 Introduction",
+        "1.2 An Approach to Evaluating Risk",
+        "1.3 Legal Consequences",
+        "1.4 Attitudes Towards Risk",
+        "1.5 A Model for Evaluating Legal Risk"
+      ],
+      "sources": [
+        "creativecommons.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "4 images",
+        "7 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2022-08-15 in page metadata"
+      ],
+      "covered_well": "Sections on 1.1 Introduction; 1.2 An Approach to Evaluating Risk; 1.3 Legal Consequences; 1.4 Attitudes Towards Risk",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "BUSINESS LAW AND ETHICS CANADIAN EDITION",
+      "url": "https://ecampusontario.pressbooks.pub/buslawandethicscanada/chapter/mitigating-and-managing-legal-risk/",
+      "publisher": "ecampusontario.pressbooks.pub",
+      "format": "Article or guide",
+      "updated_at": "2023-02-28",
+      "headings": [
+        "INSURANCE",
+        "REGULATORY REVIEW",
+        "LIMITATION AND EXCLUSION CLAUSES AND SAFETY PROTOCOLS",
+        "KNOWING THE LAW",
+        "LICENSE",
+        "SHARE THIS BOOK"
+      ],
+      "coverage": [
+        "INSURANCE",
+        "REGULATORY REVIEW",
+        "LIMITATION AND EXCLUSION CLAUSES AND SAFETY PROTOCOLS",
+        "KNOWING THE LAW",
+        "LICENSE"
+      ],
+      "sources": [
+        "creativecommons.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2023-02-28 in page metadata"
+      ],
+      "covered_well": "Sections on INSURANCE; REGULATORY REVIEW; LIMITATION AND EXCLUSION CLAUSES AND SAFETY PROTOCOLS; KNOWING THE LAW",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings; short treatment (about 630 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Legal Risk Management in a Crisis",
+      "url": "https://shearman.com/en/insights/legal-risk-management-in-a-crisis",
+      "publisher": "aoshearman.com",
+      "format": "Article or guide",
+      "updated_at": "2020-04-08",
+      "headings": [
+        "Ensuring Proper Management Interactions Between All Control Functions",
+        "Managing the Overlap Between Legal and Compliance",
+        "Ensuring Adequate Legal Thinking in Risk",
+        "Managing the Feedback Loop with Internal Audit",
+        "Conclusion"
+      ],
+      "coverage": [
+        "Ensuring Proper Management Interactions Between All Control Functions",
+        "Managing the Overlap Between Legal and Compliance",
+        "Ensuring Adequate Legal Thinking in Risk",
+        "Managing the Feedback Loop with Internal Audit",
+        "Conclusion"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "4 images",
+        "27 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2020-04-08 in page metadata"
+      ],
+      "covered_well": "Sections on Ensuring Proper Management Interactions Between All Control Functions; Managing the Overlap Between Legal and Compliance; Ensuring Adequate Legal Thinking in Risk; Managing the Feedback Loop with Internal Audit",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "4 of 5 audited pages link to no primary rule, statute or official data source.",
+    "5 of 5 audited pages show no worked example in their headings.",
+    "1 of 5 audited pages show no update date.",
+    "0 of 5 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (NIST CSRC: Risk Register (glossary); NIST CSRC: risk response (glossary); CLOC: CLOC Core 12) and adds an owner-supplied original chart, a labeled hypothetical worked example, comparison tables.",
+  "plan": {
+    "reader_title": "Legal Risk Management: A 2027 Risk Register Method for Legal Teams",
+    "seo_title": "Legal Risk Management: 2027 Risk Register and Scoring Guide",
+    "meta_description": "Legal risk management for 2027: build a risk register, score likelihood and impact, test controls before cutting ratings, and set escalation rules.",
+    "slug": "/legal-business/legal-risk-management/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "legal risk register",
+      "legal risk management plan",
+      "legal risk management example",
+      "inherent vs residual risk"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What a Legal Risk Register Must Contain",
+      "Do Not Confuse Duties With Uncertain Events",
+      "A Practical Four-Level Response Method",
+      "Inherent Versus Residual Risk: Test Before Reducing",
+      "Build an Escalation Ladder That Can Override Scores",
+      "Where to Collect Credible Evidence",
+      "How to Refresh Legal Risk Management for 2027",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The NIST glossary defines a risk register as a repository of risk information understood over time. NIST is an authoritative framework refer -> https://csrc.nist.gov/glossary/term/risk_register",
+      "The response may be avoidance, mitigation, sharing or transfer, or risk acceptance. NIST's risk response glossary describes these broad cate -> https://csrc.nist.gov/glossary/term/risk_response",
+      "CLOC's Core 12 functions can help identify which legal-operations capability owns the process, such as firm/vendor management, information g -> https://cloc.org/cloc-core-12/"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/legal-risk-management/featured-legal-risk-register-1600.jpg",
+      "Inline chart /assets/images/posts/legal-risk-management/risk-scoring-illustrative-chart-1600.jpg (Illustrative risk scoring table showing a missed renewal risk falling from 16 to)",
+      "Inline chart /assets/images/posts/legal-risk-management/escalation-override-chart-1600.jpg (Escalation workflow showing urgent exposures routed to legal assessment and an a)"
+    ],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/"
+    ],
+    "external_link_opportunities": [
+      "https://csrc.nist.gov/glossary/term/risk_register",
+      "https://csrc.nist.gov/glossary/term/risk_response",
+      "https://cloc.org/cloc-core-12/"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "The NIST glossary defines a risk register as a repository of risk information understood over time. NIST is an authoritative framework reference, but its risk definition does not make this template obligatory for every corporation. The Justice Manual's compliance program section asks prosecutors whether a compliance program is well designed, whether it is adequately resourced and empowered,...",
+      "source_url": "https://csrc.nist.gov/glossary/term/risk_register",
+      "verified": true
+    },
+    {
+      "statement": "The response may be avoidance, mitigation, sharing or transfer, or risk acceptance. NIST's risk response glossary describes these broad categories. An organization should record who has authority to accept residual exposure and what happens if the decision is challenged.",
+      "source_url": "https://csrc.nist.gov/glossary/term/risk_response",
+      "verified": true
+    },
+    {
+      "statement": "CLOC's Core 12 functions can help identify which legal-operations capability owns the process, such as firm/vendor management, information governance or financial management. It does not supply numeric likelihood scores for the company.",
+      "source_url": "https://cloc.org/cloc-core-12/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "5 of 9 candidate pages loaded for live audit on 2026-12-30; 4 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

@@ -11,7 +11,7 @@ primary_keyword: everlaw ediscovery
 cluster: Legal Tech
 launch_silo: eDiscovery & Legal AI
 silo_role: Commercial Support
-approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/ai-in-law-firms-statistics/; /legal-tech/relativity-ediscovery-hosting/; /legal-tech/harvey-legal-ai-pilot/; /legal-tech/lexisnexis-legal-ai-source-checking/
+approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/ai-in-law-firms-statistics/; /legal-tech/relativity-ediscovery-hosting/; /legal-tech/harvey-legal-ai-pilot/; /legal-tech/lexisnexis-legal-ai-source-checking/; /legal-tech/legal-hold-software/
 research_record: content/research/blog-7.json
 image: /assets/images/posts/everlaw-ediscovery-document-review/featured-document-review-dual-monitors-1600.jpg
 image_alt: Three legal professionals reviewing a document list and highlighted text on two desktop monitors in a law office
@@ -114,7 +114,7 @@ The [current Everlaw pricing page](https://www.everlaw.com/pricing-b/) describes
 
 ![Everlaw pricing page headed Clear Pricing, Without Surprises, saying pricing is based on data managed and usage without limits on users or uploads](/assets/images/posts/everlaw-ediscovery-document-review/everlaw-pricing-screenshot-1600.jpg "Everlaw pricing page, captured November 2026.")
 
-“Unlimited users and uploads” does not mean unlimited free storage or unlimited use of every AI function. The budget still needs to follow the platform’s measurement rules.
+“Unlimited users and uploads” does not mean unlimited free storage or unlimited use of every AI function. The budget still needs to follow the platform’s measurement rules. Preservation notices are a separate purchase, covered in this guide to [legal hold software](/legal-tech/legal-hold-software/).
 
 Everlaw’s Billing and Pricing FAQ, listed in Resources, has separate answers on when data size is measured, partial projects, and charges aside from hosted data size. Read them before modeling the budget.
 

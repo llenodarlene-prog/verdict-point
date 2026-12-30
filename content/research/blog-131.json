@@ -1,0 +1,333 @@
+{
+  "tracker_id": "Blog:131",
+  "status": "scaffolded",
+  "research_question": "Owner January draft (day 19) retargeted and revised by Claude; FRE 702 and FRCP 26(a)(2) checked live on Cornell LII 2026-12-28.",
+  "research_brief": {
+    "purpose": "Give litigators a documented process for finding, vetting and disclosing an expert witness under federal rules.",
+    "audience": "US litigation attorneys, paralegals and litigation support staff",
+    "publication_year": "2027",
+    "data_period": "Rule text current as of 2026-12-28 (FRE 702 as amended December 1, 2023)",
+    "scope_limitations": "Federal framework only; state expert standards and scheduling orders differ. Not legal advice; no vendor tested."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "finding an expert witness",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "finding an expert witness",
+        "type": "short-tail",
+        "volume": 260,
+        "difficulty": 30,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/rules/frcp/rule_26",
+        "ranking_url_note": "Ubersuggest SERP returned no organic URL on 2026-12-28; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how to find an expert witness",
+        "type": "question",
+        "volume": 50,
+        "difficulty": 14,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/rules/frcp/rule_26",
+        "ranking_url_note": "Ubersuggest SERP returned no organic URL on 2026-12-28; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "expert witness disclosure",
+        "type": "long-tail",
+        "volume": 110,
+        "difficulty": 17,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/rules/frcp/rule_26",
+        "ranking_url_note": "Ubersuggest SERP returned no organic URL on 2026-12-28; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "expert witness report",
+        "type": "problem",
+        "volume": 70,
+        "difficulty": 23,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/rules/frcp/rule_26",
+        "ranking_url_note": "Ubersuggest SERP returned no organic URL on 2026-12-28; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "expert witness fee",
+        "type": "commercial",
+        "volume": 320,
+        "difficulty": 32,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/rules/frcp/rule_26",
+        "ranking_url_note": "Ubersuggest SERP returned no organic URL on 2026-12-28; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.law.cornell.edu/rules/fre/rule_702",
+      "title": "Rule 702. Testimony by Expert Witnesses",
+      "publisher": "Cornell Law School Legal Information Institute",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-28",
+      "scope": "Four admissibility conditions and the more-likely-than-not showing",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Federal rule text only; check local rules, state law and the scheduling order.",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_26",
+      "title": "Rule 26. Duty to Disclose; General Provisions Governing Discovery",
+      "publisher": "Cornell Law School Legal Information Institute",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "Not stated",
+      "accessed_at": "2026-12-28",
+      "scope": "26(a)(2)(B) report contents, 26(a)(2)(C) summary disclosure, 26(a)(2)(D) 90-day and 30-day defaults",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Federal rule text only; check local rules, state law and the scheduling order.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "The text of Federal Rule of Evidence 702 lets a qualified witness testify in the form of an opinion if the proponent shows the court that it is more likely than not that four conditions are met:",
+      "source_url": "https://www.law.cornell.edu/rules/fre/rule_702",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Four admissibility conditions and the more-likely-than-not showing",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Federal rule text only; check local rules, state law and the scheduling order.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "How to Find an Expert Witness",
+      "url": "https://www.dri.org/publications/blog/expert-witness",
+      "publisher": "dri.org",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "Not stated",
+      "headings": [
+        "1. Research subject matter relevant to your case.",
+        "2. Leverage search engines.",
+        "3. Work with expert witness directories.",
+        "4. Consult expert witness referral services."
+      ],
+      "coverage": [
+        "1. Research subject matter relevant to your case.",
+        "2. Leverage search engines.",
+        "3. Work with expert witness directories.",
+        "4. Consult expert witness referral services."
+      ],
+      "sources": [
+        "americanbar.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Links to primary or official sources: americanbar.org"
+      ],
+      "covered_well": "Sections on 1. Research subject matter relevant to your case.; 2. Leverage search engines.; 3. Work with expert witness directories.; 4. Consult expert witness referral services.",
+      "gaps": "Observed: no visible update date; no worked example in its headings; commercial calls to action alongside the guidance; short treatment (about 624 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Opt out of the sale or sharing of personal information",
+      "url": "https://natlawreview.com/article/finding-expert-witness-best-practices-finding-credible-experts",
+      "publisher": "natlawreview.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "Email",
+        "CURRENT PUBLIC NOTICES",
+        "CURRENT LEGAL ANALYSIS",
+        "MORE FROM WOMBLE BOND DICKINSON (US) LLP",
+        "UPCOMING EVENTS"
+      ],
+      "coverage": [
+        "Email",
+        "CURRENT PUBLIC NOTICES",
+        "CURRENT LEGAL ANALYSIS",
+        "MORE FROM WOMBLE BOND DICKINSON (US) LLP",
+        "UPCOMING EVENTS"
+      ],
+      "sources": [
+        "womblebonddickinson.com",
+        "playstream.media",
+        "dailydac.com"
+      ],
+      "data_assets": [
+        "1 tables",
+        "16 images",
+        "4 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "3 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on Email; CURRENT PUBLIC NOTICES; CURRENT LEGAL ANALYSIS; MORE FROM WOMBLE BOND DICKINSON (US) LLP",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Finding and Researching Experts and Their Testimony",
+      "url": "https://virtualchase.justia.com/content/finding-and-researching-experts-and-their-testimony/",
+      "publisher": "virtualchase.justia.com",
+      "format": "Directory or comparison page",
+      "updated_at": "Not stated",
+      "headings": [
+        "No H2 or H3 headings in the main content"
+      ],
+      "coverage": [
+        "Single continuous overview without section headings"
+      ],
+      "sources": [
+        "catalog.loc.gov",
+        "nlm.nih.gov",
+        "clas.ufl.edu",
+        "utexas.edu"
+      ],
+      "data_assets": [
+        "3 tables",
+        "0 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "38 external domains linked from the main content",
+        "4 primary or official domains"
+      ],
+      "trust_signals": [
+        "Links to primary or official sources: catalog.loc.gov, nlm.nih.gov, clas.ufl.edu, utexas.edu"
+      ],
+      "covered_well": "Covers the topic in about 11226 words of continuous text",
+      "gaps": "Observed: no visible update date; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "0 of 3 audited pages link to no primary rule, statute or official data source.",
+    "3 of 3 audited pages show no worked example in their headings.",
+    "3 of 3 audited pages show no update date.",
+    "1 of 3 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Cornell Law School Legal Information Institute: Rule 702. Testimony by Expert Witnesses; Cornell Law School Legal Information Institute: Rule 26. Duty to Disclose; General Provisions Governing Discovery) and adds a labeled hypothetical worked example, a checklist, comparison tables.",
+  "plan": {
+    "reader_title": "Finding an Expert Witness: A 2027 Vetting Checklist and Rule 26 Guide",
+    "seo_title": "Finding an Expert Witness: 2027 Vetting Checklist, Rule 26",
+    "meta_description": "Finding an expert witness for 2027: a vetting scorecard, Rule 702 reliability checks, Rule 26 report contents and deadlines, conflicts, and full cost math.",
+    "slug": "/law-firms/finding-an-expert-witness/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "how to find an expert witness",
+      "expert witness disclosure",
+      "expert witness report",
+      "expert witness cost"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Start With the Opinion the Case Needs",
+      "What Rule 702 Requires",
+      "A Practical Expert Screening Scorecard",
+      "The Rule 26 Report Checklist",
+      "Verify Background Information Against Original Records",
+      "Search Services, Directories and Workflow Tools",
+      "Estimate the Full Engagement Cost",
+      "Protect Confidential Data and Settle the Expert's Role",
+      "What to Recheck in 2027",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The text of Federal Rule of Evidence 702 lets a qualified witness testify in the form of an opinion if the proponent shows the court that it -> https://www.law.cornell.edu/rules/fre/rule_702",
+      "Federal Rule of Civil Procedure 26 turns disclosure into a concrete document list. Under Rule 26(a)(2)(B), a witness retained or specially e -> https://www.law.cornell.edu/rules/frcp/rule_26"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/finding-an-expert-witness/featured-expert-witness-review-1600.jpg"
+    ],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/legal-docketing-software/"
+    ],
+    "external_link_opportunities": [
+      "https://www.law.cornell.edu/rules/fre/rule_702",
+      "https://www.law.cornell.edu/rules/frcp/rule_26"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "The text of Federal Rule of Evidence 702 lets a qualified witness testify in the form of an opinion if the proponent shows the court that it is more likely than not that four conditions are met:",
+      "source_url": "https://www.law.cornell.edu/rules/fre/rule_702",
+      "verified": true
+    },
+    {
+      "statement": "Federal Rule of Civil Procedure 26 turns disclosure into a concrete document list. Under Rule 26(a)(2)(B), a witness retained or specially employed to give expert testimony must, unless the parties stipulate or the court orders otherwise, provide a written report that the witness prepared and signed. The report must contain:",
+      "source_url": "https://www.law.cornell.edu/rules/frcp/rule_26",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "3 of 6 candidate pages loaded for live audit on 2026-12-30; 3 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

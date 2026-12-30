@@ -11,7 +11,7 @@ primary_keyword: law firm compensation models
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-partnership-agreement/; /law-firms/law-firm-mergers/
 research_record: content/research/blog-121.json
 image: /assets/images/posts/law-firm-compensation-models/featured-partners-charts-table-1600.jpg
 image_alt: Three partners study printed bar charts, pie charts, and an organization chart spread across a marble conference table
@@ -49,7 +49,7 @@ Guaranteed payments matter in hybrid pay plans. Publication 541 says the partner
 
 Many firms now have two partner tiers. Non-equity partners usually earn a salary plus a bonus and do not share the profit pool. Spell out how a non-equity partner moves to equity and what capital they must contribute.
 
-Then define the pool. Start with cash collected, not hours billed. Subtract salaries, rent, technology, and other costs. Set aside reserves for planned spending. What remains is the distributable pool.
+Then define the pool. Start with cash collected, not hours billed. Subtract salaries, rent, technology, and other costs. Set aside reserves for planned spending. What remains is the distributable pool. A [law firm business plan](/law-firms/law-firm-business-plan/) with monthly cash scenarios shows how large that pool is likely to be.
 
 **Illustrative example:** A firm collects $3,000,000. Costs are $2,100,000. It reserves $150,000 for new systems and working capital. The pool is $750,000. That figure is very different from gross billings or cash held in trust, which belongs to clients.
 
@@ -137,7 +137,7 @@ Do not make up a dollar value for each one. Instead, decide what evidence counts
 
 ## What Partnership Agreements Cannot Say
 
-Partner pay sits inside the partnership or operating agreement. State ethics rules limit some terms. Florida's rules show common examples:
+Partner pay sits inside the partnership or operating agreement. The other clauses that agreement needs are covered in this guide to the [law firm partnership agreement](/law-firms/law-firm-partnership-agreement/). State ethics rules limit some terms. Florida's rules show common examples:
 
 * **No practice restrictions after leaving.** [Florida Rule 4-5.6](https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf) bars an agreement "that restricts the rights of a lawyer to practice after termination of the relationship, except an agreement concerning benefits upon retirement."
 * **Payments after death are allowed.** Rule 4-5.4(a)(1) lets an agreement provide "for the payment of money, over a reasonable period of time after the lawyer's death, to the lawyer's estate."
@@ -178,7 +178,7 @@ Start with strategy, not the formula. Ask what the firm needs most over the next
 
 Then test each option against your own data. Run last year's numbers through two or three law firm compensation models and compare each partner's result. Large swings show where partners will push back. Share the scenarios before the vote, not after.
 
-Finally, plan the transition. Moving from lockstep to a formula can cut some partners' pay sharply in one year. Many firms phase a change over two or three years, or set a floor and a cap for the first cycle. Write the phase-in into the agreement so it does not depend on goodwill.
+Finally, plan the transition. Moving from lockstep to a formula can cut some partners' pay sharply in one year. Many firms phase a change over two or three years, or set a floor and a cap for the first cycle. Write the phase-in into the agreement so it does not depend on goodwill. The same planning applies when two firms combine, as this guide to [law firm mergers](/law-firms/law-firm-mergers/) explains.
 
 ## Common Mistakes in Partner Pay Systems
 

@@ -11,7 +11,7 @@ primary_keyword: law firm marketing companies
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Supporting
-approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-seo-companies/; /legal-marketing/law-firm-website-statistics/; /law-firms/law-firm-intake-process/
+approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-seo-companies/; /legal-marketing/law-firm-website-statistics/; /law-firms/law-firm-intake-process/; /legal-marketing/law-firm-business-development/
 research_record: content/research/blog-107.json
 image: /assets/images/posts/law-firm-seo-metrics/analyst-reviews-seo-report-charts-desk-1600.jpg
 image_alt: Professional pointing at a printed report of charts and figures beside a monitor showing a bar chart dashboard
@@ -25,7 +25,7 @@ modified: 2026-11-28
 
 The best law firm marketing companies fall into a few service models, and choosing the model first saves time. FindLaw pairs a legal directory with websites and ads. LawLytics sells a do-it-yourself website platform from $99 a month. Grow Law, Consultwebs, and Postali run full-service programs. Others, like BluShark Digital and On The Map Marketing, focus on search.
 
-We checked each company's own website on November 20, 2026. Every rating, result, and client count below is the company's own claim. Most firms do not publish prices, so we say so where that is the case.
+We checked each company's own website on November 20, 2026. Every rating, result, and client count below is the company's own claim. Most firms do not publish prices, so we say so where that is the case. Agencies run marketing channels; relationship work with clients and referrers stays with the lawyers, as this guide to [law firm business development](/legal-marketing/law-firm-business-development/) explains.
 
 ## Key Takeaways
 

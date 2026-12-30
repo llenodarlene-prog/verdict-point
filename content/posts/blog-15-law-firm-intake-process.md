@@ -11,7 +11,7 @@ primary_keyword: law firm intake
 cluster: Law Firms
 launch_silo: Client Acquisition & Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-client-acquisition-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/law-firm-speed-to-lead/; /legal-marketing/law-firm-marketing-statistics/
+approved_internal_links: /law-firms/law-firm-client-acquisition-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/law-firm-speed-to-lead/; /legal-marketing/law-firm-marketing-statistics/; /law-firms/legal-project-management/
 research_record: content/research/blog-15.json
 image: /assets/images/posts/law-firm-intake-process/woman-phone-intake-form-dining-table-1600.jpg
 image_alt: Woman holding a phone with an online inquiry form open at a sunlit wooden table
@@ -32,7 +32,7 @@ This blog provides a proposed workflow, not a description of a consenting practi
 
 - **Assign One Current Owner:** Every open inquiry should have someone responsible for its next action.
 - **Collect Information in Stages:** Ask only what is needed for the current decision.
-- **Separate Contact From Acceptance:** A conversation, consultation, and signed engagement represent different stages.
+- **Separate Contact From Acceptance:** A conversation, consultation, and signed engagement represent different stages. After engagement, [legal project management](/law-firms/legal-project-management/) takes over with a matter plan and budget.
 - **Record the Exit:** Declines, withdrawals, duplicates, and unresolved inquiries need clear statuses.
 
 ## Draw the Workflow Before Choosing Software

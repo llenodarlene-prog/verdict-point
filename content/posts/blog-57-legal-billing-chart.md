@@ -11,7 +11,7 @@ primary_keyword: legal billing chart
 cluster: Law Firms
 launch_silo: Payments & Billing
 silo_role: Supporting
-approved_internal_links: /law-firms/retainer-fee/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/clio-legal-software-total-cost/; /law-firms/law-firm-profitability-statistics/
+approved_internal_links: /law-firms/retainer-fee/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/clio-legal-software-total-cost/; /law-firms/law-firm-profitability-statistics/; /law-firms/alternative-fee-arrangements/
 research_record: content/research/blog-57.json
 image: /assets/images/posts/legal-billing-chart/timesheet-entry-desk-clock-1600.jpg
 image_alt: Hand filling in a timesheet on a clipboard beside a desk clock with law books on shelves behind
@@ -24,7 +24,7 @@ modified: 2026-11-14
 
 A legal billing chart, sometimes called an attorney billing chart, converts recorded minutes into the time units used for an invoice. In a six-minute system, one unit equals 0.1 hour. However, exact elapsed time and rounded billing time describe different quantities.
 
-For example, 15 minutes equals exactly 0.25 hour. An upward six-minute conversion produces 0.3 hour. Knowing which measure appears on the statement matters before multiplying it by an hourly rate.
+For example, 15 minutes equals exactly 0.25 hour. An upward six-minute conversion produces 0.3 hour. Knowing which measure appears on the statement matters before multiplying it by an hourly rate. Matters priced without hourly billing follow other rules, covered in this guide to [alternative fee arrangements](/law-firms/alternative-fee-arrangements/).
 
 The reference below explains that arithmetic and shows its limits. It also separates a conversion convention from the rules governing a particular engagement. All dollar examples are hypothetical, rather than market rates or actual client charges.
 

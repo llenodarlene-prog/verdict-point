@@ -13,7 +13,7 @@ modified: 2026-10-30
 
 # Legal Tools and Calculators
 
-Free calculators for lawyers, legal staff, and law firm managers. Every tool runs in your browser, shows how it reached its result, and does not send what you enter to Verdict Point.
+Free legal calculators and tools for lawyers, legal staff, and law firm managers. Every tool runs in your browser, shows how it reached its result, and does not send what you enter to Verdict Point.
 
 ```toolcards
 all

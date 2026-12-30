@@ -11,7 +11,7 @@ primary_keyword: legal docketing software
 cluster: Legal Tech
 launch_silo: Legal Technology Adoption
 silo_role: Supporting
-approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/best-legal-calendaring-software/; /legal-tech/legal-practice-management-software/
+approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/best-legal-calendaring-software/; /legal-tech/legal-practice-management-software/; /law-firms/finding-an-expert-witness/; /legal-tech/ip-docketing-software/
 research_record: content/research/blog-114.json
 image: /assets/images/posts/legal-docketing-software/featured-lawyer-wall-calendar-1600.jpg
 image_alt: Lawyer studying a large wall calendar marked with red circles and colored notes, beside shelves of law books and file boxes
@@ -23,9 +23,9 @@ modified: 2026-12-02
 
 # Legal Docketing Software: How Rules-Based Deadline Tools Work
 
-Legal docketing software calculates court deadlines from the applicable rules and puts them on the right calendars. You enter a triggering event, such as a service date or trial date. The software applies the court's rules and produces every related deadline. When a date changes, the deadlines change with it.
+Legal docketing software calculates court deadlines from the applicable rules and puts them on the right calendars. You enter a triggering event, such as a service date or trial date. The software applies the court's rules and produces every related deadline. When a date changes, the deadlines change with it. Expert disclosures are a common example, and this guide to [finding an expert witness](/law-firms/finding-an-expert-witness/) explains the default Rule 26 timing.
 
-This matters because a missed deadline can end a case. This guide explains how rules-based docketing works and compares two dedicated tools, LawToolBox and CalendarRules, using their own pages checked on November 26, 2026.
+This matters because a missed deadline can end a case. Patent and trademark office deadlines follow different rules, covered in this guide to [IP docketing software](/legal-tech/ip-docketing-software/). This guide explains how rules-based docketing works and compares two dedicated tools, LawToolBox and CalendarRules, using their own pages checked on November 26, 2026.
 
 ## Key Takeaways
 

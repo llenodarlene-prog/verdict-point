@@ -1,0 +1,431 @@
+{
+  "tracker_id": "Blog:140",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 8) rewritten by Claude from the BLS Employment Projections 2025-2035 table on data.bls.gov, checked live 2026-12-28. www.bls.gov OOH page returned Access Denied to automated access; not bypassed.",
+  "research_brief": {
+    "purpose": "Explain the official lawyer job outlook and how to use it.",
+    "audience": "US law students, lawyers and firm leaders",
+    "publication_year": "2027",
+    "data_period": "BLS Employment Projections 2025-2035; 2025 median wages",
+    "scope_limitations": "National projections only; no practice-area or local data; projections are not 2027 measurements."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "lawyer job outlook",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "lawyer job outlook",
+        "type": "short-tail",
+        "volume": 1300,
+        "difficulty": 38,
+        "cpc": 3.17,
+        "intent": "Informational",
+        "ranking_url": "https://data.bls.gov/projections/occupationProj",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "attorney job outlook",
+        "type": "long-tail",
+        "volume": 1600,
+        "difficulty": 27,
+        "cpc": 4.46,
+        "intent": "Informational",
+        "ranking_url": "https://data.bls.gov/projections/occupationProj",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "corporate lawyer job outlook",
+        "type": "commercial",
+        "volume": 40,
+        "difficulty": 17,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://data.bls.gov/projections/occupationProj",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "criminal lawyer job outlook",
+        "type": "problem",
+        "volume": 50,
+        "difficulty": 21,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://data.bls.gov/projections/occupationProj",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "patent attorney job outlook",
+        "type": "question",
+        "volume": 50,
+        "difficulty": 22,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://data.bls.gov/projections/occupationProj",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://data.bls.gov/projections/occupationProj",
+      "title": "Occupational Projections Data, 2025-2035",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Rows 23-1011, 23-2011, 23-1023, 23-1012, 23-1021, 23-1022, 23-2093: 2025 and 2035 employment, change, percent change, annual openings, 2025 median wage",
+      "method": "Opened and read the live table text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Projections, not measurements; national only.",
+      "verified": true
+    },
+    {
+      "url": "https://www.onetonline.org/link/summary/23-1011.00",
+      "title": "Summary Report for 23-1011.00 Lawyers",
+      "publisher": "O*NET OnLine",
+      "source_type": "Primary or official page",
+      "year": "2025",
+      "published_at": "2025-12-31",
+      "accessed_at": "2026-12-28",
+      "scope": "2025 median wage $159,670; 863,700 employed; 28,700 projected openings 2025-2035",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Data year recorded as published date; national figures",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "The BLS Employment Projections table gives these figures for lawyers (occupation code 23-1011):",
+      "source_url": "https://data.bls.gov/projections/occupationProj",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Rows 23-1011, 23-2011, 23-1023, 23-1012, 23-1021, 23-1022, 23-2093: 2025 and 2035 employment, change, percent change, an",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Projections, not measurements; national only.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "What Is the Job Outlook for a Lawyer?",
+      "url": "https://work.chron.com/job-outlook-lawyer-9346.html",
+      "publisher": "work.chron.com",
+      "format": "Article or guide",
+      "updated_at": "2018-07-26",
+      "headings": [
+        "Job Description",
+        "Education Requirements",
+        "Industry and Salaries",
+        "Years of Experience",
+        "Job Growth Trend or Outlook",
+        "References",
+        "Resources"
+      ],
+      "coverage": [
+        "Job Description",
+        "Education Requirements",
+        "Industry and Salaries",
+        "Years of Experience",
+        "Job Growth Trend or Outlook"
+      ],
+      "sources": [
+        "bls.gov",
+        "americanbar.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "4 images",
+        "3 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "5 external domains linked from the main content",
+        "2 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2018-07-26 in page metadata",
+        "Links to primary or official sources: bls.gov, americanbar.org"
+      ],
+      "covered_well": "Sections on Job Description; Education Requirements; Industry and Salaries; Years of Experience",
+      "gaps": "Observed: no worked example in its headings; short treatment (about 740 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Lawyer Job Outlook in 2026: What the Current Market Really Looks Like",
+      "url": "https://nbi-sems.com/blogs/news/job-outlook-for-lawyers",
+      "publisher": "nbi-sems.com",
+      "format": "Article or guide",
+      "updated_at": "2026-04-07",
+      "headings": [
+        "What the Bureau of Labor Statistics Says",
+        "Law Firms Still Dominate—but Are Changing",
+        "Entry-Level Challenges for Law School Graduates",
+        "High-Demand Practice Areas Driving Growth",
+        "The Rise of In-House and Corporate Roles",
+        "Geographic Differences in the Legal Job Market",
+        "Government and Public Sector Opportunities",
+        "Salary Expectations and Career Progression",
+        "The Impact of Technology on Legal Jobs",
+        "Full-Time vs Part-Time and Flexible Work",
+        "Final Verdict: Is Law Still a Good Career Path?"
+      ],
+      "coverage": [
+        "What the Bureau of Labor Statistics Says",
+        "Law Firms Still Dominate—but Are Changing",
+        "Entry-Level Challenges for Law School Graduates",
+        "High-Demand Practice Areas Driving Growth",
+        "The Rise of In-House and Corporate Roles"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-04-07 in page metadata"
+      ],
+      "covered_well": "Sections on What the Bureau of Labor Statistics Says; Law Firms Still Dominate—but Are Changing; Entry-Level Challenges for Law School Graduates; High-Demand Practice Areas Driving Growth",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "The job market for lawyers in the United States",
+      "url": "https://www.careerexplorer.com/careers/lawyer/job-market",
+      "publisher": "careerexplorer.com",
+      "format": "Article or guide",
+      "updated_at": "2017-04-11",
+      "headings": [
+        "In this article:",
+        "How employable are lawyers?",
+        "Are lawyers in demand?",
+        "What’s the supply of lawyers?",
+        "Lawyer job market by state"
+      ],
+      "coverage": [
+        "In this article:",
+        "How employable are lawyers?",
+        "Are lawyers in demand?",
+        "What’s the supply of lawyers?",
+        "Lawyer job market by state"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "1 tables",
+        "0 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2017-04-11 in page metadata"
+      ],
+      "covered_well": "Sections on In this article:; How employable are lawyers?; Are lawyers in demand?; What’s the supply of lawyers?",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings; short treatment (about 474 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Lawyer Job Outlook: It’s Not as Great as You’d Expect",
+      "url": "https://studentloanplanner.com/lawyer-job-outlook-its-not-as-great-as-youd-expect",
+      "publisher": "studentloanplanner.com",
+      "format": "Article or guide",
+      "updated_at": "2025-04-25",
+      "headings": [
+        "Lawyer job outlook",
+        "Employment outlook: Lawyer wages are a concern",
+        "Does going to law school with the lawyer job market make sense?"
+      ],
+      "coverage": [
+        "Lawyer job outlook",
+        "Employment outlook: Lawyer wages are a concern",
+        "Does going to law school with the lawyer job market make sense?"
+      ],
+      "sources": [
+        "bls.gov",
+        "americanbar.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "0 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "5 external domains linked from the main content",
+        "2 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2025-04-25 in page metadata",
+        "Links to primary or official sources: bls.gov, americanbar.org"
+      ],
+      "covered_well": "Sections on Lawyer job outlook; Employment outlook: Lawyer wages are a concern; Does going to law school with the lawyer job market make sense?",
+      "gaps": "Observed: no worked example in its headings; short treatment (about 859 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Lawyer Job Outlook For 2025: Top Legal Practice Areas and Emerging Trends",
+      "url": "https://www.spotdraft.com/blog/lawyer-job-outlook-for-2025-top-legal-practice-areas-and-emerging-trends",
+      "publisher": "spotdraft.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2024-10-14",
+      "headings": [
+        "Lawyer job outlook",
+        "Increase in job openings",
+        "Less unemployment",
+        "Median salary is above average salary in the US",
+        "7 High-demand legal practice areas",
+        "1. Regulatory and compliance law",
+        "2. Ethics and corporate governance",
+        "3. Litigation",
+        "4. Labor and employment law",
+        "5. Intellectual property",
+        "6. Data privacy and cybersecurity",
+        "7. Technology"
+      ],
+      "coverage": [
+        "Lawyer job outlook",
+        "Increase in job openings",
+        "Less unemployment",
+        "Median salary is above average salary in the US",
+        "7 High-demand legal practice areas"
+      ],
+      "sources": [
+        "americanbar.org",
+        "bls.gov"
+      ],
+      "data_assets": [
+        "0 tables",
+        "7 images",
+        "3 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "11 external domains linked from the main content",
+        "2 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2024-10-14 in page metadata",
+        "Links to primary or official sources: americanbar.org, bls.gov"
+      ],
+      "covered_well": "Sections on Lawyer job outlook; Increase in job openings; Less unemployment; Median salary is above average salary in the US",
+      "gaps": "Observed: no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "2 of 5 audited pages link to no primary rule, statute or official data source.",
+    "5 of 5 audited pages show no worked example in their headings.",
+    "0 of 5 audited pages show no update date.",
+    "1 of 5 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (U.S. Bureau of Labor Statistics: Occupational Projections Data, 2025-2035) and adds comparison tables.",
+  "plan": {
+    "reader_title": "Lawyer Job Outlook: What the 2025 to 2035 Projections Mean for 2027",
+    "seo_title": "Lawyer Job Outlook: 2025 to 2035 Projections for 2027",
+    "meta_description": "Lawyer job outlook for 2027: BLS projects 4.7% growth to 904,300 jobs by 2035 and 28,700 openings a year. How lawyers compare with other legal jobs.",
+    "slug": "/legal/lawyer-job-outlook/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "lawyer employment projections",
+      "lawyer job openings",
+      "attorney job outlook",
+      "paralegal job outlook"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Lawyer Job Outlook in Numbers",
+      "How Lawyers Compare With Other Legal Occupations",
+      "What the Projections Do Not Tell You",
+      "Reading the Projection Like an Analyst",
+      "The Outlook for Specific Practice Areas",
+      "Pay Varies More Than the Median Suggests",
+      "How to Use the Lawyer Job Outlook in 2027",
+      "Will AI Change the Lawyer Job Outlook?",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The BLS Employment Projections table gives these figures for lawyers (occupation code 23-1011): -> https://data.bls.gov/projections/occupationProj"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/lawyer-job-outlook/featured-lawyer-job-outlook-1600.jpg"
+    ],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/how-many-lawyers-in-the-us/",
+      "/legal/what-is-a-law-clerk/",
+      "/legal/corporate-lawyer-salary/",
+      "/legal/law-clerk-salary/",
+      "/legal/lawyer-burnout/"
+    ],
+    "external_link_opportunities": [
+      "https://data.bls.gov/projections/occupationProj"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "The BLS Employment Projections table gives these figures for lawyers (occupation code 23-1011):",
+      "source_url": "https://data.bls.gov/projections/occupationProj",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "5 of 7 candidate pages loaded for live audit on 2026-12-30; 2 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

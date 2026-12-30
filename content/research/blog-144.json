@@ -1,0 +1,354 @@
+{
+  "tracker_id": "Blog:144",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 12) rewritten by Claude; W.D. La. Standing Order 1.75 and Washington RPC 1.8 and 5.4 PDFs checked live 2026-12-28. Order text does not state a signing date; URL filename suggests 09-08-26, not relied on.",
+  "research_brief": {
+    "purpose": "Explain litigation funding economics, ethics limits and court disclosure duties.",
+    "audience": "US litigators, firm owners and commercial litigants",
+    "publication_year": "2027",
+    "data_period": "Sources as of 2026-12-28",
+    "scope_limitations": "One federal court order and one state's ethics rules as examples; worked deal terms hypothetical; not legal or financial advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "litigation funding",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "litigation funding",
+        "type": "short-tail",
+        "volume": 720,
+        "difficulty": 38,
+        "cpc": 33.88,
+        "intent": "Informational",
+        "ranking_url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "third party litigation funding",
+        "type": "long-tail",
+        "volume": 480,
+        "difficulty": 42,
+        "cpc": 10.09,
+        "intent": "Informational",
+        "ranking_url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is litigation funding",
+        "type": "question",
+        "volume": 70,
+        "difficulty": 38,
+        "cpc": 3.73,
+        "intent": "Informational",
+        "ranking_url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "litigation funding companies",
+        "type": "commercial",
+        "volume": 140,
+        "difficulty": 38,
+        "cpc": 51.06,
+        "intent": "Informational",
+        "ranking_url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "litigation funding disclosure requirements",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+      "title": "Standing Order 1.75 Regarding Third-Party Litigation Funding",
+      "publisher": "U.S. District Court, Western District of Louisiana",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Definitions, disclosure contents, 14-day timing, exclusions, in camera review, sanctions",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One court or one state; others differ.",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_08_00.pdf",
+      "title": "RPC 1.8",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "1.8(e) financial assistance, 1.8(f) third-party payment",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One court or one state; others differ.",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_04_00.pdf",
+      "title": "RPC 5.4",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "5.4(a) fee sharing, 5.4(c) no direction of judgment",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One court or one state; others differ.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "The Western District of Louisiana's Standing Order 1.75 gives a useful working definition. It defines third-party litigation funding as any agreement under which a non-party provides funds, directly or indirectly, to a party or its counsel in connection with the prosecution or defense of the action, in exchange for:",
+      "source_url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Definitions, disclosure contents, 14-day timing, exclusions, in camera review, sanctions",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "One court or one state; others differ.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Forum: Challenges of navigating and negotiating litigation funding",
+      "url": "https://www.thomsonreuters.com/en/institute/articles/forum-negotiating-litigation-funding",
+      "publisher": "thomsonreuters.com",
+      "format": "Article or guide",
+      "updated_at": "2024-07-01",
+      "headings": [
+        "Navigating the market",
+        "The financial aspects",
+        "Navigating the process",
+        "Beyond the deal terms",
+        "Connect with the Thomson Reuters Institute",
+        "Topics",
+        "Related Insights",
+        "The shadow over the bench: Legalweek 2026's most important session had nothing to do with AI",
+        "Sign up and stay informed with our weekly insights and trends newsletter",
+        "Connect with us"
+      ],
+      "coverage": [
+        "Navigating the market",
+        "The financial aspects",
+        "Navigating the process",
+        "Beyond the deal terms",
+        "Connect with the Thomson Reuters Institute"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "4 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2024-07-01 in page metadata"
+      ],
+      "covered_well": "Sections on Navigating the market; The financial aspects; Navigating the process; Beyond the deal terms",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "How Litigation Funders Have Improved the Quality of Settlements in America",
+      "url": "https://journals.law.harvard.edu/hnlr/2020/08/how-litigation-funders-have-improved-the-quality-of-settlements-in-america/",
+      "publisher": "journals.law.harvard.edu",
+      "format": "Article or guide",
+      "updated_at": "2020-08-23",
+      "headings": [
+        "No H2 or H3 headings in the main content"
+      ],
+      "coverage": [
+        "Single continuous overview without section headings"
+      ],
+      "sources": [
+        "perma.cc"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "0 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2020-08-23 in page metadata"
+      ],
+      "covered_well": "Covers the topic in about 10353 words of continuous text",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "What is litigation funding and how does it work?",
+      "url": "https://www.burnesspaull.com/legal-insights-news-events/insights/what-is-litigation-funding-and-how-does-it-work/",
+      "publisher": "burnesspaull.com",
+      "format": "Article or guide",
+      "updated_at": "2026-08-19",
+      "headings": [
+        "In conversation with the litigation funding experts...",
+        "Litigation funding in England & Wales: What is it and should clients consider deploying it?",
+        "But first, the basics...",
+        "Jody Crockett",
+        "Partner",
+        "Related News, Insights & Events",
+        "Pre-action disclosure: what is it and can you get it from an overseas party?",
+        "Recent trends in energy disputes: a report on how the landscape is evolving",
+        "Supreme Court weighs in on directors’ duties: Saxon Woods v Costa",
+        "Pre-action disclosure: what is it and can you get it from an overseas party?",
+        "Recent trends in energy disputes: a report on how the landscape is evolving",
+        "Supreme Court weighs in on directors’ duties: Saxon Woods v Costa"
+      ],
+      "coverage": [
+        "In conversation with the litigation funding experts...",
+        "Litigation funding in England & Wales: What is it and should clients consider deploying it?",
+        "But first, the basics...",
+        "Jody Crockett",
+        "Partner"
+      ],
+      "sources": [
+        "vannin.com",
+        "balancelegalcapital.com",
+        "benchwalk.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "7 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "3 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-08-19 in page metadata"
+      ],
+      "covered_well": "Sections on In conversation with the litigation funding experts...; Litigation funding in England & Wales: What is it and should clients consider deploying it?; But first, the basics...; Jody Crockett",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "3 of 3 audited pages link to no primary rule, statute or official data source.",
+    "3 of 3 audited pages show no worked example in their headings.",
+    "0 of 3 audited pages show no update date.",
+    "0 of 3 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (U.S. District Court, Western District of Louisiana: Standing Order 1.75 Regarding Third-Party Litigation Funding; Washington Courts: RPC 1.8) and adds a labeled hypothetical worked example, comparison tables.",
+  "plan": {
+    "reader_title": "Litigation Funding: Costs, Ethics and Disclosure Rules in 2027",
+    "seo_title": "Litigation Funding: 2027 Costs, Ethics and Disclosure Rules",
+    "meta_description": "Litigation funding for 2027: how non-recourse deals and waterfalls work, the ethics rules on control and fees, and a 14-day court disclosure rule.",
+    "slug": "/law-firms/litigation-funding/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "third party litigation funding",
+      "what is litigation funding",
+      "litigation funding disclosure",
+      "litigation funding companies"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What Litigation Funding Is",
+      "Litigation Funding vs a Contingency Fee",
+      "How the Economics Work",
+      "Ethics Rules That Shape a Lawyer's Role",
+      "Disclosure Rules in Court",
+      "Questions to Ask Before Taking Funding",
+      "Where Litigation Funding Fits in Firm Economics",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The Western District of Louisiana's Standing Order 1.75 gives a useful working definition. It defines third-party litigation funding as any  -> https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+      "Washington's RPC 1.8(f) says a lawyer shall not accept compensation for representing a client from someone other than the client unless the  -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_08_00.pdf"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/litigation-funding/featured-litigation-funding-1600.jpg"
+    ],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/retainer-fee/"
+    ],
+    "external_link_opportunities": [
+      "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_08_00.pdf"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "The Western District of Louisiana's Standing Order 1.75 gives a useful working definition. It defines third-party litigation funding as any agreement under which a non-party provides funds, directly or indirectly, to a party or its counsel in connection with the prosecution or defense of the action, in exchange for:",
+      "source_url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Washington's RPC 1.8(f) says a lawyer shall not accept compensation for representing a client from someone other than the client unless the client gives informed consent, there is no interference with the lawyer's independence of professional judgment or with the client-lawyer relationship, and client information is protected as required by Rule 1.6.",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_08_00.pdf",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "3 of 6 candidate pages loaded for live audit on 2026-12-30; 3 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

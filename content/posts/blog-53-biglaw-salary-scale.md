@@ -178,6 +178,10 @@ The BigLaw salary scale becomes useful when readers can trace its figures and li
 
 ## Frequently Asked Questions
 
+### What Is BigLaw?
+
+BigLaw is an informal name for the largest U.S. law firms, measured by revenue and lawyer headcount. There is no official definition or fixed list. When people talk about the BigLaw salary scale, they mean the associate base pay that large firms publish by class year, like the schedules above.
+
 ### Does Every Large Law Firm Pay the Same Associate Salary?
 
 No single biglaw salary scale binds every firm. The two employer documents above show different schedules. Confirm the applicable rate with the individual firm.

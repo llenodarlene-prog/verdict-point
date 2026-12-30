@@ -11,7 +11,7 @@ primary_keyword: law clerk
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/what-does-a-paralegal-do/; /legal/lawyer-vs-attorney/; /legal/types-of-lawyers/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/what-does-a-paralegal-do/; /legal/lawyer-vs-attorney/; /legal/types-of-lawyers/; /legal/law-clerk-salary/
 research_record: content/research/blog-61.json
 image: /assets/images/posts/what-is-a-law-clerk/law-clerk-reviewing-files-judges-chambers-1600.jpg
 image_alt: Young legal professional reviewing papers at a desk in a judge's chambers with a courtroom bench and flag behind her
@@ -134,7 +134,7 @@ National wage data and individual job advertisements answer different questions.
 
 The same profile reports approximately 14,000 employees in that occupation in 2025. That figure concerns judicial law clerks, rather than every private-office position using clerk. Keep the occupation attached when citing it.
 
-The Utah career-clerk vacancy lists $74,678–$125,776 across JSP-11 through JSP-14. Qualifications and experience affect placement. Its advertised range does not replace the national occupational median.
+The Utah career-clerk vacancy lists $74,678–$125,776 across JSP-11 through JSP-14. Qualifications and experience affect placement. Its advertised range does not replace the national occupational median. A grade-by-grade breakdown of [federal law clerk salary by locality](/legal/law-clerk-salary/) shows how those figures change by city.
 
 The comparison below keeps the measures separate.
 
@@ -187,6 +187,10 @@ For the next vacancy you review, save the actual announcement. Write down its du
 ### What Is a Law Clerk Compared with a Court Clerk?
 
 A judicial law clerk supports a judge's legal work. Administrative court clerks handle a separate set of records and procedural responsibilities.
+
+### What Is the Difference Between a Law Clerk and an Associate?
+
+An associate is a licensed lawyer employed by a law firm who handles client matters under partner supervision. A law clerk in a law office is often a law student or recent graduate who supports lawyers with research and writing and may not yet be admitted. A judicial law clerk works for a judge, not a firm.
 
 ### Must Every Law Clerk Have Passed the Bar?
 

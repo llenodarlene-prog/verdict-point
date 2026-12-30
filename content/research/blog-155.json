@@ -1,0 +1,494 @@
+{
+  "tracker_id": "Blog:155",
+  "status": "planned",
+  "research_question": "How can a law firm run social media marketing that follows advertising, solicitation, confidentiality and endorsement rules?",
+  "research_brief": {
+    "purpose": "Give a rules-first social media workflow: audience and platform choice, content types, review replies, paid creators and measurement.",
+    "audience": "US law firm marketers and lawyers",
+    "publication_year": "2027",
+    "data_period": "Washington RPC and 16 CFR 255 as of 2026-12-29",
+    "scope_limitations": "Washington rules as example; state rules differ; no platform performance data; sample calendar is hypothetical; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm social media marketing",
+    "intent": "Commercial Investigation",
+    "serp_checked_at": "2026-12-29",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-29"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "social media for lawyers",
+        "type": "short-tail",
+        "volume": 1000,
+        "difficulty": 52,
+        "cpc": 19.86,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm social media marketing",
+        "type": "long-tail",
+        "volume": 170,
+        "difficulty": 30,
+        "cpc": 67.47,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm social media marketing agency",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "lawyer social media ethics",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best social media for lawyers",
+        "type": "question",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "title": "RPC 7.1 Communications Concerning a Lawyer's Services",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2021",
+      "published_at": "2021-01-26",
+      "accessed_at": "2026-12-29",
+      "scope": "Misleading communications; comments 1 and 3 on all communications and results",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+      "title": "RPC 7.3 Solicitation of Clients",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2025",
+      "published_at": "2025-04-29",
+      "accessed_at": "2026-12-29",
+      "scope": "Solicitation limits, payments for recommendations, comments 10 and 11",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf",
+      "title": "RPC 1.6 Confidentiality of Information",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2018",
+      "published_at": "2018-09-01",
+      "accessed_at": "2026-12-29",
+      "scope": "Confidentiality and the narrow defense exception, comment 10",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule",
+      "verified": true
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255",
+      "title": "16 CFR Part 255 Guides Concerning the Use of Endorsements and Testimonials in Advertising",
+      "publisher": "Federal Trade Commission (eCFR)",
+      "source_type": "Primary or official page",
+      "year": "2023",
+      "published_at": "2023-07-26",
+      "accessed_at": "2026-12-29",
+      "scope": "255.1(a) honest opinion; 255.5(a) material connection disclosure; advertiser monitoring",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Read via eCFR official API; administrative interpretations",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Washington's RPC 7.1 says a lawyer \"shall not make a false or misleading communication about the lawyer or the lawyer's services.\" A communication is misleading if it contains a material misrepresentation of fact or law, or omits a fact needed to keep the whole statement from being materially misleading.",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "data_year": "2021",
+      "geography": "Washington State, United States",
+      "population": "Misleading communications; comments 1 and 3 on all communications and results",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "One state's rule",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Social Media Marketing for Law Firms: Who, What, Why, When, Where, and How",
+      "url": "https://www.ncbar.org/nc-lawyer/2024-11/social-media-marketing-for-law-firms-who-what-why-when-where-how/",
+      "publisher": "ncbar.org",
+      "format": "Article or guide",
+      "updated_at": "2024-11-20",
+      "headings": [
+        "Why: Understanding the Strategic Imperative",
+        "Where: Choosing and Using Platforms",
+        "Pros and Cons of Using Multiple Channels",
+        "What: Crafting Content and Strategy",
+        "Who: Identifying the Audience and Social Media Managers",
+        "When: Timing Your Social Media Engagement",
+        "How: Tools and Best Practices for Managing Social Media",
+        "Conclusion",
+        "Written by"
+      ],
+      "coverage": [
+        "Why: Understanding the Strategic Imperative",
+        "Where: Choosing and Using Platforms",
+        "Pros and Cons of Using Multiple Channels",
+        "What: Crafting Content and Strategy",
+        "Who: Identifying the Audience and Social Media Managers"
+      ],
+      "sources": [
+        "lex247.com",
+        "jdsupra.com",
+        "pewresearch.org",
+        "redditinc.com",
+        "bsky.app",
+        "planable.io"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "5 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "13 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2024-11-20 in page metadata"
+      ],
+      "covered_well": "Sections on Why: Understanding the Strategic Imperative; Where: Choosing and Using Platforms; Pros and Cons of Using Multiple Channels; What: Crafting Content and Strategy",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Social Media for Law Firms and Lawyers: 2024 Guide",
+      "url": "https://blog.hootsuite.com/social-media-for-law-firms",
+      "publisher": "blog.hootsuite.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2025-07-29",
+      "headings": [
+        "Table of Contents",
+        "How do lawyers and law firms benefit from social media?",
+        "Building awareness",
+        "Improving trust and credibility",
+        "Customer service",
+        "Social listening",
+        "Lead generation",
+        "Recruitment and retention",
+        "Visibility in Google search results (and across the web)",
+        "Best social media platforms for law firms and lawyers",
+        "Facebook",
+        "Instagram"
+      ],
+      "coverage": [
+        "Table of Contents",
+        "How do lawyers and law firms benefit from social media?",
+        "Building awareness",
+        "Improving trust and credibility",
+        "Customer service"
+      ],
+      "sources": [
+        "americanbar.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "19 images",
+        "14 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "8 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2025-07-29 in page metadata",
+        "Links to primary or official sources: americanbar.org"
+      ],
+      "covered_well": "Sections on Table of Contents; How do lawyers and law firms benefit from social media?; Building awareness; Improving trust and credibility",
+      "gaps": "Observed: no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Social Media for Law Firms and Lawyers: 2024 Guide",
+      "url": "https://blog.hootsuite.com/social-media-rules-for-lawyers/",
+      "publisher": "blog.hootsuite.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2025-07-29",
+      "headings": [
+        "Table of Contents",
+        "How do lawyers and law firms benefit from social media?",
+        "Building awareness",
+        "Improving trust and credibility",
+        "Customer service",
+        "Social listening",
+        "Lead generation",
+        "Recruitment and retention",
+        "Visibility in Google search results (and across the web)",
+        "Best social media platforms for law firms and lawyers",
+        "Facebook",
+        "Instagram"
+      ],
+      "coverage": [
+        "Table of Contents",
+        "How do lawyers and law firms benefit from social media?",
+        "Building awareness",
+        "Improving trust and credibility",
+        "Customer service"
+      ],
+      "sources": [
+        "americanbar.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "19 images",
+        "14 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "8 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2025-07-29 in page metadata",
+        "Links to primary or official sources: americanbar.org"
+      ],
+      "covered_well": "Sections on Table of Contents; How do lawyers and law firms benefit from social media?; Building awareness; Improving trust and credibility",
+      "gaps": "Observed: no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Your Guide to Social Media Marketing for Lawyers",
+      "url": "https://influencermarketinghub.com/social-media-marketing-lawyers/",
+      "publisher": "influencermarketinghub.com",
+      "format": "Article or guide",
+      "updated_at": "2024-06-04",
+      "headings": [
+        "Your Guide to Social Media Marketing for Lawyers:",
+        "What is Social Media Marketing for Lawyers?",
+        "Benefits of Social Media for Lawyers",
+        "Get More Clients",
+        "Engage With Your Local Community",
+        "Build Awareness and Credibility",
+        "Keep an Eye on Competitors",
+        "Offer Social Media Customer Service",
+        "How to Build Your Law Firm’s Social Media Strategy",
+        "1. Pinpoint Your Goals",
+        "2. Choose the Right Platforms",
+        "3. Build Out a Content Plan"
+      ],
+      "coverage": [
+        "Your Guide to Social Media Marketing for Lawyers:",
+        "What is Social Media Marketing for Lawyers?",
+        "Benefits of Social Media for Lawyers",
+        "Get More Clients",
+        "Engage With Your Local Community"
+      ],
+      "sources": [
+        "statista.com",
+        "t.co"
+      ],
+      "data_assets": [
+        "0 tables",
+        "5 images",
+        "16 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "2 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2024-06-04 in page metadata"
+      ],
+      "covered_well": "Sections on Your Guide to Social Media Marketing for Lawyers:; What is Social Media Marketing for Lawyers?; Benefits of Social Media for Lawyers; Get More Clients",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Social Media Marketing for Lawyers & Law Firms: Top Platforms & Best Practices",
+      "url": "https://jetpack.com/resources/social-media-for-law-firms-and-lawyers/",
+      "publisher": "jetpack.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2026-08-31",
+      "headings": [
+        "# The best social media platforms for law firms in 2024",
+        "# 1. LinkedIn: Establish professional authority and network",
+        "# 2. Facebook: Connect with clients and build community presence",
+        "# 3. YouTube: Demonstrate expertise through informative videos",
+        "# 4. Instagram: Humanize your firm with visual storytelling",
+        "# 5. TikTok: Reach new audiences with bite-sized legal insights",
+        "# Strategic advantages of social media marketing for law firms",
+        "# Enhance brand visibility and professional reputation",
+        "# Attract new clients through targeted efforts",
+        "# Strengthen client relationships and engagement",
+        "# Gain insights into client needs and industry trends",
+        "# Demonstrate legal expertise and thought leadership"
+      ],
+      "coverage": [
+        "# The best social media platforms for law firms in 2024",
+        "# 1. LinkedIn: Establish professional authority and network",
+        "# 2. Facebook: Connect with clients and build community presence",
+        "# 3. YouTube: Demonstrate expertise through informative videos",
+        "# 4. Instagram: Humanize your firm with visual storytelling"
+      ],
+      "sources": [
+        "robs.club",
+        "wordpress.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "9 images",
+        "1 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "2 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2026-08-31 in page metadata"
+      ],
+      "covered_well": "Sections on # The best social media platforms for law firms in 2024; # 1. LinkedIn: Establish professional authority and network; # 2. Facebook: Connect with clients and build community presence; # 3. YouTube: Demonstrate expertise through informative videos",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "3 of 5 audited pages link to no primary rule, statute or official data source.",
+    "5 of 5 audited pages show no worked example in their headings.",
+    "0 of 5 audited pages show no update date.",
+    "3 of 5 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Washington Courts: RPC 7.1 Communications Concerning a Lawyer's Services; Washington Courts: RPC 7.3 Solicitation of Clients; Federal Trade Commission (eCFR): 16 CFR Part 255 Guides Concerning the Use of Endorsements and Testimonials in Advertising) and adds a labeled hypothetical worked example, comparison tables.",
+  "plan": {
+    "reader_title": "Law Firm Social Media Marketing in 2027: A Rules-First Workflow",
+    "seo_title": "Law Firm Social Media Marketing in 2027: A Rules-First Guide",
+    "meta_description": "Law firm social media marketing: pick platforms by audience, a four-type content mix, review replies, paid creator disclosure, and a pre-posting check.",
+    "slug": "/legal-marketing/law-firm-social-media-marketing/",
+    "search_intent": "Commercial Investigation",
+    "secondary_keywords": [
+      "social media for lawyers",
+      "lawyer social media ethics",
+      "law firm social media marketing agency"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Start With the Audience, Not the Platform",
+      "A Four-Type Content Mix",
+      "The Rules That Apply to Social Posts",
+      "Reviews and Replies: The Confidentiality Trap",
+      "Paid Creators, Influencers and Employee Posts",
+      "A Pre-Posting Review Workflow",
+      "A Sample Four-Week Testing Calendar",
+      "What to Measure",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "Washington's RPC 7.1 says a lawyer \"shall not make a false or misleading communication about the lawyer or the lawyer's services.\" A communi -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "Washington's RPC 7.3 permits solicitation unless it is false or misleading, targets someone who cannot exercise reasonable judgment in hirin -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+      "The FTC's Guides Concerning the Use of Endorsements and Testimonials in Advertising are codified at 16 CFR Part 255. The current version cit -> https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/law-firm-social-media-marketing/featured-law-firm-social-media-marketing-1600.jpg"
+    ],
+    "internal_links": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-social-media-statistics/",
+      "/legal-marketing/attorney-advertising-rules/"
+    ],
+    "external_link_opportunities": [
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+      "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Washington's RPC 7.1 says a lawyer \"shall not make a false or misleading communication about the lawyer or the lawyer's services.\" A communication is misleading if it contains a material misrepresentation of fact or law, or omits a fact needed to keep the whole statement from being materially misleading.",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Washington's RPC 7.3 permits solicitation unless it is false or misleading, targets someone who cannot exercise reasonable judgment in hiring a lawyer, reaches someone who has said they do not want to be contacted, or involves coercion, duress or harassment.",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+      "verified": true
+    },
+    {
+      "statement": "The FTC's Guides Concerning the Use of Endorsements and Testimonials in Advertising are codified at 16 CFR Part 255. The current version cites 88 FR 48102, July 26, 2023 as its source. Two parts matter most for law firms:",
+      "source_url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-B/part-255",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "5 of 7 candidate pages loaded for live audit on 2026-12-30; 2 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

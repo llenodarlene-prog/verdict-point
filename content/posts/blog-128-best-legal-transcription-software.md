@@ -11,7 +11,7 @@ primary_keyword: best legal transcription software
 cluster: Legal Tech
 launch_silo: Legal Technology Adoption
 silo_role: Supporting
-approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/trial-presentation-software/; /legal-tech/best-ediscovery-software/
+approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/trial-presentation-software/; /legal-tech/best-ediscovery-software/; /legal-tech/court-reporting-software/
 research_record: content/research/blog-128.json
 image: /assets/images/posts/best-legal-transcription-software/featured-deposition-transcript-review-1600.jpg
 image_alt: Lawyer marking up a printed question-and-answer transcript beside a tablet showing an audio waveform and timestamps
@@ -187,7 +187,7 @@ For fast drafts with public prices, Sonix is the easiest to start with. For huma
 
 ### Can an AI Transcript Replace a Court Reporter?
 
-Not for the official deposition record in federal court. Rule 30(f)(1) requires the officer to certify the deposition. Sonix states that its tool "does not certify transcripts." Use AI drafts for preparation and search.
+Not for the official deposition record in federal court. Rule 30(f)(1) requires the officer to certify the deposition. Sonix states that its tool "does not certify transcripts." Use AI drafts for preparation and search. Reporters who produce the certified record use [court reporting software](/legal-tech/court-reporting-software/) built for capture and certification.
 
 ### How Accurate Is Legal Transcription Software?
 

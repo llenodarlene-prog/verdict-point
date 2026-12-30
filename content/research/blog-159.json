@@ -1,0 +1,394 @@
+{
+  "tracker_id": "Blog:159",
+  "status": "scaffolded",
+  "research_question": "What should a law firm track weekly, and how should the management meeting run?",
+  "research_brief": {
+    "purpose": "Give a one-page weekly scorecard across intake, delivery, cash, people and risk, with owners, triggers and a meeting agenda.",
+    "audience": "US small and midsize law firm leaders",
+    "publication_year": "2027",
+    "data_period": "WA RPC as of 2026-12-30; LFFI Q3 2026 (published December 7, 2026)",
+    "scope_limitations": "Washington rules as example; LFFI describes its index sample; all scorecard values and thresholds invented; not legal or financial advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm management",
+    "intent": "Commercial Investigation",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law firm management",
+        "type": "short-tail",
+        "volume": 210,
+        "difficulty": 17,
+        "cpc": 29.94,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "small law firm management",
+        "type": "long-tail",
+        "volume": 30,
+        "difficulty": 37,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm management consulting",
+        "type": "commercial",
+        "volume": 110,
+        "difficulty": 41,
+        "cpc": 31.07,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm management issues",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_03_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is law firm management",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm kpis",
+        "type": "long-tail",
+        "volume": 90,
+        "difficulty": 35,
+        "cpc": 17.42,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_01_00.pdf",
+      "title": "RPC 5.1 Responsibilities of Partners, Managers, and Supervisory Lawyers",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2015",
+      "published_at": "2015-04-14",
+      "accessed_at": "2026-12-30",
+      "scope": "5.1(a); comments 2 and 3 on firm systems",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_03_00.pdf",
+      "title": "RPC 1.3 Diligence",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "1985",
+      "published_at": "1985-09-01",
+      "accessed_at": "2026-12-30",
+      "scope": "Comments 2 and 3 on workload and procrastination",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule",
+      "verified": true
+    },
+    {
+      "url": "https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom",
+      "title": "LFFI Q3 analysis: Legal demand is booming, but there's a warning in the details",
+      "publisher": "Thomson Reuters Institute",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-30",
+      "scope": "Worked rates +7.3%, expenses +8.9% in Q3 2026",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Index sample of firms",
+      "verified": true
+    },
+    {
+      "url": "https://www.ncbar.gov/publications-resources/pathways-to-wellbeing/ten-years-later-what-the-largest-ever-lawyer-survey-says-about-our-well-being/",
+      "title": "Ten Years Later: What the Largest-Ever Lawyer Survey Says About Our Well-Being",
+      "publisher": "North Carolina State Bar",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Distress rose with hours, sharpest beyond 50 hours a week",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Secondary summary of the 2026 study; accessed date used",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Washington's RPC 5.1(a) says a partner, and a lawyer with comparable managerial authority, \"shall make reasonable efforts to ensure that the firm has in effect measures giving reasonable assurance that all lawyers in the firm conform to the Rules of Professional Conduct.\"",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_01_00.pdf",
+      "data_year": "2015",
+      "geography": "Washington State, United States",
+      "population": "5.1(a); comments 2 and 3 on firm systems",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "One state's rule",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Resources",
+      "url": "https://community.onit.com/kb/articles/41-a-practical-guide-to-scorecarding-for-legal-ops",
+      "publisher": "community.onit.com",
+      "format": "Article or guide",
+      "updated_at": "2026-01-27",
+      "headings": [
+        "A Practical Guide to Scorecarding for Legal Ops",
+        "Getting started",
+        "Categories",
+        "Putting it into Practice:",
+        "On This Page"
+      ],
+      "coverage": [
+        "A Practical Guide to Scorecarding for Legal Ops",
+        "Getting started",
+        "Categories",
+        "Putting it into Practice:",
+        "On This Page"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "8 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-01-27 in page metadata"
+      ],
+      "covered_well": "Sections on A Practical Guide to Scorecarding for Legal Ops; Getting started; Categories; Putting it into Practice:",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings; short treatment (about 448 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "8 Essential Law Firm KPIs for Measuring Success in 2025",
+      "url": "https://jdsupra.com/legalnews/8-essential-law-firm-kpis-for-measuring-6251729",
+      "publisher": "jdsupra.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "8 Essential Law Firm KPIs for 2025",
+        "1. Return on Investment (ROI)",
+        "2. Client Acquisition Cost (CAC)",
+        "3. Client Lifetime Value (CLV)",
+        "4. Digital Efficiency Ratio (DER)",
+        "5. Client Satisfaction Score (CSAT)",
+        "6. Practice Innovation Index (PII)",
+        "7. Resource Utilization Rate (RUR)",
+        "8. Client Experience Index (CEI)",
+        "Looking Ahead",
+        "RELATED POSTS",
+        "LATEST POSTS"
+      ],
+      "coverage": [
+        "8 Essential Law Firm KPIs for 2025",
+        "1. Return on Investment (ROI)",
+        "2. Client Acquisition Cost (CAC)",
+        "3. Client Lifetime Value (CLV)",
+        "4. Digital Efficiency Ratio (DER)"
+      ],
+      "sources": [
+        "surveymonkey.com",
+        "legalisi.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "6 images",
+        "27 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "2 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on 8 Essential Law Firm KPIs for 2025; 1. Return on Investment (ROI); 2. Client Acquisition Cost (CAC); 3. Client Lifetime Value (CLV)",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "4 KPIs Any Law Firm Can Use to Measure Success",
+      "url": "https://abajournal.com/advertising/article/4-kpis-any-law-firm-can-use-to-measure-success",
+      "publisher": "abajournal.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "4 KPIs Any Law Firm Can Use to Measure Success",
+        "MOST READ",
+        "TOPICS: CAREER & PRACTICE",
+        "Law school accreditation reform should retain national system's benefits, new AALS study finds",
+        "YOUR VOICE",
+        "The importance of personal connection in personal injury cases",
+        "PODCASTS",
+        "The Year That Was in Legal Tech: AI, money and more AI"
+      ],
+      "coverage": [
+        "4 KPIs Any Law Firm Can Use to Measure Success",
+        "MOST READ",
+        "TOPICS: CAREER & PRACTICE",
+        "Law school accreditation reform should retain national system's benefits, new AALS study finds",
+        "YOUR VOICE"
+      ],
+      "sources": [
+        "americanbar.org",
+        "learningcenter.americanbar.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "19 images",
+        "13 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "7 external domains linked from the main content",
+        "2 primary or official domains"
+      ],
+      "trust_signals": [
+        "Links to primary or official sources: americanbar.org, learningcenter.americanbar.org"
+      ],
+      "covered_well": "Sections on 4 KPIs Any Law Firm Can Use to Measure Success; MOST READ; TOPICS: CAREER & PRACTICE; Law school accreditation reform should retain national system's benefits, new AALS study finds",
+      "gaps": "Observed: no visible update date; no worked example in its headings; short treatment (about 866 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "1 of 3 audited pages link to no primary rule, statute or official data source.",
+    "3 of 3 audited pages show no worked example in their headings.",
+    "2 of 3 audited pages show no update date.",
+    "0 of 3 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Washington Courts: RPC 5.1 Responsibilities of Partners, Managers, and Supervisory Lawyers; Washington Courts: RPC 1.3 Diligence; Thomson Reuters Institute: LFFI Q3 analysis: Legal demand is booming, but there's a warning in the details) and adds an owner-supplied original chart, a labeled hypothetical worked example, comparison tables.",
+  "plan": {
+    "reader_title": "Law Firm Management for 2027: A Weekly Scorecard and Meeting Rhythm",
+    "seo_title": "Law Firm Management 2027: Weekly Scorecard and Meeting Plan",
+    "meta_description": "Law firm management made weekly: a 10-line scorecard across intake, delivery, cash, people and risk, with owners, triggers and a 30-minute meeting agenda.",
+    "slug": "/law-firms/law-firm-management/",
+    "search_intent": "Commercial Investigation",
+    "secondary_keywords": [
+      "law firm kpis",
+      "small law firm management",
+      "law firm management structure"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Why a Weekly Scorecard Beats a Monthly Report",
+      "What the Ethics Rules Expect From Managers",
+      "The Weekly Scorecard",
+      "Running the Weekly Meeting",
+      "Setting Triggers Without Guessing",
+      "Workload: The Line Most Firms Skip",
+      "Cost Pressure Makes the Cadence More Important",
+      "Worked Example: One Week at a Small Firm",
+      "Common Mistakes",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "Washington's RPC 5.1(a) says a partner, and a lawyer with comparable managerial authority, \"shall make reasonable efforts to ensure that the -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_01_00.pdf",
+      "Washington's RPC 1.3 requires reasonable diligence and promptness. Its comment 2 says \"a lawyer's work load must be controlled so that each  -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_03_00.pdf",
+      "Thomson Reuters Institute's LFFI Q3 2026 analysis, dated December 7, 2026, reports that worked rates rose 7.3% while expenses grew 8.9%, \"th -> https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/law-firm-management/featured-law-firm-management-1600.jpg",
+      "Inline chart /assets/images/posts/law-firm-management/weekly-management-scorecard-chart-1600.jpg (Weekly law firm management scorecard showing aged intake, aged WIP, collections )"
+    ],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-financial-management/",
+      "/law-firms/legal-project-management/"
+    ],
+    "external_link_opportunities": [
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_01_00.pdf",
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_03_00.pdf",
+      "https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Washington's RPC 5.1(a) says a partner, and a lawyer with comparable managerial authority, \"shall make reasonable efforts to ensure that the firm has in effect measures giving reasonable assurance that all lawyers in the firm conform to the Rules of Professional Conduct.\"",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_01_00.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Washington's RPC 1.3 requires reasonable diligence and promptness. Its comment 2 says \"a lawyer's work load must be controlled so that each matter can be handled competently.\" Comment 3 adds: \"Perhaps no professional shortcoming is more widely resented than procrastination.\"",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_03_00.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Thomson Reuters Institute's LFFI Q3 2026 analysis, dated December 7, 2026, reports that worked rates rose 7.3% while expenses grew 8.9%, \"the highest in the history of the Index.\" It says expenses growing faster than worked rates is \"creating continued pressure on firm profitability.\"",
+      "source_url": "https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "3 of 7 candidate pages loaded for live audit on 2026-12-30; 4 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

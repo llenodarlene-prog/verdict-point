@@ -1,0 +1,453 @@
+{
+  "tracker_id": "Blog:137",
+  "status": "planned",
+  "research_question": "Template draft (day 5) rewritten by Claude; Oregon PLF pages and TLI policy comparison checked live 2026-12-28. ABA source blocked, Idaho page 404, NAIC glossary bot-blocked; general state-rule statements kept non-specific.",
+  "research_brief": {
+    "purpose": "Explain how legal malpractice insurance terms work and what to check at renewal.",
+    "audience": "US lawyers and small firm owners",
+    "publication_year": "2027",
+    "data_period": "Oregon PLF 2027 plan figures; TLI comparison as of 2026-12-28",
+    "scope_limitations": "Two published examples only; not insurance advice; no quotes compared; state requirements must be checked locally."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "legal malpractice insurance",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "legal malpractice insurance",
+        "type": "short-tail",
+        "volume": 1600,
+        "difficulty": 31,
+        "cpc": 102.57,
+        "intent": "Commercial",
+        "ranking_url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "cost of legal malpractice insurance",
+        "type": "commercial",
+        "volume": 320,
+        "difficulty": 21,
+        "cpc": 60.43,
+        "intent": "Commercial",
+        "ranking_url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how much is legal malpractice insurance",
+        "type": "question",
+        "volume": 320,
+        "difficulty": 20,
+        "cpc": 19.83,
+        "intent": "Commercial",
+        "ranking_url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal malpractice insurance for solo practitioners",
+        "type": "long-tail",
+        "volume": 90,
+        "difficulty": 25,
+        "cpc": 125.43,
+        "intent": "Commercial",
+        "ranking_url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what states require legal malpractice insurance",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+      "title": "Do I need coverage?",
+      "publisher": "Oregon State Bar Professional Liability Fund",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Mandatory for private practice with Oregon principal office; $3,500 2027 assessment; annual exemption",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Single program or insurer; policy forms can be endorsed.",
+      "verified": true
+    },
+    {
+      "url": "https://www.osbplf.org/coverage/what-is-my-coverage.html",
+      "title": "What is my coverage?",
+      "publisher": "Oregon State Bar Professional Liability Fund",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "$300,000 per claim and aggregate; $75,000 expense allowance; ERC tail",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Single program or insurer; policy forms can be endorsed.",
+      "verified": true
+    },
+    {
+      "url": "https://osbplf.org/coverage/retirement.html",
+      "title": "Retirement",
+      "publisher": "Oregon State Bar Professional Liability Fund",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Tail coverage at no cost after leaving private practice",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Single program or insurer; policy forms can be endorsed.",
+      "verified": true
+    },
+    {
+      "url": "https://www.tlie.org/policies",
+      "title": "Legal Malpractice Policies",
+      "publisher": "Texas Lawyers' Insurance Exchange",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Premier vs Essential: limits, deductibles, defense allowance, grievance defense, prior acts",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Single program or insurer; policy forms can be endorsed.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "It depends on the state. Oregon is the clearest mandatory example. The Professional Liability Fund says any Oregon State Bar licensee engaged in the private practice of law whose principal office is in Oregon must maintain malpractice coverage with the PLF. For 2027, the PLF lists the assessment for that coverage at $3,500 per licensee.",
+      "source_url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Mandatory for private practice with Oregon principal office; $3,500 2027 assessment; annual exemption",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Single program or insurer; policy forms can be endorsed.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Legal Malpractice Insurance",
+      "url": "https://www.ncbar.gov/for-lawyers/legal-malpractice-insurance/",
+      "publisher": "ncbar.gov",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "No H2 or H3 headings in the main content"
+      ],
+      "coverage": [
+        "Single continuous overview without section headings"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Covers the topic in about 292 words of continuous text",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings; short treatment (about 292 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Opt out of the sale or sharing of personal information",
+      "url": "https://natlawreview.com/article/lawyers-professional-liability-insurance-do-you-need-it",
+      "publisher": "natlawreview.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "Email",
+        "What is Lawyers' Professional Liability Coverage, and Do I Need It?",
+        "Legal Malpractice Insurance Options",
+        "Factors to Consider When Choosing an LPL Carrier",
+        "How Much Does LPL Cost, and How Much Covering Do I Need?",
+        "Controlling the Cost of Your Lawyers' Professional Liability Insurance",
+        "How to Avoid Legal Malpractice Claims",
+        "CURRENT PUBLIC NOTICES",
+        "CURRENT LEGAL ANALYSIS",
+        "MORE FROM LAWMATICS",
+        "UPCOMING EVENTS"
+      ],
+      "coverage": [
+        "Email",
+        "What is Lawyers' Professional Liability Coverage, and Do I Need It?",
+        "Legal Malpractice Insurance Options",
+        "Factors to Consider When Choosing an LPL Carrier",
+        "How Much Does LPL Cost, and How Much Covering Do I Need?"
+      ],
+      "sources": [
+        "americanbar.org"
+      ],
+      "data_assets": [
+        "1 tables",
+        "15 images",
+        "3 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "13 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Links to primary or official sources: americanbar.org"
+      ],
+      "covered_well": "Sections on Email; What is Lawyers' Professional Liability Coverage, and Do I Need It?; Legal Malpractice Insurance Options; Factors to Consider When Choosing an LPL Carrier",
+      "gaps": "Observed: no visible update date; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Legal Malpractice Insurance",
+      "url": "https://www.ncbar.gov/for-lawyers/planning-and-self-help/legal-malpractice-insurance/",
+      "publisher": "ncbar.gov",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "No H2 or H3 headings in the main content"
+      ],
+      "coverage": [
+        "Single continuous overview without section headings"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Covers the topic in about 292 words of continuous text",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings; short treatment (about 292 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Legal Malpractice Insurance",
+      "url": "https://www.texasbarpractice.com/law-practice-management/legal-malpractice-insurance/",
+      "publisher": "texasbarpractice.com",
+      "format": "Article or guide",
+      "updated_at": "2026-02-24",
+      "headings": [
+        "What is Lawyers Professional Liability (LPL) Insurance?",
+        "Depleting Limits of Liability",
+        "Claims-made Policy",
+        "Retroactive Date",
+        "Must or Should I Have Legal Malpractice Insurance?",
+        "How Much Insurance Do I Need?",
+        "Maintaining Coverage",
+        "Tail Policies",
+        "Other Types of Coverage",
+        "Use the LPL Insurance Carrier as a Resource",
+        "More from LPM",
+        "FAQs for In-House Counsel Not Licensed in Texas"
+      ],
+      "coverage": [
+        "What is Lawyers Professional Liability (LPL) Insurance?",
+        "Depleting Limits of Liability",
+        "Claims-made Policy",
+        "Retroactive Date",
+        "Must or Should I Have Legal Malpractice Insurance?"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "6 images",
+        "0 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2026-02-24 in page metadata"
+      ],
+      "covered_well": "Sections on What is Lawyers Professional Liability (LPL) Insurance?; Depleting Limits of Liability; Claims-made Policy; Retroactive Date",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "What Is Legal Malpractice Insurance and Why Do Attorneys Need It?",
+      "url": "https://www.dhia.com/blog/legal-malpractice-insurance-explained/",
+      "publisher": "dhia.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2026-07-20",
+      "headings": [
+        "What Is Legal Malpractice Insurance?",
+        "Why Do Attorneys Need Legal Malpractice Insurance?",
+        "What Does Legal Malpractice Insurance Cover?",
+        "What Does Legal Malpractice Insurance NOT Cover?",
+        "Who Needs Legal Malpractice Insurance?",
+        "How Does Legal Malpractice Insurance Work?",
+        "How Much Legal Malpractice Insurance Do Attorneys Need?",
+        "What Factors Affect the Cost of Coverage?",
+        "Common Legal Malpractice Risks Attorneys Face",
+        "Is Legal Malpractice Insurance Required?",
+        "When Should Legal Malpractice Insurance Be Purchased?",
+        "Wrapping Up"
+      ],
+      "coverage": [
+        "What Is Legal Malpractice Insurance?",
+        "Why Do Attorneys Need Legal Malpractice Insurance?",
+        "What Does Legal Malpractice Insurance Cover?",
+        "What Does Legal Malpractice Insurance NOT Cover?",
+        "Who Needs Legal Malpractice Insurance?"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "8 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-07-20 in page metadata"
+      ],
+      "covered_well": "Sections on What Is Legal Malpractice Insurance?; Why Do Attorneys Need Legal Malpractice Insurance?; What Does Legal Malpractice Insurance Cover?; What Does Legal Malpractice Insurance NOT Cover?",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "2 of 5 audited pages link to no primary rule, statute or official data source.",
+    "5 of 5 audited pages show no worked example in their headings.",
+    "3 of 5 audited pages show no update date.",
+    "1 of 5 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Oregon State Bar Professional Liability Fund: What is my coverage?; Oregon State Bar Professional Liability Fund: Do I need coverage?; Oregon State Bar Professional Liability Fund: Retirement) and adds a checklist, comparison tables.",
+  "plan": {
+    "reader_title": "Legal Malpractice Insurance: How Coverage Works and What to Check at Renewal",
+    "seo_title": "Legal Malpractice Insurance: 2027 Coverage and Renewal Guide",
+    "meta_description": "Legal malpractice insurance for 2027: how limits, defense costs, retroactive dates and tail coverage work, with Oregon PLF and Texas policy examples.",
+    "slug": "/law-firms/legal-malpractice-insurance/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "cost of legal malpractice insurance",
+      "legal malpractice insurance for solo practitioners",
+      "tail coverage",
+      "claims-made policy"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What Legal Malpractice Insurance Covers",
+      "Is Legal Malpractice Insurance Required?",
+      "How Limits, Deductibles and Defense Costs Work",
+      "Claims-Made Coverage, Retroactive Dates and Prior Acts",
+      "Tail Coverage When You Leave Practice",
+      "A Renewal Checklist",
+      "What Drives the Price",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The Oregon Professional Liability Fund's coverage summary describes its plan as responding to claims arising from the private practice of la -> https://www.osbplf.org/coverage/what-is-my-coverage.html",
+      "It depends on the state. Oregon is the clearest mandatory example. The Professional Liability Fund says any Oregon State Bar licensee engage -> https://www.osbplf.org/coverage/do-i-need-coverage.html",
+      "Oregon builds this in. The PLF's retirement guidance says that when a lawyer leaves private practice and files an exemption, PLF primary cov -> https://osbplf.org/coverage/retirement.html"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/legal-malpractice-insurance/featured-legal-malpractice-insurance-1600.jpg"
+    ],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/retainer-fee/"
+    ],
+    "external_link_opportunities": [
+      "https://www.osbplf.org/coverage/what-is-my-coverage.html",
+      "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+      "https://osbplf.org/coverage/retirement.html"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "The Oregon Professional Liability Fund's coverage summary describes its plan as responding to claims arising from the private practice of law, with scope limited by exclusions and other plan provisions. That framing applies to most policies. Coverage is defined by the policy form, and exclusions can matter as much as the headline limit.",
+      "source_url": "https://www.osbplf.org/coverage/what-is-my-coverage.html",
+      "verified": true
+    },
+    {
+      "statement": "It depends on the state. Oregon is the clearest mandatory example. The Professional Liability Fund says any Oregon State Bar licensee engaged in the private practice of law whose principal office is in Oregon must maintain malpractice coverage with the PLF. For 2027, the PLF lists the assessment for that coverage at $3,500 per licensee.",
+      "source_url": "https://www.osbplf.org/coverage/do-i-need-coverage.html",
+      "verified": true
+    },
+    {
+      "statement": "Oregon builds this in. The PLF's retirement guidance says that when a lawyer leaves private practice and files an exemption, PLF primary coverage automatically includes extended reporting coverage at no cost. The limits are the remaining limits from the last year of active practice, which for 2027 are $300,000 plus the $75,000 expense allowance. Those limits are available until used up.",
+      "source_url": "https://osbplf.org/coverage/retirement.html",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "5 of 10 candidate pages loaded for live audit on 2026-12-30; 5 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

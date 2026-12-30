@@ -1,0 +1,477 @@
+{
+  "tracker_id": "Blog:147",
+  "status": "planned",
+  "research_question": "Template draft (day 15) rewritten by Claude from NALA certification, eligibility (three category pages), about-the-CP-exam and testing-fees pages, checked live 2026-12-28. NFPA PACE page bot-blocked; not described.",
+  "research_brief": {
+    "purpose": "Explain certificate vs certification and NALA CP eligibility, exam and costs.",
+    "audience": "US paralegals and paralegal students",
+    "publication_year": "2027",
+    "data_period": "NALA pages as of 2026-12-28",
+    "scope_limitations": "One national credential detailed; state and other credentials not described; renewal rules not verified so not stated."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "paralegal certification",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "paralegal certification",
+        "type": "short-tail",
+        "volume": 33100,
+        "difficulty": 39,
+        "cpc": 13.62,
+        "intent": "Informational",
+        "ranking_url": "https://nala.org/certification/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "nala paralegal certification",
+        "type": "long-tail",
+        "volume": 1000,
+        "difficulty": 23,
+        "cpc": 14.65,
+        "intent": "Informational",
+        "ranking_url": "https://nala.org/certification/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "paralegal certification cost",
+        "type": "commercial",
+        "volume": 720,
+        "difficulty": 32,
+        "cpc": 8.76,
+        "intent": "Informational",
+        "ranking_url": "https://nala.org/certification/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how long does it take to get a paralegal certification",
+        "type": "question",
+        "volume": 880,
+        "difficulty": 28,
+        "cpc": 7.83,
+        "intent": "Informational",
+        "ranking_url": "https://nala.org/certification/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "paralegal certification vs degree",
+        "type": "problem",
+        "volume": 90,
+        "difficulty": 15,
+        "cpc": 16.38,
+        "intent": "Informational",
+        "ranking_url": "https://nala.org/certification/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://nala.org/certification/",
+      "title": "Certification",
+      "publisher": "NALA, The Paralegal Association",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Certificate vs certification distinction",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Credentialing body's own pages; fees change.",
+      "verified": true
+    },
+    {
+      "url": "https://nala.org/eligibility-requirements-for-certification/",
+      "title": "Eligibility Requirements for Certification",
+      "publisher": "NALA, The Paralegal Association",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Categories 1-3 (via linked category pages), 60-day documentation window, $50 preliminary review",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Credentialing body's own pages; fees change.",
+      "verified": true
+    },
+    {
+      "url": "https://nala.org/about-the-cp-exam/",
+      "title": "About the CP Exam",
+      "publisher": "NALA, The Paralegal Association",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Knowledge 3 hours 120 questions; Skills 2 hours essay Feb/Apr/Jul/Oct; 3 attempts in 365 days; 90-day waits",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Credentialing body's own pages; fees change.",
+      "verified": true
+    },
+    {
+      "url": "https://nala.org/testing-fees/",
+      "title": "Testing Fees",
+      "publisher": "NALA, The Paralegal Association",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Application, retake, Prometric, refund fees; 25% military discount; VA payment",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Credentialing body's own pages; fees change.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "NALA's eligibility requirements say candidates must meet one of three categories when they file their application. NALA allows 60 days from its notification to submit additional documentation.",
+      "source_url": "https://nala.org/eligibility-requirements-for-certification/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Categories 1-3 (via linked category pages), 60-day documentation window, $50 preliminary review",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Credentialing body's own pages; fees change.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "How to Get a Paralegal Certificate: What You Need to Know",
+      "url": "https://nu.edu/blog/how-to-get-a-paralegal-certificate",
+      "publisher": "nu.edu",
+      "format": "Article or guide",
+      "updated_at": "2026-11-12",
+      "headings": [
+        "Do You Need a Certification To Be a Paralegal?",
+        "ABA-Approved Paralegal Programs",
+        "Types of Paralegal Certifications",
+        "National University Paralegal Programs (ABA-Approved)",
+        "Third Party Paralegal Certifications",
+        "Steps to Becoming a Certified Paralegal",
+        "Benefits of Paralegal Certification",
+        "Better Job Prospects",
+        "Higher Salary Potential",
+        "Professional Credibility",
+        "Conclusion"
+      ],
+      "coverage": [
+        "Do You Need a Certification To Be a Paralegal?",
+        "ABA-Approved Paralegal Programs",
+        "Types of Paralegal Certifications",
+        "National University Paralegal Programs (ABA-Approved)",
+        "Third Party Paralegal Certifications"
+      ],
+      "sources": [
+        "americanbar.org",
+        "bls.gov"
+      ],
+      "data_assets": [
+        "0 tables",
+        "12 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "5 external domains linked from the main content",
+        "2 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2026-11-12 in page metadata",
+        "Links to primary or official sources: americanbar.org, bls.gov"
+      ],
+      "covered_well": "Sections on Do You Need a Certification To Be a Paralegal?; ABA-Approved Paralegal Programs; Types of Paralegal Certifications; National University Paralegal Programs (ABA-Approved)",
+      "gaps": "Observed: no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Types of Paralegal Certifications for Every Stage in Your Career",
+      "url": "https://www.rasmussen.edu/degrees/justice-studies/blog/types-of-paralegal-certifications/",
+      "publisher": "rasmussen.edu",
+      "format": "Article or guide",
+      "updated_at": "2025-12-18",
+      "headings": [
+        "Understanding the difference between a paralegal certificate and certification",
+        "What is a paralegal certificate?",
+        "What is paralegal certification?",
+        "Types of paralegal certifications you might choose",
+        "The National Association of Legal Assistants (NALA®)1",
+        "The National Federation of Paralegal Associations, Inc. (NFPA®)2",
+        "National Association for Legal Support Professionals (NALS®)3",
+        "American Alliance of Paralegals (AAPI®)4",
+        "State Bar Associations (when possible)",
+        "The value of paralegal certification",
+        "Where do paralegal certifications come from?",
+        "National paralegal certification associations"
+      ],
+      "coverage": [
+        "Understanding the difference between a paralegal certificate and certification",
+        "What is a paralegal certificate?",
+        "What is paralegal certification?",
+        "Types of paralegal certifications you might choose",
+        "The National Association of Legal Assistants (NALA®)1"
+      ],
+      "sources": [
+        "nala.org",
+        "paralegals.org",
+        "nals.org",
+        "aapipara.org",
+        "wisbar.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "10 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "5 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2025-12-18 in page metadata"
+      ],
+      "covered_well": "Sections on Understanding the difference between a paralegal certificate and certification; What is a paralegal certificate?; What is paralegal certification?; Types of paralegal certifications you might choose",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "How To Get Certified",
+      "url": "https://www.ncbar.gov/paralegal-certification/how-to-get-certified/",
+      "publisher": "ncbar.gov",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "Jump to Section",
+        "Contact the Paralegal Certification Program",
+        "Contact the Paralegal Certification Program",
+        "How to Get Certified",
+        "1. Be a Legal Resident of the United States",
+        "2. Education or Work Experience",
+        "3. National Certification",
+        "Certification Form",
+        "Important Dates",
+        "Deadline for Applications",
+        "Exam Dates",
+        "Taking the Exam"
+      ],
+      "coverage": [
+        "Jump to Section",
+        "Contact the Paralegal Certification Program",
+        "Contact the Paralegal Certification Program",
+        "How to Get Certified",
+        "1. Be a Legal Resident of the United States"
+      ],
+      "sources": [
+        "ncstatebar-dev-afbhhcephdh9fscg.eastus-01.azurewebsites.net"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "3 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on Jump to Section; Contact the Paralegal Certification Program; Contact the Paralegal Certification Program; How to Get Certified",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings; short treatment (about 812 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Certification: Certified Paralegal (CP)",
+      "url": "https://www.onetonline.org/link/certinfo/1395-A",
+      "publisher": "onetonline.org",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "Not stated",
+      "headings": [
+        "Certifying Organization",
+        "Description",
+        "Q&A",
+        "Certification Type",
+        "Core",
+        "Additional Details",
+        "Loading..."
+      ],
+      "coverage": [
+        "Certifying Organization",
+        "Description",
+        "Q&A",
+        "Certification Type",
+        "Core"
+      ],
+      "sources": [
+        "doleta.gov"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "11 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "9 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Links to primary or official sources: doleta.gov"
+      ],
+      "covered_well": "Sections on Certifying Organization; Description; Q&A; Certification Type",
+      "gaps": "Observed: no visible update date; no worked example in its headings; commercial calls to action alongside the guidance; short treatment (about 362 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "School of Liberal Arts",
+      "url": "https://liberalarts.indianapolis.iu.edu/programs/paralegal-studies/prospective-students/certificate-versus-certification",
+      "publisher": "liberalarts.indianapolis.iu.edu",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "A world-class degree at a world-class public research university",
+        "Choose your future",
+        "Curiosity will bring you here",
+        "Indianapolis–a big, small town",
+        "Follow your curiosity – choose your future"
+      ],
+      "coverage": [
+        "A world-class degree at a world-class public research university",
+        "Choose your future",
+        "Curiosity will bring you here",
+        "Indianapolis–a big, small town",
+        "Follow your curiosity – choose your future"
+      ],
+      "sources": [
+        "admissions.indianapolis.iu.edu"
+      ],
+      "data_assets": [
+        "0 tables",
+        "2 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Links to primary or official sources: admissions.indianapolis.iu.edu"
+      ],
+      "covered_well": "Sections on A world-class degree at a world-class public research university; Choose your future; Curiosity will bring you here; Indianapolis–a big, small town",
+      "gaps": "Observed: no visible update date; no worked example in its headings; short treatment (about 323 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "1 of 5 audited pages link to no primary rule, statute or official data source.",
+    "5 of 5 audited pages show no worked example in their headings.",
+    "3 of 5 audited pages show no update date.",
+    "1 of 5 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (NALA, The Paralegal Association: Certification; NALA, The Paralegal Association: Eligibility Requirements for Certification; NALA, The Paralegal Association: Testing Fees) and adds a labeled hypothetical worked example, comparison tables.",
+  "plan": {
+    "reader_title": "Paralegal Certification: Eligibility, Exam and Costs for 2027",
+    "seo_title": "Paralegal Certification: 2027 Eligibility, Exam and Costs",
+    "meta_description": "Paralegal certification for 2027: certificate vs certification, NALA CP eligibility categories, the Knowledge and Skills exams, fees, retakes and costs.",
+    "slug": "/legal/paralegal-certification/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "nala paralegal certification",
+      "paralegal certification exam",
+      "paralegal certification cost",
+      "certified paralegal"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Certificate vs Certification",
+      "NALA Certified Paralegal (CP) Eligibility",
+      "The CP Exam",
+      "What NALA Certification Costs",
+      "Is Paralegal Certification Worth It?",
+      "State and Other Credentials",
+      "How to Prepare",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "NALA's certification page puts it this way: a certificate recognizes successful completion of a learning program, while a certification vali -> https://nala.org/certification/",
+      "NALA's eligibility requirements say candidates must meet one of three categories when they file their application. NALA allows 60 days from  -> https://nala.org/eligibility-requirements-for-certification/",
+      "NALA's testing fees page lists these application fees: -> https://nala.org/testing-fees/"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/paralegal-certification/featured-paralegal-certification-1600.jpg"
+    ],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/paralegal-salary/",
+      "/legal/what-does-a-paralegal-do/"
+    ],
+    "external_link_opportunities": [
+      "https://nala.org/certification/",
+      "https://nala.org/eligibility-requirements-for-certification/",
+      "https://nala.org/testing-fees/"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "NALA's certification page puts it this way: a certificate recognizes successful completion of a learning program, while a certification validates mastery of knowledge and skills against an established professional standard.",
+      "source_url": "https://nala.org/certification/",
+      "verified": true
+    },
+    {
+      "statement": "NALA's eligibility requirements say candidates must meet one of three categories when they file their application. NALA allows 60 days from its notification to submit additional documentation.",
+      "source_url": "https://nala.org/eligibility-requirements-for-certification/",
+      "verified": true
+    },
+    {
+      "statement": "NALA's testing fees page lists these application fees:",
+      "source_url": "https://nala.org/testing-fees/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "6 of 6 candidate pages loaded for live audit on 2026-12-30; 0 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

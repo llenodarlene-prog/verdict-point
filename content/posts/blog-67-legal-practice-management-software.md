@@ -11,7 +11,7 @@ primary_keyword: legal practice management software
 cluster: Legal Tech
 launch_silo: Practice Management Software
 silo_role: Supporting
-approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/legal-research-software/
+approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/legal-research-software/; /law-firms/legal-project-management/
 research_record: content/research/blog-67.json
 image: /assets/images/posts/legal-practice-management-software/practice-management-platform-presentation-1600.jpg
 image_alt: Lawyer presenting a practice management screen of matter, document, and billing icons to colleagues and remote attendees
@@ -88,7 +88,7 @@ Ask the salesperson to export a sample matter during the trial. Open the resulti
 
 ![MyCase pricing page with annual billing selected, listing Basic at $50, Pro at $100, and Advanced at $130 per user per month](/assets/images/posts/legal-practice-management-software/mycase-screenshot-1600.jpg "MyCase pricing page showing Basic, Pro, and Advanced plans, captured December 2026.")
 
-The vendor offers a ten-day trial without a credit card. It also describes guided implementation and migration for contacts, matters, notes, tasks, documents, and invoices. The migration remains subject to technical requirements, feasibility, and scope.
+The vendor offers a ten-day trial without a credit card. It also describes guided implementation and migration for contacts, matters, notes, tasks, documents, and invoices. The migration remains subject to technical requirements, feasibility, and scope. Software stores the tasks; planning them is covered in this guide to [legal project management](/law-firms/legal-project-management/).
 
 MyCase may fit a small firm that places client communication beside matter and billing work. The public page lists texting, messages, chat, workflow, API, and reporting features across its tiers. Buyers should compare the plan columns carefully because an attractive feature may sit above Basic.
 

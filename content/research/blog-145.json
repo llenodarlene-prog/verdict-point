@@ -1,0 +1,266 @@
+{
+  "tracker_id": "Blog:145",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 13) rewritten by Claude; Washington RPC 1.5 and 1.15A PDFs checked live 2026-12-28. Worked examples hypothetical and arithmetic rechecked.",
+  "research_brief": {
+    "purpose": "Compare alternative fee models and explain the fee rules that shape them.",
+    "audience": "US lawyers and law firm owners",
+    "publication_year": "2027",
+    "data_period": "Washington rules as of 2026-12-28 (RPC 1.5 amended April 29, 2025)",
+    "scope_limitations": "Washington used as the example state; other states differ; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "alternative fee arrangements",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "alternative fee arrangements",
+        "type": "short-tail",
+        "volume": 70,
+        "difficulty": 33,
+        "cpc": 4.61,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm alternative fee arrangements",
+        "type": "commercial",
+        "volume": 40,
+        "difficulty": 17,
+        "cpc": 29.99,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "lawyer alternative fee arrangements",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "flat fee lawyer",
+        "type": "problem",
+        "volume": 480,
+        "difficulty": 11,
+        "cpc": 13.92,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "flat fee lawyer meaning",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "title": "RPC 1.5 Fees",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2025",
+      "published_at": "2025-04-29",
+      "accessed_at": "2026-12-28",
+      "scope": "1.5(a) factors, (b) communication, (c) contingency writing, (d) prohibitions, (e) division, (f) retainer and flat fee",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Washington only.",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_15A_00.pdf",
+      "title": "RPC 1.15A Safeguarding Property",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "1.15A(c)(2) advance fees in trust except as provided in 1.5(f)",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Washington only.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Washington's RPC 1.5 says a lawyer \"shall not make an agreement for, charge, or collect an unreasonable fee.\" It lists factors for judging reasonableness, including:",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "data_year": "2025",
+      "geography": "Washington State, United States",
+      "population": "1.5(a) factors, (b) communication, (c) contingency writing, (d) prohibitions, (e) division, (f) retainer and flat fee",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Washington only.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "15 Alternative Fee Arrangements for Law Firms",
+      "url": "https://www.lawpay.com/about/blog/alternative-fee-arrangements-for-law-firms/",
+      "publisher": "lawpay.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2025-05-23",
+      "headings": [
+        "1. Retainer",
+        "2. Payment Plans",
+        "3. Legal Fee Financing",
+        "4. Subscription Fees",
+        "5. Fixed or Flat Fees",
+        "6. Unbundled Legal Services",
+        "7. Contingency Fees",
+        "8. Success Fees",
+        "9. Capped Fees",
+        "10. Sliding Scale Fees",
+        "11. Blended Fees",
+        "The Billable Hour Reimagined: A Toolkit for Future-Focused Law Firms"
+      ],
+      "coverage": [
+        "1. Retainer",
+        "2. Payment Plans",
+        "3. Legal Fee Financing",
+        "4. Subscription Fees",
+        "5. Fixed or Flat Fees"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "15 tables",
+        "3 images",
+        "4 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2025-05-23 in page metadata"
+      ],
+      "covered_well": "Sections on 1. Retainer; 2. Payment Plans; 3. Legal Fee Financing; 4. Subscription Fees",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "1 of 1 audited pages link to no primary rule, statute or official data source.",
+    "1 of 1 audited pages show no worked example in their headings.",
+    "0 of 1 audited pages show no update date.",
+    "1 of 1 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Washington Courts: RPC 1.5 Fees; Washington Courts: RPC 1.15A Safeguarding Property) and adds an owner-supplied original chart, a labeled hypothetical worked example, comparison tables.",
+  "plan": {
+    "reader_title": "Alternative Fee Arrangements: Fixed, Capped and Hybrid Fees Compared",
+    "seo_title": "Alternative Fee Arrangements: Fixed, Capped and Hybrid Fees",
+    "meta_description": "Alternative fee arrangements for 2027: fixed, capped, hybrid and contingency fees compared, a worked scope example, and the fee rules that shape each one.",
+    "slug": "/law-firms/alternative-fee-arrangements/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "law firm alternative fee arrangements",
+      "flat fee agreement",
+      "capped fee",
+      "hybrid fee"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Main Alternative Fee Arrangements",
+      "A Worked Example: When the Scope Grows",
+      "The Reasonableness Rule Applies to Every Fee",
+      "Flat Fee Rules",
+      "Contingency Fee Rules",
+      "Capped and Hybrid Fees",
+      "Splitting Fees With Another Firm",
+      "Choosing an Alternative Fee Arrangement",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "Washington's RPC 1.5 says a lawyer \"shall not make an agreement for, charge, or collect an unreasonable fee.\" It lists factors for judging r -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "Advance payments under other fee models are treated differently. Washington's RPC 1.15A says that, except as provided in Rule 1.5(f), a lawy -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_15A_00.pdf"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/alternative-fee-arrangements/featured-alternative-fee-arrangements-1600.jpg",
+      "Inline chart /assets/images/posts/alternative-fee-arrangements/fixed-fee-scope-chart-1600.jpg (Table comparing a fixed fee, capped hourly fee and hybrid fee at 90 and 150 hour)"
+    ],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/retainer-fee/",
+      "/law-firms/legal-billing-chart/",
+      "/law-firms/legal-fee-agreement/"
+    ],
+    "external_link_opportunities": [
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_15A_00.pdf"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Washington's RPC 1.5 says a lawyer \"shall not make an agreement for, charge, or collect an unreasonable fee.\" It lists factors for judging reasonableness, including:",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Advance payments under other fee models are treated differently. Washington's RPC 1.15A says that, except as provided in Rule 1.5(f), a lawyer shall deposit legal fees and expenses paid in advance into a trust account, to be withdrawn only as fees are earned or expenses incurred. So an advance against hourly or capped work usually belongs in trust, while a properly documented flat fee does not.",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_15A_00.pdf",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "1 of 6 candidate pages loaded for live audit on 2026-12-30; 5 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

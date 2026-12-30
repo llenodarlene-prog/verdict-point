@@ -171,7 +171,8 @@
       "/legal-tech/trust-accounting-software-for-lawyers/",
       "/legal-tech/best-legal-transcription-software/",
       "/legal-tech/legal-ebilling-software/",
-      "/legal-tech/trial-presentation-software/"
+      "/legal-tech/trial-presentation-software/",
+      "/legal-business/legal-industry-trends/"
     ],
     "natural_anchor_concepts": [
       {
@@ -193,6 +194,10 @@
       {
         "target": "/legal-tech/harvey-legal-ai-pilot/",
         "concept": "existing phrase about harvey legal ai"
+      },
+      {
+        "target": "/legal-business/legal-industry-trends/",
+        "concept": "legal industry trends"
       }
     ],
     "reciprocal_inbound_from": [
@@ -275,7 +280,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-seo-statistics/",
       "/law-firms/law-firm-client-acquisition-statistics/",
-      "/legal-tech/mycase-legal-software/"
+      "/legal-tech/mycase-legal-software/",
+      "/legal-marketing/law-firm-website-design/"
     ],
     "natural_anchor_concepts": [
       {
@@ -293,6 +299,10 @@
       {
         "target": "/legal-tech/mycase-legal-software/",
         "concept": "existing phrase about mycase legal software"
+      },
+      {
+        "target": "/legal-marketing/law-firm-website-design/",
+        "concept": "law firm website design"
       }
     ],
     "reciprocal_inbound_from": [
@@ -367,7 +377,8 @@
     "approved_outbound_targets": [
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-website-statistics/",
-      "/legal-marketing/law-firm-seo-statistics/"
+      "/legal-marketing/law-firm-seo-statistics/",
+      "/legal-marketing/law-firm-social-media-marketing/"
     ],
     "natural_anchor_concepts": [
       {
@@ -381,6 +392,10 @@
       {
         "target": "/legal-marketing/law-firm-seo-statistics/",
         "concept": "existing phrase about law firm seo statistics"
+      },
+      {
+        "target": "/legal-marketing/law-firm-social-media-marketing/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [
@@ -454,7 +469,10 @@
       "/legal-tech/clio-legal-software-total-cost/",
       "/legal-tech/smokeball-legal-software-time-capture/",
       "/legal-tech/lawpay-legal-payments-fees/",
-      "/law-firms/legal-podcasts/"
+      "/law-firms/legal-podcasts/",
+      "/law-firms/litigation-funding/",
+      "/law-firms/alternative-fee-arrangements/",
+      "/law-firms/law-firm-financial-management/"
     ],
     "natural_anchor_concepts": [
       {
@@ -472,6 +490,18 @@
       {
         "target": "/legal-tech/lawpay-legal-payments-fees/",
         "concept": "existing phrase about lawpay legal payments"
+      },
+      {
+        "target": "/law-firms/litigation-funding/",
+        "concept": "litigation funding"
+      },
+      {
+        "target": "/law-firms/alternative-fee-arrangements/",
+        "concept": "alternative fee arrangements"
+      },
+      {
+        "target": "/law-firms/law-firm-financial-management/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [
@@ -509,7 +539,11 @@
       "/law-firms/legal-podcasts/",
       "/law-firms/law-firm-compensation-models/",
       "/legal-business/outside-counsel-guidelines/",
-      "/law-firms/law-firm-succession-planning/"
+      "/law-firms/law-firm-succession-planning/",
+      "/legal-business/legal-industry-trends/",
+      "/law-firms/law-firm-business-plan/",
+      "/law-firms/law-firm-valuation/",
+      "/law-firms/law-firm-mergers/"
     ],
     "natural_anchor_concepts": [
       {
@@ -527,6 +561,22 @@
       {
         "target": "/legal-tech/litify-legal-software-implementation/",
         "concept": "existing phrase about litify legal software"
+      },
+      {
+        "target": "/legal-business/legal-industry-trends/",
+        "concept": "legal industry trends"
+      },
+      {
+        "target": "/law-firms/law-firm-business-plan/",
+        "concept": "law firm business plan"
+      },
+      {
+        "target": "/law-firms/law-firm-valuation/",
+        "concept": "law firm valuation"
+      },
+      {
+        "target": "/law-firms/law-firm-mergers/",
+        "concept": "law firm mergers"
       }
     ],
     "reciprocal_inbound_from": [
@@ -838,7 +888,8 @@
       "/legal-tech/ai-in-law-firms-statistics/",
       "/legal-tech/relativity-ediscovery-hosting/",
       "/legal-tech/harvey-legal-ai-pilot/",
-      "/legal-tech/lexisnexis-legal-ai-source-checking/"
+      "/legal-tech/lexisnexis-legal-ai-source-checking/",
+      "/legal-tech/legal-hold-software/"
     ],
     "natural_anchor_concepts": [
       {
@@ -860,6 +911,10 @@
       {
         "target": "/legal-tech/lexisnexis-legal-ai-source-checking/",
         "concept": "existing phrase about lexisnexis legal ai"
+      },
+      {
+        "target": "/legal-tech/legal-hold-software/",
+        "concept": "legal hold software"
       }
     ],
     "reciprocal_inbound_from": [
@@ -1167,7 +1222,8 @@
       "/legal-tech/clio-legal-software-total-cost/",
       "/legal-tech/mycase-legal-software/",
       "/law-firms/law-firm-speed-to-lead/",
-      "/legal-marketing/law-firm-marketing-statistics/"
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/law-firms/legal-project-management/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1181,6 +1237,10 @@
       {
         "target": "/legal-tech/mycase-legal-software/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/law-firms/legal-project-management/",
+        "concept": "legal project management"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1242,7 +1302,9 @@
       "/legal-marketing/law-firm-website-statistics/",
       "/legal-tech/mycase-legal-software/",
       "/legal-marketing/law-firm-marketing-statistics/",
-      "/legal-marketing/law-firm-online-reviews-response/"
+      "/legal-marketing/law-firm-online-reviews-response/",
+      "/legal-marketing/attorney-advertising-rules/",
+      "/legal-marketing/law-firm-newsletter/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1256,6 +1318,14 @@
       {
         "target": "/legal-tech/mycase-legal-software/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal-marketing/attorney-advertising-rules/",
+        "concept": "attorney advertising rules"
+      },
+      {
+        "target": "/legal-marketing/law-firm-newsletter/",
+        "concept": "law firm newsletter"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1398,7 +1468,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/what-does-a-paralegal-do/",
-      "/legal/corporate-lawyer-salary/"
+      "/legal/corporate-lawyer-salary/",
+      "/legal/nextgen-bar-exam/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1412,6 +1483,10 @@
       {
         "target": "/legal/corporate-lawyer-salary/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal/nextgen-bar-exam/",
+        "concept": "NextGen bar exam"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1433,7 +1508,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/lawyer-vs-attorney/",
-      "/legal/paralegal-salary/"
+      "/legal/paralegal-salary/",
+      "/legal/paralegal-certification/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1447,6 +1523,10 @@
       {
         "target": "/legal/paralegal-salary/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal/paralegal-certification/",
+        "concept": "paralegal certification"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1497,7 +1577,8 @@
     "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
-      "/legal/what-does-a-paralegal-do/"
+      "/legal/what-does-a-paralegal-do/",
+      "/legal/paralegal-certification/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1507,6 +1588,10 @@
       {
         "target": "/legal/what-does-a-paralegal-do/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal/paralegal-certification/",
+        "concept": "paralegal certification"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1564,7 +1649,10 @@
       "/legal-tech/clio-legal-software-total-cost/",
       "/legal-tech/mycase-legal-software/",
       "/law-firms/legal-billing-chart/",
-      "/law-firms/law-firm-profitability-statistics/"
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/legal-malpractice-insurance/",
+      "/law-firms/litigation-funding/",
+      "/law-firms/legal-fee-agreement/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1578,6 +1666,18 @@
       {
         "target": "/law-firms/legal-billing-chart/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/law-firms/legal-malpractice-insurance/",
+        "concept": "legal malpractice insurance"
+      },
+      {
+        "target": "/law-firms/litigation-funding/",
+        "concept": "litigation funding"
+      },
+      {
+        "target": "/law-firms/legal-fee-agreement/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1600,7 +1700,8 @@
       "/law-firms/retainer-fee/",
       "/legal-tech/smokeball-legal-software-time-capture/",
       "/legal-tech/clio-legal-software-total-cost/",
-      "/law-firms/law-firm-profitability-statistics/"
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/alternative-fee-arrangements/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1614,6 +1715,10 @@
       {
         "target": "/legal-tech/clio-legal-software-total-cost/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/law-firms/alternative-fee-arrangements/",
+        "concept": "alternative fee arrangements"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1635,7 +1740,9 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/corporate-lawyer-salary/",
-      "/legal-business/contract-lifecycle-management/"
+      "/legal-business/contract-lifecycle-management/",
+      "/legal-business/compliance-obligations-register/",
+      "/legal-business/legal-risk-management/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1649,6 +1756,14 @@
       {
         "target": "/legal-business/contract-lifecycle-management/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal-business/compliance-obligations-register/",
+        "concept": "compliance obligations register"
+      },
+      {
+        "target": "/legal-business/legal-risk-management/",
+        "concept": "legal risk management"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1737,7 +1852,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/what-does-a-paralegal-do/",
       "/legal/lawyer-vs-attorney/",
-      "/legal/types-of-lawyers/"
+      "/legal/types-of-lawyers/",
+      "/legal/law-clerk-salary/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1755,6 +1871,10 @@
       {
         "target": "/legal/types-of-lawyers/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal/law-clerk-salary/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1778,7 +1898,9 @@
       "/legal/lawyer-vs-attorney/",
       "/legal-business/in-house-counsel/",
       "/legal/us-divorce-statistics/",
-      "/legal/patent-litigation-statistics/"
+      "/legal/patent-litigation-statistics/",
+      "/legal/lawyer-job-outlook/",
+      "/legal/lawyer-burnout/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1792,6 +1914,14 @@
       {
         "target": "/legal-business/in-house-counsel/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal/lawyer-job-outlook/",
+        "concept": "lawyer job outlook"
+      },
+      {
+        "target": "/legal/lawyer-burnout/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1899,7 +2029,10 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/corporate-lawyer-salary/",
       "/legal-business/general-counsel/",
-      "/legal-business/legal-process-outsourcing/"
+      "/legal-business/legal-process-outsourcing/",
+      "/legal-business/compliance-obligations-register/",
+      "/legal-business/legal-risk-management/",
+      "/legal-business/legal-operations/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1917,6 +2050,18 @@
       {
         "target": "/legal-business/legal-process-outsourcing/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal-business/compliance-obligations-register/",
+        "concept": "compliance obligations register"
+      },
+      {
+        "target": "/legal-business/legal-risk-management/",
+        "concept": "legal risk management"
+      },
+      {
+        "target": "/legal-business/legal-operations/",
+        "concept": "legal operations"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1973,7 +2118,8 @@
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/clio-legal-software-total-cost/",
-      "/legal-tech/legal-research-software/"
+      "/legal-tech/legal-research-software/",
+      "/law-firms/legal-project-management/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1987,6 +2133,10 @@
       {
         "target": "/legal-tech/legal-research-software/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/law-firms/legal-project-management/",
+        "concept": "legal project management"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -2081,7 +2231,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-seo-practice-area-pages/",
       "/legal-marketing/law-firm-seo-metrics/",
-      "/legal-marketing/law-firm-seo-companies/"
+      "/legal-marketing/law-firm-seo-companies/",
+      "/legal-marketing/law-firm-website-design/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2095,6 +2246,10 @@
       {
         "target": "/legal-marketing/law-firm-seo-metrics/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-website-design/",
+        "concept": "law firm website design"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -2304,7 +2459,9 @@
     "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
-      "/legal-tech/best-legal-calendaring-software/"
+      "/legal-tech/best-legal-calendaring-software/",
+      "/law-firms/finding-an-expert-witness/",
+      "/legal-tech/legal-hold-software/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2314,6 +2471,14 @@
       {
         "target": "/legal-tech/best-legal-calendaring-software/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/law-firms/finding-an-expert-witness/",
+        "concept": "finding an expert witness"
+      },
+      {
+        "target": "/legal-tech/legal-hold-software/",
+        "concept": "legal hold software"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -2747,7 +2912,9 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/patent-litigation-statistics/",
       "/legal/us-divorce-statistics/",
-      "/legal/types-of-lawyers/"
+      "/legal/types-of-lawyers/",
+      "/legal/nextgen-bar-exam/",
+      "/legal/bar-exam-pass-rates/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2765,6 +2932,14 @@
       {
         "target": "/legal/types-of-lawyers/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal/nextgen-bar-exam/",
+        "concept": "NextGen bar exam"
+      },
+      {
+        "target": "/legal/bar-exam-pass-rates/",
+        "concept": "bar exam pass rates"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -2856,7 +3031,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/medical-malpractice-statistics/",
-      "/legal/law-school-acceptance-rates/"
+      "/legal/law-school-acceptance-rates/",
+      "/legal-tech/ip-docketing-software/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2870,6 +3046,10 @@
       {
         "target": "/legal/law-school-acceptance-rates/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-tech/ip-docketing-software/",
+        "concept": "IP docketing software"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -2997,7 +3177,9 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/employment-discrimination-statistics/",
       "/legal/us-bankruptcy-statistics/",
-      "/legal/law-school-acceptance-rates/"
+      "/legal/law-school-acceptance-rates/",
+      "/legal/lawyer-job-outlook/",
+      "/legal/bar-exam-pass-rates/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3015,6 +3197,14 @@
       {
         "target": "/legal/law-school-acceptance-rates/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal/lawyer-job-outlook/",
+        "concept": "lawyer job outlook"
+      },
+      {
+        "target": "/legal/bar-exam-pass-rates/",
+        "concept": "bar exam pass rates"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3260,7 +3450,8 @@
       "/legal-tech/legal-research-software/",
       "/legal-tech/best-ediscovery-software/",
       "/legal-tech/free-legal-ai/",
-      "/legal-tech/harvey-legal-ai-pilot/"
+      "/legal-tech/harvey-legal-ai-pilot/",
+      "/legal-tech/attorney-client-privilege-ai/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3282,6 +3473,10 @@
       {
         "target": "/legal-tech/harvey-legal-ai-pilot/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-tech/attorney-client-privilege-ai/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3386,7 +3581,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-seo-companies/",
       "/legal-marketing/law-firm-website-statistics/",
-      "/law-firms/law-firm-intake-process/"
+      "/law-firms/law-firm-intake-process/",
+      "/legal-marketing/law-firm-business-development/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3404,6 +3600,10 @@
       {
         "target": "/law-firms/law-firm-intake-process/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-business-development/",
+        "concept": "law firm business development"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3507,7 +3707,8 @@
       "/legal-tech/best-legal-contract-management-software/",
       "/legal-business/contract-lifecycle-management/",
       "/legal-business/contract-management-software-for-small-business/",
-      "/legal-tech/ai-tools-for-lawyers/"
+      "/legal-tech/ai-tools-for-lawyers/",
+      "/legal-tech/attorney-client-privilege-ai/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3529,6 +3730,10 @@
       {
         "target": "/legal-tech/ai-tools-for-lawyers/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-tech/attorney-client-privilege-ai/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3635,7 +3840,9 @@
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/best-legal-calendaring-software/",
-      "/legal-tech/legal-practice-management-software/"
+      "/legal-tech/legal-practice-management-software/",
+      "/law-firms/finding-an-expert-witness/",
+      "/legal-tech/ip-docketing-software/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3649,6 +3856,14 @@
       {
         "target": "/legal-tech/legal-practice-management-software/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/law-firms/finding-an-expert-witness/",
+        "concept": "finding an expert witness"
+      },
+      {
+        "target": "/legal-tech/ip-docketing-software/",
+        "concept": "IP docketing software"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3915,7 +4130,10 @@
     "approved_outbound_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-compensation-models/",
-      "/legal-tech/trust-accounting-software-for-lawyers/"
+      "/legal-tech/trust-accounting-software-for-lawyers/",
+      "/law-firms/legal-malpractice-insurance/",
+      "/law-firms/law-firm-partnership-agreement/",
+      "/law-firms/law-firm-valuation/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3929,6 +4147,18 @@
       {
         "target": "/legal-tech/trust-accounting-software-for-lawyers/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/law-firms/legal-malpractice-insurance/",
+        "concept": "legal malpractice insurance"
+      },
+      {
+        "target": "/law-firms/law-firm-partnership-agreement/",
+        "concept": "law firm partnership agreement"
+      },
+      {
+        "target": "/law-firms/law-firm-valuation/",
+        "concept": "law firm valuation"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3949,7 +4179,10 @@
     "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
     "approved_outbound_targets": [
       "/law-firms/law-firm-profitability-statistics/",
-      "/law-firms/law-firm-succession-planning/"
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/law-firm-business-plan/",
+      "/law-firms/law-firm-partnership-agreement/",
+      "/law-firms/law-firm-mergers/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3959,6 +4192,18 @@
       {
         "target": "/law-firms/law-firm-succession-planning/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/law-firms/law-firm-business-plan/",
+        "concept": "law firm business plan"
+      },
+      {
+        "target": "/law-firms/law-firm-partnership-agreement/",
+        "concept": "law firm partnership agreement"
+      },
+      {
+        "target": "/law-firms/law-firm-mergers/",
+        "concept": "law firm mergers"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3980,7 +4225,8 @@
     "approved_outbound_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/legal-tech/legal-ebilling-software/",
-      "/legal-business/general-counsel/"
+      "/legal-business/general-counsel/",
+      "/legal-business/legal-operations/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3994,6 +4240,10 @@
       {
         "target": "/legal-business/general-counsel/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-business/legal-operations/",
+        "concept": "legal operations"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4110,7 +4360,8 @@
     "approved_outbound_targets": [
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-marketing-attribution/",
-      "/legal-marketing/law-firm-seo-metrics/"
+      "/legal-marketing/law-firm-seo-metrics/",
+      "/legal-marketing/attorney-advertising-rules/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4124,6 +4375,10 @@
       {
         "target": "/legal-marketing/law-firm-seo-metrics/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-marketing/attorney-advertising-rules/",
+        "concept": "attorney advertising rules"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4145,7 +4400,9 @@
     "approved_outbound_targets": [
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-ppc/",
-      "/law-firms/law-firm-intake-process/"
+      "/law-firms/law-firm-intake-process/",
+      "/legal-marketing/law-firm-newsletter/",
+      "/legal-marketing/law-firm-business-development/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4159,6 +4416,14 @@
       {
         "target": "/law-firms/law-firm-intake-process/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-newsletter/",
+        "concept": "law firm newsletter"
+      },
+      {
+        "target": "/legal-marketing/law-firm-business-development/",
+        "concept": "law firm business development"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4180,7 +4445,8 @@
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/trial-presentation-software/",
-      "/legal-tech/best-ediscovery-software/"
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/court-reporting-software/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4194,6 +4460,10 @@
       {
         "target": "/legal-tech/best-ediscovery-software/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-tech/court-reporting-software/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4214,7 +4484,8 @@
     "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
-      "/legal-tech/best-legal-transcription-software/"
+      "/legal-tech/best-legal-transcription-software/",
+      "/legal-tech/court-reporting-software/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4224,11 +4495,1238 @@
       {
         "target": "/legal-tech/best-legal-transcription-software/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-tech/court-reporting-software/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
     "placement_guidance": "Owner-approved additions (2026-12-14): links as placed in the edited draft.",
     "qa_status": "Added by owner approval 2026-12-14",
     "content_number": "129"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Compliance Obligations Register: A 2027 Template for In-House Teams",
+    "url_slug": "/legal-business/compliance-obligations-register/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 331,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/in-house-counsel/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/outside-counsel-guidelines/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-business/in-house-counsel/",
+      "/legal-business/general-counsel/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "130"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Finding an Expert Witness: A 2027 Vetting Checklist and Rule 26 Guide",
+    "url_slug": "/law-firms/finding-an-expert-witness/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/legal-docketing-software/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/best-ediscovery-software/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/legal-docketing-software/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/legal-docketing-software/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "131"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Risk Management: A 2027 Risk Register Method for Legal Teams",
+    "url_slug": "/legal-business/legal-risk-management/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 333,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/in-house-counsel/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/outside-counsel-guidelines/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-business/in-house-counsel/",
+      "/legal-business/general-counsel/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "132"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Industry Trends: The 2027 Outlook for Demand, AI and Margins",
+    "url_slug": "/legal-business/legal-industry-trends/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 334,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/law-firms/law-firm-profitability-statistics/",
+      "/legal-tech/legal-technology-statistics/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/legal-technology-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/legal-tech/legal-technology-statistics/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "133"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Business Plan: A 2027 Template With Budget, Staffing and Cash Scenarios",
+    "url_slug": "/law-firms/law-firm-business-plan/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 335,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-compensation-models/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "134"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "NextGen Bar Exam: 2027 Dates, State Rollout, Scores and Applicant Checklist",
+    "url_slug": "/legal/nextgen-bar-exam/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 336,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/law-school-acceptance-rates/",
+      "/legal/lawyer-vs-attorney/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/law-school-acceptance-rates/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/lawyer-vs-attorney/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/law-school-acceptance-rates/",
+      "/legal/lawyer-vs-attorney/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "135"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Hold Software: How It Works and What to Test Before You Buy",
+    "url_slug": "/legal-tech/legal-hold-software/",
+    "cluster": "Legal Tech",
+    "launch_silo": "Legal Technology Adoption",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 59,
+    "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
+    "approved_outbound_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/everlaw-ediscovery-document-review/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-tech/legal-technology-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/best-ediscovery-software/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/everlaw-ediscovery-document-review/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/everlaw-ediscovery-document-review/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-04): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-04",
+    "content_number": "136"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Malpractice Insurance: How Coverage Works and What to Check at Renewal",
+    "url_slug": "/law-firms/legal-malpractice-insurance/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/retainer-fee/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-succession-planning/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/retainer-fee/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/retainer-fee/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "137"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Website Design: A Buyer Guide to Speed, Accessibility and Client Inquiries",
+    "url_slug": "/legal-marketing/law-firm-website-design/",
+    "cluster": "Legal Marketing",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 50,
+    "primary_silo_hub": "/legal-marketing/law-firm-marketing-statistics/",
+    "approved_outbound_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-website-statistics/",
+      "/legal-marketing/law-firm-seo/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-marketing/law-firm-marketing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-website-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-seo/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-marketing/law-firm-website-statistics/",
+      "/legal-marketing/law-firm-seo/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "138"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Operations: How to Build an Operating Model for an In-House Legal Team",
+    "url_slug": "/legal-business/legal-operations/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 331,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/",
+      "/legal-tech/legal-ebilling-software/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/in-house-counsel/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/outside-counsel-guidelines/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/legal-ebilling-software/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "139"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Lawyer Job Outlook: What the 2025 to 2035 Projections Mean for 2027",
+    "url_slug": "/legal/lawyer-job-outlook/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 331,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/how-many-lawyers-in-the-us/",
+      "/legal/what-is-a-law-clerk/",
+      "/legal/corporate-lawyer-salary/",
+      "/legal/law-clerk-salary/",
+      "/legal/lawyer-burnout/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/how-many-lawyers-in-the-us/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/what-is-a-law-clerk/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/corporate-lawyer-salary/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/law-clerk-salary/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/lawyer-burnout/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/how-many-lawyers-in-the-us/",
+      "/legal/types-of-lawyers/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "140"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Partnership Agreement: Clauses to Review in 2027",
+    "url_slug": "/law-firms/law-firm-partnership-agreement/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-succession-planning/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-compensation-models/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-succession-planning/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-succession-planning/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "141"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "IP Docketing Software: Patent and Trademark Deadline Controls That Hold Up",
+    "url_slug": "/legal-tech/ip-docketing-software/",
+    "cluster": "Legal Tech",
+    "launch_silo": "Legal Technology Adoption",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 59,
+    "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
+    "approved_outbound_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/legal-docketing-software/",
+      "/legal-tech/best-legal-calendaring-software/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-tech/legal-technology-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/legal-docketing-software/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/best-legal-calendaring-software/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-tech/legal-docketing-software/",
+      "/legal/patent-litigation-statistics/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-04): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-04",
+    "content_number": "142"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Attorney Advertising Rules: What Lawyers Can and Cannot Say in 2027",
+    "url_slug": "/legal-marketing/attorney-advertising-rules/",
+    "cluster": "Legal Marketing",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 50,
+    "primary_silo_hub": "/legal-marketing/law-firm-marketing-statistics/",
+    "approved_outbound_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-ppc/",
+      "/legal-marketing/law-firm-reviews-process/",
+      "/legal-marketing/law-firm-social-media-marketing/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-marketing/law-firm-marketing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-ppc/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-reviews-process/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-social-media-marketing/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-marketing/law-firm-ppc/",
+      "/legal-marketing/law-firm-reviews-process/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "143"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Litigation Funding: Costs, Ethics and Disclosure Rules in 2027",
+    "url_slug": "/law-firms/litigation-funding/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/retainer-fee/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-billing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/retainer-fee/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/retainer-fee/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "144"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Alternative Fee Arrangements: Fixed, Capped and Hybrid Fees Compared",
+    "url_slug": "/law-firms/alternative-fee-arrangements/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/retainer-fee/",
+      "/law-firms/legal-billing-chart/",
+      "/law-firms/legal-fee-agreement/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-billing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/retainer-fee/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/legal-billing-chart/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/legal-fee-agreement/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/legal-billing-chart/",
+      "/law-firms/law-firm-billing-statistics/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "145"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Project Management: Matter Budgets, Roles and Milestones",
+    "url_slug": "/law-firms/legal-project-management/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/legal-tech/legal-practice-management-software/",
+      "/law-firms/law-firm-management/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-billing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/legal-practice-management-software/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-management/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-tech/legal-practice-management-software/",
+      "/law-firms/law-firm-intake-process/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "146"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Paralegal Certification: Eligibility, Exam and Costs for 2027",
+    "url_slug": "/legal/paralegal-certification/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 331,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/paralegal-salary/",
+      "/legal/what-does-a-paralegal-do/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/paralegal-salary/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/what-does-a-paralegal-do/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/paralegal-salary/",
+      "/legal/what-does-a-paralegal-do/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "147"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Newsletter: Content, Email Rules and Measurement for 2027",
+    "url_slug": "/legal-marketing/law-firm-newsletter/",
+    "cluster": "Legal Marketing",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 50,
+    "primary_silo_hub": "/legal-marketing/law-firm-marketing-statistics/",
+    "approved_outbound_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-reviews-process/",
+      "/legal-marketing/law-firm-marketing-attribution/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-marketing/law-firm-marketing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-reviews-process/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-marketing-attribution/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-marketing/law-firm-marketing-attribution/",
+      "/legal-marketing/law-firm-reviews-process/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "148"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Valuation: Methods, Ethics Rules and Due Diligence for 2027",
+    "url_slug": "/law-firms/law-firm-valuation/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-financial-management/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-succession-planning/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-compensation-models/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-financial-management/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/law-firm-profitability-statistics/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "149"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Bar Exam Pass Rates: July 2026 Results by State and What They Mean for 2027",
+    "url_slug": "/legal/bar-exam-pass-rates/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Industry & Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 7,
+    "publish_order": 70,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/law-school-acceptance-rates/",
+      "/legal/how-many-lawyers-in-the-us/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/law-school-acceptance-rates/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/how-many-lawyers-in-the-us/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/law-school-acceptance-rates/",
+      "/legal/how-many-lawyers-in-the-us/"
+    ],
+    "placement_guidance": "Owner-approved statistics batch (2026-11-10): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-10",
+    "content_number": "150"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Business Development: Client Plans Beyond PPC and SEO",
+    "url_slug": "/legal-marketing/law-firm-business-development/",
+    "cluster": "Legal Marketing",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 50,
+    "primary_silo_hub": "/legal-marketing/law-firm-marketing-statistics/",
+    "approved_outbound_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-marketing-attribution/",
+      "/law-firms/law-firm-profitability-statistics/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-marketing/law-firm-marketing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-marketing-attribution/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-marketing/law-firm-marketing-attribution/",
+      "/legal-marketing/law-firm-marketing-companies/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "151"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Mergers: Integration Costs, Conflicts and Client Risk in 2027",
+    "url_slug": "/law-firms/law-firm-mergers/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-succession-planning/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-compensation-models/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-succession-planning/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-profitability-statistics/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "152"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Attorney-Client Privilege and AI: A 2027 Risk-Control Checklist",
+    "url_slug": "/legal-tech/attorney-client-privilege-ai/",
+    "cluster": "Legal Tech",
+    "launch_silo": "Legal Technology Adoption",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 59,
+    "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
+    "approved_outbound_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/ai-tools-for-lawyers/",
+      "/legal-tech/free-legal-ai/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-tech/legal-technology-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/ai-tools-for-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/free-legal-ai/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-tech/ai-tools-for-lawyers/",
+      "/legal-tech/ai-contract-management-software/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-04): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-04",
+    "content_number": "153"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Clerk Salary for 2027 Planning: Federal Pay Grades, Locality and Benefits",
+    "url_slug": "/legal/law-clerk-salary/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 41,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/what-is-a-law-clerk/",
+      "/legal/lawyer-job-outlook/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/what-is-a-law-clerk/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/lawyer-job-outlook/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/what-is-a-law-clerk/",
+      "/legal/lawyer-job-outlook/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "154"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Social Media Marketing in 2027: A Rules-First Workflow",
+    "url_slug": "/legal-marketing/law-firm-social-media-marketing/",
+    "cluster": "Legal Marketing",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "publish_phase": 4,
+    "publish_order": 27,
+    "primary_silo_hub": "/legal-marketing/law-firm-marketing-statistics/",
+    "approved_outbound_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-social-media-statistics/",
+      "/legal-marketing/attorney-advertising-rules/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-marketing/law-firm-marketing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-social-media-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/attorney-advertising-rules/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-marketing/law-firm-social-media-statistics/",
+      "/legal-marketing/attorney-advertising-rules/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16",
+    "content_number": "155"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Financial Management for 2027: Cash, Collections and Trust Funds",
+    "url_slug": "/law-firms/law-firm-financial-management/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/law-firm-business-plan/",
+      "/law-firms/law-firm-management/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-billing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-business-plan/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-management/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/law-firm-valuation/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "156"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Court Reporting Software for 2027: CAT vs Digital Recording Workflows",
+    "url_slug": "/legal-tech/court-reporting-software/",
+    "cluster": "Legal Tech",
+    "launch_silo": "Legal Technology Adoption",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 59,
+    "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
+    "approved_outbound_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/best-legal-transcription-software/",
+      "/legal-tech/trial-presentation-software/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-tech/legal-technology-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/best-legal-transcription-software/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/trial-presentation-software/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-tech/best-legal-transcription-software/",
+      "/legal-tech/trial-presentation-software/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-04): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-04",
+    "content_number": "157"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Lawyer Burnout in 2027: What the Largest Survey Shows and What Firms Can Change",
+    "url_slug": "/legal/lawyer-burnout/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 41,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/types-of-lawyers/",
+      "/legal/lawyer-job-outlook/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/lawyer-job-outlook/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/lawyer-job-outlook/",
+      "/legal/types-of-lawyers/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "158"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Management for 2027: A Weekly Scorecard and Meeting Rhythm",
+    "url_slug": "/law-firms/law-firm-management/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-financial-management/",
+      "/law-firms/legal-project-management/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-financial-management/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/legal-project-management/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-financial-management/",
+      "/law-firms/legal-project-management/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "159"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Fee Agreements for 2027: Scope, Consent and Common Disputes",
+    "url_slug": "/law-firms/legal-fee-agreement/",
+    "cluster": "Law Firms",
+    "launch_silo": "Payments & Billing",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 36,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/retainer-fee/",
+      "/law-firms/alternative-fee-arrangements/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/retainer-fee/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/alternative-fee-arrangements/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/retainer-fee/",
+      "/law-firms/alternative-fee-arrangements/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "160"
   }
 ]

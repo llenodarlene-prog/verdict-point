@@ -11,7 +11,7 @@ primary_keyword: law firm marketing attribution
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Supporting
-approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /law-firms/law-firm-intake-process/
+approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /law-firms/law-firm-intake-process/; /legal-marketing/law-firm-newsletter/; /legal-marketing/law-firm-business-development/
 research_record: content/research/blog-127.json
 image: /assets/images/posts/law-firm-marketing-attribution/featured-lead-funnel-whiteboard-1600.jpg
 image_alt: Two lawyers review a printed lead funnel while a whiteboard maps search, ads, referrals, and email into consultations and signed clients
@@ -23,7 +23,7 @@ modified: 2026-12-16
 
 # Law Firm Marketing Attribution: How to Track Leads to Signed Clients
 
-Law firm marketing attribution connects each signed client back to the ads, searches, calls, and referrals that brought them in. Done well, it tells you which channels produce paying matters, not just clicks. The core is simple: give every lead one ID, record where it came from, and follow it to a signed engagement.
+Law firm marketing attribution connects each signed client back to the ads, searches, calls, and referrals that brought them in. Done well, it tells you which channels produce paying matters, including referral-driven [law firm business development](/legal-marketing/law-firm-business-development/), not just clicks. The core is simple: give every lead one ID, record where it came from, and follow it to a signed engagement.
 
 This guide shows how to build that chain. It uses Google's current help pages, checked on December 14, 2026, and a worked funnel example you can copy.
 
@@ -129,6 +129,8 @@ Set a written rule:
 2. **Send unclear matches to review.** Two people can share a family phone or office line.
 3. **Keep the merged record's history,** so past reports stay reproducible.
 4. **Never delete disqualified leads.** Record the reason instead: wrong state, wrong practice area, conflict, no response, or duplicate.
+
+Owned channels need tracking too. Consistent links in a [law firm newsletter](/legal-marketing/law-firm-newsletter/) let you trace inquiries back to a specific issue.
 
 Disqualified leads are useful data. A rise in out-of-area calls may point to a targeting error.
 

@@ -1,0 +1,307 @@
+{
+  "tracker_id": "Blog:143",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 11) rewritten by Claude from Washington RPC 7.1, 7.2 and 7.3 PDFs (courts.wa.gov), checked live 2026-12-28. ABA, Florida Bar chapter 4 PDF and FTC pages returned bot checks; not bypassed.",
+  "research_brief": {
+    "purpose": "Explain attorney advertising rules using one state's full rule text and comments.",
+    "audience": "US lawyers and law firm marketers",
+    "publication_year": "2027",
+    "data_period": "Washington rules as of 2026-12-28 (RPC 7.3 amended April 29, 2025)",
+    "scope_limitations": "Washington used as example; other states differ; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "attorney advertising rules",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "attorney advertising rules",
+        "type": "short-tail",
+        "volume": 70,
+        "difficulty": 37,
+        "cpc": 26.53,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "lawyer advertising rules",
+        "type": "long-tail",
+        "volume": 70,
+        "difficulty": 32,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "attorney advertising rules by state",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "texas attorney advertising rules",
+        "type": "commercial",
+        "volume": 20,
+        "difficulty": 26,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "aba attorney advertising rules",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "title": "RPC 7.1 Communications Concerning a Lawyer's Services",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2021",
+      "published_at": "2021-01-26",
+      "accessed_at": "2026-12-28",
+      "scope": "Rule text; comments 1-3, 6, 8, 10-14 on misleading truths, results, comparisons, specialization, firm names",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Washington only; other states vary.",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+      "title": "RPC 7.3 Solicitation of Clients",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2025",
+      "published_at": "2025-04-29",
+      "accessed_at": "2026-12-28",
+      "scope": "7.3(a)(1)-(4), 7.3(b)(1)-(5); comments 1, 10-14",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Washington only; other states vary.",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_02_00.pdf",
+      "title": "RPC 7.2 [Reserved]",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2021",
+      "published_at": "2021-01-26",
+      "accessed_at": "2026-12-28",
+      "scope": "Shows 7.2 reserved; paid-recommendation rule now in 7.3(b)",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Washington only; other states vary.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Washington's RPC 7.1 says a lawyer \"shall not make a false or misleading communication about the lawyer or the lawyer's services.\" It defines a communication as false or misleading if it \"contains a material misrepresentation of fact or law, or omits a fact necessary to make the statement considered as a whole not materially misleading.\"",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "data_year": "2021",
+      "geography": "Washington State, United States",
+      "population": "Rule text; comments 1-3, 6, 8, 10-14 on misleading truths, results, comparisons, specialization, firm names",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Washington only; other states vary.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Understanding Changes to New York State Lawyer Advertising Rules",
+      "url": "https://nysba.org/understanding-changes-to-new-york-state-lawyer-advertising-rules/",
+      "publisher": "nysba.org",
+      "format": "Article or guide",
+      "updated_at": "2026-09-08",
+      "headings": [
+        "Understanding Changes to New York State Lawyer Advertising Rules"
+      ],
+      "coverage": [
+        "Understanding Changes to New York State Lawyer Advertising Rules"
+      ],
+      "sources": [
+        "nysba.ce21.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2026-09-08 in page metadata"
+      ],
+      "covered_well": "Sections on Understanding Changes to New York State Lawyer Advertising Rules",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings; short treatment (about 660 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Ethics Of Law Firm Marketing And Advertising",
+      "url": "https://www.advocatemagazine.com/article/2023-february/ethics-of-law-firm-marketing-and-advertising",
+      "publisher": "advocatemagazine.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "Considerations in marketing and advertising your law practice to ensure compliance with laws and standards",
+        "Daniel Pierson",
+        "Subject Matter Index"
+      ],
+      "coverage": [
+        "Considerations in marketing and advertising your law practice to ensure compliance with laws and standards",
+        "Daniel Pierson",
+        "Subject Matter Index"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "0 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown"
+      ],
+      "covered_well": "Sections on Considerations in marketing and advertising your law practice to ensure compliance with laws and standards; Daniel Pierson; Subject Matter Index",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "2 of 2 audited pages link to no primary rule, statute or official data source.",
+    "2 of 2 audited pages show no worked example in their headings.",
+    "1 of 2 audited pages show no update date.",
+    "0 of 2 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Washington Courts: RPC 7.1 Communications Concerning a Lawyer's Services; Washington Courts: RPC 7.3 Solicitation of Clients; Washington Courts: RPC 7.2 [Reserved]) and adds a labeled hypothetical worked example, a checklist.",
+  "plan": {
+    "reader_title": "Attorney Advertising Rules: What Lawyers Can and Cannot Say in 2027",
+    "seo_title": "Attorney Advertising Rules: What Lawyers Can Say in 2027",
+    "meta_description": "Attorney advertising rules for 2027: misleading claims, past results, specialist claims, firm names, solicitation and paid referrals, with state examples.",
+    "slug": "/legal-marketing/attorney-advertising-rules/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "lawyer advertising rules",
+      "attorney advertising rules by state",
+      "lawyer solicitation rules",
+      "Rule 7.1 misleading"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Core Rule: No False or Misleading Communications",
+      "Past Results and Case Wins",
+      "Comparisons, Fees and Superlatives",
+      "Specialization and Certification Claims",
+      "Firm Names and Office Listings",
+      "Solicitation Rules",
+      "Paying for Advertising vs Paying for Referrals",
+      "Reviews and Testimonials",
+      "A Pre-Publication Checklist",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "Washington's RPC 7.1 says a lawyer \"shall not make a false or misleading communication about the lawyer or the lawyer's services.\" It define -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "Washington's RPC 7.3 permits a lawyer to solicit professional employment unless: -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+      "Rule numbers are not consistent across states, which trips up firms that market in several places. Washington's RPC 7.2 is now marked \"Reser -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_02_00.pdf"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/attorney-advertising-rules/featured-attorney-advertising-rules-1600.jpg"
+    ],
+    "internal_links": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-ppc/",
+      "/legal-marketing/law-firm-reviews-process/",
+      "/legal-marketing/law-firm-social-media-marketing/"
+    ],
+    "external_link_opportunities": [
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_02_00.pdf"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Washington's RPC 7.1 says a lawyer \"shall not make a false or misleading communication about the lawyer or the lawyer's services.\" It defines a communication as false or misleading if it \"contains a material misrepresentation of fact or law, or omits a fact necessary to make the statement considered as a whole not materially misleading.\"",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Washington's RPC 7.3 permits a lawyer to solicit professional employment unless:",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_03_00.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Rule numbers are not consistent across states, which trips up firms that market in several places. Washington's RPC 7.2 is now marked \"Reserved,\" with amendments listed through January 26, 2021. Its comment to RPC 7.3 says the rule on paying others for recommendations was derived from former Washington RPC 7.2(b). In another state, the same topic may still sit in Rule 7.2 or use different...",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_02_00.pdf",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "2 of 6 candidate pages loaded for live audit on 2026-12-30; 4 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

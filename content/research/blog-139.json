@@ -1,0 +1,455 @@
+{
+  "tracker_id": "Blog:139",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 7) rewritten by Claude; CLOC Core 12 and CLOC Compass pages checked live 2026-12-28.",
+  "research_brief": {
+    "purpose": "Explain legal operations and give in-house teams a starting operating model.",
+    "audience": "US general counsel, in-house lawyers and legal ops staff",
+    "publication_year": "2027",
+    "data_period": "CLOC pages as of 2026-12-28",
+    "scope_limitations": "No survey or benchmark data; ownership map and measures are illustrative; Core 12 summaries are Verdict Point paraphrases."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "legal operations",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "legal operations",
+        "type": "short-tail",
+        "volume": 720,
+        "difficulty": 35,
+        "cpc": 15.42,
+        "intent": "Informational",
+        "ranking_url": "https://cloc.org/cloc-core-12/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal operations manager",
+        "type": "long-tail",
+        "volume": 590,
+        "difficulty": 23,
+        "cpc": 4.91,
+        "intent": "Informational",
+        "ranking_url": "https://cloc.org/cloc-core-12/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is legal operations",
+        "type": "question",
+        "volume": 140,
+        "difficulty": 34,
+        "cpc": 21.33,
+        "intent": "Informational",
+        "ranking_url": "https://cloc.org/cloc-core-12/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal operations management",
+        "type": "problem",
+        "volume": 480,
+        "difficulty": 34,
+        "cpc": 4.52,
+        "intent": "Informational",
+        "ranking_url": "https://cloc.org/cloc-core-12/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal operations software",
+        "type": "commercial",
+        "volume": 90,
+        "difficulty": 38,
+        "cpc": 100.35,
+        "intent": "Informational",
+        "ranking_url": "https://cloc.org/cloc-core-12/",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://cloc.org/cloc-core-12/",
+      "title": "CLOC Core 12",
+      "publisher": "Corporate Legal Operations Consortium (CLOC)",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "List of 12 functions",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Industry association framework; full assessment is members-only.",
+      "verified": true
+    },
+    {
+      "url": "https://cloc.org/compass/",
+      "title": "CLOC Compass",
+      "publisher": "Corporate Legal Operations Consortium (CLOC)",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Four maturity stages Reactive, Emerging, Developing, Leading; Core 12 Maturity Assessment Playbook; members-only beta",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Industry association framework; full assessment is members-only.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "CLOC's Core 12 is a widely referenced map of legal operations functions. It lists 12 areas:",
+      "source_url": "https://cloc.org/cloc-core-12/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "List of 12 functions",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Industry association framework; full assessment is members-only.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "What is legal operations?",
+      "url": "https://www.workday.com/en-us/topics/clm/legal-operations.html",
+      "publisher": "workday.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "Learn about legal operations.",
+        "The importance of legal operations for legal leaders.",
+        "When should companies invest in legal operations?",
+        "Moving into a legal operations role.",
+        "Trends regarding legal operations roles.",
+        "How much does a legal operations manager earn?",
+        "Adding value in legal operations.",
+        "Key traits of legal operations leaders:",
+        "Collaborative.",
+        "Process-oriented.",
+        "Data-driven.",
+        "How to optimize contract workflows, approvals, and processes."
+      ],
+      "coverage": [
+        "Learn about legal operations.",
+        "The importance of legal operations for legal leaders.",
+        "When should companies invest in legal operations?",
+        "Moving into a legal operations role.",
+        "Trends regarding legal operations roles."
+      ],
+      "sources": [
+        "cloc.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "4 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "3 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Links to primary or official sources: cloc.org"
+      ],
+      "covered_well": "Sections on Learn about legal operations.; The importance of legal operations for legal leaders.; When should companies invest in legal operations?; Moving into a legal operations role.",
+      "gaps": "Observed: no visible update date; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "What Is Legal Operations?",
+      "url": "https://ironcladapp.com/journal/legal-operations/what-is-legal-operations",
+      "publisher": "ironcladapp.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2026-07-28",
+      "headings": [
+        "Key takeaways:",
+        "How is legal operations defined?",
+        "What does legal operations do?",
+        "The CLOC core 12: essential legal operations competencies",
+        "Why legal operations matters for modern businesses",
+        "What challenges do legal ops teams face?",
+        "How digital contracting carves a path to success for in-house legal operations",
+        "Why legal can’t scale without in-house legal ops",
+        "Real world digital contracting: how Branch and Asana took control of contract management",
+        "The Branch story",
+        "The Asana story",
+        "Getting started with legal operations"
+      ],
+      "coverage": [
+        "Key takeaways:",
+        "How is legal operations defined?",
+        "What does legal operations do?",
+        "The CLOC core 12: essential legal operations competencies",
+        "Why legal operations matters for modern businesses"
+      ],
+      "sources": [
+        "cloc.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "4 images",
+        "9 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "2 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-07-28 in page metadata",
+        "Links to primary or official sources: cloc.org"
+      ],
+      "covered_well": "Sections on Key takeaways:; How is legal operations defined?; What does legal operations do?; The CLOC core 12: essential legal operations competencies",
+      "gaps": "Observed: no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Legal operations explained: The framework behind scalable, high-performing legal teams",
+      "url": "https://www.zoho.com/contracts/legal-operations.html",
+      "publisher": "zoho.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "Not stated",
+      "headings": [
+        "Overview",
+        "Who are legal operations professionals, and what do they do?",
+        "What drives the demand for legal ops?",
+        "Why legal operations has become essential for today’s legal teams",
+        "Legal operations across the enterprise",
+        "Powering effective legal operations: The core pillars",
+        "1. Process and workflow design",
+        "2. Legal technology",
+        "3. Governance, risk, and compliance",
+        "4. Data and insight",
+        "5. Business alignment",
+        "Legal operations: Roles and skillsets"
+      ],
+      "coverage": [
+        "Overview",
+        "Who are legal operations professionals, and what do they do?",
+        "What drives the demand for legal ops?",
+        "Why legal operations has become essential for today’s legal teams",
+        "Legal operations across the enterprise"
+      ],
+      "sources": [
+        "cloc.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "3 images",
+        "8 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Links to primary or official sources: cloc.org"
+      ],
+      "covered_well": "Sections on Overview; Who are legal operations professionals, and what do they do?; What drives the demand for legal ops?; Why legal operations has become essential for today’s legal teams",
+      "gaps": "Observed: no visible update date; no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "What is Legal Operations? An Overview",
+      "url": "https://mitratech.com/resource-hub/blog/what-is-legal-operations",
+      "publisher": "mitratech.com",
+      "format": "Article or guide",
+      "updated_at": "2026-09-16",
+      "headings": [
+        "Key Takeaways:",
+        "It’s a common term, but what does Legal Operations really define?",
+        "See why Hyperion Research calls TeamConnect a “Leader” and “Innovator”…",
+        "Get the analyst report!",
+        "The COVID-19 pandemic and Legal Operations",
+        "The rise of Legal Operations",
+        "The core functions & benefits of Legal Operations",
+        "Adopting Successful Legal Operations Technology",
+        "What is Legal Operations? The wave of the present, not just the future",
+        "Explore Best-in-Class Legal Management Solutions",
+        "Frequently Asked Questions",
+        "What is legal operations?"
+      ],
+      "coverage": [
+        "Key Takeaways:",
+        "It’s a common term, but what does Legal Operations really define?",
+        "See why Hyperion Research calls TeamConnect a “Leader” and “Innovator”…",
+        "Get the analyst report!",
+        "The COVID-19 pandemic and Legal Operations"
+      ],
+      "sources": [
+        "cloc.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "5 images",
+        "14 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "4 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-09-16 in page metadata",
+        "Links to primary or official sources: cloc.org"
+      ],
+      "covered_well": "Sections on Key Takeaways:; It’s a common term, but what does Legal Operations really define?; See why Hyperion Research calls TeamConnect a “Leader” and “Innovator”…; Get the analyst report!",
+      "gaps": "Observed: no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Legal Operations: Everything You Need To Know",
+      "url": "https://linksquares.com/what-is-legal-operations/",
+      "publisher": "linksquares.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2024-12-11",
+      "headings": [
+        "What is legal operations?",
+        "Why is legal operations important?",
+        "Legal ops core competencies",
+        "What does legal operations do?",
+        "Enable better collaboration with legal",
+        "Automate tiresome tasks",
+        "Use contract data to improve performance",
+        "What types of legal operations software do teams use?",
+        "Legal project management",
+        "Contract lifecycle management",
+        "eSignature",
+        "Takeaways"
+      ],
+      "coverage": [
+        "What is legal operations?",
+        "Why is legal operations important?",
+        "Legal ops core competencies",
+        "What does legal operations do?",
+        "Enable better collaboration with legal"
+      ],
+      "sources": [
+        "cloc.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "4 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "2 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2024-12-11 in page metadata",
+        "Links to primary or official sources: cloc.org"
+      ],
+      "covered_well": "Sections on What is legal operations?; Why is legal operations important?; Legal ops core competencies; What does legal operations do?",
+      "gaps": "Observed: no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "0 of 5 audited pages link to no primary rule, statute or official data source.",
+    "5 of 5 audited pages show no worked example in their headings.",
+    "2 of 5 audited pages show no update date.",
+    "3 of 5 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Corporate Legal Operations Consortium (CLOC): CLOC Core 12; Corporate Legal Operations Consortium (CLOC): CLOC Compass) and adds a labeled hypothetical worked example, comparison tables.",
+  "plan": {
+    "reader_title": "Legal Operations: How to Build an Operating Model for an In-House Legal Team",
+    "seo_title": "Legal Operations: A 2027 Operating Model for Legal Teams",
+    "meta_description": "Legal operations for 2027: what it covers, how to use the CLOC Core 12 and its four maturity stages, an ownership map, and where a small team should start.",
+    "slug": "/legal-business/legal-operations/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "what is legal operations",
+      "legal operations manager",
+      "CLOC Core 12",
+      "legal operations management"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What Legal Operations Covers",
+      "The CLOC Core 12 Framework",
+      "Build an Ownership Map First",
+      "Where to Start: The First 90 Days",
+      "Worked Example: Intake in a Five-Lawyer Department",
+      "Measuring Legal Operations",
+      "Staffing Legal Operations by Size",
+      "Common Legal Operations Mistakes",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "CLOC's Core 12 is a widely referenced map of legal operations functions. It lists 12 areas: -> https://cloc.org/cloc-core-12/",
+      "CLOC's Compass tool is built on its Core 12 Maturity Assessment Playbook. CLOC says that framework uses four maturity stages, Reactive, Emer -> https://cloc.org/compass/"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/legal-operations/featured-legal-operations-1600.jpg"
+    ],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/",
+      "/legal-tech/legal-ebilling-software/"
+    ],
+    "external_link_opportunities": [
+      "https://cloc.org/cloc-core-12/",
+      "https://cloc.org/compass/"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "CLOC's Core 12 is a widely referenced map of legal operations functions. It lists 12 areas:",
+      "source_url": "https://cloc.org/cloc-core-12/",
+      "verified": true
+    },
+    {
+      "statement": "CLOC's Compass tool is built on its Core 12 Maturity Assessment Playbook. CLOC says that framework uses four maturity stages, Reactive, Emerging, Developing and Leading, mapped across each Core 12 area. The full Compass assessment is available to CLOC members, but the four-stage idea is a useful way to rate yourself.",
+      "source_url": "https://cloc.org/compass/",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "6 of 6 candidate pages loaded for live audit on 2026-12-30; 0 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

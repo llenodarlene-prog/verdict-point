@@ -11,7 +11,7 @@ primary_keyword: trial presentation software
 cluster: Legal Tech
 launch_silo: Legal Technology Adoption
 silo_role: Supporting
-approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/best-legal-transcription-software/
+approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/best-legal-transcription-software/; /legal-tech/court-reporting-software/
 research_record: content/research/blog-129.json
 image: /assets/images/posts/trial-presentation-software/featured-courtroom-exhibit-screens-1600.jpg
 image_alt: Lawyer at counsel table with exhibit binders beside a monitor showing a zoomed crash photo and a tablet playing deposition video
@@ -57,7 +57,7 @@ Before comparing brands, list the jobs your team needs done in court:
 * **Fast retrieval:** Call up any exhibit by number in seconds.
 * **Callouts and zoom:** Enlarge one paragraph, signature, or photo detail for the jury.
 * **Side-by-side display:** Show two versions of a document together.
-* **Deposition clips:** Play a video clip with the matching transcript text.
+* **Deposition clips:** Play a video clip with the matching transcript text. The synced transcript usually starts in [court reporting software for CAT or digital records](/legal-tech/court-reporting-software/).
 * **Private preview:** Prepare the next item while the jury still sees the current one.
 * **Admission tracking:** Mark which exhibits the judge has admitted.
 

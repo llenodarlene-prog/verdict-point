@@ -1,0 +1,374 @@
+{
+  "tracker_id": "Blog:148",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 16) rewritten by Claude; 15 U.S.C. 7704 from GovInfo and 16 CFR Part 316 via the eCFR official API checked 2026-12-28; FTC guide page bot-blocked.",
+  "research_brief": {
+    "purpose": "Give law firms newsletter content guidance and the federal email and ethics rules that apply.",
+    "audience": "US law firm owners and marketers",
+    "publication_year": "2027",
+    "data_period": "Statute (2023 edition on GovInfo) and CFR as of 2026-12-01",
+    "scope_limitations": "Federal email rules plus one state's ethics rule as example; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm newsletter",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law firm newsletter",
+        "type": "short-tail",
+        "volume": 320,
+        "difficulty": 24,
+        "cpc": 29.08,
+        "intent": "Commercial",
+        "ranking_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm newsletter examples",
+        "type": "long-tail",
+        "volume": 30,
+        "difficulty": 16,
+        "cpc": 8.335,
+        "intent": "Commercial",
+        "ranking_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm newsletter templates",
+        "type": "commercial",
+        "volume": 10,
+        "difficulty": 26,
+        "cpc": 7.55,
+        "intent": "Commercial",
+        "ranking_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm newsletter ideas",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how to start a law firm newsletter",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm",
+      "title": "15 U.S.C. 7704",
+      "publisher": "U.S. Government Publishing Office (GovInfo)",
+      "source_type": "Primary or official page",
+      "year": "2023",
+      "published_at": "2023-01-01",
+      "accessed_at": "2026-12-28",
+      "scope": "(a)(1) headers, (a)(2) subject lines, (a)(3) 30-day opt-out mechanism, (a)(4) 10 business days, (a)(5) identifier, notice, postal address; consent exception",
+      "method": "Retrieved and read the official text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Federal law only; state rules separate.",
+      "verified": true
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-316",
+      "title": "16 CFR Part 316 CAN-SPAM Rule",
+      "publisher": "eCFR (retrieved via official API)",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-01",
+      "accessed_at": "2026-12-28",
+      "scope": "316.2(p) postal address; 316.3 primary purpose; 316.5 no opt-out fees or extra steps",
+      "method": "Retrieved and read the official text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Federal law only; state rules separate.",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_07_01_00.pdf",
+      "title": "RPC 7.1",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2021",
+      "published_at": "2021-01-26",
+      "accessed_at": "2026-12-28",
+      "scope": "False or misleading communications; results comment",
+      "method": "Retrieved and read the official text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Federal law only; state rules separate.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "The federal CAN-SPAM Act applies to commercial electronic mail messages. Whether a newsletter is \"commercial\" depends on its primary purpose. The FTC's rule at 16 CFR 316.3 sets the test:",
+      "source_url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-316",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "316.2(p) postal address; 316.3 primary purpose; 316.5 no opt-out fees or extra steps",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Federal law only; state rules separate.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "How to Start a Law Firm Newsletter",
+      "url": "https://practicepanther.com/blog/law-firm-newsletter",
+      "publisher": "practicepanther.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2024-07-16",
+      "headings": [
+        "Are Law Firm Newsletters Necessary?",
+        "How Do I Create a Newsletter for My Law Firm?",
+        "1. Creating a Template",
+        "2. Including Relevant Content",
+        "3. Testing Functionality",
+        "4. Sending to Recipients",
+        "Tips to Write a Law Firm Newsletter",
+        "Define the Purpose",
+        "Choose Relevant Content",
+        "Be Consistent",
+        "Get Firm-Wide Feedback",
+        "Who Receives a Law Firm Newsletter?"
+      ],
+      "coverage": [
+        "Are Law Firm Newsletters Necessary?",
+        "How Do I Create a Newsletter for My Law Firm?",
+        "1. Creating a Template",
+        "2. Including Relevant Content",
+        "3. Testing Functionality"
+      ],
+      "sources": [
+        "ftc.gov"
+      ],
+      "data_assets": [
+        "0 tables",
+        "13 images",
+        "8 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "2 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2024-07-16 in page metadata",
+        "Links to primary or official sources: ftc.gov"
+      ],
+      "covered_well": "Sections on Are Law Firm Newsletters Necessary?; How Do I Create a Newsletter for My Law Firm?; 1. Creating a Template; 2. Including Relevant Content",
+      "gaps": "Observed: no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Opt out of the sale or sharing of personal information",
+      "url": "https://natlawreview.com/article/how-to-start-law-firm-newsletter",
+      "publisher": "natlawreview.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "Email",
+        "Are Law Firm Newsletters Necessary?",
+        "How Do I Create a Newsletter for My Law Firm?",
+        "Tips to Write a Law Firm Newsletter",
+        "Who Receives a Law Firm Newsletter?",
+        "Automating Your Law Firm Newsletter",
+        "Get Started with Law Firm Newsletters",
+        "CURRENT PUBLIC NOTICES",
+        "CURRENT LEGAL ANALYSIS",
+        "MORE FROM PRACTICEPANTHER",
+        "UPCOMING EVENTS"
+      ],
+      "coverage": [
+        "Email",
+        "Are Law Firm Newsletters Necessary?",
+        "How Do I Create a Newsletter for My Law Firm?",
+        "Tips to Write a Law Firm Newsletter",
+        "Who Receives a Law Firm Newsletter?"
+      ],
+      "sources": [
+        "ftc.gov"
+      ],
+      "data_assets": [
+        "1 tables",
+        "16 images",
+        "5 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "6 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Links to primary or official sources: ftc.gov"
+      ],
+      "covered_well": "Sections on Email; Are Law Firm Newsletters Necessary?; How Do I Create a Newsletter for My Law Firm?; Tips to Write a Law Firm Newsletter",
+      "gaps": "Observed: no visible update date; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Law Firm Newsletter Guide: Content, Ethics and Disclaimers",
+      "url": "https://www.clickminded.com/law-firm-newsletter/",
+      "publisher": "clickminded.com",
+      "format": "Article or guide",
+      "updated_at": "2026-11-17",
+      "headings": [
+        "Who a law firm newsletter is for and what it should do",
+        "What the ABA Model Rules and your state’s version require",
+        "Keeping client details out of the newsletter",
+        "A disclaimer footer you can adapt",
+        "Newsletter topics for eight practice areas",
+        "A sample Maple Street Law issue to copy",
+        "Get a FREE Newsletter Written For You (In Under 5 Minutes)",
+        "Send monthly, and never less than quarterly",
+        "Build the list with permission, then follow CAN-SPAM",
+        "Choosing a platform and tracking what counts",
+        "Law firm newsletter FAQ",
+        "Pre-send checklist for every issue"
+      ],
+      "coverage": [
+        "Who a law firm newsletter is for and what it should do",
+        "What the ABA Model Rules and your state’s version require",
+        "Keeping client details out of the newsletter",
+        "A disclaimer footer you can adapt",
+        "Newsletter topics for eight practice areas"
+      ],
+      "sources": [
+        "americanbar.org",
+        "uscis.gov",
+        "ftc.gov"
+      ],
+      "data_assets": [
+        "0 tables",
+        "2 images",
+        "12 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "4 external domains linked from the main content",
+        "3 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-11-17 in page metadata",
+        "Links to primary or official sources: americanbar.org, uscis.gov, ftc.gov"
+      ],
+      "covered_well": "Sections on Who a law firm newsletter is for and what it should do; What the ABA Model Rules and your state’s version require; Keeping client details out of the newsletter; A disclaimer footer you can adapt",
+      "gaps": "No structural gaps observed in the audited fields",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "0 of 3 audited pages link to no primary rule, statute or official data source.",
+    "2 of 3 audited pages show no worked example in their headings.",
+    "1 of 3 audited pages show no update date.",
+    "1 of 3 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (eCFR (retrieved via official API): 16 CFR Part 316 CAN-SPAM Rule; U.S. Government Publishing Office (GovInfo): 15 U.S.C. 7704) and adds a labeled hypothetical worked example, a checklist, comparison tables.",
+  "plan": {
+    "reader_title": "Law Firm Newsletter: Content, Email Rules and Measurement for 2027",
+    "seo_title": "Law Firm Newsletter: 2027 Content, Email Rules, Measurement",
+    "meta_description": "Law firm newsletter guide for 2027: what to send, CAN-SPAM rules on opt-outs, addresses and ad labels, lawyer advertising limits, and what to measure.",
+    "slug": "/legal-marketing/law-firm-newsletter/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "law firm newsletter examples",
+      "law firm newsletter ideas",
+      "CAN-SPAM law firm",
+      "email newsletter for lawyers"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What to Put in a Law Firm Newsletter",
+      "A Worked Example: One Issue, Start to Finish",
+      "When CAN-SPAM Applies",
+      "CAN-SPAM Requirements for Commercial Email",
+      "Lawyer Advertising and Confidentiality Rules",
+      "Building the List the Right Way",
+      "Measuring a Law Firm Newsletter",
+      "A Pre-Send Checklist",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The federal CAN-SPAM Act applies to commercial electronic mail messages. Whether a newsletter is \"commercial\" depends on its primary purpose -> https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-316",
+      "The statute at 15 U.S.C. 7704 sets the core rules: -> https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/law-firm-newsletter/featured-law-firm-newsletter-1600.jpg"
+    ],
+    "internal_links": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-reviews-process/",
+      "/legal-marketing/law-firm-marketing-attribution/"
+    ],
+    "external_link_opportunities": [
+      "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-316",
+      "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "The federal CAN-SPAM Act applies to commercial electronic mail messages. Whether a newsletter is \"commercial\" depends on its primary purpose. The FTC's rule at 16 CFR 316.3 sets the test:",
+      "source_url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-316",
+      "verified": true
+    },
+    {
+      "statement": "The statute at 15 U.S.C. 7704 sets the core rules:",
+      "source_url": "https://www.govinfo.gov/content/pkg/USCODE-2023-title15/html/USCODE-2023-title15-chap103-sec7704.htm",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "3 of 7 candidate pages loaded for live audit on 2026-12-30; 4 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

@@ -11,7 +11,7 @@ primary_keyword: law firm reviews
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/mycase-legal-software/; /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-online-reviews-response/
+approved_internal_links: /law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/mycase-legal-software/; /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-online-reviews-response/; /legal-marketing/attorney-advertising-rules/; /legal-marketing/law-firm-newsletter/
 research_record: content/research/blog-17.json
 image: /assets/images/posts/law-firm-reviews-process/professional-reviews-message-laptop-desk-1600.jpg
 image_alt: Professional in a white blouse reading a message on a laptop at a wooden desk in a glass-walled office
@@ -53,7 +53,7 @@ Google's [contributed-content policies](https://support.google.com/contributionp
 
 That boundary should shape the workflow, not merely the final wording. A neutral email does not solve a process that sends it only to people screened as happy.
 
-Do not offer a discount, gift, donation, or entry into a prize draw in exchange for a Google review. A reward can create a policy problem even when the practice says the review may be honest.
+Do not offer a discount, gift, donation, or entry into a prize draw in exchange for a Google review. A reward can create a policy problem even when the practice says the review may be honest. Professional conduct rules on testimonials apply too, as covered in this guide to [attorney advertising rules](/legal-marketing/attorney-advertising-rules/).
 
 Keep platform-specific rules attached to the program. A process allowed by one platform may not be permitted by another.
 
@@ -203,7 +203,7 @@ Keep evidence of the approved configuration. That gives the next reviewer someth
 
 The result should be a defensible selection process, rather than a larger contact export. Minimize the data used for the audit while retaining enough evidence to explain the decision.
 
-Keep the invitation separate from routine payment and document-release messages. Combining them can make feedback feel like part of an obligation, even when the words say it is optional. Review the complete communication sequence from the recipient's perspective, including reminders and any follow-up sent by the vendor.
+Keep the invitation separate from routine payment and document-release messages, and from marketing email such as a [law firm newsletter](/legal-marketing/law-firm-newsletter/). Combining them can make feedback feel like part of an obligation, even when the words say it is optional. Review the complete communication sequence from the recipient's perspective, including reminders and any follow-up sent by the vendor.
 
 ## Frequently Asked Questions
 

@@ -1,0 +1,415 @@
+{
+  "tracker_id": "Blog:156",
+  "status": "scaffolded",
+  "research_question": "How should a law firm manage cash, collections and trust funds, and forecast shortfalls?",
+  "research_brief": {
+    "purpose": "Explain the time-to-cash stages, trust separation, cash vs accrual views and a 13-week forecast.",
+    "audience": "US law firm owners and managing partners",
+    "publication_year": "2027",
+    "data_period": "LFFI Q3 2026 (published December 7, 2026); WA RPC 1.15A and IRS Pub 538 as of 2026-12-29",
+    "scope_limitations": "LFFI figures describe its index sample; Washington rule as example; forecast and chart figures are invented; not accounting, tax or legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm financial management",
+    "intent": "Commercial Investigation",
+    "serp_checked_at": "2026-12-29",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-29"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law firm accounting",
+        "type": "short-tail",
+        "volume": 390,
+        "difficulty": 24,
+        "cpc": 48.29,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.irs.gov/publications/p538",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm financial management",
+        "type": "long-tail",
+        "volume": 30,
+        "difficulty": 19,
+        "cpc": 12.47,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "top rated law firm financial management tools",
+        "type": "commercial",
+        "volume": 30,
+        "difficulty": 37,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm cash flow",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 7,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_15A_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm accounting guide",
+        "type": "question",
+        "volume": 30,
+        "difficulty": 21,
+        "cpc": 10.07,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.irs.gov/publications/p538",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-29",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom",
+      "title": "LFFI Q3 analysis: Legal demand is booming, but there's a warning in the details",
+      "publisher": "Thomson Reuters Institute",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-07",
+      "accessed_at": "2026-12-29",
+      "scope": "Q3 2026 demand +3.2%, worked rates +7.3%, expenses +8.9% (index high)",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Index sample of firms, not all practices",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_15A_00.pdf",
+      "title": "RPC 1.15A Safeguarding Property",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-29",
+      "accessed_at": "2026-12-29",
+      "scope": "Separation, advance fees, withdrawal notice, reconciliation",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule; amendment date not recorded, accessed date used",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/publications/p538",
+      "title": "Publication 538, Accounting Periods and Methods",
+      "publisher": "Internal Revenue Service",
+      "source_type": "Primary or official page",
+      "year": "2022",
+      "published_at": "2022-01-01",
+      "accessed_at": "2026-12-29",
+      "scope": "Cash vs accrual definitions; gross receipts test",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Revised January 2022 per page; tax method choice depends on the firm",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "The cash gap matters more when costs climb. The Thomson Reuters Institute's LFFI Q3 2026 analysis, dated December 7, 2026, reports:",
+      "source_url": "https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Q3 2026 demand +3.2%, worked rates +7.3%, expenses +8.9% (index high)",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Index sample of firms, not all practices",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Law Firm Financial Management Tips",
+      "url": "https://www.lawpay.com/about/blog/law-firm-financial-management-tips/",
+      "publisher": "lawpay.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2025-06-27",
+      "headings": [
+        "What Is Law Firm Financial Management?",
+        "Why Correctly Managing Law Firm Finances Leads to Growth",
+        "Key Components of Effective Law Firm Financial Management",
+        "Budgeting",
+        "Managing Cash Flow",
+        "Expense Management",
+        "Long-Term Planning",
+        "Profitability Analysis",
+        "Financial Reporting",
+        "How Different Billing Models Affect Financial Planning",
+        "Forecasting for Contingency-Based Firms",
+        "Why you should use legal software for financial management"
+      ],
+      "coverage": [
+        "What Is Law Firm Financial Management?",
+        "Why Correctly Managing Law Firm Finances Leads to Growth",
+        "Key Components of Effective Law Firm Financial Management",
+        "Budgeting",
+        "Managing Cash Flow"
+      ],
+      "sources": [
+        "ojp.gov"
+      ],
+      "data_assets": [
+        "0 tables",
+        "2 images",
+        "8 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "3 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2025-06-27 in page metadata",
+        "Links to primary or official sources: ojp.gov"
+      ],
+      "covered_well": "Sections on What Is Law Firm Financial Management?; Why Correctly Managing Law Firm Finances Leads to Growth; Key Components of Effective Law Firm Financial Management; Budgeting",
+      "gaps": "Observed: no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Law Firm Finances: A Guide to Law Firm Financial Management",
+      "url": "https://www.practicepanther.com/law-firm-finances-guide/",
+      "publisher": "practicepanther.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2025-01-21",
+      "headings": [
+        "Law Firm Finances: A Guide to Law Firm Financial Management",
+        "What Is Law Firm Financial Management?",
+        "Six Key Components of Law Firm Financial Management",
+        "1. Accounting",
+        "2. Bookkeeping",
+        "3. Payroll",
+        "4. Billing & Invoicing",
+        "5. Payment Collections",
+        "6. Financial Reporting & Taxes",
+        "Eight Important Financial KPIs Every Law Firm Should Track",
+        "1. Profit and Profit Margin",
+        "2. A/R Over 30 Days"
+      ],
+      "coverage": [
+        "Law Firm Finances: A Guide to Law Firm Financial Management",
+        "What Is Law Firm Financial Management?",
+        "Six Key Components of Law Firm Financial Management",
+        "1. Accounting",
+        "2. Bookkeeping"
+      ],
+      "sources": [
+        "asglegaltech.pinpointhq.com",
+        "practicepanther.statuspage.io"
+      ],
+      "data_assets": [
+        "0 tables",
+        "43 images",
+        "26 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "2 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2025-01-21 in page metadata"
+      ],
+      "covered_well": "Sections on Law Firm Finances: A Guide to Law Firm Financial Management; What Is Law Firm Financial Management?; Six Key Components of Law Firm Financial Management; 1. Accounting",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Managing Your Law Firms Finances",
+      "url": "https://natlawreview.com/article/guide-to-law-firm-finance-management",
+      "publisher": "natlawreview.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "Email",
+        "What Is Law Firm Finance Management?",
+        "Breakdown of Law Firm Financial Management",
+        "How to Create a Law Firm Finance Management Plan",
+        "Types of Law Firm Finance Strategies",
+        "Measuring Your Law Firm Finance Management",
+        "Outlook on Law Firm Finance Management",
+        "CURRENT PUBLIC NOTICES",
+        "CURRENT LEGAL ANALYSIS",
+        "MORE FROM PRACTICEPANTHER",
+        "UPCOMING EVENTS"
+      ],
+      "coverage": [
+        "Email",
+        "What Is Law Firm Finance Management?",
+        "Breakdown of Law Firm Financial Management",
+        "How to Create a Law Firm Finance Management Plan",
+        "Types of Law Firm Finance Strategies"
+      ],
+      "sources": [
+        "practicepanther.com",
+        "news.bloomberglaw.com",
+        "playstream.media",
+        "dailydac.com"
+      ],
+      "data_assets": [
+        "1 tables",
+        "16 images",
+        "8 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "4 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on Email; What Is Law Firm Finance Management?; Breakdown of Law Firm Financial Management; How to Create a Law Firm Finance Management Plan",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "The law firm difference in financial management",
+      "url": "https://www.lawyersweekly.com.au/sme-law/38707-the-law-firm-difference-in-financial-management",
+      "publisher": "lawyersweekly.com.au",
+      "format": "Article or guide",
+      "updated_at": "2023-12-14",
+      "headings": [
+        "No H2 or H3 headings in the main content"
+      ],
+      "coverage": [
+        "Single continuous overview without section headings"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "5 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2023-12-14 in page metadata"
+      ],
+      "covered_well": "Covers the topic in about 748 words of continuous text",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings; short treatment (about 748 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "2 of 4 audited pages link to no primary rule, statute or official data source.",
+    "4 of 4 audited pages show no worked example in their headings.",
+    "1 of 4 audited pages show no update date.",
+    "2 of 4 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Thomson Reuters Institute: LFFI Q3 analysis: Legal demand is booming, but there's a warning in the details; Washington Courts: RPC 1.15A Safeguarding Property; Internal Revenue Service: Publication 538, Accounting Periods and Methods) and adds an owner-supplied original chart, a labeled hypothetical worked example, comparison tables.",
+  "plan": {
+    "reader_title": "Law Firm Financial Management for 2027: Cash, Collections and Trust Funds",
+    "seo_title": "Law Firm Financial Management 2027: Cash, Trust, Forecasts",
+    "meta_description": "Law firm financial management for 2027: billed vs collected cash, trust account rules, cash vs accrual views, and a 13-week forecast with a worked example.",
+    "slug": "/law-firms/law-firm-financial-management/",
+    "search_intent": "Commercial Investigation",
+    "secondary_keywords": [
+      "law firm accounting",
+      "law firm cash flow",
+      "law firm accounting and financial management"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "The Path From Time to Cash",
+      "Current Cost Pressure",
+      "Trust Funds: Never Operating Cash",
+      "Cash Method vs Accrual Method",
+      "Build a 13-Week Cash Forecast",
+      "A Weekly Financial Dashboard",
+      "Practical Ways to Close the Cash Gap",
+      "Mistakes to Avoid",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The cash gap matters more when costs climb. The Thomson Reuters Institute's LFFI Q3 2026 analysis, dated December 7, 2026, reports: -> https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom",
+      "Washington's RPC 1.15A sets out the rules. Most states have a similar rule, but the details differ, so check your own state's version. Under -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_15A_00.pdf",
+      "IRS Publication 538 explains the difference. Under the cash method, \"you generally report income in the tax year you receive it, and deduct  -> https://www.irs.gov/publications/p538"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/law-firm-financial-management/featured-law-firm-financial-management-1600.jpg",
+      "Inline chart /assets/images/posts/law-firm-financial-management/billed-vs-collected-chart-1600.jpg (Bar chart showing a hypothetical $100,000 in invoices issued, $65,000 collected )"
+    ],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/law-firm-business-plan/",
+      "/law-firms/law-firm-management/"
+    ],
+    "external_link_opportunities": [
+      "https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom",
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_15A_00.pdf",
+      "https://www.irs.gov/publications/p538"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "The cash gap matters more when costs climb. The Thomson Reuters Institute's LFFI Q3 2026 analysis, dated December 7, 2026, reports:",
+      "source_url": "https://www.thomsonreuters.com/en/institute/articles/lffi-q3-analysis-legal-demand-boom",
+      "verified": true
+    },
+    {
+      "statement": "Washington's RPC 1.15A sets out the rules. Most states have a similar rule, but the details differ, so check your own state's version. Under Washington's rule:",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_15A_00.pdf",
+      "verified": true
+    },
+    {
+      "statement": "IRS Publication 538 explains the difference. Under the cash method, \"you generally report income in the tax year you receive it, and deduct expenses in the tax year in which you pay the expenses.\" Under an accrual method, \"you generally report income in the tax year you earn it, regardless of when payment is received.\"",
+      "source_url": "https://www.irs.gov/publications/p538",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "4 of 6 candidate pages loaded for live audit on 2026-12-30; 2 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

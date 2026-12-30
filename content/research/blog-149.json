@@ -1,0 +1,417 @@
+{
+  "tracker_id": "Blog:149",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 17) rewritten by Claude; Washington RPC 1.17 and 5.4 PDFs and IRS Form 8594 instructions checked live 2026-12-28.",
+  "research_brief": {
+    "purpose": "Explain law firm valuation methods, sale rules and tax allocation.",
+    "audience": "US law firm owners, buyers and partners",
+    "publication_year": "2027",
+    "data_period": "Sources as of 2026-12-28",
+    "scope_limitations": "Multiples invented; Washington used as example state; not legal, tax or valuation advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "law firm valuation",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "law firm valuation",
+        "type": "short-tail",
+        "volume": 70,
+        "difficulty": 28,
+        "cpc": 11.65,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm valuation rule of thumb",
+        "type": "question",
+        "volume": 30,
+        "difficulty": 21,
+        "cpc": 0.06,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm valuation services",
+        "type": "commercial",
+        "volume": 20,
+        "difficulty": 8,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm valuation methods",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 11,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "law firm valuation multiples",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 11,
+        "cpc": 8.035,
+        "intent": "Commercial",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+      "title": "RPC 1.17 Sale of Law Practice",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2015",
+      "published_at": "2015-04-14",
+      "accessed_at": "2026-12-28",
+      "scope": "(b)-(d), comments 1, 6, 7, 8",
+      "method": "Opened and read the live text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One state or federal tax form only.",
+      "verified": true
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_04_00.pdf",
+      "title": "RPC 5.4",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "5.4(a) fee sharing with nonlawyers",
+      "method": "Opened and read the live text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One state or federal tax form only.",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/instructions/i8594",
+      "title": "Instructions for Form 8594",
+      "publisher": "Internal Revenue Service",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Who must file; Classes I-VII; residual method",
+      "method": "Opened and read the live text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One state or federal tax form only.",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "Washington's RPC 1.17 shows how professional rules shape a law firm sale. It allows a lawyer or law firm to sell or purchase a law practice, or an area of practice, including goodwill, if these conditions are met:",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+      "data_year": "2015",
+      "geography": "Washington State, United States",
+      "population": "(b)-(d), comments 1, 6, 7, 8",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "One state or federal tax form only.",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": true
+    }
+  ],
+  "competitors": [
+    {
+      "title": "Valuing Ownership Shares of a First-Generation Law Firm",
+      "url": "https://cba.org/resources/cba-practicelink/valuing-ownership-shares-of-a-first-generation-law-firm",
+      "publisher": "cba.org",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "Background",
+        "Arbitrary valuation process",
+        "Formula technique",
+        "Business valuation techniques",
+        "Conclusion"
+      ],
+      "coverage": [
+        "Background",
+        "Arbitrary valuation process",
+        "Formula technique",
+        "Business valuation techniques",
+        "Conclusion"
+      ],
+      "sources": [
+        "williamehowell-llc.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "4 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on Background; Arbitrary valuation process; Formula technique; Business valuation techniques",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "How To Value a Law Firm: Understanding What Your Firm is Worth",
+      "url": "https://www.attorneyatwork.com/what-is-my-law-firm-worth/",
+      "publisher": "attorneyatwork.com",
+      "format": "Article or guide",
+      "updated_at": "2026-12-13",
+      "headings": [
+        "Table of contents",
+        "What is Law Firm Valuation",
+        "Most Law Firm Sales Sell as a ‘Multiple’ of a ‘Number’",
+        "The ‘Number’: Seller’s Discretionary Earnings",
+        "The ‘Multiple’: Dependency",
+        "How can you boost the multiple?",
+        "Law Firm Value Factors",
+        "Financial Performance and Profitability",
+        "Practice Area Specialization and Expertise",
+        "Client Base and Revenue Streams",
+        "Three Fascinating Facts About Your Law Firm’s Value",
+        "Calculating How to ‘Exit on Top’"
+      ],
+      "coverage": [
+        "Table of contents",
+        "What is Law Firm Valuation",
+        "Most Law Firm Sales Sell as a ‘Multiple’ of a ‘Number’",
+        "The ‘Number’: Seller’s Discretionary Earnings",
+        "The ‘Multiple’: Dependency"
+      ],
+      "sources": [
+        "amzn.to",
+        "exitontopbook.com",
+        "feeds.transistor.fm",
+        "reddit.com",
+        "cathcap.com",
+        "scalinglaw.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "25 images",
+        "13 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "11 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2026-12-13 in page metadata"
+      ],
+      "covered_well": "Sections on Table of contents; What is Law Firm Valuation; Most Law Firm Sales Sell as a ‘Multiple’ of a ‘Number’; The ‘Number’: Seller’s Discretionary Earnings",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "How to Value a Law Firm",
+      "url": "https://www.projectionhub.com/post/how-to-value-a-law-firm",
+      "publisher": "projectionhub.com",
+      "format": "Article or guide",
+      "updated_at": "2023-11-09",
+      "headings": [
+        "What Are the Most Common Valuation Methods for Law Firms",
+        "How to Calculate the Value of a Law Firm",
+        "How to Buy a Law Firm",
+        "How to Fund the Acquisition of a Law Firm",
+        "Creating Financial Projections for a Law Firm Acquisition",
+        "About the Author",
+        "Other Stories to Check out",
+        "How to Buy the Business You Work For With $0 Down: The New SBA Employee Buyout Rule",
+        "Does the Seller Leave Working Capital in the Business? What's Normal in an SBA Acquisition",
+        "Selling One Location of a Multi-Unit Business? Why Your Buyer's SBA Lender Will Ask for Store-Level Financials",
+        "Have some questions? Let us know and we'll be in touch."
+      ],
+      "coverage": [
+        "What Are the Most Common Valuation Methods for Law Firms",
+        "How to Calculate the Value of a Law Firm",
+        "How to Buy a Law Firm",
+        "How to Fund the Acquisition of a Law Firm",
+        "Creating Financial Projections for a Law Firm Acquisition"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "8 images",
+        "13 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2023-11-09 in page metadata"
+      ],
+      "covered_well": "Sections on What Are the Most Common Valuation Methods for Law Firms; How to Calculate the Value of a Law Firm; How to Buy a Law Firm; How to Fund the Acquisition of a Law Firm",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    },
+    {
+      "title": "Law firm valuation",
+      "url": "https://www.armstrongwatson.co.uk/sectors/legal-sector/mergers-acquisitions-disposals/law-firm-valuation",
+      "publisher": "armstrongwatson.co.uk",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "Not stated",
+      "headings": [
+        "Breadcrumb",
+        "Establishing the true market worth of your practice",
+        "The mechanics of a legal sector valuation",
+        "Why do you need a formal valuation?",
+        "Fixed-fee valuation reports",
+        "KEY CONTACT",
+        "Our Methodology",
+        "Case Study: Resolving a High-Stakes Shareholder Dispute",
+        "Subscribe to The Law",
+        "What our clients say",
+        "Get in touch",
+        "Find your local office"
+      ],
+      "coverage": [
+        "Breadcrumb",
+        "Establishing the true market worth of your practice",
+        "The mechanics of a legal sector valuation",
+        "Why do you need a formal valuation?",
+        "Fixed-fee valuation reports"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "9 images",
+        "4 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on Breadcrumb; Establishing the true market worth of your practice; The mechanics of a legal sector valuation; Why do you need a formal valuation?",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
+    }
+  ],
+  "content_gaps": [
+    "2 of 4 audited pages link to no primary rule, statute or official data source.",
+    "3 of 4 audited pages show no worked example in their headings.",
+    "2 of 4 audited pages show no update date.",
+    "1 of 4 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Washington Courts: RPC 1.17 Sale of Law Practice; Internal Revenue Service: Instructions for Form 8594) and adds an owner-supplied original chart, a labeled hypothetical worked example, a checklist, comparison tables.",
+  "plan": {
+    "reader_title": "Law Firm Valuation: Methods, Ethics Rules and Due Diligence for 2027",
+    "seo_title": "Law Firm Valuation: 2027 Methods, Ethics and Due Diligence",
+    "meta_description": "Law firm valuation for 2027: normalize earnings, test multiples, follow sale-of-practice rules on client notice and fees, and allocate goodwill for tax.",
+    "slug": "/law-firms/law-firm-valuation/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "law firm valuation methods",
+      "law firm valuation multiples",
+      "sale of law practice",
+      "law firm goodwill"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What Makes a Law Firm Different to Value",
+      "Common Law Firm Valuation Approaches",
+      "Normalize Earnings Before Applying a Multiple",
+      "Worked Example: Sensitivity to the Multiple",
+      "Ethics Rules on Selling a Practice",
+      "Tax Allocation of the Purchase Price",
+      "Due Diligence Checklist for Buyers",
+      "Where Valuation Fits in Succession Planning",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "Washington's RPC 1.17 shows how professional rules shape a law firm sale. It allows a lawyer or law firm to sell or purchase a law practice, -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+      "How the price is allocated across assets affects taxes for both sides. The IRS instructions for Form 8594 say both seller and buyer of a gro -> https://www.irs.gov/instructions/i8594"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/law-firm-valuation/featured-law-firm-valuation-1600.jpg",
+      "Inline chart /assets/images/posts/law-firm-valuation/valuation-multiple-sensitivity-chart-1600.jpg (Bar chart showing a hypothetical practice valued at $0.8 million at a 2x multipl)"
+    ],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-financial-management/"
+    ],
+    "external_link_opportunities": [
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+      "https://www.irs.gov/instructions/i8594"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
+  },
+  "claims": [
+    {
+      "statement": "Washington's RPC 1.17 shows how professional rules shape a law firm sale. It allows a lawyer or law firm to sell or purchase a law practice, or an area of practice, including goodwill, if these conditions are met:",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_17_00.pdf",
+      "verified": true
+    },
+    {
+      "statement": "How the price is allocated across assets affects taxes for both sides. The IRS instructions for Form 8594 say both seller and buyer of a group of assets that makes up a trade or business must report the sale on Form 8594 if goodwill or going concern value attaches, or could attach, to those assets.",
+      "source_url": "https://www.irs.gov/instructions/i8594",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "competitor_audit_note": "4 of 7 candidate pages loaded for live audit on 2026-12-30; 3 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
+}

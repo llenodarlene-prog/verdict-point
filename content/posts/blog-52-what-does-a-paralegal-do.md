@@ -11,7 +11,7 @@ primary_keyword: what does a paralegal do
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal/paralegal-salary/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal/paralegal-salary/; /legal/paralegal-certification/
 research_record: content/research/blog-52.json
 image: /assets/images/posts/what-does-a-paralegal-do/paralegal-attorney-reviewing-binder-office-1600.jpg
 image_alt: Legal professional pointing to pages in a binder while a colleague reviews them at an office desk with law books behind
@@ -165,7 +165,7 @@ This example answers what does a paralegal do through a specific output. It show
 
 Employers should assess the skills needed for the actual assignment. A research-heavy position may require different experience from a role centered on transaction coordination.
 
-BLS describes several educational routes into the occupation, with employer requirements varying. Applicants should check each position's stated requirements rather than assume one qualification guarantees eligibility everywhere.
+BLS describes several educational routes into the occupation, with employer requirements varying. Applicants should check each position's stated requirements rather than assume one qualification guarantees eligibility everywhere. Voluntary credentials are explained in this guide to [paralegal certification](/legal/paralegal-certification/).
 
 For a practical interview, ask a candidate to explain a previous work process. Keep the discussion free of confidential client information. A short fictional exercise can also show how the candidate organizes an unfamiliar record.
 
@@ -194,6 +194,10 @@ For candidates, use the same approach when reviewing a vacancy. Ask what work pr
 ### What Does a Paralegal Do Compared with a Lawyer?
 
 In short, what does a paralegal do? A paralegal performs delegated work under supervision. The lawyer retains responsibility for the legal work and decisions reserved to licensed professionals.
+
+### How Do You Become a Paralegal?
+
+Routes vary by employer. Some hire graduates of paralegal certificate or degree programs, while others train people on the job. Voluntary credentials exist, such as NALA's Certified Paralegal exam, but a credential does not replace an employer's stated requirements. Start with the duties and qualifications in a real vacancy.
 
 ### Can a Paralegal Give Independent Legal Advice?
 
