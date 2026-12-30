@@ -4673,7 +4673,7 @@
     "intent_rationale": "Ubersuggest marks best legal transcription software as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/legal-tech/best-legal-transcription-software/",
-    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/trial-presentation-software/; /legal-tech/best-ediscovery-software/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/trial-presentation-software/; /legal-tech/best-ediscovery-software/; /legal-tech/court-reporting-software/",
     "seo_title": "\"Best Legal Transcription Software for Law Firms in 2026\"",
     "meta_description": "Compare the best legal transcription software for depositions, interviews, and hearings, with Sonix, Trint, Verbit, and Opus 2 checked on official pages.",
     "launch_silo": "Legal Technology Adoption",
@@ -4684,7 +4684,8 @@
     "internal_link_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/trial-presentation-software/",
-      "/legal-tech/best-ediscovery-software/"
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/court-reporting-software/"
     ]
   },
   {
@@ -4715,7 +4716,7 @@
     "intent_rationale": "Ubersuggest marks trial presentation software as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/legal-tech/trial-presentation-software/",
-    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-legal-transcription-software/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-legal-transcription-software/; /legal-tech/court-reporting-software/",
     "seo_title": "\"Trial Presentation Software Compared for 2026 Trials\"",
     "meta_description": "Compare trial presentation software by price, platform, exhibit control, and video sync, with OnCue, TrialDirector, TrialPad, and Sanction checked.",
     "launch_silo": "Legal Technology Adoption",
@@ -4725,7 +4726,8 @@
     "content_number": "129",
     "internal_link_targets": [
       "/legal-tech/legal-technology-statistics/",
-      "/legal-tech/best-legal-transcription-software/"
+      "/legal-tech/best-legal-transcription-software/",
+      "/legal-tech/court-reporting-software/"
     ]
   },
   {
@@ -5865,6 +5867,48 @@
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-billing-statistics/",
       "/law-firms/law-firm-business-plan/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Court Reporting Software for 2027: CAT vs Digital Recording Workflows",
+    "primary_keyword": "court reporting software",
+    "secondary_keywords": "digital court reporting; cat software court reporting; digital court reporting software; digital court reporting vs stenography",
+    "cluster": "Legal Tech",
+    "intent": "Navigational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 28 (rewritten 2026-12-30). Ubersuggest 2026-12-30: court reporting software 90 U.S. monthly volume, SD 18; digital court reporting 260. Overlap checked: blog-128 covers attorney transcription tools; this page covers reporter capture and certification workflows. Vendor-neutral, no products featured.",
+    "data_source_plan": "Template draft rewritten by Claude; 28 U.S.C. 753 and FRCP 28 and 30 (Cornell LII) checked live 2026-12-30; owner original workflow chart.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Navigational",
+    "intent_rationale": "Reporters, agencies and courts want to compare CAT and digital recording workflows against the rules before buying software.",
+    "no_data_publish_decision": "Publish: owner approved 2026-11-04.",
+    "url_slug": "/legal-tech/court-reporting-software/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-legal-transcription-software/; /legal-tech/trial-presentation-software/",
+    "seo_title": "Court Reporting Software 2027: CAT vs Digital Recording",
+    "meta_description": "Court reporting software compared: stenographic CAT vs digital recording, the federal rules on methods and certification, and a 9-step buyer checklist.",
+    "launch_silo": "Legal Technology Adoption",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "157",
+    "internal_link_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/best-legal-transcription-software/",
+      "/legal-tech/trial-presentation-software/"
     ]
   }
 ]

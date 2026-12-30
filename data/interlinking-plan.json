@@ -4435,7 +4435,8 @@
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/trial-presentation-software/",
-      "/legal-tech/best-ediscovery-software/"
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/court-reporting-software/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4449,6 +4450,10 @@
       {
         "target": "/legal-tech/best-ediscovery-software/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-tech/court-reporting-software/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4469,7 +4474,8 @@
     "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
-      "/legal-tech/best-legal-transcription-software/"
+      "/legal-tech/best-legal-transcription-software/",
+      "/legal-tech/court-reporting-software/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4479,6 +4485,10 @@
       {
         "target": "/legal-tech/best-legal-transcription-software/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-tech/court-reporting-software/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -5536,5 +5546,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "156"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Court Reporting Software for 2027: CAT vs Digital Recording Workflows",
+    "url_slug": "/legal-tech/court-reporting-software/",
+    "cluster": "Legal Tech",
+    "launch_silo": "Legal Technology Adoption",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 59,
+    "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
+    "approved_outbound_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/best-legal-transcription-software/",
+      "/legal-tech/trial-presentation-software/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-tech/legal-technology-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/best-legal-transcription-software/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/trial-presentation-software/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-tech/best-legal-transcription-software/",
+      "/legal-tech/trial-presentation-software/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-04): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-04",
+    "content_number": "157"
   }
 ]
