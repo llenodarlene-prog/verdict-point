@@ -30,4 +30,5 @@ Featured images: all 31 owner images (AI-generated illustrations, 1600x900) save
 - Day 6 → blog 138 /legal-marketing/law-firm-website-design/ (PR #244, draft, stacked). Overlap with website statistics resolved: distinct.
 - Day 7 → blog 139 /legal-business/legal-operations/ (PR #245, draft, stacked). Template draft; rewritten from CLOC pages.
 - Day 8 → blog 140 /legal/lawyer-job-outlook/ (PR #246, draft, stacked). BLS www blocks bots; data.bls.gov projections table works.
-- All eleven still need competitor audits + claims/fact_check/qa before draft:false.
+- Day 9 → blog 141 /law-firms/law-firm-partnership-agreement/ (PR #247, draft, stacked). WA court rule PDFs work when ABA is blocked.
+- All twelve still need competitor audits + claims/fact_check/qa before draft:false.

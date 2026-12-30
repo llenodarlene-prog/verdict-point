@@ -4011,7 +4011,8 @@
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-compensation-models/",
       "/legal-tech/trust-accounting-software-for-lawyers/",
-      "/law-firms/legal-malpractice-insurance/"
+      "/law-firms/legal-malpractice-insurance/",
+      "/law-firms/law-firm-partnership-agreement/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4029,6 +4030,10 @@
       {
         "target": "/law-firms/legal-malpractice-insurance/",
         "concept": "legal malpractice insurance"
+      },
+      {
+        "target": "/law-firms/law-firm-partnership-agreement/",
+        "concept": "law firm partnership agreement"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4050,7 +4055,8 @@
     "approved_outbound_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-succession-planning/",
-      "/law-firms/law-firm-business-plan/"
+      "/law-firms/law-firm-business-plan/",
+      "/law-firms/law-firm-partnership-agreement/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4064,6 +4070,10 @@
       {
         "target": "/law-firms/law-firm-business-plan/",
         "concept": "law firm business plan"
+      },
+      {
+        "target": "/law-firms/law-firm-partnership-agreement/",
+        "concept": "law firm partnership agreement"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4763,5 +4773,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "140"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Partnership Agreement: Clauses to Review in 2027",
+    "url_slug": "/law-firms/law-firm-partnership-agreement/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-succession-planning/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-compensation-models/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-succession-planning/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-succession-planning/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "141"
   }
 ]

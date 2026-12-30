@@ -11,7 +11,7 @@ primary_keyword: law firm compensation models
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-business-plan/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-partnership-agreement/
 research_record: content/research/blog-121.json
 image: /assets/images/posts/law-firm-compensation-models/featured-partners-charts-table-1600.jpg
 image_alt: Three partners study printed bar charts, pie charts, and an organization chart spread across a marble conference table
@@ -137,7 +137,7 @@ Do not make up a dollar value for each one. Instead, decide what evidence counts
 
 ## What Partnership Agreements Cannot Say
 
-Partner pay sits inside the partnership or operating agreement. State ethics rules limit some terms. Florida's rules show common examples:
+Partner pay sits inside the partnership or operating agreement. The other clauses that agreement needs are covered in this guide to the [law firm partnership agreement](/law-firms/law-firm-partnership-agreement/). State ethics rules limit some terms. Florida's rules show common examples:
 
 * **No practice restrictions after leaving.** [Florida Rule 4-5.6](https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf) bars an agreement "that restricts the rights of a lawyer to practice after termination of the relationship, except an agreement concerning benefits upon retirement."
 * **Payments after death are allowed.** Rule 4-5.4(a)(1) lets an agreement provide "for the payment of money, over a reasonable period of time after the lawyer's death, to the lawyer's estate."

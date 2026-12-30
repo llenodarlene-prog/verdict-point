@@ -11,7 +11,7 @@ primary_keyword: law firm succession planning
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/; /law-firms/legal-malpractice-insurance/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/; /law-firms/legal-malpractice-insurance/; /law-firms/law-firm-partnership-agreement/
 research_record: content/research/blog-120.json
 image: /assets/images/posts/law-firm-succession-planning/featured-partners-review-binder-1600.jpg
 image_alt: Senior lawyer and younger colleague review a ring binder and checklist at a desk in a book-lined office
@@ -147,7 +147,7 @@ The duty behind a continuity plan is simple. Model Rule 1.3 says "A lawyer shall
 
 ## Tie the Plan to Your Partnership Agreement
 
-In a multi-lawyer firm, succession also touches money between partners. Departure, death, and disability terms belong in the partnership or operating agreement. So do buyout formulas and retirement payments.
+In a multi-lawyer firm, succession also touches money between partners. Departure, death, and disability terms belong in the partnership or operating agreement. So do buyout formulas and retirement payments. A clause-by-clause checklist is in this guide to the [law firm partnership agreement](/law-firms/law-firm-partnership-agreement/).
 
 Florida's rules show the kind of limits that apply. Rule 4-5.6 bars partnership agreements that restrict a lawyer's right to practice after leaving, "except an agreement concerning benefits upon retirement." Rule 4-5.4 allows an agreement to pay money "over a reasonable period of time after the lawyer's death" to the lawyer's estate.
 
