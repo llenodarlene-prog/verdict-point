@@ -323,7 +323,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Law Firm Social Media Statistics by Platform\". Reader needs a defined dataset or measurement method. Intent is inferred from the query; no positive volume estimate is available.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/legal-marketing/law-firm-social-media-statistics/",
-    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-marketing/law-firm-seo-statistics/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-marketing/law-firm-seo-statistics/; /legal-marketing/law-firm-social-media-marketing/",
     "seo_title": null,
     "meta_description": null,
     "launch_silo": "Legal Marketing Measurement",
@@ -334,7 +334,8 @@
     "internal_link_targets": [
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-website-statistics/",
-      "/legal-marketing/law-firm-seo-statistics/"
+      "/legal-marketing/law-firm-seo-statistics/",
+      "/legal-marketing/law-firm-social-media-marketing/"
     ]
   },
   {
@@ -5302,7 +5303,7 @@
     "intent_rationale": "Lawyers and marketers want to know what ads can say and how solicitation and referral rules work.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal-marketing/attorney-advertising-rules/",
-    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /legal-marketing/law-firm-reviews-process/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /legal-marketing/law-firm-reviews-process/; /legal-marketing/law-firm-social-media-marketing/",
     "seo_title": "Attorney Advertising Rules: What Lawyers Can Say in 2027",
     "meta_description": "Attorney advertising rules for 2027: misleading claims, past results, specialist claims, firm names, solicitation and paid referrals, with state examples.",
     "launch_silo": "Legal Marketing Measurement",
@@ -5313,7 +5314,8 @@
     "internal_link_targets": [
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-ppc/",
-      "/legal-marketing/law-firm-reviews-process/"
+      "/legal-marketing/law-firm-reviews-process/",
+      "/legal-marketing/law-firm-social-media-marketing/"
     ]
   },
   {
@@ -5777,6 +5779,48 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/what-is-a-law-clerk/",
       "/legal/lawyer-job-outlook/"
+    ]
+  },
+  {
+    "_source_row": 68,
+    "type": "Blog",
+    "working_title": "Law Firm Social Media Marketing in 2027: A Rules-First Workflow",
+    "primary_keyword": "law firm social media marketing",
+    "secondary_keywords": "social media for lawyers; lawyer social media ethics; law firm social media marketing agency",
+    "cluster": "Legal Marketing",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready for Source Verification",
+    "ahrefs_volume": 200,
+    "ahrefs_kd": 84,
+    "cpc": 1.8,
+    "traffic_potential": 13000,
+    "ai_overview": "No",
+    "research_status": "Owner January 2027 package, day 26 (rewritten 2026-12-29). Ubersuggest 2026-12-29: law firm social media marketing 170 U.S. monthly volume, SD 30. Overlap checked: article-7 covers measurement statistics and blog-143 the advertising rules; this page is the posting workflow and links to both.",
+    "data_source_plan": "Template draft rewritten by Claude; Washington RPC 7.1, 7.3 and 1.6 PDFs and 16 CFR Part 255 (eCFR official API, 88 FR 48102, July 26, 2023) checked live 2026-12-29.",
+    "medium_variation": "Law Firm Reviews: When to Ask for Feedback Without Pressuring Clients",
+    "medium_angle": "Editorial question: When to Ask for Feedback Without Pressuring Clients. Investigate law firm review requests and attorney client feedback. Research route: Disclosed feedback process and relevant platform review policies. Develop the decision or interpretation problem, using selected evidence from the owned page; do not reproduce its full reference table.",
+    "telegraph_variation": "Law Firm Reviews: Review Request Workflow",
+    "telegraph_angle": "Briefing scope: Review Request Workflow. Evidence needed: Disclosed feedback process and relevant platform review policies. Report the specific measure or verified service detail, its period or date checked, and its practical implication. Cite the owned comparison for the full method. Use an evergreen brief if no dated development is verified.",
+    "search_intent_value": "Relevant / demand recorded",
+    "intent_type": "Informational",
+    "intent_rationale": "Firm marketers and lawyers want a practical, rules-compliant way to run social media.",
+    "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication. Compare with VerdictPoint row 69 (\"law firm online reviews\"). Intended distinction: Building a Consistent Process for Law Firm Reviews. Merge into that page if the SERP and evidence do not support this separate scope.",
+    "url_slug": "/legal-marketing/law-firm-social-media-marketing/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-social-media-statistics/; /legal-marketing/attorney-advertising-rules/",
+    "seo_title": "Law Firm Social Media Marketing in 2027: A Rules-First Guide",
+    "meta_description": "Law firm social media marketing: pick platforms by audience, a four-type content mix, review replies, paid creator disclosure, and a pre-posting check.",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "155",
+    "internal_link_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-social-media-statistics/",
+      "/legal-marketing/attorney-advertising-rules/"
     ]
   }
 ]

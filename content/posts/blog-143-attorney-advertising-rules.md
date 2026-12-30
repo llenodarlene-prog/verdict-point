@@ -11,7 +11,7 @@ primary_keyword: attorney advertising rules
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Supporting
-approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /legal-marketing/law-firm-reviews-process/
+approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /legal-marketing/law-firm-reviews-process/; /legal-marketing/law-firm-social-media-marketing/
 research_record: content/research/blog-143.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -166,7 +166,7 @@ Lawyers can pay the reasonable cost of advertising. Paying someone outside the f
 
 ### Do attorney advertising rules apply to social media?
 
-Yes. Washington's comment says RPC 7.1 governs all communications about a lawyer's services, whatever the medium.
+Yes. Washington's comment says RPC 7.1 governs all communications about a lawyer's services, whatever the medium. A workflow for reviewing posts, replies and paid creator content is in the guide to [law firm social media marketing](/legal-marketing/law-firm-social-media-marketing/).
 
 ### Are disclaimers required on lawyer ads?
 
