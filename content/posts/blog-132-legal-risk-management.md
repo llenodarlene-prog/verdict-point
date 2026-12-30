@@ -74,7 +74,7 @@ Consider three imaginary risks, rated for demonstration only:
 
 A score of 15 is **not a 15% chance of loss**. Multiplying ordinal labels is an internal convenience, not a statistically validated forecast. Nor does a score of 10 imply half as much expected loss as 20. Management should separately flag severe outcomes, statutory deadlines, and cases where a right could expire.
 
-The response may be avoidance, mitigation, sharing or transfer, or risk acceptance. NIST's [risk response glossary](https://csrc.nist.gov/glossary/term/risk_response) describes these broad categories. An organization should record who has authority to accept residual exposure and what happens if the decision is challenged.
+The response may be avoidance, mitigation, sharing or transfer, or risk acceptance. NIST's risk response glossary describes these broad categories. An organization should record who has authority to accept residual exposure and what happens if the decision is challenged.
 
 ## Inherent Versus Residual Risk: Test Before Reducing
 

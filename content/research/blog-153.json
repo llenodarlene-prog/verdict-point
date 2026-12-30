@@ -160,20 +160,33 @@
       "method": "Opened and read the live text (Claude fact-check).",
       "limitations": "Federal proceedings; state privilege law varies",
       "verified": true
+    },
+    {
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.652137/gov.uscourts.nysd.652137.27.0.pdf",
+      "title": "United States v. Heppner, 25 Cr. 503 (JSR), Memorandum, ECF No. 27",
+      "publisher": "U.S. District Court, S.D.N.Y. (RECAP copy via CourtListener)",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-02-17",
+      "accessed_at": "2026-12-30",
+      "scope": "AI documents not protected by privilege or work product; three privilege elements; counsel-direction caveat",
+      "method": "Downloaded the filed 12-page opinion and read every page (Claude fact-check).",
+      "limitations": "District court ruling, not binding elsewhere; consumer Claude terms as of Feb 2025",
+      "verified": true
     }
   ],
   "statistics": [
     {
-      "claim": "The confidentiality duty is broad. Washington's RPC 1.6 says a lawyer \"shall make reasonable efforts to prevent the inadvertent or unauthorized disclosure of, or unauthorized access to, information relating to the representation of a client.\" That covers far more than conversations with the client. It reaches information from any source, not just what the client said.",
-      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf",
-      "data_year": "2018",
-      "geography": "Washington State, United States",
-      "population": "Reasonable efforts to prevent inadvertent or unauthorized disclosure",
+      "claim": "The State Bar of California's practical guidance is one of the most detailed public documents on this topic. The document says it was approved by the State Bar Board of Trustees on May 14, 2026, and that it replaces the original November 2023 version. It also says it addresses agentic AI at the request of the California Supreme Court.",
+      "source_url": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/ethics/Generative-AI-Practical-Guidance.pdf",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Confidentiality, competence, agentic AI, supervision, communication and billing guidance",
       "sample": "Not applicable",
       "denominator": "Not applicable",
       "unit": "As stated in the source",
       "method": "Read from the live primary source and matched to the post text",
-      "limitations": "One state's rule; used as example",
+      "limitations": "Non-binding guidance applying California rules",
       "sponsored": false,
       "partial_year": false,
       "estimate": false,
@@ -272,9 +285,9 @@
     "2 of 2 audited pages show no worked example in their headings.",
     "0 of 2 audited pages show no update date.",
     "0 of 2 audited pages carry commercial calls to action.",
-    "Search results for this keyword on 2026-12-30 point to United States v. Heppner (S.D.N.Y. 2026), reported as holding that a defendant's chatbot exchanges were not privileged; not yet verified from the opinion itself, and the draft does not cover it and needs a verified primary-source citation before release."
+    "Few audited pages explain United States v. Heppner (S.D.N.Y. Feb. 17, 2026) from the opinion itself; the post now does, citing ECF No. 27."
   ],
-  "value_add": "Cites primary sources in the body text (Washington Courts: RPC 1.6 Confidentiality of Information; State Bar of California: Practical Guidance for the Use of Generative Artificial Intelligence in the Practice of Law; Washington Courts: RPC 1.1 Competence) and adds a labeled hypothetical worked example, a checklist, comparison tables.",
+  "value_add": "Cites primary sources in the body text (State Bar of California: Practical Guidance for the Use of Generative Artificial Intelligence in the Practice of Law; Cornell Legal Information Institute: Rule 502. Attorney-Client Privilege and Work Product; Limitations on Waiver; U.S. District Court, S.D.N.Y. (RECAP copy via CourtListener): United States v. Heppner, 25 Cr. 503 (JSR), Memorandum, ECF No. 27) and adds a labeled hypothetical worked example, a checklist, comparison tables.",
   "plan": {
     "reader_title": "Attorney-Client Privilege and AI: A 2027 Risk-Control Checklist",
     "seo_title": "Attorney-Client Privilege and AI: 2027 Risk Checklist",
@@ -294,17 +307,15 @@
       "Competence: You Must Understand the Tool",
       "The Risk-Control Checklist",
       "Waiver and Inadvertent Disclosure Under FRE 502",
+      "A Federal Court Has Ruled: United States v. Heppner",
       "Worked Example: One Firm, Three Uses",
-      "Billing for AI Work",
-      "Where Firm Adoption Stands",
       "The Bottom Line",
       "Frequently Asked Questions"
     ],
     "evidence_map": [
-      "The confidentiality duty is broad. Washington's RPC 1.6 says a lawyer \"shall make reasonable efforts to prevent the inadvertent or unauthori -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf",
       "The State Bar of California's practical guidance is one of the most detailed public documents on this topic. The document says it was approv -> https://www.calbar.ca.gov/sites/default/files/portals/0/documents/ethics/Generative-AI-Practical-Guidance.pdf",
-      "Washington's RPC 1.1 comment 8 says that to maintain competence, a lawyer should keep abreast of changes in the law and its practice, \"inclu -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_01_00.pdf",
-      "What if a privileged document goes somewhere it should not? In federal proceedings, FRE 502 sets the rules. -> https://www.law.cornell.edu/rules/fre/rule_502"
+      "What if a privileged document goes somewhere it should not? In federal proceedings, FRE 502 sets the rules. -> https://www.law.cornell.edu/rules/fre/rule_502",
+      "The first written federal ruling on this question came in United States v. Heppner, a criminal case in the Southern District of New York. In -> https://storage.courtlistener.com/recap/gov.uscourts.nysd.652137/gov.uscourts.nysd.652137.27.0.pdf"
     ],
     "visuals": [
       "Featured image /assets/images/posts/attorney-client-privilege-ai/featured-attorney-client-privilege-ai-1600.jpg"
@@ -315,10 +326,9 @@
       "/legal-tech/free-legal-ai/"
     ],
     "external_link_opportunities": [
-      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf",
       "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/ethics/Generative-AI-Practical-Guidance.pdf",
-      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_01_00.pdf",
-      "https://www.law.cornell.edu/rules/fre/rule_502"
+      "https://www.law.cornell.edu/rules/fre/rule_502",
+      "https://storage.courtlistener.com/recap/gov.uscourts.nysd.652137/gov.uscourts.nysd.652137.27.0.pdf"
     ],
     "excluded_claims": [
       "Statements that could not be matched to a live primary source were cut or softened during drafting.",
@@ -333,23 +343,18 @@
   },
   "claims": [
     {
-      "statement": "The confidentiality duty is broad. Washington's RPC 1.6 says a lawyer \"shall make reasonable efforts to prevent the inadvertent or unauthorized disclosure of, or unauthorized access to, information relating to the representation of a client.\" That covers far more than conversations with the client. It reaches information from any source, not just what the client said.",
-      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf",
-      "verified": true
-    },
-    {
       "statement": "The State Bar of California's practical guidance is one of the most detailed public documents on this topic. The document says it was approved by the State Bar Board of Trustees on May 14, 2026, and that it replaces the original November 2023 version. It also says it addresses agentic AI at the request of the California Supreme Court.",
       "source_url": "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/ethics/Generative-AI-Practical-Guidance.pdf",
       "verified": true
     },
     {
-      "statement": "Washington's RPC 1.1 comment 8 says that to maintain competence, a lawyer should keep abreast of changes in the law and its practice, \"including the benefits and risks associated with relevant technology.\" California's guidance describes two related duties. First, gain a reasonable understanding of the system's capabilities, data sources, limitations and material risks before using it for...",
-      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_01_00.pdf",
+      "statement": "What if a privileged document goes somewhere it should not? In federal proceedings, FRE 502 sets the rules.",
+      "source_url": "https://www.law.cornell.edu/rules/fre/rule_502",
       "verified": true
     },
     {
-      "statement": "What if a privileged document goes somewhere it should not? In federal proceedings, FRE 502 sets the rules.",
-      "source_url": "https://www.law.cornell.edu/rules/fre/rule_502",
+      "statement": "The first written federal ruling on this question came in United States v. Heppner, a criminal case in the Southern District of New York. In a memorandum filed February 17, 2026, Judge Jed S. Rakoff held that about thirty-one documents the defendant created with the consumer version of Claude were protected by neither the attorney-client privilege nor the work product doctrine.",
+      "source_url": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.652137/gov.uscourts.nysd.652137.27.0.pdf",
       "verified": true
     }
   ],
