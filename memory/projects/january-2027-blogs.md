@@ -22,4 +22,5 @@ Featured images: all 31 owner images (AI-generated illustrations, 1600x900) save
 - Day 19 → blog 131 /law-firms/finding-an-expert-witness/ (PR #237, draft, stacked on #236)
 - Day 25 → blog 132 /legal-business/legal-risk-management/ (PR #238, draft, stacked on #237)
 - Visual evidence pack: original Verdict Point charts + manifest in sources/jan-2027-visual-evidence/. Third-party screenshots kept out of Git (rights unverified per owner's manifest); Cornell LII captures not used.
-- All three still need competitor audits + claims/fact_check/qa before draft:false.
+- Day 1 → blog 133 /legal-business/legal-industry-trends/ (PR #239, draft, stacked on #238). Clio Legal Trends page bot-blocked; Clio figures removed.
+- All four still need competitor audits + claims/fact_check/qa before draft:false.

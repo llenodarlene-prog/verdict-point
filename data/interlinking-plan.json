@@ -171,7 +171,8 @@
       "/legal-tech/trust-accounting-software-for-lawyers/",
       "/legal-tech/best-legal-transcription-software/",
       "/legal-tech/legal-ebilling-software/",
-      "/legal-tech/trial-presentation-software/"
+      "/legal-tech/trial-presentation-software/",
+      "/legal-business/legal-industry-trends/"
     ],
     "natural_anchor_concepts": [
       {
@@ -193,6 +194,10 @@
       {
         "target": "/legal-tech/harvey-legal-ai-pilot/",
         "concept": "existing phrase about harvey legal ai"
+      },
+      {
+        "target": "/legal-business/legal-industry-trends/",
+        "concept": "legal industry trends"
       }
     ],
     "reciprocal_inbound_from": [
@@ -509,7 +514,8 @@
       "/law-firms/legal-podcasts/",
       "/law-firms/law-firm-compensation-models/",
       "/legal-business/outside-counsel-guidelines/",
-      "/law-firms/law-firm-succession-planning/"
+      "/law-firms/law-firm-succession-planning/",
+      "/legal-business/legal-industry-trends/"
     ],
     "natural_anchor_concepts": [
       {
@@ -527,6 +533,10 @@
       {
         "target": "/legal-tech/litify-legal-software-implementation/",
         "concept": "existing phrase about litify legal software"
+      },
+      {
+        "target": "/legal-business/legal-industry-trends/",
+        "concept": "legal industry trends"
       }
     ],
     "reciprocal_inbound_from": [
@@ -4374,5 +4384,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "132"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Industry Trends: The 2027 Outlook for Demand, AI and Margins",
+    "url_slug": "/legal-business/legal-industry-trends/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 334,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/law-firms/law-firm-profitability-statistics/",
+      "/legal-tech/legal-technology-statistics/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/legal-technology-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/legal-tech/legal-technology-statistics/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "133"
   }
 ]
