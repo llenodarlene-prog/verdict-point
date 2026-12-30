@@ -11,7 +11,7 @@ primary_keyword: law firm profitability statistics
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Hub
-approved_internal_links: /law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-succession-planning/; /legal-business/outside-counsel-guidelines/; /legal-business/legal-industry-trends/; /law-firms/law-firm-business-plan/
+approved_internal_links: /law-firms/law-firm-billing-statistics/; /legal-marketing/law-firm-marketing-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/litify-legal-software-implementation/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-podcasts/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-succession-planning/; /legal-business/outside-counsel-guidelines/; /legal-business/legal-industry-trends/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-valuation/
 research_record: content/research/article-10.json
 image: /assets/images/posts/law-firm-profitability-statistics/featured-partners-reviewing-charts-1600.jpg
 image_alt: Four lawyers around a conference table as one points to bar and donut charts on a laptop
@@ -114,7 +114,7 @@ The related [law firm billing statistics](/law-firms/law-firm-billing-statistics
 
 ## Build a Profit Bridge From Revenue to Distributable Profit
 
-Useful law firm profitability statistics require a bridge between revenue and the final profit measure. The bridge makes cost assumptions visible and prevents leaders from comparing incompatible numbers. A profit bridge turns law firm profitability statistics into a firm-level view.
+Useful law firm profitability statistics require a bridge between revenue and the final profit measure. The bridge makes cost assumptions visible and prevents leaders from comparing incompatible numbers. The same discipline underlies [law firm valuation](/law-firms/law-firm-valuation/), which starts from normalized earnings. A profit bridge turns law firm profitability statistics into a firm-level view.
 
 A practical internal model can begin with collected revenue. The firm then subtracts direct matter costs, lawyer and staff costs, occupancy, technology, insurance, marketing, finance, and other overhead. Partner compensation needs its own stated treatment.
 

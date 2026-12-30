@@ -11,7 +11,7 @@ primary_keyword: law firm succession planning
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/; /law-firms/legal-malpractice-insurance/; /law-firms/law-firm-partnership-agreement/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/; /law-firms/legal-malpractice-insurance/; /law-firms/law-firm-partnership-agreement/; /law-firms/law-firm-valuation/
 research_record: content/research/blog-120.json
 image: /assets/images/posts/law-firm-succession-planning/featured-partners-review-binder-1600.jpg
 image_alt: Senior lawyer and younger colleague review a ring binder and checklist at a desk in a book-lined office
@@ -41,7 +41,7 @@ Owners often treat succession as a retirement topic. It is really two plans.
 
 A **continuity plan** keeps clients safe during an interruption. It names who steps in, what that person may do, and how they get access. It must work on a day you cannot answer the phone.
 
-An **exit plan** handles ownership. It covers selling the practice, buying out a partner, and paying for goodwill. It can take years and involves price, tax, and partner agreements.
+An **exit plan** handles ownership. It covers selling the practice, buying out a partner, and paying for goodwill. It can take years and involves price, tax, and partner agreements. Pricing the practice is covered in this guide to [law firm valuation](/law-firms/law-firm-valuation/).
 
 A profitable firm can have a strong exit plan and still leave clients exposed. If no one can open the case management system or sign a trust check, money and deadlines are stuck. Start with continuity.
 
