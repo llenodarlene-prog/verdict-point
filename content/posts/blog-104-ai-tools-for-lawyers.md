@@ -208,6 +208,10 @@ A pilot built this way also gives you a record to show clients if they ask how y
 
 ## Frequently Asked Questions
 
+### What Is Legal AI?
+
+Legal AI is software that uses artificial intelligence for legal tasks, such as research, contract review, drafting and document review in discovery. Some tools draw answers from legal databases, while general assistants do not. Every output still needs a lawyer's review before it is used.
+
 ### What Are the Best AI Tools for Lawyers?
 
 It depends on the task. For research, consider Lexis+ with Protégé, CoCounsel Legal, or Vincent by Clio. For contracts, consider Spellbook or Litera. For discovery, consider Everlaw or Relativity aiR.

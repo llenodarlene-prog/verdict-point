@@ -10,12 +10,12 @@ breadcrumb: true
 parent: /tools/
 parent_label: Tools
 draft: false
-modified: 2026-12-28
+modified: 2026-12-30
 ---
 
 # Lawyer Salary Comparison
 
-Is your pay above or below the market? This tool compares a lawyer or paralegal salary with national pay data from the U.S. Bureau of Labor Statistics for May 2025.
+How much does a lawyer make? The median lawyer salary was $159,670 a year in May 2025, or $76.76 an hour, according to U.S. Bureau of Labor Statistics data. That is pay for employed lawyers, not the hourly rate a firm bills clients. This tool compares a lawyer or paralegal salary with those national figures.
 
 ```tool
 lawyer-salary
@@ -58,6 +58,18 @@ $159,670 in May 2025, according to BLS.
 
 BLS put the median lawyer salary at $159,670 a year in May 2025. The lowest-paid 10% earned under $78,360 and the highest-paid 10% over $351,600. BLS reports medians, not averages, so half of lawyers earn more and half earn less than $159,670.
 
+### How Much Do Lawyers Make an Hour?
+
+The BLS-based median for lawyers was $76.76 an hour in May 2025, as reported by O*NET. That figure is the lawyer's pay, worked out from wage data.
+
+### How Much Do Lawyers Charge per Hour?
+
+There is no official national figure. BLS reports what lawyers earn, not what firms bill clients. Billing rates are set by each firm and vary with location, practice area and experience. The rate for a specific matter should be stated in the fee agreement, which can be hourly, flat or contingent.
+
+### Is the Average Lawyer Salary the Same as the Median?
+
+No. BLS publishes the median, the middle value. An average can be pulled higher by a small number of very high earners, so it is usually not the same number.
+
 ### How Do Lawyers Get Paid?
 
 Employed lawyers usually earn a salary. Firms charge clients in other ways, such as hourly fees, flat fees, contingency fees, and retainers, explained in the [law firm business model FAQ](/legal-faq/law-firms-business-models/).
@@ -73,6 +85,7 @@ Among the industries BLS lists, the federal government had the highest median la
 ## Sources and Methodology
 
 - [BLS Occupational Outlook Handbook: Lawyers](https://www.bls.gov/ooh/legal/lawyers.htm), May 2025 data, reviewed December 8, 2026
+- [O*NET OnLine, Lawyers (23-1011.00)](https://www.onetonline.org/link/summary/23-1011.00), BLS 2025 wage data including the $76.76 hourly median, reviewed December 28, 2026
 - [BLS Occupational Outlook Handbook: Paralegals and Legal Assistants](https://www.bls.gov/ooh/legal/paralegals-and-legal-assistants.htm), May 2025 data, reviewed December 8, 2026
 
 Differences are calculated as (your salary − benchmark) ÷ benchmark.

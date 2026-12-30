@@ -195,6 +195,10 @@ For candidates, use the same approach when reviewing a vacancy. Ask what work pr
 
 In short, what does a paralegal do? A paralegal performs delegated work under supervision. The lawyer retains responsibility for the legal work and decisions reserved to licensed professionals.
 
+### How Do You Become a Paralegal?
+
+Routes vary by employer. Some hire graduates of paralegal certificate or degree programs, while others train people on the job. Voluntary credentials exist, such as NALA's Certified Paralegal exam, but a credential does not replace an employer's stated requirements. Start with the duties and qualifications in a real vacancy.
+
 ### Can a Paralegal Give Independent Legal Advice?
 
 An ordinary paralegal role does not authorize independent legal advice. Check the applicable rules before treating a separately authorized legal-service role as equivalent.

@@ -15,7 +15,7 @@ modified: 2026-12-08
 
 # Car Accident Settlement Calculator
 
-List your losses after a car accident, then test how shared fault, an insurance policy limit, attorney fees, and medical liens change what reaches you. The calculator shows every step. It is a way to organize your numbers, not a prediction of what an insurer or court will pay.
+This car accident settlement calculator, sometimes searched as an auto accident settlement calculator, lets you list your losses, then test how shared fault, an insurance policy limit, attorney fees, and medical liens change what reaches you. The calculator shows every step. It is a way to organize your numbers, not a prediction of what an insurer or court will pay.
 
 ```tool
 car-accident

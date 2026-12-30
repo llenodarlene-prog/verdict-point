@@ -193,6 +193,10 @@ Address that gap directly before buying unrelated credentials. A completed sampl
 
 ## Frequently Asked Questions
 
+### What Is the Difference Between a Legal Assistant and a Paralegal?
+
+It depends on the employer. Some use the titles interchangeably, while others give paralegals more substantive legal work and legal assistants more administrative and scheduling tasks. Compare the duties listed in the vacancy rather than relying on the title.
+
 ### Do I Need the Same Degree for Every Position?
 
 No. Requirements vary by employer and assignment, so check mandatory and preferred criteria separately.
