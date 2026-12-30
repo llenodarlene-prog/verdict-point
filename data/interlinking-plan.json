@@ -2314,7 +2314,8 @@
     "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
-      "/legal-tech/best-legal-calendaring-software/"
+      "/legal-tech/best-legal-calendaring-software/",
+      "/law-firms/finding-an-expert-witness/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2324,6 +2325,10 @@
       {
         "target": "/legal-tech/best-legal-calendaring-software/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/law-firms/finding-an-expert-witness/",
+        "concept": "finding an expert witness"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3645,7 +3650,8 @@
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/best-legal-calendaring-software/",
-      "/legal-tech/legal-practice-management-software/"
+      "/legal-tech/legal-practice-management-software/",
+      "/law-firms/finding-an-expert-witness/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3659,6 +3665,10 @@
       {
         "target": "/legal-tech/legal-practice-management-software/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/law-firms/finding-an-expert-witness/",
+        "concept": "finding an expert witness"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4278,5 +4288,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "130"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Finding an Expert Witness: A 2027 Vetting Checklist and Rule 26 Guide",
+    "url_slug": "/law-firms/finding-an-expert-witness/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/legal-docketing-software/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/best-ediscovery-software/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/legal-docketing-software/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/legal-docketing-software/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "131"
   }
 ]
