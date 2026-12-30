@@ -11,7 +11,7 @@ primary_keyword: how many lawyers are in the us
 cluster: Legal
 launch_silo: Legal Industry & Economics
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/employment-discrimination-statistics/; /legal/us-bankruptcy-statistics/; /legal/law-school-acceptance-rates/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/employment-discrimination-statistics/; /legal/us-bankruptcy-statistics/; /legal/law-school-acceptance-rates/; /legal/lawyer-job-outlook/
 research_record: content/research/blog-97.json
 image: /assets/images/posts/how-many-lawyers-in-the-us/featured-lawyers-on-us-map-1600.jpg
 image_alt: Hundreds of professionals in business attire standing across a gold-outlined map of the United States, looking up
@@ -122,7 +122,7 @@ The ABA count and federal job data measure different things.
 | Lawyer employment and pay | Jobs classified as lawyers | Bureau of Labor Statistics |
 | Law firms | Businesses in the Offices of Lawyers industry | Census Bureau |
 
-The [Bureau of Labor Statistics lawyer profile](https://www.bls.gov/ooh/legal/lawyers.htm) reports a median annual wage of $159,670 for lawyers in May 2025. Its job counts cover a different population than the ABA, because a licensed lawyer may work outside a lawyer job, be self-employed, or keep an active license while retired.
+The [Bureau of Labor Statistics lawyer profile](https://www.bls.gov/ooh/legal/lawyers.htm) reports a median annual wage of $159,670 for lawyers in May 2025. Its job counts cover a different population than the ABA, because a licensed lawyer may work outside a lawyer job, be self-employed, or keep an active license while retired. Projected growth in lawyer jobs through 2035 is covered in this review of the [lawyer job outlook](/legal/lawyer-job-outlook/).
 
 A lawyer licensed in several states can also appear in more than one state's records. The ABA asks for resident active counts to reduce that double counting, but it cannot remove it entirely.
 

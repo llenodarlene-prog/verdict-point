@@ -1823,7 +1823,8 @@
       "/legal/lawyer-vs-attorney/",
       "/legal-business/in-house-counsel/",
       "/legal/us-divorce-statistics/",
-      "/legal/patent-litigation-statistics/"
+      "/legal/patent-litigation-statistics/",
+      "/legal/lawyer-job-outlook/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1837,6 +1838,10 @@
       {
         "target": "/legal-business/in-house-counsel/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal/lawyer-job-outlook/",
+        "concept": "lawyer job outlook"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3077,7 +3082,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/employment-discrimination-statistics/",
       "/legal/us-bankruptcy-statistics/",
-      "/legal/law-school-acceptance-rates/"
+      "/legal/law-school-acceptance-rates/",
+      "/legal/lawyer-job-outlook/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3095,6 +3101,10 @@
       {
         "target": "/legal/law-school-acceptance-rates/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal/lawyer-job-outlook/",
+        "concept": "lawyer job outlook"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4710,5 +4720,48 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "139"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Lawyer Job Outlook: What the 2025 to 2035 Projections Mean for 2027",
+    "url_slug": "/legal/lawyer-job-outlook/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 331,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/how-many-lawyers-in-the-us/",
+      "/legal/what-is-a-law-clerk/",
+      "/legal/corporate-lawyer-salary/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/how-many-lawyers-in-the-us/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/what-is-a-law-clerk/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/corporate-lawyer-salary/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/how-many-lawyers-in-the-us/",
+      "/legal/types-of-lawyers/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "140"
   }
 ]

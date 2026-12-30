@@ -4485,7 +4485,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks types of lawyers as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal/types-of-lawyers/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/",
     "seo_title": "Types of Lawyers: 15 Practice Areas and What They Do",
     "meta_description": "Fifteen types of lawyers by practice area, from corporate and litigation to immigration and tax, plus how employment settings and workforce data fit in.",
     "launch_silo": "Legal Careers & Compensation",
@@ -4498,7 +4498,8 @@
       "/legal/lawyer-vs-attorney/",
       "/legal-business/in-house-counsel/",
       "/legal/us-divorce-statistics/",
-      "/legal/patent-litigation-statistics/"
+      "/legal/patent-litigation-statistics/",
+      "/legal/lawyer-job-outlook/"
     ]
   },
   {
@@ -5973,7 +5974,7 @@
     "intent_rationale": "Statistics query; readers want sourced figures for how many lawyers are in the us.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-10.",
     "url_slug": "/legal/how-many-lawyers-in-the-us/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/employment-discrimination-statistics/; /legal/us-bankruptcy-statistics/; /legal/law-school-acceptance-rates/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/employment-discrimination-statistics/; /legal/us-bankruptcy-statistics/; /legal/law-school-acceptance-rates/; /legal/lawyer-job-outlook/",
     "seo_title": "How Many Lawyers Are in the US? 2025 ABA Count",
     "meta_description": "How many lawyers are in the US? The ABA counted 1,374,720 resident active lawyers in 2025. See state counts, ten-year growth, and what the count measures.",
     "launch_silo": "Legal Industry & Economics",
@@ -5985,7 +5986,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/employment-discrimination-statistics/",
       "/legal/us-bankruptcy-statistics/",
-      "/legal/law-school-acceptance-rates/"
+      "/legal/law-school-acceptance-rates/",
+      "/legal/lawyer-job-outlook/"
     ]
   },
   {
@@ -7775,6 +7777,49 @@
       "/legal-business/in-house-counsel/",
       "/legal-business/outside-counsel-guidelines/",
       "/legal-tech/legal-ebilling-software/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Lawyer Job Outlook: What the 2025 to 2035 Projections Mean for 2027",
+    "primary_keyword": "lawyer job outlook",
+    "secondary_keywords": "lawyer employment projections; lawyer job openings; attorney job outlook; paralegal job outlook",
+    "cluster": "Legal Business",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 8 (rewritten 2026-12-28). Ubersuggest 2026-12-28: lawyer job outlook 1,300 U.S. monthly volume, SD 38. Overlap with /legal/how-many-lawyers-in-the-us/ checked: distinct (projections vs counts).",
+    "data_source_plan": "Template draft rewritten by Claude from the BLS Employment Projections table (data.bls.gov), checked live 2026-12-28. BLS OOH page bot-blocked; cited only for its rounded 5% figure already in the site.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Students and lawyers want the official outlook and what it means.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/legal/lawyer-job-outlook/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/what-is-a-law-clerk/; /legal/corporate-lawyer-salary/",
+    "seo_title": "Lawyer Job Outlook: 2025 to 2035 Projections for 2027",
+    "meta_description": "Lawyer job outlook for 2027: BLS projects 4.7% growth to 904,300 jobs by 2035 and 28,700 openings a year. How lawyers compare with other legal jobs.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "140",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/how-many-lawyers-in-the-us/",
+      "/legal/what-is-a-law-clerk/",
+      "/legal/corporate-lawyer-salary/"
     ]
   }
 ]
