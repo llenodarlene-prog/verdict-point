@@ -11,7 +11,7 @@ primary_keyword: types of lawyers
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/
 research_record: content/research/blog-62.json
 image: /assets/images/posts/types-of-lawyers/lawyers-from-several-practice-areas-library-meeting-1600.jpg
 image_alt: Group of lawyers reviewing documents together around a table in a law library
@@ -31,7 +31,7 @@ For career planning, examine the work product as well as the subject. Drafting a
 ## Key Takeaways
 
 - **Practice areas overlap:** One transaction or dispute can involve several legal specialties.
-- **Employer setting differs:** In-house, government, and law-firm roles describe where someone works.
+- **Employer setting differs:** In-house, government, and law-firm roles describe where someone works. Setting also tracks with [burnout levels among lawyers](/legal/lawyer-burnout/).
 - **Client side changes the assignment:** Two lawyers in one field may represent opposing interests.
 - **Salary needs compatible evidence:** An occupation-wide median does not rank earnings across specialties.
 
