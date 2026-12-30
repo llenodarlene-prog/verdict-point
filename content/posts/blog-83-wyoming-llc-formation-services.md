@@ -11,7 +11,7 @@ primary_keyword: wyoming llc formation services
 cluster: Legal Business
 launch_silo: Business Formation & Compliance
 silo_role: Supporting
-approved_internal_links: /legal-business/best-llc-formation-services/; /legal-business/texas-llc-formation-services/
+approved_internal_links: /legal-business/best-llc-formation-services/; /legal-business/texas-llc-formation-services/; /legal-business/llc-vs-s-corp/
 research_record: content/research/blog-83.json
 image: /assets/images/posts/wyoming-llc-formation-services/featured-wyoming-office-1600.jpg
 image_alt: Brass desk lamp and a potted sage plant in front of a window looking out on snowcapped mountains and open plains
@@ -189,7 +189,7 @@ Before choosing Wyoming, answer these questions:
 5. What annual fees apply in both states?
 6. Will your bank and insurer support the setup?
 
-The cheapest formation state can become expensive once foreign registration and two registered agents apply. Legal and tax advice can prevent duplicated fees or missed filings.
+The cheapest formation state can become expensive once foreign registration and two registered agents apply. Legal and tax advice can prevent duplicated fees or missed filings. Federal tax treatment is a separate choice, covered in our [LLC vs S corp comparison](/legal-business/llc-vs-s-corp/).
 
 ## A Three-Year Wyoming Cost Example
 
