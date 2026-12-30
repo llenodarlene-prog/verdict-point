@@ -11,7 +11,7 @@ primary_keyword: paralegal salary
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/what-does-a-paralegal-do/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/what-does-a-paralegal-do/; /legal/paralegal-certification/
 research_record: content/research/blog-54.json
 image: /assets/images/posts/paralegal-salary/professional-reviewing-documents-calculator-desk-1600.jpg
 image_alt: Professional reviewing printed documents with a calculator, binder, and laptop on a marble desk by a window
@@ -117,7 +117,7 @@ Do not combine a state median with a sector median to manufacture a local indust
 
 ## Experience and Certification Need Separate Evidence
 
-These wage tables do not provide a causal estimate for certification or an individual experience premium. They describe distributions across workers. A higher percentile alone cannot establish why someone earns more.
+These wage tables do not provide a causal estimate for certification or an individual experience premium. They describe distributions across workers. A higher percentile alone cannot establish why someone earns more. Eligibility, exam format and fees for one national credential are covered in this guide to [paralegal certification](/legal/paralegal-certification/).
 
 Use the tables to frame questions, then collect job-specific evidence. Avoid assigning a dollar value to a qualification without a source that supports it.
 
