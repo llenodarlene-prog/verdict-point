@@ -27,6 +27,7 @@ management
 - **[Law firm speed to lead](/law-firms/law-firm-speed-to-lead/):** how to measure response time.
 - **[Law firm marketing statistics](/legal-marketing/law-firm-marketing-statistics/):** budgets and channels.
 - **[Legal practice management software](/legal-tech/legal-practice-management-software/):** seven options compared.
+- **[Law firm management scorecard](/law-firms/law-firm-management/):** a weekly scorecard and meeting rhythm for running the firm.
 
 More topics are on the main [Legal FAQ](/legal-faq/) page.
 
