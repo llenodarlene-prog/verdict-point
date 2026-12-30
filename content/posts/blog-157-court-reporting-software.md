@@ -56,7 +56,7 @@ Legal transcription tools, which many lawyers use to draft text from audio, are 
 
 [28 U.S.C. § 753](https://www.law.cornell.edu/uscode/text/28/753) governs reporters in the federal district courts. Section 753(b) says each session of the court and other designated proceedings "shall be recorded verbatim by shorthand, mechanical means, electronic sound recording, or any other method, subject to regulations promulgated by the Judicial Conference and subject to the discretion and approval of the judge."
 
-It also says the Judicial Conference regulations "shall prescribe the types of electronic sound recording or other means which may be used." So the method is not the buyer's free choice in federal court. It depends on the regulations and the judge.
+It also says the Judicial Conference regulations "shall prescribe the types of electronic sound recording or other means which may be used." So the method is not the buyer's free choice in federal court. It depends on the regulations and the judge. This guide did not review those regulations, so check them with the court before relying on a method.
 
 Three more parts of § 753(b) matter for software:
 
