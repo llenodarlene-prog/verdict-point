@@ -3629,7 +3629,7 @@
     "intent_rationale": "Ubersuggest marks ai tools for lawyers as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-20.",
     "url_slug": "/legal-tech/ai-tools-for-lawyers/",
-    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/legal-research-software/; /legal-tech/best-ediscovery-software/; /legal-tech/free-legal-ai/; /legal-tech/harvey-legal-ai-pilot/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/legal-research-software/; /legal-tech/best-ediscovery-software/; /legal-tech/free-legal-ai/; /legal-tech/harvey-legal-ai-pilot/; /legal-tech/attorney-client-privilege-ai/",
     "seo_title": "10 Best AI Tools for Lawyers by Task and Risk in 2026",
     "meta_description": "Compare ten AI tools for lawyers for research, drafting, eDiscovery, and productivity, with security claims and prices checked November 2026.",
     "launch_silo": "Legal Technology Adoption",
@@ -3642,7 +3642,8 @@
       "/legal-tech/legal-research-software/",
       "/legal-tech/best-ediscovery-software/",
       "/legal-tech/free-legal-ai/",
-      "/legal-tech/harvey-legal-ai-pilot/"
+      "/legal-tech/harvey-legal-ai-pilot/",
+      "/legal-tech/attorney-client-privilege-ai/"
     ]
   },
   {
@@ -3891,7 +3892,7 @@
     "intent_rationale": "Ubersuggest marks ai contract management software as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-26.",
     "url_slug": "/legal-tech/ai-contract-management-software/",
-    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-legal-contract-management-software/; /legal-business/contract-lifecycle-management/; /legal-business/contract-management-software-for-small-business/; /legal-tech/ai-tools-for-lawyers/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-legal-contract-management-software/; /legal-business/contract-lifecycle-management/; /legal-business/contract-management-software-for-small-business/; /legal-tech/ai-tools-for-lawyers/; /legal-tech/attorney-client-privilege-ai/",
     "seo_title": "\"AI Contract Management Software: Review Tools vs CLM\"",
     "meta_description": "Compare AI contract management software by job, from Word-based redlining to full lifecycle platforms, with prices and AI features checked on vendor pages.",
     "launch_silo": "Legal Technology Adoption",
@@ -3904,7 +3905,8 @@
       "/legal-tech/best-legal-contract-management-software/",
       "/legal-business/contract-lifecycle-management/",
       "/legal-business/contract-management-software-for-small-business/",
-      "/legal-tech/ai-tools-for-lawyers/"
+      "/legal-tech/ai-tools-for-lawyers/",
+      "/legal-tech/attorney-client-privilege-ai/"
     ]
   },
   {
@@ -5689,6 +5691,48 @@
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-compensation-models/",
       "/law-firms/law-firm-succession-planning/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Attorney-Client Privilege and AI: A 2027 Risk-Control Checklist",
+    "primary_keyword": "attorney-client privilege and ai",
+    "secondary_keywords": "attorney client privilege ai; ai confidentiality for lawyers; generative ai legal ethics; fre 502 waiver",
+    "cluster": "Legal Tech",
+    "intent": "Navigational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 23 (rewritten 2026-12-29). Ubersuggest 2026-12-29: attorney client privilege and ai 30 U.S. monthly volume, SD 12; attorney client privilege ai 40, SD 12.",
+    "data_source_plan": "Template draft rewritten by Claude; State Bar of California 2026 generative AI practical guidance PDF (approved May 14, 2026), Washington RPC 1.1, 1.6 and 5.3 PDFs and FRE 502 (Cornell LII) checked live 2026-12-29.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Navigational",
+    "intent_rationale": "Lawyers want to know how AI use affects confidentiality duties and privilege, and which controls to apply.",
+    "no_data_publish_decision": "Publish: owner approved 2026-11-04.",
+    "url_slug": "/legal-tech/attorney-client-privilege-ai/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/ai-tools-for-lawyers/; /legal-tech/free-legal-ai/",
+    "seo_title": "Attorney-Client Privilege and AI: 2027 Risk Checklist",
+    "meta_description": "Attorney-client privilege and AI explained: confidentiality vs privilege, vendor terms, consent, agentic tools, FRE 502 waiver and an 8-step checklist.",
+    "launch_silo": "Legal Technology Adoption",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "153",
+    "internal_link_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/ai-tools-for-lawyers/",
+      "/legal-tech/free-legal-ai/"
     ]
   }
 ]

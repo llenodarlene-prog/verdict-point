@@ -11,7 +11,7 @@ primary_keyword: ai contract management software
 cluster: Legal Tech
 launch_silo: Legal Technology Adoption
 silo_role: Supporting
-approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/best-legal-contract-management-software/; /legal-business/contract-lifecycle-management/; /legal-business/contract-management-software-for-small-business/; /legal-tech/ai-tools-for-lawyers/
+approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/best-legal-contract-management-software/; /legal-business/contract-lifecycle-management/; /legal-business/contract-management-software-for-small-business/; /legal-tech/ai-tools-for-lawyers/; /legal-tech/attorney-client-privilege-ai/
 research_record: content/research/blog-110.json
 image: /assets/images/posts/ai-contract-management-software/featured-redlined-contract-stamp-1600.jpg
 image_alt: Contract page with red handwritten edits, highlighted clauses, and an approval stamp, beside a fountain pen and brass scales
@@ -138,7 +138,7 @@ For CLM platforms, confirm who approved each step and when. Make sure the record
 
 ### Confirm the Data Terms
 
-Ask where your contracts are stored, who can see them, and whether the vendor uses your documents to train its AI. Get the answers in the order form, not just a sales email.
+Ask where your contracts are stored, who can see them, and whether the vendor uses your documents to train its AI. Get the answers in the order form, not just a sales email. For client contracts, the same answers shape [attorney-client privilege risks with AI tools](/legal-tech/attorney-client-privilege-ai/).
 
 ### Price the Full Year
 
