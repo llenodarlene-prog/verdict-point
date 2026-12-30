@@ -11,7 +11,7 @@ primary_keyword: alternative fee arrangements
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /law-firms/retainer-fee/; /law-firms/legal-billing-chart/; /law-firms/legal-fee-agreement/
 research_record: content/research/blog-145.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -139,7 +139,7 @@ The rule requires the agreement to say which method applies. These figures are i
 
 ## Capped and Hybrid Fees
 
-Washington's rule does not set special writing requirements for caps or hybrids beyond the general rules, but the same principles apply. Put these terms in writing:
+Washington's rule does not set special writing requirements for caps or hybrids beyond the general rules, but the same principles apply. The [clauses that prevent fee disputes](/law-firms/legal-fee-agreement/) apply here too. Put these terms in writing:
 
 - **The cap or base amount,** and exactly what it covers.
 - **What happens at the cap,** for example whether work stops, continues unpaid, or needs a new agreement.

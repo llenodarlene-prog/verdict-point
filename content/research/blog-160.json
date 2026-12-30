@@ -1,0 +1,260 @@
+{
+  "tracker_id": "Blog:160",
+  "status": "scaffolded",
+  "research_question": "What must a legal fee agreement include, and which clauses prevent fee disputes?",
+  "research_brief": {
+    "purpose": "Explain required fee agreement terms by fee type and give a dispute-prevention clause checklist.",
+    "audience": "US lawyers and clients reviewing engagement terms",
+    "publication_year": "2027",
+    "data_period": "Washington RPC as of 2026-12-30",
+    "scope_limitations": "Washington rules as example; other state rules and statutes not verified; worked example invented; not legal advice or a template."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "legal fee agreement",
+    "intent": "Commercial Investigation",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "attorney fee agreement",
+        "type": "short-tail",
+        "volume": 110,
+        "difficulty": 16,
+        "cpc": 4.745,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal fee agreement",
+        "type": "long-tail",
+        "volume": 140,
+        "difficulty": 18,
+        "cpc": 6.115,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal fee agreement template",
+        "type": "commercial",
+        "volume": 40,
+        "difficulty": 20,
+        "cpc": 5.84,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "contingent attorney fee agreement",
+        "type": "problem",
+        "volume": 70,
+        "difficulty": 34,
+        "cpc": 16.995,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "california attorney fee agreement requirements",
+        "type": "question",
+        "volume": 10,
+        "difficulty": 7,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "title": "RPC 1.5 Fees",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "1.5(a) factors, (b) scope and rate, (c) contingent, (d) prohibited, (e) division, (f) retainers and flat fees",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule; accessed date used as published_at"
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_02_00.pdf",
+      "title": "RPC 1.2 Scope of Representation",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "1.2(c) limited scope with informed consent",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule; accessed date used"
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_16_00.pdf",
+      "title": "RPC 1.16 Declining or Terminating Representation",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "1.16(d) duties on termination, refund of unearned advances",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "One state's rule; accessed date used"
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Legal Fee Agreements for 2027: Scope, Consent and Common Disputes",
+    "seo_title": "Legal Fee Agreement 2027: Required Terms and Dispute Clauses",
+    "meta_description": "Legal fee agreement guide: scope and rate rules, signed-writing requirements for contingent, flat and retainer fees, dispute clauses and a checklist.",
+    "slug": "/law-firms/legal-fee-agreement/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "attorney fee agreement",
+      "contingent attorney fee agreement"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/retainer-fee/",
+      "/law-firms/alternative-fee-arrangements/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

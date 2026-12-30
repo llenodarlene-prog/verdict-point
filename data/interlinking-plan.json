@@ -1651,7 +1651,8 @@
       "/law-firms/legal-billing-chart/",
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/legal-malpractice-insurance/",
-      "/law-firms/litigation-funding/"
+      "/law-firms/litigation-funding/",
+      "/law-firms/legal-fee-agreement/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1673,6 +1674,10 @@
       {
         "target": "/law-firms/litigation-funding/",
         "concept": "litigation funding"
+      },
+      {
+        "target": "/law-firms/legal-fee-agreement/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -5106,7 +5111,8 @@
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-billing-statistics/",
       "/law-firms/retainer-fee/",
-      "/law-firms/legal-billing-chart/"
+      "/law-firms/legal-billing-chart/",
+      "/law-firms/legal-fee-agreement/"
     ],
     "natural_anchor_concepts": [
       {
@@ -5123,6 +5129,10 @@
       },
       {
         "target": "/law-firms/legal-billing-chart/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/legal-fee-agreement/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -5680,5 +5690,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "159"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Fee Agreements for 2027: Scope, Consent and Common Disputes",
+    "url_slug": "/law-firms/legal-fee-agreement/",
+    "cluster": "Law Firms",
+    "launch_silo": "Payments & Billing",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 36,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/retainer-fee/",
+      "/law-firms/alternative-fee-arrangements/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/retainer-fee/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/alternative-fee-arrangements/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/retainer-fee/",
+      "/law-firms/alternative-fee-arrangements/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "160"
   }
 ]

@@ -11,7 +11,7 @@ primary_keyword: retainer fee
 cluster: Law Firms
 launch_silo: Payments & Billing
 silo_role: Supporting
-approved_internal_links: /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/legal-billing-chart/; /law-firms/law-firm-profitability-statistics/; /law-firms/legal-malpractice-insurance/; /law-firms/litigation-funding/
+approved_internal_links: /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/legal-billing-chart/; /law-firms/law-firm-profitability-statistics/; /law-firms/legal-malpractice-insurance/; /law-firms/litigation-funding/; /law-firms/legal-fee-agreement/
 research_record: content/research/blog-56.json
 image: /assets/images/posts/retainer-fee/retainer-agreement-ledger-folder-calculator-1600.jpg
 image_alt: Open folder holding an engagement letter and a ledger sheet beside a pen and calculator on a stone desk
@@ -31,7 +31,7 @@ This discussion separates ABA model rules from specific California examples. The
 ## Key Takeaways
 
 - **Payment Purpose:** An advance for future work differs from a payment solely for the lawyer's availability.
-- **Scope:** A deposit amount does not explain which services the engagement covers or establish a total budget.
+- **Scope:** A deposit amount does not explain which services the engagement covers or establish a total budget. A full [legal fee agreement](/law-firms/legal-fee-agreement/) sets out scope, exclusions and refunds.
 - **Account Handling:** Applicable rules and the arrangement's substance determine treatment, rather than the heading on an invoice.
 - **Billing Records:** Follow the opening balance, earned charges, incurred expenses, replenishments, and any refund separately.
 
