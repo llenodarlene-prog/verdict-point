@@ -11,7 +11,7 @@ primary_keyword: retainer fee
 cluster: Law Firms
 launch_silo: Payments & Billing
 silo_role: Supporting
-approved_internal_links: /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/legal-billing-chart/; /law-firms/law-firm-profitability-statistics/; /law-firms/legal-malpractice-insurance/
+approved_internal_links: /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/legal-billing-chart/; /law-firms/law-firm-profitability-statistics/; /law-firms/legal-malpractice-insurance/; /law-firms/litigation-funding/
 research_record: content/research/blog-56.json
 image: /assets/images/posts/retainer-fee/retainer-agreement-ledger-folder-calculator-1600.jpg
 image_alt: Open folder holding an engagement letter and a ledger sheet beside a pen and calculator on a stone desk
@@ -22,7 +22,7 @@ modified: 2026-11-14
 
 # Retainer Fee Types and Billing Examples
 
-A retainer fee can describe different payments in a lawyer-client relationship. An advance funds future legal work. A true availability payment compensates the lawyer for reserving availability instead. The agreement and applicable professional rules determine how those arrangements operate.
+A retainer fee can describe different payments in a lawyer-client relationship. An advance funds future legal work. A true availability payment compensates the lawyer for reserving availability instead. The agreement and applicable professional rules determine how those arrangements operate. When a third party pays for the case instead, the rules on [litigation funding](/law-firms/litigation-funding/) apply.
 
 The label alone does not explain when the lawyer earns the money or whether a refund applies. Start by identifying what the payment buys, then examine the billing and account terms.
 

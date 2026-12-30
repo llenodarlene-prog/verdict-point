@@ -408,7 +408,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Law Firm Billing Statistics and Uncollected Work\". Reader needs a defined dataset or measurement method. Intent is inferred from the query; no positive volume estimate is available.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/law-firms/law-firm-billing-statistics/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/legal-podcasts/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/legal-podcasts/; /law-firms/litigation-funding/",
     "seo_title": null,
     "meta_description": null,
     "launch_silo": "Law Firm Economics",
@@ -421,7 +421,8 @@
       "/legal-tech/clio-legal-software-total-cost/",
       "/legal-tech/smokeball-legal-software-time-capture/",
       "/legal-tech/lawpay-legal-payments-fees/",
-      "/law-firms/legal-podcasts/"
+      "/law-firms/legal-podcasts/",
+      "/law-firms/litigation-funding/"
     ]
   },
   {
@@ -1570,7 +1571,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks retainer fee as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-20.",
     "url_slug": "/law-firms/retainer-fee/",
-    "internal_link_targets_launch_set": "/legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/legal-billing-chart/; /law-firms/law-firm-profitability-statistics/; /law-firms/legal-malpractice-insurance/",
+    "internal_link_targets_launch_set": "/legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/legal-billing-chart/; /law-firms/law-firm-profitability-statistics/; /law-firms/legal-malpractice-insurance/; /law-firms/litigation-funding/",
     "seo_title": "Retainer Fee: Advances, True Retainers, and Flat Fees",
     "meta_description": "How a retainer fee works: advances versus true retainers and flat fees, trust account rules, a worked ledger example, and when unearned money is refunded.",
     "launch_silo": "Payments & Billing",
@@ -1583,7 +1584,8 @@
       "/legal-tech/mycase-legal-software/",
       "/law-firms/legal-billing-chart/",
       "/law-firms/law-firm-profitability-statistics/",
-      "/law-firms/legal-malpractice-insurance/"
+      "/law-firms/legal-malpractice-insurance/",
+      "/law-firms/litigation-funding/"
     ]
   },
   {
@@ -5292,6 +5294,48 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-ppc/",
       "/legal-marketing/law-firm-reviews-process/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Litigation Funding: Costs, Ethics and Disclosure Rules in 2027",
+    "primary_keyword": "litigation funding",
+    "secondary_keywords": "third party litigation funding; what is litigation funding; litigation funding disclosure; litigation funding companies",
+    "cluster": "Law Firms",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 12 (rewritten 2026-12-28). Ubersuggest 2026-12-28: litigation funding 720 U.S. monthly volume, SD 38, CPC 33.88; third party litigation funding 480, SD 42.",
+    "data_source_plan": "Template draft rewritten by Claude; W.D. La. Standing Order 1.75 PDF and Washington RPC 1.8 and 5.4 PDFs checked live 2026-12-28. D. Del. order PDF is a scanned image without text; not cited. No funder terms reviewed.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Lawyers and litigants want to understand funding costs, ethics limits and disclosure duties.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/law-firms/litigation-funding/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /law-firms/retainer-fee/",
+    "seo_title": "Litigation Funding: 2027 Costs, Ethics and Disclosure Rules",
+    "meta_description": "Litigation funding for 2027: how non-recourse deals and waterfalls work, the ethics rules on control and fees, and a 14-day court disclosure rule.",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "144",
+    "internal_link_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/retainer-fee/"
     ]
   }
 ]

@@ -1,0 +1,257 @@
+{
+  "tracker_id": "Blog:144",
+  "status": "scaffolded",
+  "research_question": "Template draft (day 12) rewritten by Claude; W.D. La. Standing Order 1.75 and Washington RPC 1.8 and 5.4 PDFs checked live 2026-12-28. Order text does not state a signing date; URL filename suggests 09-08-26, not relied on.",
+  "research_brief": {
+    "purpose": "Explain litigation funding economics, ethics limits and court disclosure duties.",
+    "audience": "US litigators, firm owners and commercial litigants",
+    "publication_year": "2027",
+    "data_period": "Sources as of 2026-12-28",
+    "scope_limitations": "One federal court order and one state's ethics rules as examples; worked deal terms hypothetical; not legal or financial advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "litigation funding",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "litigation funding",
+        "type": "short-tail",
+        "volume": 720,
+        "difficulty": 38,
+        "cpc": 33.88,
+        "intent": "Informational",
+        "ranking_url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "third party litigation funding",
+        "type": "long-tail",
+        "volume": 480,
+        "difficulty": 42,
+        "cpc": 10.09,
+        "intent": "Informational",
+        "ranking_url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is litigation funding",
+        "type": "question",
+        "volume": 70,
+        "difficulty": 38,
+        "cpc": 3.73,
+        "intent": "Informational",
+        "ranking_url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "litigation funding companies",
+        "type": "commercial",
+        "volume": 140,
+        "difficulty": 38,
+        "cpc": 51.06,
+        "intent": "Informational",
+        "ranking_url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "litigation funding disclosure requirements",
+        "type": "problem",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.lawd.uscourts.gov/sites/lawd/files/UPLOADS/SO_1.75_09-08-26.pdf",
+      "title": "Standing Order 1.75 Regarding Third-Party Litigation Funding",
+      "publisher": "U.S. District Court, Western District of Louisiana",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "Definitions, disclosure contents, 14-day timing, exclusions, in camera review, sanctions",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One court or one state; others differ."
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_08_00.pdf",
+      "title": "RPC 1.8",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "1.8(e) financial assistance, 1.8(f) third-party payment",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One court or one state; others differ."
+    },
+    {
+      "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_04_00.pdf",
+      "title": "RPC 5.4",
+      "publisher": "Washington Courts",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-28",
+      "accessed_at": "2026-12-28",
+      "scope": "5.4(a) fee sharing, 5.4(c) no direction of judgment",
+      "method": "Opened and read the live PDF text on 2026-12-28 (Claude fact-check).",
+      "limitations": "One court or one state; others differ."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Litigation Funding: Costs, Ethics and Disclosure Rules in 2027",
+    "seo_title": "Litigation Funding: 2027 Costs, Ethics and Disclosure Rules",
+    "meta_description": "Litigation funding for 2027: how non-recourse deals and waterfalls work, the ethics rules on control and fees, and a 14-day court disclosure rule.",
+    "slug": "/law-firms/litigation-funding/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/retainer-fee/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
