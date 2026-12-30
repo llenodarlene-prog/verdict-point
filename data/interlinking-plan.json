@@ -1267,7 +1267,8 @@
       "/legal-marketing/law-firm-website-statistics/",
       "/legal-tech/mycase-legal-software/",
       "/legal-marketing/law-firm-marketing-statistics/",
-      "/legal-marketing/law-firm-online-reviews-response/"
+      "/legal-marketing/law-firm-online-reviews-response/",
+      "/legal-marketing/attorney-advertising-rules/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1281,6 +1282,10 @@
       {
         "target": "/legal-tech/mycase-legal-software/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal-marketing/attorney-advertising-rules/",
+        "concept": "attorney advertising rules"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4240,7 +4245,8 @@
     "approved_outbound_targets": [
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-marketing-attribution/",
-      "/legal-marketing/law-firm-seo-metrics/"
+      "/legal-marketing/law-firm-seo-metrics/",
+      "/legal-marketing/attorney-advertising-rules/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4254,6 +4260,10 @@
       {
         "target": "/legal-marketing/law-firm-seo-metrics/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-marketing/attorney-advertising-rules/",
+        "concept": "attorney advertising rules"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4859,5 +4869,43 @@
     "placement_guidance": "Owner-approved additions (2026-11-04): links as placed in the edited draft.",
     "qa_status": "Added by owner approval 2026-11-04",
     "content_number": "142"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Attorney Advertising Rules: What Lawyers Can and Cannot Say in 2027",
+    "url_slug": "/legal-marketing/attorney-advertising-rules/",
+    "cluster": "Legal Marketing",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 50,
+    "primary_silo_hub": "/legal-marketing/law-firm-marketing-statistics/",
+    "approved_outbound_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-ppc/",
+      "/legal-marketing/law-firm-reviews-process/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-marketing/law-firm-marketing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-ppc/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-reviews-process/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-marketing/law-firm-ppc/",
+      "/legal-marketing/law-firm-reviews-process/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "143"
   }
 ]

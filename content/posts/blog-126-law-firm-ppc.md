@@ -11,7 +11,7 @@ primary_keyword: law firm ppc
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Supporting
-approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-marketing-attribution/; /legal-marketing/law-firm-seo-metrics/
+approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-marketing-attribution/; /legal-marketing/law-firm-seo-metrics/; /legal-marketing/attorney-advertising-rules/
 research_record: content/research/blog-126.json
 image: /assets/images/posts/law-firm-ppc/featured-ad-funnel-dashboard-1600.jpg
 image_alt: Two lawyers review printed reports beside a wall screen showing ad spend, clicks, leads, signed cases, and a signed-case ROI tile
@@ -127,7 +127,7 @@ Review the search terms report every week. It shows the actual searches that tri
 
 ## Advertising Rules Are Part of the Campaign
 
-Lawyer advertising rules vary by state. The ABA Model Rules set the template many states start from. In the 2004 edition, Model Rule 7.2(b) bars giving "anything of value to a person for recommending the lawyer's services," except that a lawyer may "pay the reasonable costs of advertisements or communications permitted by this Rule." Rule 7.2(c) required each ad to include "the name and office address of at least one lawyer or law firm responsible for its content." The ABA has amended Rule 7.2 since then, so check your state's current version. Florida's rules give a clear, current example of the issues to check.
+Lawyer advertising rules vary by state, as this overview of [attorney advertising rules](/legal-marketing/attorney-advertising-rules/) explains. The ABA Model Rules set the template many states start from. In the 2004 edition, Model Rule 7.2(b) bars giving "anything of value to a person for recommending the lawyer's services," except that a lawyer may "pay the reasonable costs of advertisements or communications permitted by this Rule." Rule 7.2(c) required each ad to include "the name and office address of at least one lawyer or law firm responsible for its content." The ABA has amended Rule 7.2 since then, so check your state's current version. Florida's rules give a clear, current example of the issues to check.
 
 [Florida Rule 4-7.17](https://www-media.floridabar.org/uploads/2026/12/2027_06-DEC-Chapter-4-RRTFB.pdf) says a lawyer "may not give anything of value to a person for recommending the lawyer's services, except that a lawyer may pay the reasonable cost of advertising." Paying Google for clicks is advertising. Paying a lead seller per signed case may raise referral-fee questions. Read your state's rules before you sign any pay-per-lead deal.
 
