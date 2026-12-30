@@ -182,6 +182,10 @@ A virtual receptionist for law firms works best when calls feed straight into yo
 
 ## Frequently Asked Questions
 
+### Is a Virtual Receptionist the Same as an Answering Service?
+
+The terms overlap. Some providers in this guide call their product an answering service, and others call it a receptionist service. Compare what each plan covers, such as message taking, call transfers, intake questions and after-hours coverage, rather than relying on the label.
+
 ### How Much Does a Virtual Receptionist for Law Firms Cost?
 
 Published entry prices on November 26, 2026 ranged from $164 a month at Abby Connect to $300 a month at Smith.ai. Answering Legal and LEX Reception require a quote.
