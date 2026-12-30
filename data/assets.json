@@ -8224,5 +8224,45 @@
     "rights_status": "approved",
     "rights_source": "Original Verdict Point chart supplied by the site owner (visual evidence pack, 2026-12-28); invented figures",
     "alt_guidance": "Bar chart showing a hypothetical $100,000 in invoices issued, $65,000 collected and $35,000 still outstanding"
+  },
+  {
+    "path": "/assets/images/posts/court-reporting-software/featured-court-reporting-software-1600.jpg",
+    "title": "Blog 157 featured image",
+    "use": "Blog 157 featured image",
+    "width": 1600,
+    "height": 888,
+    "rights_status": "approved",
+    "rights_source": "AI-generated editorial illustration supplied by the site owner (owner upload, 2026-12-28); bottom 12 px border cropped; not a real product or data",
+    "alt_guidance": "A court reporter in headphones types on a stenotype machine with a screen beside a microphone in a courtroom"
+  },
+  {
+    "path": "/assets/images/posts/court-reporting-software/featured-court-reporting-software-800.jpg",
+    "title": "Blog 157 featured image",
+    "use": "Blog 157 featured image",
+    "width": 800,
+    "height": 444,
+    "rights_status": "approved",
+    "rights_source": "AI-generated editorial illustration supplied by the site owner (owner upload, 2026-12-28); bottom 12 px border cropped; not a real product or data",
+    "alt_guidance": "A court reporter in headphones types on a stenotype machine with a screen beside a microphone in a courtroom"
+  },
+  {
+    "path": "/assets/images/posts/court-reporting-software/cat-vs-digital-workflow-chart-1600.jpg",
+    "title": "Blog 157 image",
+    "use": "Blog 157 image",
+    "width": 1600,
+    "height": 1000,
+    "rights_status": "approved",
+    "rights_source": "Original Verdict Point chart supplied by the site owner (visual evidence pack, 2026-12-28); vendor-neutral workflow comparison",
+    "alt_guidance": "Table comparing stenographic CAT and digital recording workflows across capture, draft, quality review and certification stages"
+  },
+  {
+    "path": "/assets/images/posts/court-reporting-software/cat-vs-digital-workflow-chart-800.jpg",
+    "title": "Blog 157 image",
+    "use": "Blog 157 image",
+    "width": 800,
+    "height": 500,
+    "rights_status": "approved",
+    "rights_source": "Original Verdict Point chart supplied by the site owner (visual evidence pack, 2026-12-28); vendor-neutral workflow comparison",
+    "alt_guidance": "Table comparing stenographic CAT and digital recording workflows across capture, draft, quality review and certification stages"
   }
 ]

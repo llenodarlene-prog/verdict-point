@@ -1,0 +1,272 @@
+{
+  "tracker_id": "Blog:157",
+  "status": "scaffolded",
+  "research_question": "How should reporters, agencies and courts compare CAT and digital recording software against the rules on recording methods and certification?",
+  "research_brief": {
+    "purpose": "Vendor-neutral comparison of stenographic CAT and digital recording workflows, mapped to federal rules, with a buyer checklist.",
+    "audience": "US court reporters, reporting agencies, court administrators and litigators",
+    "publication_year": "2027",
+    "data_period": "28 U.S.C. 753 and FRCP 28 and 30 as of 2026-12-30",
+    "scope_limitations": "Federal rules only; state rules vary; no products tested or named; no market-share data; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "court reporting software",
+    "intent": "Commercial Investigation",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "digital court reporting",
+        "type": "short-tail",
+        "volume": 260,
+        "difficulty": 23,
+        "cpc": 17.29,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.law.cornell.edu/uscode/text/28/753",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "court reporting software",
+        "type": "long-tail",
+        "volume": 90,
+        "difficulty": 18,
+        "cpc": 6.72,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.law.cornell.edu/rules/frcp/rule_30",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "digital court reporting software",
+        "type": "commercial",
+        "volume": 70,
+        "difficulty": 18,
+        "cpc": 11.14,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.law.cornell.edu/uscode/text/28/753",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "digital court reporting vs stenography",
+        "type": "problem",
+        "volume": 70,
+        "difficulty": 11,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.law.cornell.edu/uscode/text/28/753",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is digital court reporting",
+        "type": "question",
+        "volume": 110,
+        "difficulty": 16,
+        "cpc": 0,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.law.cornell.edu/uscode/text/28/753",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "cat software court reporting",
+        "type": "long-tail",
+        "volume": 40,
+        "difficulty": 26,
+        "cpc": 7.82,
+        "intent": "Commercial Investigation",
+        "ranking_url": "https://www.law.cornell.edu/rules/frcp/rule_30",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.law.cornell.edu/uscode/text/28/753",
+      "title": "28 U.S. Code 753 - Reporters",
+      "publisher": "Cornell Legal Information Institute",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Recording methods, certification, official transcripts, ten-year preservation",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Federal district courts; Judicial Conference regulations not reviewed; accessed date used"
+    },
+    {
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_30",
+      "title": "Rule 30. Depositions by Oral Examination",
+      "publisher": "Cornell Legal Information Institute",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "30(b)(3) methods, 30(b)(5) officer, 30(e) review, 30(f)(1) certification",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Federal civil cases; accessed date used"
+    },
+    {
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_28",
+      "title": "Rule 28. Persons Before Whom Depositions May Be Taken",
+      "publisher": "Cornell Legal Information Institute",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "28(a)(1) officer, 28(c) disqualification",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Federal civil cases; accessed date used"
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Court Reporting Software for 2027: CAT vs Digital Recording Workflows",
+    "seo_title": "Court Reporting Software 2027: CAT vs Digital Recording",
+    "meta_description": "Court reporting software compared: stenographic CAT vs digital recording, the federal rules on methods and certification, and a 9-step buyer checklist.",
+    "slug": "/legal-tech/court-reporting-software/",
+    "search_intent": "Navigational",
+    "secondary_keywords": [
+      "digital court reporting",
+      "cat software court reporting"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/best-legal-transcription-software/",
+      "/legal-tech/trial-presentation-software/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
