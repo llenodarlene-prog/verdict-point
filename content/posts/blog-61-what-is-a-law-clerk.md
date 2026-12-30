@@ -188,6 +188,10 @@ For the next vacancy you review, save the actual announcement. Write down its du
 
 A judicial law clerk supports a judge's legal work. Administrative court clerks handle a separate set of records and procedural responsibilities.
 
+### What Is the Difference Between a Law Clerk and an Associate?
+
+An associate is a licensed lawyer employed by a law firm who handles client matters under partner supervision. A law clerk in a law office is often a law student or recent graduate who supports lawyers with research and writing and may not yet be admitted. A judicial law clerk works for a judge, not a firm.
+
 ### Must Every Law Clerk Have Passed the Bar?
 
 No universal rule covers every position using the title. Check the specific appointment and employer requirements.
