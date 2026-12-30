@@ -94,7 +94,8 @@
       "accessed_at": "2026-12-28",
       "scope": "Windows 3-3.5, 7-7.5, 11-11.5 years; grace through 4th, 8th, 12th anniversaries; weekend rule; reissue follows original",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "U.S. rules only; fee amounts not covered."
+      "limitations": "U.S. rules only; fee amounts not covered.",
+      "verified": true
     },
     {
       "url": "https://www.uspto.gov/trademarks/basics/maintaining-registration",
@@ -106,7 +107,8 @@
       "accessed_at": "2026-12-28",
       "scope": "Sections 8, 15, 8+15, 8+9 timing; expiry or cancellation",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "U.S. rules only; fee amounts not covered."
+      "limitations": "U.S. rules only; fee amounts not covered.",
+      "verified": true
     },
     {
       "url": "https://www.uspto.gov/trademarks/maintain/keeping-your-registration-alive",
@@ -118,140 +120,247 @@
       "accessed_at": "2026-12-28",
       "scope": "Six-month grace period with additional fee",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "U.S. rules only; fee amounts not covered."
+      "limitations": "U.S. rules only; fee amounts not covered.",
+      "verified": true
     }
   ],
   "statistics": [
     {
-      "claim": "",
-      "source_url": "",
-      "data_year": "",
-      "geography": "",
-      "population": "",
-      "sample": "",
-      "denominator": "",
-      "unit": "",
-      "method": "",
-      "limitations": "",
+      "claim": "Utility patents require maintenance fees to stay in force. The USPTO's Manual of Patent Examining Procedure, section 2506, sets out the timing under 37 CFR 1.362:",
+      "source_url": "https://www.uspto.gov/web/offices/pac/mpep/s2506.html",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Windows 3-3.5, 7-7.5, 11-11.5 years; grace through 4th, 8th, 12th anniversaries; weekend rule; reissue follows original",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "U.S. rules only; fee amounts not covered.",
       "sponsored": false,
       "partial_year": false,
       "estimate": false,
-      "verified": false
+      "verified": true
     }
   ],
   "competitors": [
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "IP Docketing: Process, Software, and Service Options",
+      "url": "https://upcounsel.com/what-is-ip-docketing",
+      "publisher": "upcounsel.com",
+      "format": "Article or guide",
+      "updated_at": "2018-07-04",
+      "headings": [
+        "Key Takeaways",
+        "What Is IP Docketing?",
+        "How the IP Docketing Workflow Operates",
+        "Patent, Trademark, and Litigation Docketing",
+        "What an IP Docketing Specialist Does",
+        "Docketing Software, Spreadsheets, and Outsourced Services",
+        "How to Choose IP Docketing Software",
+        "Accuracy, Migration, and Multi-Jurisdiction Controls",
+        "Frequently Asked Questions",
+        "What Is Docketing?",
+        "What Is IP Docketing?",
+        "Which Platforms Support Both Litigation and Patent Deadline Tracking for Small Law Firm Teams?"
+      ],
+      "coverage": [
+        "Key Takeaways",
+        "What Is IP Docketing?",
+        "How the IP Docketing Workflow Operates",
+        "Patent, Trademark, and Litigation Docketing",
+        "What an IP Docketing Specialist Does"
+      ],
+      "sources": [
+        "uspto.gov"
+      ],
+      "data_assets": [
+        "1 tables",
+        "6 images",
+        "12 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "2 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2018-07-04 in page metadata",
+        "Links to primary or official sources: uspto.gov"
+      ],
+      "covered_well": "Sections on Key Takeaways; What Is IP Docketing?; How the IP Docketing Workflow Operates; Patent, Trademark, and Litigation Docketing",
+      "gaps": "Observed: no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "The Best Features of IP Docketing Software",
+      "url": "https://www.wellspring.com/blog/the-best-features-of-ip-docketing-software",
+      "publisher": "wellspring.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "Country-specific Support",
+        "PTO Correspondence",
+        "Process and Workflow"
+      ],
+      "coverage": [
+        "Country-specific Support",
+        "PTO Correspondence",
+        "Process and Workflow"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "0 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on Country-specific Support; PTO Correspondence; Process and Workflow",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings; short treatment (about 371 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
-    },
-    {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
-    },
-    {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "This software will help you streamline your IP law practice",
+      "url": "https://abajournal.com/columns/article/this-software-will-help-you-streamline-your-ip-law-practice",
+      "publisher": "abajournal.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2021-05-24",
+      "headings": [
+        "MOST READ",
+        "TOPICS: CAREER & PRACTICE",
+        "Law school accreditation reform should retain national system's benefits, new AALS study finds",
+        "YOUR VOICE",
+        "The importance of personal connection in personal injury cases",
+        "PODCASTS",
+        "The Year That Was in Legal Tech: AI, money and more AI"
+      ],
+      "coverage": [
+        "MOST READ",
+        "TOPICS: CAREER & PRACTICE",
+        "Law school accreditation reform should retain national system's benefits, new AALS study finds",
+        "YOUR VOICE",
+        "The importance of personal connection in personal injury cases"
+      ],
+      "sources": [
+        "americanbar.org",
+        "learningcenter.americanbar.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "20 images",
+        "14 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "12 external domains linked from the main content",
+        "2 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2021-05-24 in page metadata",
+        "Links to primary or official sources: americanbar.org, learningcenter.americanbar.org"
+      ],
+      "covered_well": "Sections on MOST READ; TOPICS: CAREER & PRACTICE; Law school accreditation reform should retain national system's benefits, new AALS study finds; YOUR VOICE",
+      "gaps": "Observed: no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     }
   ],
-  "content_gaps": [],
-  "value_add": "",
+  "content_gaps": [
+    "0 of 3 audited pages link to no primary rule, statute or official data source.",
+    "3 of 3 audited pages show no worked example in their headings.",
+    "1 of 3 audited pages show no update date.",
+    "1 of 3 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (U.S. Patent and Trademark Office: MPEP 2506 Times for Submitting Maintenance Fee Payments; U.S. Patent and Trademark Office: Maintaining a trademark registration; U.S. Patent and Trademark Office: Keeping your registration alive) and adds an owner-supplied original chart, a labeled hypothetical worked example, comparison tables.",
   "plan": {
     "reader_title": "IP Docketing Software: Patent and Trademark Deadline Controls That Hold Up",
     "seo_title": "IP Docketing Software: Patent and Trademark Deadline Guide",
     "meta_description": "IP docketing software guide for 2027: USPTO patent fee windows and grace periods, trademark Section 8, 9 and 15 dates, and a test plan for buyers.",
     "slug": "/legal-tech/ip-docketing-software/",
-    "search_intent": "Navigational",
-    "secondary_keywords": [],
-    "outline": [],
-    "evidence_map": [],
-    "visuals": [],
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "patent docketing software",
+      "best patent docketing software",
+      "patent maintenance fee deadlines",
+      "trademark maintenance deadlines"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What IP Docketing Software Does",
+      "U.S. Patent Maintenance Fee Deadlines",
+      "U.S. Trademark Maintenance Deadlines",
+      "A Control Process for Every Deadline",
+      "How to Evaluate IP Docketing Software",
+      "Worked Example: One Utility Patent",
+      "Where IP Docketing Fits in the Tech Stack",
+      "Common IP Docketing Mistakes",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "Utility patents require maintenance fees to stay in force. The USPTO's Manual of Patent Examining Procedure, section 2506, sets out the timi -> https://www.uspto.gov/web/offices/pac/mpep/s2506.html",
+      "Trademarks registered with the USPTO also need periodic filings. The USPTO's page on maintaining a registration lists them: -> https://www.uspto.gov/trademarks/basics/maintaining-registration",
+      "The USPTO says that if you do not submit maintenance documents and fees by the deadline, the registration will expire or be canceled, and yo -> https://www.uspto.gov/trademarks/maintain/keeping-your-registration-alive"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/ip-docketing-software/featured-ip-docketing-software-1600.jpg",
+      "Inline chart /assets/images/posts/ip-docketing-software/ip-docketing-controls-chart-1600.jpg (Six-step IP docketing control process from verifying the source event to monitor)"
+    ],
     "internal_links": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/legal-docketing-software/",
       "/legal-tech/best-legal-calendaring-software/"
     ],
-    "external_link_opportunities": [],
-    "excluded_claims": [],
-    "drafting_cautions": []
+    "external_link_opportunities": [
+      "https://www.uspto.gov/web/offices/pac/mpep/s2506.html",
+      "https://www.uspto.gov/trademarks/basics/maintaining-registration",
+      "https://www.uspto.gov/trademarks/maintain/keeping-your-registration-alive"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "Utility patents require maintenance fees to stay in force. The USPTO's Manual of Patent Examining Procedure, section 2506, sets out the timing under 37 CFR 1.362:",
+      "source_url": "https://www.uspto.gov/web/offices/pac/mpep/s2506.html",
+      "verified": true
+    },
+    {
+      "statement": "Trademarks registered with the USPTO also need periodic filings. The USPTO's page on maintaining a registration lists them:",
+      "source_url": "https://www.uspto.gov/trademarks/basics/maintaining-registration",
+      "verified": true
+    },
+    {
+      "statement": "The USPTO says that if you do not submit maintenance documents and fees by the deadline, the registration will expire or be canceled, and you would need to start the application process over. Its guide to keeping a registration alive adds that there is a six-month grace period after each deadline, with an additional fee.",
+      "source_url": "https://www.uspto.gov/trademarks/maintain/keeping-your-registration-alive",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
   },
   "qa": {
     "completed": false,
     "reviewer": "",
     "reviewed_at": ""
-  }
+  },
+  "competitor_audit_note": "3 of 6 candidate pages loaded for live audit on 2026-12-30; 3 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
 }

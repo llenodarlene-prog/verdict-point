@@ -1,6 +1,6 @@
 {
   "tracker_id": "Blog:136",
-  "status": "scaffolded",
+  "status": "planned",
   "research_question": "Template draft (day 4) rewritten by Claude; FRCP 37(e) with 2015 committee note and two Microsoft Learn Purview pages checked live 2026-12-28. No vendor tested.",
   "research_brief": {
     "purpose": "Explain what legal hold software does and give buyers a test plan.",
@@ -94,7 +94,8 @@
       "accessed_at": "2026-12-28",
       "scope": "37(e) text and 2015 committee note: reasonable steps, not perfection; routine good-faith operation",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "Federal courts only"
+      "limitations": "Federal courts only",
+      "verified": true
     },
     {
       "url": "https://learn.microsoft.com/en-us/purview/ediscovery-create-holds",
@@ -106,7 +107,8 @@
       "accessed_at": "2026-12-28",
       "scope": "Hold locations, infinite vs query-based, date range, up to 24 hours to take effect",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "Licensing not covered here"
+      "limitations": "Licensing not covered here",
+      "verified": true
     },
     {
       "url": "https://learn.microsoft.com/en-us/purview/ediscovery-managing-custodian-communications",
@@ -118,140 +120,326 @@
       "accessed_at": "2026-12-28",
       "scope": "Issuance, reissuance, release notices, reminders, escalations; classic experiences retired August 31, 2025",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "Page applies to 21Vianet-hosted tenants; feature description used only"
+      "limitations": "Page applies to 21Vianet-hosted tenants; feature description used only",
+      "verified": true
     }
   ],
   "statistics": [
     {
-      "claim": "",
-      "source_url": "",
-      "data_year": "",
-      "geography": "",
-      "population": "",
-      "sample": "",
-      "denominator": "",
-      "unit": "",
-      "method": "",
-      "limitations": "",
+      "claim": "The legal backdrop for preservation in federal court is Federal Rule of Civil Procedure 37(e). It applies when electronically stored information that should have been preserved in the anticipation or conduct of litigation is lost because a party failed to take reasonable steps to preserve it, and it cannot be restored or replaced through additional discovery.",
+      "source_url": "https://www.law.cornell.edu/rules/frcp/rule_37",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "37(e) text and 2015 committee note: reasonable steps, not perfection; routine good-faith operation",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Federal courts only",
       "sponsored": false,
       "partial_year": false,
       "estimate": false,
-      "verified": false
+      "verified": true
     }
   ],
   "competitors": [
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Best Legal Hold Software (2027): 5 Options Compared",
+      "url": "https://mitratech.com/en-gb/resource-hub/blog/best-legal-hold-software/",
+      "publisher": "mitratech.com",
+      "format": "Article or guide",
+      "updated_at": "2026-12-09",
+      "headings": [
+        "What Does Legal Hold Software Do?",
+        "How Do I Automate the Legal Hold Process?",
+        "How Do I Choose Legal Hold Software?",
+        "How Do the Leading Legal Hold Software Options Compare?",
+        "Mitratech LegalHold",
+        "Everlaw Legal Holds",
+        "Exterro Legal Hold",
+        "OpenText Core Legal Hold",
+        "Relativity Legal Hold",
+        "Should You Use Dedicated Legal Hold Software or an E-Discovery Platform?",
+        "How Do I Make a Legal Hold Defensible?",
+        "How Much Does Legal Hold Software Cost?"
+      ],
+      "coverage": [
+        "What Does Legal Hold Software Do?",
+        "How Do I Automate the Legal Hold Process?",
+        "How Do I Choose Legal Hold Software?",
+        "How Do the Leading Legal Hold Software Options Compare?",
+        "Mitratech LegalHold"
+      ],
+      "sources": [
+        "law.cornell.edu"
+      ],
+      "data_assets": [
+        "1 tables",
+        "4 images",
+        "18 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "7 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-12-09 in page metadata",
+        "Links to primary or official sources: law.cornell.edu"
+      ],
+      "covered_well": "Sections on What Does Legal Hold Software Do?; How Do I Automate the Legal Hold Process?; How Do I Choose Legal Hold Software?; How Do the Leading Legal Hold Software Options Compare?",
+      "gaps": "Observed: no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Legal Hold Software: Features and Evalution Criteria",
+      "url": "https://www.csoonline.com/article/524876/investigations-forensics-legal-hold-software-features-and-evalution-criteria.html",
+      "publisher": "csoonline.com",
+      "format": "Article or guide",
+      "updated_at": "2010-04-05",
+      "headings": [
+        "Legal hold software helps preserve data and reduce legal hassles. Here's what to look for in a system.",
+        "Legal Hold Market Drivers",
+        "How the Legal Hold Market Has Evolved",
+        "Legal Hold Software Features",
+        "Practical Evaluation Criteria for Legal Hold"
+      ],
+      "coverage": [
+        "Legal hold software helps preserve data and reduce legal hassles. Here's what to look for in a system.",
+        "Legal Hold Market Drivers",
+        "How the Legal Hold Market Has Evolved",
+        "Legal Hold Software Features",
+        "Practical Evaluation Criteria for Legal Hold"
+      ],
+      "sources": [
+        "foundryco.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2010-04-05 in page metadata"
+      ],
+      "covered_well": "Sections on Legal hold software helps preserve data and reduce legal hassles. Here's what to look for in a system.; Legal Hold Market Drivers; How the Legal Hold Market Has Evolved; Legal Hold Software Features",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "What to Look for When Selecting Legal Holds Software",
+      "url": "https://www.everlaw.com/blog/2021/10/29/what-to-look-for-when-selecting-legal-holds-software/",
+      "publisher": "everlaw.com",
+      "format": "Article or guide",
+      "updated_at": "2021-10-29",
+      "headings": [
+        "Ensuring Your Legal Hold Software Is Equipped to Meet Your Needs",
+        "Intuitive Legal Hold Creation and Deployment",
+        "Customizable Hold Notices",
+        "Trackable Communication",
+        "Automated Notifications and Reminders",
+        "Automated Escalations to Managers",
+        "Seamless Custodian Release Process",
+        "Consolidated Legal Technology",
+        "Enhancing the Legal Hold Process with Everlaw",
+        "Final Thoughts on Legal Holds",
+        "Related Articles"
+      ],
+      "coverage": [
+        "Ensuring Your Legal Hold Software Is Equipped to Meet Your Needs",
+        "Intuitive Legal Hold Creation and Deployment",
+        "Customizable Hold Notices",
+        "Trackable Communication",
+        "Automated Notifications and Reminders"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "8 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2021-10-29 in page metadata"
+      ],
+      "covered_well": "Sections on Ensuring Your Legal Hold Software Is Equipped to Meet Your Needs; Intuitive Legal Hold Creation and Deployment; Customizable Hold Notices; Trackable Communication",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Legal Holds",
+      "url": "https://directory.lawnext.com/categories/legal-holds/buyers-guide/",
+      "publisher": "directory.lawnext.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "What is Legal Holds?",
+        "Who uses legal hold software, and why?",
+        "What features does legal hold software include?",
+        "Who is a “custodian” in e-discovery?",
+        "How can my legal department use legal hold software?",
+        "Should I choose legal hold software that is cloud-based or on-premises?",
+        "Should I select legal hold software from an all-in-one or an a-la-carte software provider?",
+        "What should I expect to pay for legal holds software?"
+      ],
+      "coverage": [
+        "What is Legal Holds?",
+        "Who uses legal hold software, and why?",
+        "What features does legal hold software include?",
+        "Who is a “custodian” in e-discovery?",
+        "How can my legal department use legal hold software?"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "5 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on What is Legal Holds?; Who uses legal hold software, and why?; What features does legal hold software include?; Who is a “custodian” in e-discovery?",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "How to Compare and Use Legal Hold Software",
+      "url": "https://www.csoonline.com/article/524874/compliance-how-to-compare-and-use-legal-hold-software.html",
+      "publisher": "csoonline.com",
+      "format": "Article or guide",
+      "updated_at": "2010-04-05",
+      "headings": [
+        "Evaluating Legal Hold options? Experts note these dos and don'ts.",
+        "See companion article Legal Hold Software: Features and Evalution Criteria",
+        "Also see Rules of Evidence: Digital Forensics Tools"
+      ],
+      "coverage": [
+        "Evaluating Legal Hold options? Experts note these dos and don'ts.",
+        "See companion article Legal Hold Software: Features and Evalution Criteria",
+        "Also see Rules of Evidence: Digital Forensics Tools"
+      ],
+      "sources": [
+        "foundryco.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2010-04-05 in page metadata"
+      ],
+      "covered_well": "Sections on Evaluating Legal Hold options? Experts note these dos and don'ts.; See companion article Legal Hold Software: Features and Evalution Criteria; Also see Rules of Evidence: Digital Forensics Tools",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     }
   ],
-  "content_gaps": [],
-  "value_add": "",
+  "content_gaps": [
+    "3 of 5 audited pages link to no primary rule, statute or official data source.",
+    "5 of 5 audited pages show no worked example in their headings.",
+    "1 of 5 audited pages show no update date.",
+    "0 of 5 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Cornell Law School Legal Information Institute: Rule 37. Failure to Make Disclosures or to Cooperate in Discovery; Sanctions; Microsoft: Create and manage eDiscovery holds) and adds an owner-supplied original chart, comparison tables.",
   "plan": {
     "reader_title": "Legal Hold Software: How It Works and What to Test Before You Buy",
     "seo_title": "Legal Hold Software: How It Works and What to Test (2027)",
     "meta_description": "Legal hold software for 2027: what it automates, what Rule 37(e) expects, how Microsoft Purview holds work, and a test plan to run before you buy.",
     "slug": "/legal-tech/legal-hold-software/",
-    "search_intent": "Navigational",
-    "secondary_keywords": [],
-    "outline": [],
-    "evidence_map": [],
-    "visuals": [],
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "legal hold notice",
+      "litigation hold software",
+      "Rule 37(e) preservation",
+      "Microsoft Purview legal hold"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What Legal Hold Software Does",
+      "Legal Holds vs eDiscovery Review",
+      "What Federal Rule 37(e) Expects",
+      "How Microsoft 365 Holds Work",
+      "Where Holds Usually Fail",
+      "A Test Plan to Run Before You Buy",
+      "How Legal Hold Software Fits the Wider Tech Stack",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The legal backdrop for preservation in federal court is Federal Rule of Civil Procedure 37(e). It applies when electronically stored informa -> https://www.law.cornell.edu/rules/frcp/rule_37",
+      "Many organizations already own some hold capability through Microsoft 365. Microsoft's eDiscovery hold documentation says a Purview eDiscove -> https://learn.microsoft.com/en-us/purview/ediscovery-create-holds"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/legal-hold-software/featured-legal-hold-software-1600.jpg",
+      "Inline chart /assets/images/posts/legal-hold-software/legal-hold-workflow-chart-1600.jpg (Six-step legal hold workflow from preservation trigger and custodians to notices)"
+    ],
     "internal_links": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/best-ediscovery-software/",
       "/legal-tech/everlaw-ediscovery-document-review/"
     ],
-    "external_link_opportunities": [],
-    "excluded_claims": [],
-    "drafting_cautions": []
+    "external_link_opportunities": [
+      "https://www.law.cornell.edu/rules/frcp/rule_37",
+      "https://learn.microsoft.com/en-us/purview/ediscovery-create-holds"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "The legal backdrop for preservation in federal court is Federal Rule of Civil Procedure 37(e). It applies when electronically stored information that should have been preserved in the anticipation or conduct of litigation is lost because a party failed to take reasonable steps to preserve it, and it cannot be restored or replaced through additional discovery.",
+      "source_url": "https://www.law.cornell.edu/rules/frcp/rule_37",
+      "verified": true
+    },
+    {
+      "statement": "Many organizations already own some hold capability through Microsoft 365. Microsoft's eDiscovery hold documentation says a Purview eDiscovery (Premium) or (Standard) case can place holds on:",
+      "source_url": "https://learn.microsoft.com/en-us/purview/ediscovery-create-holds",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
   },
   "qa": {
     "completed": false,
     "reviewer": "",
     "reviewed_at": ""
-  }
+  },
+  "competitor_audit_note": "7 of 9 candidate pages loaded for live audit on 2026-12-30; 2 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
 }

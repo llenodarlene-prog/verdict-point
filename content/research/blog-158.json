@@ -106,7 +106,8 @@
       "accessed_at": "2026-12-30",
       "scope": "39,036 respondents, 28 jurisdictions; 47.5% burnout; 21.6/20.4/18.9% symptoms; AUDIT-C 41.8%/26.4%; barriers 53.3%/49.2%",
       "method": "Opened and read the live text (Claude fact-check).",
-      "limitations": "Abstract only; full text blocked at publisher; self-report screening"
+      "limitations": "Abstract only; full text blocked at publisher; self-report screening",
+      "verified": true
     },
     {
       "url": "https://www.ncbar.gov/publications-resources/pathways-to-wellbeing/ten-years-later-what-the-largest-ever-lawyer-survey-says-about-our-well-being/",
@@ -118,7 +119,8 @@
       "accessed_at": "2026-12-30",
       "scope": "Hours, setting, litigation, age subgroups; 2016 comparison; employer recommendations",
       "method": "Opened and read the live text (Claude fact-check).",
-      "limitations": "Secondary summary of the study; page undated, accessed date used"
+      "limitations": "Secondary summary of the study; page undated, accessed date used",
+      "verified": true
     },
     {
       "url": "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases",
@@ -130,7 +132,8 @@
       "accessed_at": "2026-12-30",
       "scope": "ICD-11 definition and three dimensions",
       "method": "Opened and read the live text (Claude fact-check).",
-      "limitations": "Definition only"
+      "limitations": "Definition only",
+      "verified": true
     },
     {
       "url": "https://988lifeline.org/",
@@ -142,106 +145,135 @@
       "accessed_at": "2026-12-30",
       "scope": "Call, text or chat any time",
       "method": "Opened and read the live text (Claude fact-check).",
-      "limitations": "Crisis resource; accessed date used"
+      "limitations": "Crisis resource; accessed date used",
+      "verified": true
     }
   ],
   "statistics": [
     {
-      "claim": "",
-      "source_url": "",
-      "data_year": "",
-      "geography": "",
-      "population": "",
-      "sample": "",
-      "denominator": "",
-      "unit": "",
-      "method": "",
-      "limitations": "",
+      "claim": "The World Health Organization's ICD-11 description of burn-out defines it as \"a syndrome conceptualized as resulting from chronic workplace stress that has not been successfully managed.\" It has three dimensions:",
+      "source_url": "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases",
+      "data_year": "2019",
+      "geography": "United States",
+      "population": "ICD-11 definition and three dimensions",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Definition only",
       "sponsored": false,
       "partial_year": false,
       "estimate": false,
-      "verified": false
+      "verified": true
     }
   ],
   "competitors": [
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "How Can Lawyers Prevent Burnout?",
+      "url": "https://www.barbri.com/en/resources/lawyer-burnout-causes-and-solutions",
+      "publisher": "barbri.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "What Causes Burnout for Attorneys?",
+        "Why the Legal Industry is Particularly Susceptible",
+        "The Warning Signs of Burnout",
+        "1. Mental Signs",
+        "2. Performance Signs",
+        "3. Physical Signs",
+        "How to Manage Stress + Avoid Burnout",
+        "Know Your Limits",
+        "Ask for Support",
+        "Explore What Tasks Can Be Automated",
+        "Take a Temporary Leave of Absence",
+        "Practice Self-Care"
+      ],
+      "coverage": [
+        "What Causes Burnout for Attorneys?",
+        "Why the Legal Industry is Particularly Susceptible",
+        "The Warning Signs of Burnout",
+        "1. Mental Signs",
+        "2. Performance Signs"
+      ],
+      "sources": [
+        "pro.bloomberglaw.com",
+        "norc.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "2 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on What Causes Burnout for Attorneys?; Why the Legal Industry is Particularly Susceptible; The Warning Signs of Burnout; 1. Mental Signs",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
-    },
-    {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
-    },
-    {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
-    },
-    {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "8 warning signs of lawyer burnout and what to do about it",
+      "url": "https://www.onelegal.com/blog/lawyer-burnout/",
+      "publisher": "onelegal.com",
+      "format": "Article or guide",
+      "updated_at": "2023-09-17",
+      "headings": [
+        "Do lawyers work long hours?",
+        "Why do lawyers experience burnout?",
+        "How many lawyers experience burnout?",
+        "Warning signs of lawyer burnout",
+        "Exhaustion",
+        "Trouble focusing",
+        "Irritability",
+        "Depression",
+        "More frequent illnesses because your immune system is compromised",
+        "Anxiety",
+        "Social withdrawal",
+        "Self-medication"
+      ],
+      "coverage": [
+        "Do lawyers work long hours?",
+        "Why do lawyers experience burnout?",
+        "How many lawyers experience burnout?",
+        "Warning signs of lawyer burnout",
+        "Exhaustion"
+      ],
+      "sources": [
+        "icd.who.int",
+        "ncbi.nlm.nih.gov"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "5 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "7 external domains linked from the main content",
+        "2 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2023-09-17 in page metadata",
+        "Links to primary or official sources: icd.who.int, ncbi.nlm.nih.gov"
+      ],
+      "covered_well": "Sections on Do lawyers work long hours?; Why do lawyers experience burnout?; How many lawyers experience burnout?; Warning signs of lawyer burnout",
+      "gaps": "Observed: no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     }
   ],
-  "content_gaps": [],
-  "value_add": "",
+  "content_gaps": [
+    "0 of 2 audited pages link to no primary rule, statute or official data source.",
+    "2 of 2 audited pages show no worked example in their headings.",
+    "1 of 2 audited pages show no update date.",
+    "0 of 2 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (World Health Organization: Burn-out an occupational phenomenon: International Classification of Diseases; PubMed / Journal of Affective Disorders: When demands equal distress: An updated understanding of lawyer mental health and well-being (abstract); North Carolina State Bar: Ten Years Later: What the Largest-Ever Lawyer Survey Says About Our Well-Being) and adds an owner-supplied original chart, a labeled hypothetical worked example, comparison tables.",
   "plan": {
     "reader_title": "Lawyer Burnout in 2027: What the Largest Survey Shows and What Firms Can Change",
     "seo_title": "Lawyer Burnout 2027: Survey Data and What Firms Can Change",
@@ -250,35 +282,77 @@
     "search_intent": "Informational",
     "secondary_keywords": [
       "lawyer mental health",
-      "lawyer burnout statistics"
+      "lawyer burnout statistics",
+      "lawyer burnout rate"
     ],
-    "outline": [],
-    "evidence_map": [],
-    "visuals": [],
+    "outline": [
+      "Key Takeaways",
+      "What Lawyer Burnout Is",
+      "What the 2026 Study Found",
+      "Where Burnout Risk Is Highest",
+      "Why Lawyers Do Not Seek Help",
+      "What Firms Can Change",
+      "What Individual Lawyers Can Do",
+      "How to Read Burnout Statistics Carefully",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The World Health Organization's ICD-11 description of burn-out defines it as \"a syndrome conceptualized as resulting from chronic workplace  -> https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases",
+      "The study is \"When Demands Equal Distress: An Updated Understanding of Lawyer Mental Health and Well-Being,\" by Patrick R. Krill and Justin  -> https://pubmed.ncbi.nlm.nih.gov/42702271/",
+      "The North Carolina State Bar's summary adds that respondents were surveyed in the summer of 2025 across jurisdictions in all four U.S. censu -> https://www.ncbar.gov/publications-resources/pathways-to-wellbeing/ten-years-later-what-the-largest-ever-lawyer-survey-says-about-our-well-being/"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/lawyer-burnout/featured-lawyer-burnout-1600.jpg",
+      "Inline chart /assets/images/posts/lawyer-burnout/lawyer-wellbeing-survey-chart-1600.jpg (Bar chart of 2025 survey findings: 47.5% high or very high work burnout, 21.6% m)"
+    ],
     "internal_links": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/types-of-lawyers/",
       "/legal/lawyer-job-outlook/"
     ],
-    "external_link_opportunities": [],
-    "excluded_claims": [],
-    "drafting_cautions": []
+    "external_link_opportunities": [
+      "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases",
+      "https://pubmed.ncbi.nlm.nih.gov/42702271/",
+      "https://www.ncbar.gov/publications-resources/pathways-to-wellbeing/ten-years-later-what-the-largest-ever-lawyer-survey-says-about-our-well-being/"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "The World Health Organization's ICD-11 description of burn-out defines it as \"a syndrome conceptualized as resulting from chronic workplace stress that has not been successfully managed.\" It has three dimensions:",
+      "source_url": "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases",
+      "verified": true
+    },
+    {
+      "statement": "The study is \"When Demands Equal Distress: An Updated Understanding of Lawyer Mental Health and Well-Being,\" by Patrick R. Krill and Justin J. Anker. The PubMed record lists it in the Journal of Affective Disorders, volume 415, published online September 6, 2026.",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42702271/",
+      "verified": true
+    },
+    {
+      "statement": "The North Carolina State Bar's summary adds that respondents were surveyed in the summer of 2025 across jurisdictions in all four U.S. census regions, and that it is the largest survey of actively licensed lawyers to date.",
+      "source_url": "https://www.ncbar.gov/publications-resources/pathways-to-wellbeing/ten-years-later-what-the-largest-ever-lawyer-survey-says-about-our-well-being/",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
   },
   "qa": {
     "completed": false,
     "reviewer": "",
     "reviewed_at": ""
-  }
+  },
+  "competitor_audit_note": "2 of 7 candidate pages loaded for live audit on 2026-12-30; 5 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
 }

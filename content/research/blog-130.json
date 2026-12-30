@@ -1,6 +1,6 @@
 {
   "tracker_id": "Blog:130",
-  "status": "scaffolded",
+  "status": "planned",
   "research_question": "Owner-supplied draft revised by Claude; DOJ Justice Manual 9-28.800 and CLOC Core 12 checked live 2026-12-28.",
   "research_brief": {
     "purpose": "Give in-house teams a usable method for building a compliance obligations register: fields, applicability, controls, evidence and review.",
@@ -121,135 +121,327 @@
   ],
   "statistics": [
     {
-      "claim": "",
-      "source_url": "",
-      "data_year": "",
-      "geography": "",
-      "population": "",
-      "sample": "",
-      "denominator": "",
-      "unit": "",
-      "method": "",
-      "limitations": "",
+      "claim": "The U.S. Department of Justice's Justice Manual, Section 9-28.800 asks three questions about a corporate compliance program: is it well designed, is it being applied earnestly and in good faith, and does it work in practice? It also tells prosecutors to determine whether a program is merely a \"paper program.\" The Justice Manual does not prescribe one universal register template. It does...",
+      "source_url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Section 9-28.800 compliance program questions and paper-program language",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Guidance, not a statement of every legal duty; check current version before release.",
       "sponsored": false,
       "partial_year": false,
       "estimate": false,
-      "verified": false
+      "verified": true
     }
   ],
   "competitors": [
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Build a Compliance Obligations Register Before Your Gap Analysis",
+      "url": "https://www.corporatesolutions.euronext.com/blog/compliance-obligations-register/",
+      "publisher": "corporatesolutions.euronext.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2024-03-04",
+      "headings": [
+        "Key takeaways",
+        "Why every organisation needs a compliance obligations register",
+        "How to identify obligations",
+        "Key components of a compliance obligations register",
+        "Common challenges and how to solve them",
+        "FAQ",
+        "Conclusion",
+        "References and further reading"
+      ],
+      "coverage": [
+        "Key takeaways",
+        "Why every organisation needs a compliance obligations register",
+        "How to identify obligations",
+        "Key components of a compliance obligations register",
+        "Common challenges and how to solve them"
+      ],
+      "sources": [
+        "esma.europa.eu",
+        "iso.org"
+      ],
+      "data_assets": [
+        "2 tables",
+        "0 images",
+        "6 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "2 external domains linked from the main content",
+        "2 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2024-03-04 in page metadata",
+        "Links to primary or official sources: esma.europa.eu, iso.org"
+      ],
+      "covered_well": "Sections on Key takeaways; Why every organisation needs a compliance obligations register; How to identify obligations; Key components of a compliance obligations register",
+      "gaps": "Observed: no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Compliance Obligations Register: How to Track Every Regulatory Requirement",
+      "url": "https://profit.co/blog/grc-software/compliance-obligations-register-how-to-track-every-regulatory-requirement/",
+      "publisher": "profit.co",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2026-12-21",
+      "headings": [
+        "The Fields to Capture",
+        "The Obligation Nobody Owned",
+        "Mapping Obligations to Controls",
+        "Keeping It Current",
+        "What It Costs to Run Without a Register",
+        "What an Obligations Register Needs From the Software",
+        "Where Profit.co Fits",
+        "Rank the Risk Behind Each Rule",
+        "Frequently Asked Questions",
+        "Related Articles",
+        "NCA ECC (Essential Cybersecurity Controls): Structure, Scope and Compliance Guide",
+        "SAMA Cyber Security Framework (CSF): Requirements, Maturity and Compliance"
+      ],
+      "coverage": [
+        "The Fields to Capture",
+        "The Obligation Nobody Owned",
+        "Mapping Obligations to Controls",
+        "Keeping It Current",
+        "What It Costs to Run Without a Register"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "2 tables",
+        "10 images",
+        "3 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-12-21 in page metadata"
+      ],
+      "covered_well": "Sections on The Fields to Capture; The Obligation Nobody Owned; Mapping Obligations to Controls; Keeping It Current",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "What is an Obligation Register?",
+      "url": "https://www.smartsuite.com/what-is/what-is-an-obligation-register",
+      "publisher": "smartsuite.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2026-10-13",
+      "headings": [
+        "What is an Obligation Register?",
+        "Why does an obligation register matter?",
+        "What does each entry record?",
+        "Sources of obligations",
+        "Building and maintaining it",
+        "Related terms",
+        "In SmartSuite",
+        "Frequently asked questions",
+        "What is the difference between an obligation register and a control library?",
+        "How detailed should an obligation register be?",
+        "Does ISO 37301 require an obligation register?",
+        "Related Articles"
+      ],
+      "coverage": [
+        "What is an Obligation Register?",
+        "Why does an obligation register matter?",
+        "What does each entry record?",
+        "Sources of obligations",
+        "Building and maintaining it"
+      ],
+      "sources": [
+        "iso.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "2 images",
+        "4 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "4 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-10-13 in page metadata",
+        "Links to primary or official sources: iso.org"
+      ],
+      "covered_well": "Sections on What is an Obligation Register?; Why does an obligation register matter?; What does each entry record?; Sources of obligations",
+      "gaps": "Observed: no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Regulatory Obligations Register Framework",
+      "url": "https://umbrex.com/resources/frameworks/regulatory-frameworks/regulatory-obligations-register-framework/",
+      "publisher": "umbrex.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2026-09-16",
+      "headings": [
+        "Regulatory Frameworks >",
+        "1. What Is Regulatory Obligations Register Framework?",
+        "2. Origin and Background",
+        "3. How Regulatory Obligations Register Framework Works",
+        "The core sequence",
+        "4. When to Use Regulatory Obligations Register Framework",
+        "5. How to Apply Regulatory Obligations Register Framework: Step-by-Step",
+        "6. Example: Regulatory Obligations Register Framework in Action",
+        "The problem",
+        "Why this framework was selected",
+        "How the framework was applied",
+        "Insights and actions"
+      ],
+      "coverage": [
+        "Regulatory Frameworks >",
+        "1. What Is Regulatory Obligations Register Framework?",
+        "2. Origin and Background",
+        "3. How Regulatory Obligations Register Framework Works",
+        "The core sequence"
+      ],
+      "sources": [
+        "filez.global"
+      ],
+      "data_assets": [
+        "1 tables",
+        "9 images",
+        "69 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2026-09-16 in page metadata"
+      ],
+      "covered_well": "Sections on Regulatory Frameworks >; 1. What Is Regulatory Obligations Register Framework?; 2. Origin and Background; 3. How Regulatory Obligations Register Framework Works",
+      "gaps": "Observed: no links to primary rules, statutes or official data; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Compliance Obligations Register Template",
+      "url": "https://financialcrimeacademy.org/template/compliance-obligations-register-template/",
+      "publisher": "financialcrimeacademy.org",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "Template Overview",
+        "What our students are saying",
+        "Frequently Asked Questions",
+        "Obtain unlimited access to our continuously expanding collection of templates!"
+      ],
+      "coverage": [
+        "Template Overview",
+        "What our students are saying",
+        "Frequently Asked Questions",
+        "Obtain unlimited access to our continuously expanding collection of templates!"
+      ],
+      "sources": [
+        "cookieyes.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "5 images",
+        "7 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on Template Overview; What our students are saying; Frequently Asked Questions; Obtain unlimited access to our continuously expanding collection of templates!",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings; short treatment (about 632 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     }
   ],
-  "content_gaps": [],
-  "value_add": "",
+  "content_gaps": [
+    "2 of 5 audited pages link to no primary rule, statute or official data source.",
+    "4 of 5 audited pages show no worked example in their headings.",
+    "1 of 5 audited pages show no update date.",
+    "4 of 5 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (U.S. Department of Justice: Justice Manual 9-28.000, Principles of Federal Prosecution of Business Organizations; Corporate Legal Operations Consortium: CLOC Core 12) and adds a labeled hypothetical worked example, a checklist, comparison tables.",
   "plan": {
     "reader_title": "Compliance Obligations Register: A 2027 Template for In-House Teams",
     "seo_title": "Compliance Obligations Register: 2027 Template and Controls",
     "meta_description": "Build a compliance obligations register for 2027: fields, applicability checks, control tests, owners, evidence, and a worked example for in-house teams.",
     "slug": "/legal-business/compliance-obligations-register/",
     "search_intent": "Informational",
-    "secondary_keywords": [],
-    "outline": [],
-    "evidence_map": [],
-    "visuals": [],
+    "secondary_keywords": [
+      "legal obligations register",
+      "legal compliance register template",
+      "corporate compliance register"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "Why a Generic Compliance Checklist Does Not Work",
+      "Build the Register Around an Actual Legal Entity",
+      "A Worked Example With Explicitly Hypothetical Data",
+      "Connect the Register to Real Control Testing",
+      "Divide Responsibility Between Legal, Compliance and Operations",
+      "What Changes for 2027 Planning?",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The U.S. Department of Justice's Justice Manual, Section 9-28.800 asks three questions about a corporate compliance program: is it well desi -> https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations",
+      "CLOC's Core 12 framework includes information governance, practice operations, financial management and strategic planning. Those are useful -> https://cloc.org/cloc-core-12/"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/compliance-obligations-register/featured-risk-heat-map-checklist-1600.jpg"
+    ],
     "internal_links": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal-business/in-house-counsel/",
       "/legal-business/outside-counsel-guidelines/"
     ],
-    "external_link_opportunities": [],
-    "excluded_claims": [],
-    "drafting_cautions": []
+    "external_link_opportunities": [
+      "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations",
+      "https://cloc.org/cloc-core-12/"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "The U.S. Department of Justice's Justice Manual, Section 9-28.800 asks three questions about a corporate compliance program: is it well designed, is it being applied earnestly and in good faith, and does it work in practice? It also tells prosecutors to determine whether a program is merely a \"paper program.\" The Justice Manual does not prescribe one universal register template. It does...",
+      "source_url": "https://www.justice.gov/jm/jm-9-28000-principles-federal-prosecution-business-organizations",
+      "verified": true
+    },
+    {
+      "statement": "CLOC's Core 12 framework includes information governance, practice operations, financial management and strategic planning. Those are useful departmental capabilities for organizing responsibility, not an alternative source of binding law.",
+      "source_url": "https://cloc.org/cloc-core-12/",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
   },
   "qa": {
     "completed": false,
     "reviewer": "",
     "reviewed_at": ""
-  }
+  },
+  "competitor_audit_note": "5 of 9 candidate pages loaded for live audit on 2026-12-30; 4 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
 }

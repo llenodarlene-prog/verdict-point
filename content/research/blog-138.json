@@ -94,7 +94,8 @@
       "accessed_at": "2026-12-28",
       "scope": "LCP 2.5 s, INP 200 ms, CLS 0.1, 75th percentile, mobile and desktop",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "Guidance or standard; not a statement of any firm's legal obligations."
+      "limitations": "Guidance or standard; not a statement of any firm's legal obligations.",
+      "verified": true
     },
     {
       "url": "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/",
@@ -106,7 +107,8 @@
       "accessed_at": "2026-12-28",
       "scope": "Recommendation 5 October 2023; 9 new criteria; 4.1.1 removed; target size 24 by 24 CSS pixels",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "Guidance or standard; not a statement of any firm's legal obligations."
+      "limitations": "Guidance or standard; not a statement of any firm's legal obligations.",
+      "verified": true
     },
     {
       "url": "https://www.ada.gov/resources/web-guidance/",
@@ -118,140 +120,217 @@
       "accessed_at": "2026-12-28",
       "scope": "Title III public accommodations; DOJ position on web; flexibility in how to comply; 2024 rule is for state and local governments",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "Guidance or standard; not a statement of any firm's legal obligations."
+      "limitations": "Guidance or standard; not a statement of any firm's legal obligations.",
+      "verified": true
     }
   ],
   "statistics": [
     {
-      "claim": "",
-      "source_url": "",
-      "data_year": "",
-      "geography": "",
-      "population": "",
-      "sample": "",
-      "denominator": "",
-      "unit": "",
-      "method": "",
-      "limitations": "",
+      "claim": "The W3C's summary of what is new in WCAG 2.2 says WCAG 2.2 was published as a W3C Recommendation on October 5, 2023, with 9 additional success criteria since WCAG 2.1. It also says 4.1.1 Parsing is obsolete and removed. Several of the new criteria matter directly for law firm sites:",
+      "source_url": "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/",
+      "data_year": "2023",
+      "geography": "United States",
+      "population": "Recommendation 5 October 2023; 9 new criteria; 4.1.1 removed; target size 24 by 24 CSS pixels",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Guidance or standard; not a statement of any firm's legal obligations.",
       "sponsored": false,
       "partial_year": false,
       "estimate": false,
-      "verified": false
+      "verified": true
     }
   ],
   "competitors": [
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "26 Best Law Firm Website Design Examples + Free Templates",
+      "url": "https://wpastra.com/law-firm-web-design/",
+      "publisher": "wpastra.com",
+      "format": "Article or guide",
+      "updated_at": "2026-03-03",
+      "headings": [
+        "What to include on your law firm website",
+        "Be accessible: Don’t use legal jargon",
+        "Be professional when creating your attorney website",
+        "Highlight your specialties",
+        "Present testimonials and client reviews on your attorney website",
+        "Offer educational materials",
+        "Show awards, accolades and media mentions on your legal website",
+        "Make it easy to contact you",
+        "The 26 award-winning law firm web designs",
+        "Divorce, child support and family law website designs",
+        "Business, Employment and Workplace Law Website Designs",
+        "Multidisciplinary Law Firm Web Designs"
+      ],
+      "coverage": [
+        "What to include on your law firm website",
+        "Be accessible: Don’t use legal jargon",
+        "Be professional when creating your attorney website",
+        "Highlight your specialties",
+        "Present testimonials and client reviews on your attorney website"
+      ],
+      "sources": [
+        "barrattorneys.com",
+        "birkenlaw.com",
+        "stanchierifamilylaw.com",
+        "austindivorcelawyer.com",
+        "tjworkplacelaw.com",
+        "small.law"
+      ],
+      "data_assets": [
+        "0 tables",
+        "43 images",
+        "5 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "32 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-03-03 in page metadata"
+      ],
+      "covered_well": "Sections on What to include on your law firm website; Be accessible: Don’t use legal jargon; Be professional when creating your attorney website; Highlight your specialties",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
-    },
-    {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
-    },
-    {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
-    },
-    {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Law Firm Web Design: Get a Custom Website With SEO",
+      "url": "https://www.webfx.com/industries/legal/law-firms/web-design/",
+      "publisher": "webfx.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "15,000+",
+        "70+",
+        "Law firm web design services from WebFX",
+        "You get an all-in-one solution to web design and marketing",
+        "You get an all-in-one solution to web design and marketing",
+        "You get to choose from multiple (and custom) law firm web designs",
+        "You get to choose from multiple (and custom) law firm web designs",
+        "You get access to an award-winning team of designers and developers",
+        "You get access to an award-winning team of designers and developers",
+        "You get advanced analytics tracking so you can measure your ROI",
+        "You get advanced analytics tracking so you can measure your ROI",
+        "Technology to Maximize Your Marketing"
+      ],
+      "coverage": [
+        "15,000+",
+        "70+",
+        "Law firm web design services from WebFX",
+        "You get an all-in-one solution to web design and marketing",
+        "You get an all-in-one solution to web design and marketing"
+      ],
+      "sources": [
+        "clutch.co",
+        "g2.com",
+        "maps.app.goo.gl"
+      ],
+      "data_assets": [
+        "0 tables",
+        "46 images",
+        "17 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "3 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on 15,000+; 70+; Law firm web design services from WebFX; You get an all-in-one solution to web design and marketing",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     }
   ],
-  "content_gaps": [],
-  "value_add": "",
+  "content_gaps": [
+    "1 of 2 audited pages link to no primary rule, statute or official data source.",
+    "2 of 2 audited pages show no worked example in their headings.",
+    "1 of 2 audited pages show no update date.",
+    "0 of 2 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Google (web.dev): Web Vitals; W3C: What's New in WCAG 2.2; U.S. Department of Justice: Guidance on Web Accessibility and the ADA) and adds a checklist, comparison tables.",
   "plan": {
     "reader_title": "Law Firm Website Design: A Buyer Guide to Speed, Accessibility and Client Inquiries",
     "seo_title": "Law Firm Website Design: 2027 Speed and Accessibility Guide",
     "meta_description": "Law firm website design for 2027: Core Web Vitals targets, WCAG 2.2 and ADA guidance, an RFP checklist, and how to test a site before you accept it.",
     "slug": "/legal-marketing/law-firm-website-design/",
-    "search_intent": "Informational",
-    "secondary_keywords": [],
-    "outline": [],
-    "evidence_map": [],
-    "visuals": [],
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "best law firm website design",
+      "small law firm website design",
+      "law firm website design cost",
+      "ADA website law firm"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What a Law Firm Website Has to Do",
+      "Speed Targets: Core Web Vitals",
+      "Accessibility: WCAG 2.2 and the ADA",
+      "Content That Converts and Stays Compliant",
+      "A Request-for-Proposal Checklist",
+      "How to Test a Site Before You Accept It",
+      "What Law Firm Website Design Costs",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "Google's Core Web Vitals guidance sets three targets: -> https://web.dev/articles/vitals",
+      "The W3C's summary of what is new in WCAG 2.2 says WCAG 2.2 was published as a W3C Recommendation on October 5, 2023, with 9 additional succe -> https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/",
+      "The Justice Department's web accessibility guidance says Title III of the ADA covers businesses open to the public, called public accommodat -> https://www.ada.gov/resources/web-guidance/"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/law-firm-website-design/featured-law-firm-website-design-1600.jpg"
+    ],
     "internal_links": [
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-website-statistics/",
       "/legal-marketing/law-firm-seo/"
     ],
-    "external_link_opportunities": [],
-    "excluded_claims": [],
-    "drafting_cautions": []
+    "external_link_opportunities": [
+      "https://web.dev/articles/vitals",
+      "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/",
+      "https://www.ada.gov/resources/web-guidance/"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "Google's Core Web Vitals guidance sets three targets:",
+      "source_url": "https://web.dev/articles/vitals",
+      "verified": true
+    },
+    {
+      "statement": "The W3C's summary of what is new in WCAG 2.2 says WCAG 2.2 was published as a W3C Recommendation on October 5, 2023, with 9 additional success criteria since WCAG 2.1. It also says 4.1.1 Parsing is obsolete and removed. Several of the new criteria matter directly for law firm sites:",
+      "source_url": "https://www.w3.org/WAI/standards-guidelines/wcag/new-in-22/",
+      "verified": true
+    },
+    {
+      "statement": "The Justice Department's web accessibility guidance says Title III of the ADA covers businesses open to the public, called public accommodations. It says the Department has consistently taken the position that ADA requirements apply to all the goods, services, privileges or activities offered by public accommodations, including those offered on the web. The same page notes that businesses...",
+      "source_url": "https://www.ada.gov/resources/web-guidance/",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
   },
   "qa": {
     "completed": false,
     "reviewer": "",
     "reviewed_at": ""
-  }
+  },
+  "competitor_audit_note": "2 of 6 candidate pages loaded for live audit on 2026-12-30; 4 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
 }
