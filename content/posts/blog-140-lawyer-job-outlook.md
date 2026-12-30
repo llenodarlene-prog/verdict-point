@@ -198,4 +198,4 @@ BLS updates its employment projections on a regular cycle. Check the projections
 ## Resources
 
 - [BLS Employment Projections, Occupational Projections Data](https://data.bls.gov/projections/occupationProj)
-- [BLS Occupational Outlook Handbook: Lawyers](https://www.bls.gov/ooh/legal/lawyers.htm)
+- [O*NET OnLine, Lawyers (23-1011.00), BLS 2025 wages and 2025-2035 projections](https://www.onetonline.org/link/summary/23-1011.00)

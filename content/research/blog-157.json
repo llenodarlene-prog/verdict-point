@@ -1,6 +1,6 @@
 {
   "tracker_id": "Blog:157",
-  "status": "scaffolded",
+  "status": "planned",
   "research_question": "How should reporters, agencies and courts compare CAT and digital recording software against the rules on recording methods and certification?",
   "research_brief": {
     "purpose": "Vendor-neutral comparison of stenographic CAT and digital recording workflows, mapped to federal rules, with a buyer checklist.",
@@ -106,7 +106,8 @@
       "accessed_at": "2026-12-30",
       "scope": "Recording methods, certification, official transcripts, ten-year preservation",
       "method": "Opened and read the live text (Claude fact-check).",
-      "limitations": "Federal district courts; Judicial Conference regulations not reviewed; accessed date used"
+      "limitations": "Federal district courts; Judicial Conference regulations not reviewed; accessed date used",
+      "verified": true
     },
     {
       "url": "https://www.law.cornell.edu/rules/frcp/rule_30",
@@ -118,7 +119,8 @@
       "accessed_at": "2026-12-30",
       "scope": "30(b)(3) methods, 30(b)(5) officer, 30(e) review, 30(f)(1) certification",
       "method": "Opened and read the live text (Claude fact-check).",
-      "limitations": "Federal civil cases; accessed date used"
+      "limitations": "Federal civil cases; accessed date used",
+      "verified": true
     },
     {
       "url": "https://www.law.cornell.edu/rules/frcp/rule_28",
@@ -130,143 +132,344 @@
       "accessed_at": "2026-12-30",
       "scope": "28(a)(1) officer, 28(c) disqualification",
       "method": "Opened and read the live text (Claude fact-check).",
-      "limitations": "Federal civil cases; accessed date used"
+      "limitations": "Federal civil cases; accessed date used",
+      "verified": true
     }
   ],
   "statistics": [
     {
-      "claim": "",
-      "source_url": "",
-      "data_year": "",
-      "geography": "",
-      "population": "",
-      "sample": "",
-      "denominator": "",
-      "unit": "",
-      "method": "",
-      "limitations": "",
+      "claim": "U.S.C. § 753 governs reporters in the federal district courts. Section 753(b) says each session of the court and other designated proceedings \"shall be recorded verbatim by shorthand, mechanical means, electronic sound recording, or any other method, subject to regulations promulgated by the Judicial Conference and subject to the discretion and approval of the judge.\"",
+      "source_url": "https://www.law.cornell.edu/uscode/text/28/753",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Recording methods, certification, official transcripts, ten-year preservation",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Federal district courts; Judicial Conference regulations not reviewed; accessed date used",
       "sponsored": false,
       "partial_year": false,
       "estimate": false,
-      "verified": false
+      "verified": true
     }
   ],
   "competitors": [
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "11 Crucial Court Reporter Equipment, Tools, And Software",
+      "url": "https://rev.com/blog/court-reporter-equipment-tools-software",
+      "publisher": "rev.com",
+      "format": "Article or guide",
+      "updated_at": "2026-07-27",
+      "headings": [
+        "1. Stenography Machine",
+        "2. Computer",
+        "3. Quality Microphones",
+        "4. Court Reporting Software",
+        "5. Rev Transcription Services",
+        "6. Headphones",
+        "7. Backup Recorder",
+        "8. Multichannel Mixer",
+        "9. Digital Cameras",
+        "10. Internet Access",
+        "11. Powerstrips",
+        "What Should A Court Reporter Wear?"
+      ],
+      "coverage": [
+        "1. Stenography Machine",
+        "2. Computer",
+        "3. Quality Microphones",
+        "4. Court Reporting Software",
+        "5. Rev Transcription Services"
+      ],
+      "sources": [
+        "amazon.com",
+        "zoomcorp.com",
+        "aaert.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "15 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "3 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-07-27 in page metadata"
+      ],
+      "covered_well": "Sections on 1. Stenography Machine; 2. Computer; 3. Quality Microphones; 4. Court Reporting Software",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "7 best court reporting software for 2026",
+      "url": "https://www.guideflow.com/blog/court-reporting-software",
+      "publisher": "guideflow.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2026-07-23",
+      "headings": [
+        "What's inside",
+        "TL;DR",
+        "What is court reporting software?",
+        "When to use court reporting software",
+        "Run remote depositions without losing the record",
+        "Make testimony searchable after the fact",
+        "Centralize recording and storage across a team",
+        "Court reporting software comparison",
+        "Best court reporting software for 2026",
+        "1. SoniClear",
+        "2. Filevine",
+        "3. For The Record"
+      ],
+      "coverage": [
+        "What's inside",
+        "TL;DR",
+        "What is court reporting software?",
+        "When to use court reporting software",
+        "Run remote depositions without losing the record"
+      ],
+      "sources": [
+        "csrc.nist.gov"
+      ],
+      "data_assets": [
+        "1 tables",
+        "8 images",
+        "12 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "13 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-07-23 in page metadata",
+        "Links to primary or official sources: csrc.nist.gov"
+      ],
+      "covered_well": "Sections on What's inside; TL;DR; What is court reporting software?; When to use court reporting software",
+      "gaps": "Observed: no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "What is Court Reporting Software?",
+      "url": "https://www.easytechjunkie.com/what-is-court-reporting-software.htm",
+      "publisher": "easytechjunkie.com",
+      "format": "Article or guide",
+      "updated_at": "2009-07-04",
+      "headings": [
+        "No H2 or H3 headings in the main content"
+      ],
+      "coverage": [
+        "Single continuous overview without section headings"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2009-07-04 in page metadata"
+      ],
+      "covered_well": "Covers the topic in about 463 words of continuous text",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings; short treatment (about 463 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Leading Provider of Court Reporting Machines, Transcription Devices, Stenographer Equipment, and Professional Software Solutions",
+      "url": "https://www.stenograph.com",
+      "publisher": "stenograph.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "Not stated",
+      "headings": [
+        "Top-Quality Court Reporting and Stenographer Writers Designed for Accuracy and Reliability",
+        "New NexGen Stenographer Writer",
+        "Used Stenographer Writers",
+        "Student Writers",
+        "Why Choose Stenograph?",
+        "Trusted Legacy Since 1938",
+        "Innovation that Drives Accuracy and Efficiency",
+        "Unmatched U.S.-Based Support",
+        "Shaping the Future of Court Reporting",
+        "Technology, Innovation, Quality. At the Highest Level",
+        "Powerful Software Solutions for Transcription, Stenography, and Court Reporting",
+        "CATalyst Computer Aided Transcription (CAT) Software"
+      ],
+      "coverage": [
+        "Top-Quality Court Reporting and Stenographer Writers Designed for Accuracy and Reliability",
+        "New NexGen Stenographer Writer",
+        "Used Stenographer Writers",
+        "Student Writers",
+        "Why Choose Stenograph?"
+      ],
+      "sources": [
+        "cookiebot.com",
+        "business.safety.google",
+        "hotjar.com",
+        "legal.hubspot.com",
+        "store-1vhpbhycbu.mybigcommerce.com",
+        "careers.heicocompanies.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "28 images",
+        "34 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "14 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on Top-Quality Court Reporting and Stenographer Writers Designed for Accuracy and Reliability; New NexGen Stenographer Writer; Used Stenographer Writers; Student Writers",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Court Reporting Software",
+      "url": "https://filevine.com/features/depositions-by-filevine/",
+      "publisher": "filevine.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "Not stated",
+      "headings": [
+        "Designed for Litigation-Centric Workflows",
+        "Easy Scheduling for Remote Depositions",
+        "Live Testimony Monitoring While the Witness is Still Under Oath",
+        "Turn Testimony Into Action",
+        "Search Smarter, Analyze Faster",
+        "Import From Anywhere",
+        "Coming Soon: Sync with Your Full Filevine Ecosystem",
+        "Court Reporting Software That Fits the Way You Work",
+        "RELATED PRODUCTS",
+        "AI Deposition Software with Summaries & Video Transcripts",
+        "RELATED FEATURES",
+        "Court Reporting Software"
+      ],
+      "coverage": [
+        "Designed for Litigation-Centric Workflows",
+        "Easy Scheduling for Remote Depositions",
+        "Live Testimony Monitoring While the Witness is Still Under Oath",
+        "Turn Testimony Into Action",
+        "Search Smarter, Analyze Faster"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "4 images",
+        "6 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on Designed for Litigation-Centric Workflows; Easy Scheduling for Remote Depositions; Live Testimony Monitoring While the Witness is Still Under Oath; Turn Testimony Into Action",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings; commercial calls to action alongside the guidance; short treatment (about 808 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     }
   ],
-  "content_gaps": [],
-  "value_add": "",
+  "content_gaps": [
+    "2 of 5 audited pages link to no primary rule, statute or official data source.",
+    "5 of 5 audited pages show no worked example in their headings.",
+    "2 of 5 audited pages show no update date.",
+    "3 of 5 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Cornell Legal Information Institute: 28 U.S. Code 753 - Reporters; Cornell Legal Information Institute: Rule 30. Depositions by Oral Examination; Cornell Legal Information Institute: Rule 28. Persons Before Whom Depositions May Be Taken) and adds an owner-supplied original chart, a labeled hypothetical worked example, a checklist, comparison tables.",
   "plan": {
     "reader_title": "Court Reporting Software for 2027: CAT vs Digital Recording Workflows",
     "seo_title": "Court Reporting Software 2027: CAT vs Digital Recording",
     "meta_description": "Court reporting software compared: stenographic CAT vs digital recording, the federal rules on methods and certification, and a 9-step buyer checklist.",
     "slug": "/legal-tech/court-reporting-software/",
-    "search_intent": "Navigational",
+    "search_intent": "Commercial Investigation",
     "secondary_keywords": [
       "digital court reporting",
-      "cat software court reporting"
+      "cat software court reporting",
+      "digital court reporting software",
+      "digital court reporting vs stenography"
     ],
-    "outline": [],
-    "evidence_map": [],
-    "visuals": [],
+    "outline": [
+      "Key Takeaways",
+      "What Court Reporting Software Does",
+      "The Federal Rules That Shape the Choice",
+      "CAT vs Digital Recording: How They Compare",
+      "A Buyer's Checklist for Court Reporting Software",
+      "Worked Example: Matching Workflow to Proceeding",
+      "Where the Market Is Heading",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "U.S.C. § 753 governs reporters in the federal district courts. Section 753(b) says each session of the court and other designated proceeding -> https://www.law.cornell.edu/uscode/text/28/753",
+      "Depositions in federal civil cases follow the Federal Rules of Civil Procedure, Rule 30. Rule 30(b)(3)(A) says the party who notices the dep -> https://www.law.cornell.edu/rules/frcp/rule_30",
+      "Under Rule 28(a)(1), a deposition in the United States must be taken before an officer authorized to administer oaths by federal law or the  -> https://www.law.cornell.edu/rules/frcp/rule_28"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/court-reporting-software/featured-court-reporting-software-1600.jpg",
+      "Inline chart /assets/images/posts/court-reporting-software/cat-vs-digital-workflow-chart-1600.jpg (Table comparing stenographic CAT and digital recording workflows across capture,)"
+    ],
     "internal_links": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/best-legal-transcription-software/",
       "/legal-tech/trial-presentation-software/"
     ],
-    "external_link_opportunities": [],
-    "excluded_claims": [],
-    "drafting_cautions": []
+    "external_link_opportunities": [
+      "https://www.law.cornell.edu/uscode/text/28/753",
+      "https://www.law.cornell.edu/rules/frcp/rule_30",
+      "https://www.law.cornell.edu/rules/frcp/rule_28"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "U.S.C. § 753 governs reporters in the federal district courts. Section 753(b) says each session of the court and other designated proceedings \"shall be recorded verbatim by shorthand, mechanical means, electronic sound recording, or any other method, subject to regulations promulgated by the Judicial Conference and subject to the discretion and approval of the judge.\"",
+      "source_url": "https://www.law.cornell.edu/uscode/text/28/753",
+      "verified": true
+    },
+    {
+      "statement": "Depositions in federal civil cases follow the Federal Rules of Civil Procedure, Rule 30. Rule 30(b)(3)(A) says the party who notices the deposition must state the recording method. \"Unless the court orders otherwise, testimony may be recorded by audio, audiovisual, or stenographic means.\" The noticing party bears the recording costs, and any party may arrange to transcribe a deposition.",
+      "source_url": "https://www.law.cornell.edu/rules/frcp/rule_30",
+      "verified": true
+    },
+    {
+      "statement": "Under Rule 28(a)(1), a deposition in the United States must be taken before an officer authorized to administer oaths by federal law or the law of the place of examination, or a person the court appoints. Rule 28(c) says a deposition must not be taken before a person who is any party's relative, employee or attorney, who is related to or employed by any party's attorney, or who is financially...",
+      "source_url": "https://www.law.cornell.edu/rules/frcp/rule_28",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
   },
   "qa": {
     "completed": false,
     "reviewer": "",
     "reviewed_at": ""
-  }
+  },
+  "competitor_audit_note": "5 of 7 candidate pages loaded for live audit on 2026-12-30; 2 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
 }

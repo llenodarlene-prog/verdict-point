@@ -1,6 +1,6 @@
 {
   "tracker_id": "Blog:146",
-  "status": "scaffolded",
+  "status": "planned",
   "research_question": "Template draft (day 14) rewritten by Claude; Thomson Reuters Institute article of 2024-12-20, CLOC Core 12 and Washington RPC 1.5(b) checked live 2026-12-28.",
   "research_brief": {
     "purpose": "Give lawyers a practical legal project management method with a matter charter and change control.",
@@ -94,7 +94,8 @@
       "accessed_at": "2026-12-28",
       "scope": "2024 LPM survey: more than one-third bill for LPM time; nearly half client-facing; AFA support",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "Survey respondents or single framework only."
+      "limitations": "Survey respondents or single framework only.",
+      "verified": true
     },
     {
       "url": "https://cloc.org/cloc-core-12/",
@@ -106,7 +107,8 @@
       "accessed_at": "2026-12-28",
       "scope": "Project/Program Management is one of 12 functions",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "Survey respondents or single framework only."
+      "limitations": "Survey respondents or single framework only.",
+      "verified": true
     },
     {
       "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
@@ -118,141 +120,343 @@
       "accessed_at": "2026-12-28",
       "scope": "1.5(b) communicate scope and basis of fee",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "Survey respondents or single framework only."
+      "limitations": "Survey respondents or single framework only.",
+      "verified": true
     }
   ],
   "statistics": [
     {
-      "claim": "",
-      "source_url": "",
-      "data_year": "",
-      "geography": "",
-      "population": "",
-      "sample": "",
-      "denominator": "",
-      "unit": "",
-      "method": "",
-      "limitations": "",
+      "claim": "The Corporate Legal Operations Consortium lists Project/Program Management as one of the 12 functions in its Core 12 framework. In law firms, the same discipline is often handled by lawyers themselves, by practice support staff, or by dedicated legal project managers.",
+      "source_url": "https://cloc.org/cloc-core-12/",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Project/Program Management is one of 12 functions",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Survey respondents or single framework only.",
       "sponsored": false,
       "partial_year": false,
       "estimate": false,
-      "verified": false
+      "verified": true
     }
   ],
   "competitors": [
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "The strategic rise of legal project management: Shaping the future of law firm success",
+      "url": "https://www.thomsonreuters.com/en/institute/articles/legal-project-management-shaping-future-success",
+      "publisher": "thomsonreuters.com",
+      "format": "Article or guide",
+      "updated_at": "2024-12-20",
+      "headings": [
+        "The expanding influence of LPM professionals",
+        "Why LPM professionals are key players",
+        "The client perspective: The value of a strong LPM team",
+        "Trends shaping the future of legal project management",
+        "Conclusion",
+        "Connect with the Thomson Reuters Institute",
+        "Topics",
+        "Contributors",
+        "Related Insights",
+        "Interdependent by design: The AI conversation law firms and legal departments need to be having now",
+        "How one law firm is challenging a broken status quo around billing",
+        "Couples counseling at Legalweek 2026: Firms and clients confront the AI value divide"
+      ],
+      "coverage": [
+        "The expanding influence of LPM professionals",
+        "Why LPM professionals are key players",
+        "The client perspective: The value of a strong LPM team",
+        "Trends shaping the future of legal project management",
+        "Conclusion"
+      ],
+      "sources": [
+        "lawvisionprograms.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "6 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2024-12-20 in page metadata"
+      ],
+      "covered_well": "Sections on The expanding influence of LPM professionals; Why LPM professionals are key players; The client perspective: The value of a strong LPM team; Trends shaping the future of legal project management",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Legal Project Management: A Quick Guide with Free Templates",
+      "url": "https://www.projectmanager.com/blog/legal-project-management",
+      "publisher": "projectmanager.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2026-04-28",
+      "headings": [
+        "Table of Contents",
+        "What Is Legal Project Management?",
+        "The Legal Project Management Process",
+        "1. Define Project Objectives and Scope for the Legal Project",
+        "2. Project Planning",
+        "3. Execute the Plan",
+        "4. Monitoring and Measuring Progress",
+        "5. Post-Project Review",
+        "The Legal Project Manager",
+        "Legal Project Manager Skills",
+        "Legal Project Management Certification",
+        "Legal Project Manager Salary"
+      ],
+      "coverage": [
+        "Table of Contents",
+        "What Is Legal Project Management?",
+        "The Legal Project Management Process",
+        "1. Define Project Objectives and Scope for the Legal Project",
+        "2. Project Planning"
+      ],
+      "sources": [
+        "lpminstitute.net",
+        "glassdoor.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "6 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "2 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2026-04-28 in page metadata"
+      ],
+      "covered_well": "Sections on Table of Contents; What Is Legal Project Management?; The Legal Project Management Process; 1. Define Project Objectives and Scope for the Legal Project",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "What is legal project management? Tips and strategies for your firm",
+      "url": "https://www.onelegal.com/blog/legal-project-management-tips-strategies-for-your-firm/",
+      "publisher": "onelegal.com",
+      "format": "Article or guide",
+      "updated_at": "2024-06-10",
+      "headings": [
+        "LPM overview",
+        "Key principles of legal project management",
+        "Scope management",
+        "Time management",
+        "Cost management",
+        "Quality management",
+        "Risk management",
+        "Common challenges in implementing legal project management",
+        "Resistance to change",
+        "Balancing billable hours with project management tasks",
+        "Ensuring all team members are on the same page",
+        "Lack of proper tools and resources"
+      ],
+      "coverage": [
+        "LPM overview",
+        "Key principles of legal project management",
+        "Scope management",
+        "Time management",
+        "Cost management"
+      ],
+      "sources": [
+        "lpminstitute.net"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2024-06-10 in page metadata"
+      ],
+      "covered_well": "Sections on LPM overview; Key principles of legal project management; Scope management; Time management",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Everything You Need to Know About Legal Project Management",
+      "url": "https://www.usemotion.com/blog/legal-project-management",
+      "publisher": "usemotion.com",
+      "format": "Directory or comparison page",
+      "updated_at": "Not stated",
+      "headings": [
+        "What is legal project management?",
+        "Benefits of LPM",
+        "Improved customer satisfaction",
+        "Optimize time (and money)",
+        "Risk management",
+        "Applying project management fundamentals to the legal world",
+        "Project management techniques",
+        "Project management tools",
+        "Best practices to help with legal project management",
+        "Proactive communication",
+        "Risk mitigation",
+        "Centralize information and documentation"
+      ],
+      "coverage": [
+        "What is legal project management?",
+        "Benefits of LPM",
+        "Improved customer satisfaction",
+        "Optimize time (and money)",
+        "Risk management"
+      ],
+      "sources": [
+        "natlawreview.com",
+        "pmi.org",
+        "antonionietorodriguez.com"
+      ],
+      "data_assets": [
+        "6 tables",
+        "7 images",
+        "0 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "3 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on What is legal project management?; Benefits of LPM; Improved customer satisfaction; Optimize time (and money)",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Legal project management and governance",
+      "url": "https://www.vgso.vic.gov.au/legal-project-management-and-governance",
+      "publisher": "vgso.vic.gov.au",
+      "format": "Article or guide",
+      "updated_at": "2023-05-16",
+      "headings": [
+        "On this page",
+        "Project initiation and planning",
+        "Project execution, tracking and monitoring",
+        "Project conclusion"
+      ],
+      "coverage": [
+        "On this page",
+        "Project initiation and planning",
+        "Project execution, tracking and monitoring",
+        "Project conclusion"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "3 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2023-05-16 in page metadata"
+      ],
+      "covered_well": "Sections on On this page; Project initiation and planning; Project execution, tracking and monitoring; Project conclusion",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings; short treatment (about 449 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     }
   ],
-  "content_gaps": [],
-  "value_add": "",
+  "content_gaps": [
+    "4 of 5 audited pages link to no primary rule, statute or official data source.",
+    "5 of 5 audited pages show no worked example in their headings.",
+    "1 of 5 audited pages show no update date.",
+    "1 of 5 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (CLOC: CLOC Core 12; Thomson Reuters Institute: The strategic rise of legal project management) and adds an owner-supplied original chart, a labeled hypothetical worked example, comparison tables.",
   "plan": {
     "reader_title": "Legal Project Management: Matter Budgets, Roles and Milestones",
     "seo_title": "Legal Project Management: Matter Budgets, Roles, Milestones",
     "meta_description": "Legal project management for 2027: build a matter charter, set milestones and owners, budget by phase, control scope changes, and report against the plan.",
     "slug": "/law-firms/legal-project-management/",
     "search_intent": "Informational",
-    "secondary_keywords": [],
-    "outline": [],
-    "evidence_map": [],
-    "visuals": [],
+    "secondary_keywords": [
+      "what is legal project management",
+      "legal project management software",
+      "legal project manager",
+      "matter charter"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What Legal Project Management Covers",
+      "Build a Matter Charter",
+      "A Worked Example: Discovery Milestones",
+      "Estimate the Budget From Past Matters",
+      "Track Progress Against the Plan",
+      "Handle Scope Changes",
+      "Who Does Legal Project Management?",
+      "Measuring Whether It Works",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The Corporate Legal Operations Consortium lists Project/Program Management as one of the 12 functions in its Core 12 framework. In law firms -> https://cloc.org/cloc-core-12/",
+      "A Thomson Reuters Institute article from December 20, 2024 describes legal project management professionals moving from support roles that t -> https://www.thomsonreuters.com/en/institute/articles/legal-project-management-shaping-future-success"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/legal-project-management/featured-legal-project-management-1600.jpg",
+      "Inline chart /assets/images/posts/legal-project-management/discovery-milestones-chart-1600.jpg (Six discovery project milestones from preservation through collection, review, p)"
+    ],
     "internal_links": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-billing-statistics/",
       "/legal-tech/legal-practice-management-software/",
       "/law-firms/law-firm-management/"
     ],
-    "external_link_opportunities": [],
-    "excluded_claims": [],
-    "drafting_cautions": []
+    "external_link_opportunities": [
+      "https://cloc.org/cloc-core-12/",
+      "https://www.thomsonreuters.com/en/institute/articles/legal-project-management-shaping-future-success"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "The Corporate Legal Operations Consortium lists Project/Program Management as one of the 12 functions in its Core 12 framework. In law firms, the same discipline is often handled by lawyers themselves, by practice support staff, or by dedicated legal project managers.",
+      "source_url": "https://cloc.org/cloc-core-12/",
+      "verified": true
+    },
+    {
+      "statement": "A Thomson Reuters Institute article from December 20, 2024 describes legal project management professionals moving from support roles that tracked milestones toward strategic roles. It cites the 2024 Legal Project Management Compensation and Roles Survey by LawVision, True Value Partnering Institute and Savvy Surveys for Lawyers. Two figures from that article are useful:",
+      "source_url": "https://www.thomsonreuters.com/en/institute/articles/legal-project-management-shaping-future-success",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
   },
   "qa": {
     "completed": false,
     "reviewer": "",
     "reviewed_at": ""
-  }
+  },
+  "competitor_audit_note": "5 of 7 candidate pages loaded for live audit on 2026-12-30; 2 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
 }

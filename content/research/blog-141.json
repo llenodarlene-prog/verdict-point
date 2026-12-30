@@ -94,7 +94,8 @@
       "accessed_at": "2026-12-28",
       "scope": "Rule text and comments 1-4, retirement exception, Rule 1.17 sale exception",
       "method": "Opened and read the live text on 2026-12-28 (Claude fact-check).",
-      "limitations": "One state's rule text; other states vary."
+      "limitations": "One state's rule text; other states vary.",
+      "verified": true
     },
     {
       "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_01_00.pdf",
@@ -106,7 +107,8 @@
       "accessed_at": "2026-12-28",
       "scope": "5.1(a) and (c) text",
       "method": "Opened and read the live text on 2026-12-28 (Claude fact-check).",
-      "limitations": "One state's rule text; other states vary."
+      "limitations": "One state's rule text; other states vary.",
+      "verified": true
     },
     {
       "url": "https://www.irs.gov/publications/p541",
@@ -118,140 +120,282 @@
       "accessed_at": "2026-12-28",
       "scope": "Agreement includes modifications; oral or written; local law fills gaps; guaranteed payments",
       "method": "Opened and read the live text on 2026-12-28 (Claude fact-check).",
-      "limitations": "One state's rule text; other states vary."
+      "limitations": "One state's rule text; other states vary.",
+      "verified": true
     }
   ],
   "statistics": [
     {
-      "claim": "",
-      "source_url": "",
-      "data_year": "",
-      "geography": "",
-      "population": "",
-      "sample": "",
-      "denominator": "",
-      "unit": "",
-      "method": "",
-      "limitations": "",
+      "claim": "The agreement is the firm's constitution. It answers questions that otherwise fall to default state partnership law, which may not fit a law practice. IRS Publication 541 makes the same point for tax purposes: if the partnership agreement is silent on a matter, the provisions of local law are treated as part of the agreement.",
+      "source_url": "https://www.irs.gov/publications/p541",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Agreement includes modifications; oral or written; local law fills gaps; guaranteed payments",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "One state's rule text; other states vary.",
       "sponsored": false,
       "partial_year": false,
       "estimate": false,
-      "verified": false
+      "verified": true
     }
   ],
   "competitors": [
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "What to Look For In a Partnership Agreement",
+      "url": "https://cba.org/resources/cba-practicelink/what-to-look-for-in-a-partnership-agreement",
+      "publisher": "cba.org",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "No H2 or H3 headings in the main content"
+      ],
+      "coverage": [
+        "Single continuous overview without section headings"
+      ],
+      "sources": [
+        "lawsociety.bc.ca"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "3 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Covers the topic in about 3338 words of continuous text",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Law Firm Partnership Agreement Essentials and Structure",
+      "url": "https://www.upcounsel.com/law-firm-partnership-agreement",
+      "publisher": "upcounsel.com",
+      "format": "Article or guide",
+      "updated_at": "2018-10-07",
+      "headings": [
+        "Key Takeaways",
+        "Partnership Agreements",
+        "Types of Law Firm Partnership Structures",
+        "Ten Key Components in a Partnership Agreement",
+        "Dispute Resolution and Conflict Management",
+        "Adding and Transitioning Partners",
+        "Succession Planning and Retirement Strategy",
+        "Branding, Ethics, and Reputation Protection",
+        "Frequently Asked Questions"
+      ],
+      "coverage": [
+        "Key Takeaways",
+        "Partnership Agreements",
+        "Types of Law Firm Partnership Structures",
+        "Ten Key Components in a Partnership Agreement",
+        "Dispute Resolution and Conflict Management"
+      ],
+      "sources": [
+        "investopedia.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "3 images",
+        "36 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2018-10-07 in page metadata"
+      ],
+      "covered_well": "Sections on Key Takeaways; Partnership Agreements; Types of Law Firm Partnership Structures; Ten Key Components in a Partnership Agreement",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Law firm partnership agreement: What they look like and how to form them",
+      "url": "https://www.onelegal.com/blog/law-firm-partnership-agreement-what-they-look-like-and-how-to-form-them/",
+      "publisher": "onelegal.com",
+      "format": "Article or guide",
+      "updated_at": "2024-07-31",
+      "headings": [
+        "Formation and governance",
+        "Benefits and risks of partnerships",
+        "Comparison with other business agreements",
+        "Similarities",
+        "Unique aspects of law firm partnerships",
+        "Key components of partnership agreements",
+        "Ownership structure",
+        "Capital contributions",
+        "Profit-sharing arrangements",
+        "Decision-making processes",
+        "Roles and responsibilities",
+        "Admission and withdrawal of partners"
+      ],
+      "coverage": [
+        "Formation and governance",
+        "Benefits and risks of partnerships",
+        "Comparison with other business agreements",
+        "Similarities",
+        "Unique aspects of law firm partnerships"
+      ],
+      "sources": [
+        "calbar.ca.gov"
+      ],
+      "data_assets": [
+        "0 tables",
+        "1 images",
+        "1 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "1 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2024-07-31 in page metadata",
+        "Links to primary or official sources: calbar.ca.gov"
+      ],
+      "covered_well": "Sections on Formation and governance; Benefits and risks of partnerships; Comparison with other business agreements; Similarities",
+      "gaps": "Observed: no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
-    },
-    {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Practice What You Preach",
+      "url": "https://www.abajournal.com/magazine/article/practice_what_you_preach",
+      "publisher": "abajournal.com",
+      "format": "Article or guide",
+      "updated_at": "2004-06-01",
+      "headings": [
+        "Practice What You Preach",
+        "MOST READ",
+        "TOPICS: CAREER & PRACTICE",
+        "Law school accreditation reform should retain national system's benefits, new AALS study finds",
+        "YOUR VOICE",
+        "The importance of personal connection in personal injury cases",
+        "PODCASTS",
+        "The Year That Was in Legal Tech: AI, money and more AI"
+      ],
+      "coverage": [
+        "Practice What You Preach",
+        "MOST READ",
+        "TOPICS: CAREER & PRACTICE",
+        "Law school accreditation reform should retain national system's benefits, new AALS study finds",
+        "YOUR VOICE"
+      ],
+      "sources": [
+        "americanbar.org",
+        "learningcenter.americanbar.org"
+      ],
+      "data_assets": [
+        "0 tables",
+        "19 images",
+        "14 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "6 external domains linked from the main content",
+        "2 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2004-06-01 in page metadata",
+        "Links to primary or official sources: americanbar.org, learningcenter.americanbar.org"
+      ],
+      "covered_well": "Sections on Practice What You Preach; MOST READ; TOPICS: CAREER & PRACTICE; Law school accreditation reform should retain national system's benefits, new AALS study finds",
+      "gaps": "Observed: no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     }
   ],
-  "content_gaps": [],
-  "value_add": "",
+  "content_gaps": [
+    "1 of 4 audited pages link to no primary rule, statute or official data source.",
+    "4 of 4 audited pages show no worked example in their headings.",
+    "1 of 4 audited pages show no update date.",
+    "0 of 4 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Internal Revenue Service: Publication 541, Partnerships; Washington Courts: RPC 5.6 Restrictions on Right to Practice) and adds comparison tables.",
   "plan": {
     "reader_title": "Law Firm Partnership Agreement: Clauses to Review in 2027",
     "seo_title": "Law Firm Partnership Agreement: Clauses to Review in 2027",
     "meta_description": "Law firm partnership agreement guide for 2027: governance, capital, pay, withdrawal and retirement clauses, plus how Rules 5.6 and 5.1 shape them.",
     "slug": "/law-firms/law-firm-partnership-agreement/",
-    "search_intent": "Informational",
-    "secondary_keywords": [],
-    "outline": [],
-    "evidence_map": [],
-    "visuals": [],
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "sample law firm partnership agreement",
+      "law firm partnership agreement pdf",
+      "lawyer non-compete Rule 5.6",
+      "partner withdrawal clause"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "What a Law Firm Partnership Agreement Does",
+      "The Core Clauses to Review",
+      "Governance and Voting",
+      "Capital, Compensation and Draws",
+      "Withdrawal and the Rule Against Restricting Practice",
+      "Retirement, Disability and Death",
+      "Expulsion and Dissolution",
+      "Dispute Resolution",
+      "When to Review a Law Firm Partnership Agreement",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "The agreement is the firm's constitution. It answers questions that otherwise fall to default state partnership law, which may not fit a law -> https://www.irs.gov/publications/p541",
+      "Washington's Rule 5.6, based on the ABA Model Rule, says a lawyer shall not participate in offering or making \"a partnership, shareholders,  -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_06_00.pdf"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/law-firm-partnership-agreement/featured-law-firm-partnership-agreement-1600.jpg"
+    ],
     "internal_links": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-compensation-models/",
       "/law-firms/law-firm-succession-planning/"
     ],
-    "external_link_opportunities": [],
-    "excluded_claims": [],
-    "drafting_cautions": []
+    "external_link_opportunities": [
+      "https://www.irs.gov/publications/p541",
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_06_00.pdf"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "The agreement is the firm's constitution. It answers questions that otherwise fall to default state partnership law, which may not fit a law practice. IRS Publication 541 makes the same point for tax purposes: if the partnership agreement is silent on a matter, the provisions of local law are treated as part of the agreement.",
+      "source_url": "https://www.irs.gov/publications/p541",
+      "verified": true
+    },
+    {
+      "statement": "Washington's Rule 5.6, based on the ABA Model Rule, says a lawyer shall not participate in offering or making \"a partnership, shareholders, operating, employment, or other similar type of agreement that restricts the rights of a lawyer... to practice after termination of the relationship, except an agreement concerning benefits upon retirement.\" The comment explains why: such agreements limit...",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_05_06_00.pdf",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
   },
   "qa": {
     "completed": false,
     "reviewer": "",
     "reviewed_at": ""
-  }
+  },
+  "competitor_audit_note": "4 of 6 candidate pages loaded for live audit on 2026-12-30; 2 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
 }

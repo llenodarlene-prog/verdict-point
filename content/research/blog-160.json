@@ -94,7 +94,8 @@
       "accessed_at": "2026-12-30",
       "scope": "1.5(a) factors, (b) scope and rate, (c) contingent, (d) prohibited, (e) division, (f) retainers and flat fees",
       "method": "Opened and read the live text (Claude fact-check).",
-      "limitations": "One state's rule; accessed date used as published_at"
+      "limitations": "One state's rule; accessed date used as published_at",
+      "verified": true
     },
     {
       "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_02_00.pdf",
@@ -106,7 +107,8 @@
       "accessed_at": "2026-12-30",
       "scope": "1.2(c) limited scope with informed consent",
       "method": "Opened and read the live text (Claude fact-check).",
-      "limitations": "One state's rule; accessed date used"
+      "limitations": "One state's rule; accessed date used",
+      "verified": true
     },
     {
       "url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_16_00.pdf",
@@ -118,143 +120,247 @@
       "accessed_at": "2026-12-30",
       "scope": "1.16(d) duties on termination, refund of unearned advances",
       "method": "Opened and read the live text (Claude fact-check).",
-      "limitations": "One state's rule; accessed date used"
+      "limitations": "One state's rule; accessed date used",
+      "verified": true
     }
   ],
   "statistics": [
     {
-      "claim": "",
-      "source_url": "",
-      "data_year": "",
-      "geography": "",
-      "population": "",
-      "sample": "",
-      "denominator": "",
-      "unit": "",
-      "method": "",
-      "limitations": "",
+      "claim": "A written agreement does not stop every dispute. But it gives both sides the same reference point. Washington's RPC 1.5(a)(9) even lists the agreement as a factor in judging whether a fee is reasonable: \"the terms of the fee agreement between the lawyer and the client, including whether the fee agreement or confirming writing demonstrates that the client had received a reasonable and fair...",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "data_year": "2026",
+      "geography": "Washington State, United States",
+      "population": "1.5(a) factors, (b) scope and rate, (c) contingent, (d) prohibited, (e) division, (f) retainers and flat fees",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "One state's rule; accessed date used as published_at",
       "sponsored": false,
       "partial_year": false,
       "estimate": false,
-      "verified": false
+      "verified": true
     }
   ],
   "competitors": [
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "What to Expect Regarding Fees and Billing",
+      "url": "https://www.calbar.ca.gov/public/legal-resources/working-attorney/what-expect-regarding-fees-and-billing",
+      "publisher": "calbar.ca.gov",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "Breadcrumb",
+        "How a lawyer decides what amount to charge",
+        "How often your attorney will bill you for services",
+        "Types of fee arrangements",
+        "What you should know about a fee agreement",
+        "About fee agreements",
+        "Additional costs you may have to pay",
+        "Additional costs you may have to pay",
+        "What to do if you can’t pay"
+      ],
+      "coverage": [
+        "Breadcrumb",
+        "How a lawyer decides what amount to charge",
+        "How often your attorney will bill you for services",
+        "Types of fee arrangements",
+        "What you should know about a fee agreement"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "7 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on Breadcrumb; How a lawyer decides what amount to charge; How often your attorney will bill you for services; Types of fee arrangements",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "What Should Your Engagement Agreement Include?",
+      "url": "https://nysba.org/what-should-your-engagement-agreement-include/",
+      "publisher": "nysba.org",
+      "format": "Article or guide",
+      "updated_at": "2020-02-12",
+      "headings": [
+        "What Should Your Engagement Agreement Include?",
+        "WHAT TO INCLUDE IN YOUR ENGAGEMENT LETTER",
+        "Who is the client?",
+        "Scope of work and exclusions",
+        "Fees and costs",
+        "The duties and responsibilities of the parties",
+        "Arbitration and mediation",
+        "Grounds for withdrawal or other consequences for breach of the agreement",
+        "A time limitation/when the agreement takes effect",
+        "No guarantees"
+      ],
+      "coverage": [
+        "What Should Your Engagement Agreement Include?",
+        "WHAT TO INCLUDE IN YOUR ENGAGEMENT LETTER",
+        "Who is the client?",
+        "Scope of work and exclusions",
+        "Fees and costs"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Named author or byline shown",
+        "Dated 2020-02-12 in page metadata"
+      ],
+      "covered_well": "Sections on What Should Your Engagement Agreement Include?; WHAT TO INCLUDE IN YOUR ENGAGEMENT LETTER; Who is the client?; Scope of work and exclusions",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
-    },
-    {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
-    },
-    {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Creating a Fee Agreement With Your Lawyer - Home Depot EAP | Carelon",
+      "url": "https://www.anthemeap.com/hd/find-legal-support/resources/meeting-with-a-lawyer/legal-assist/creating-a-fee-agreement-with-your-lawyer",
+      "publisher": "anthemeap.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "Not stated",
+      "headings": [
+        "Creating a Fee Agreement With Your Lawyer",
+        "Why You Need a Written Agreement",
+        "What Your Agreement Should Include",
+        "To Learn More",
+        "More about this Topics",
+        "Other Topics"
+      ],
+      "coverage": [
+        "Creating a Fee Agreement With Your Lawyer",
+        "Why You Need a Written Agreement",
+        "What Your Agreement Should Include",
+        "To Learn More",
+        "More about this Topics"
+      ],
+      "sources": [
+        "sydneyhealth.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "33 images",
+        "30 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "1 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on Creating a Fee Agreement With Your Lawyer; Why You Need a Written Agreement; What Your Agreement Should Include; To Learn More",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     }
   ],
-  "content_gaps": [],
-  "value_add": "",
+  "content_gaps": [
+    "1 of 3 audited pages link to no primary rule, statute or official data source.",
+    "3 of 3 audited pages show no worked example in their headings.",
+    "2 of 3 audited pages show no update date.",
+    "1 of 3 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Washington Courts: RPC 1.5 Fees; Washington Courts: RPC 1.2 Scope of Representation; Washington Courts: RPC 1.16 Declining or Terminating Representation) and adds an owner-supplied original chart, a labeled hypothetical worked example, a checklist, comparison tables.",
   "plan": {
     "reader_title": "Legal Fee Agreements for 2027: Scope, Consent and Common Disputes",
     "seo_title": "Legal Fee Agreement 2027: Required Terms and Dispute Clauses",
     "meta_description": "Legal fee agreement guide: scope and rate rules, signed-writing requirements for contingent, flat and retainer fees, dispute clauses and a checklist.",
     "slug": "/law-firms/legal-fee-agreement/",
-    "search_intent": "Informational",
+    "search_intent": "Commercial Investigation",
     "secondary_keywords": [
       "attorney fee agreement",
-      "contingent attorney fee agreement"
+      "contingent attorney fee agreement",
+      "legal fee agreement template"
     ],
-    "outline": [],
-    "evidence_map": [],
-    "visuals": [],
+    "outline": [
+      "Key Takeaways",
+      "Why the Agreement Matters",
+      "What the Rules Require",
+      "Requirements by Fee Type",
+      "The Clauses That Cause the Most Disputes",
+      "A Pre-Signing Checklist",
+      "Worked Example: A Flat Fee Agreement Review",
+      "Common Mistakes",
+      "The Bottom Line",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "A written agreement does not stop every dispute. But it gives both sides the same reference point. Washington's RPC 1.5(a)(9) even lists the -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "Washington's RPC 1.2(c) says \"a lawyer may limit the scope of the representation if the limitation is reasonable under the circumstances and -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_02_00.pdf",
+      "Explain how either side can end the relationship. Washington's RPC 1.16(d) says that on termination, a lawyer must take reasonably practicab -> https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_16_00.pdf"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/legal-fee-agreement/featured-legal-fee-agreement-1600.jpg",
+      "Inline chart /assets/images/posts/legal-fee-agreement/fee-agreement-scope-chart-1600.jpg (Table of fee agreement clause elements: included work, expenses, later phases an)"
+    ],
     "internal_links": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/retainer-fee/",
       "/law-firms/alternative-fee-arrangements/"
     ],
-    "external_link_opportunities": [],
-    "excluded_claims": [],
-    "drafting_cautions": []
+    "external_link_opportunities": [
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_02_00.pdf",
+      "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_16_00.pdf"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "A written agreement does not stop every dispute. But it gives both sides the same reference point. Washington's RPC 1.5(a)(9) even lists the agreement as a factor in judging whether a fee is reasonable: \"the terms of the fee agreement between the lawyer and the client, including whether the fee agreement or confirming writing demonstrates that the client had received a reasonable and fair...",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_05_00.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Washington's RPC 1.2(c) says \"a lawyer may limit the scope of the representation if the limitation is reasonable under the circumstances and the client gives informed consent.\" If the agreement covers only one phase, such as drafting a document or handling one hearing, it should say so plainly, along with what is not included.",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_02_00.pdf",
+      "verified": true
+    },
+    {
+      "statement": "Explain how either side can end the relationship. Washington's RPC 1.16(d) says that on termination, a lawyer must take reasonably practicable steps to protect the client's interests, \"such as giving reasonable notice to the client, allowing time for employment of another legal practitioner, surrendering papers and property to which the client is entitled and refunding any advance payment of...",
+      "source_url": "https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_16_00.pdf",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
   },
   "qa": {
     "completed": false,
     "reviewer": "",
     "reviewed_at": ""
-  }
+  },
+  "competitor_audit_note": "3 of 7 candidate pages loaded for live audit on 2026-12-30; 4 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
 }

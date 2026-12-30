@@ -94,7 +94,8 @@
       "accessed_at": "2026-12-28",
       "scope": "Plan components: executive summary, market analysis, finance, marketing strategy; update regularly",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "Guidance or publisher dataset only."
+      "limitations": "Guidance or publisher dataset only.",
+      "verified": true
     },
     {
       "url": "https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026",
@@ -106,139 +107,287 @@
       "accessed_at": "2026-12-28",
       "scope": "Record 2025 demand; intense expense growth from technology and talent",
       "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
-      "limitations": "Guidance or publisher dataset only."
+      "limitations": "Guidance or publisher dataset only.",
+      "verified": true
     }
   ],
   "statistics": [
     {
-      "claim": "",
-      "source_url": "",
-      "data_year": "",
-      "geography": "",
-      "population": "",
-      "sample": "",
-      "denominator": "",
-      "unit": "",
-      "method": "",
-      "limitations": "",
+      "claim": "For 2027, the useful starting point is the firm's 2026 record of signed matters, work completed, invoices issued, collections and delivery costs. Industry research can inform assumptions, but it should not replace the firm's own data. The 2026 U.S. legal market report from Thomson Reuters describes record 2025 demand alongside intense expense growth from technology and talent. That is useful...",
+      "source_url": "https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026",
+      "data_year": "2026",
+      "geography": "United States",
+      "population": "Record 2025 demand; intense expense growth from technology and talent",
+      "sample": "Not applicable",
+      "denominator": "Not applicable",
+      "unit": "As stated in the source",
+      "method": "Read from the live primary source and matched to the post text",
+      "limitations": "Guidance or publisher dataset only.",
       "sponsored": false,
       "partial_year": false,
       "estimate": false,
-      "verified": false
+      "verified": true
     }
   ],
   "competitors": [
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Writing a Business Plan for Law Firm – Law Firm Business Plan Sample",
+      "url": "https://www.nycbar.org/member-committee-career-services/small-law-firm-center-overview/small-firm-resources/writing-a-business-plan-for-law-firm-law-firm-business-plan-sample/",
+      "publisher": "nycbar.org",
+      "format": "Article or guide",
+      "updated_at": "2023-07-05",
+      "headings": [
+        "Business Plans for Lawyers"
+      ],
+      "coverage": [
+        "Business Plans for Lawyers"
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "0 images",
+        "101 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2023-07-05 in page metadata"
+      ],
+      "covered_well": "Sections on Business Plans for Lawyers",
+      "gaps": "Observed: no links to primary rules, statutes or official data; no worked example in its headings",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "Know your numbers are right.",
+      "url": "https://bplans.com/business-planning/industries/law-firm",
+      "publisher": "liveplan.com",
+      "format": "Article or guide",
+      "updated_at": "Not stated",
+      "headings": [
+        "From first idea to running your business — and beyond.",
+        "Find out how much money you'll need.",
+        "Know what's safe to spend.",
+        "Know it stands up to scrutiny.",
+        "Build the plan based on a bank-ready forecast.",
+        "Know you’re on track.",
+        "Whether you're opening the doors or growing your business.",
+        "For Startups",
+        "For Existing Businesses",
+        "You're not doing this alone.",
+        "A real person to help you start.",
+        "Help when you're stuck."
+      ],
+      "coverage": [
+        "From first idea to running your business — and beyond.",
+        "Find out how much money you'll need.",
+        "Know what's safe to spend.",
+        "Know it stands up to scrutiny.",
+        "Build the plan based on a bank-ready forecast."
+      ],
+      "sources": [
+        "No external sources linked in the main content"
+      ],
+      "data_assets": [
+        "0 tables",
+        "26 images",
+        "2 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "0 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "No byline, date or primary-source link found in page text or metadata"
+      ],
+      "covered_well": "Sections on From first idea to running your business — and beyond.; Find out how much money you'll need.; Know what's safe to spend.; Know it stands up to scrutiny.",
+      "gaps": "Observed: no visible update date; no links to primary rules, statutes or official data; no worked example in its headings; short treatment (about 731 words)",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "How to create a law firm business plan that drives growth",
+      "url": "https://www.mycase.com/blog/legal-business-management/law-firm-business-plan/",
+      "publisher": "mycase.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2025-12-04",
+      "headings": [
+        "Why every law firm needs a business plan",
+        "Overview of the core business plan components",
+        "Steps for writing a law firm business plan",
+        "Step 1: Define your firm’s mission, vision, and goals",
+        "Step 2: Identify your ideal clients and market opportunities",
+        "Step 3: Outline your legal services and pricing model",
+        "Step 4: Define your organizational hierarchy",
+        "Step 5: Create a marketing and business development strategy",
+        "Step 6: Build your operations and technology plan",
+        "Step 7: Develop a realistic financial and growth plan",
+        "Step 8: Create a business continuity process",
+        "Step 9: Track, evaluate, and update your plan"
+      ],
+      "coverage": [
+        "Why every law firm needs a business plan",
+        "Overview of the core business plan components",
+        "Steps for writing a law firm business plan",
+        "Step 1: Define your firm’s mission, vision, and goals",
+        "Step 2: Identify your ideal clients and market opportunities"
+      ],
+      "sources": [
+        "lawpay.com",
+        "8am.com",
+        "rankings.io",
+        "osbplf.org",
+        "nycbar.org",
+        "onelegal.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "2 images",
+        "12 lists",
+        "FAQ section present"
+      ],
+      "link_patterns": [
+        "6 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2025-12-04 in page metadata"
+      ],
+      "covered_well": "Sections on Why every law firm needs a business plan; Overview of the core business plan components; Steps for writing a law firm business plan; Step 1: Define your firm’s mission, vision, and goals",
+      "gaps": "Observed: no links to primary rules, statutes or official data; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     },
     {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
-    },
-    {
-      "title": "",
-      "url": "",
-      "publisher": "",
-      "format": "",
-      "updated_at": "",
-      "headings": [],
-      "coverage": [],
-      "sources": [],
-      "data_assets": [],
-      "link_patterns": [],
-      "trust_signals": [],
-      "covered_well": "",
-      "gaps": ""
+      "title": "BUSINESS PLAN FOR LAW FIRMS",
+      "url": "https://hennessey.com/law-firm-marketing/business-plan-for-law-firms/",
+      "publisher": "hennessey.com",
+      "format": "Vendor or service page with sales prompts",
+      "updated_at": "2026-08-11",
+      "headings": [
+        "Keep Up With Us!",
+        "Why Create a Business Plan for Your Law Firm?",
+        "Foundations of Your Law Firm Business Plan",
+        "Executive Summary",
+        "Market Research & Analysis",
+        "Positioning & Mission Statement",
+        "Legal Services Offered",
+        "Client Acquisition Strategy",
+        "Organizational Structure",
+        "Operations & Processes",
+        "Financial Plan",
+        "Growth Strategy"
+      ],
+      "coverage": [
+        "Keep Up With Us!",
+        "Why Create a Business Plan for Your Law Firm?",
+        "Foundations of Your Law Firm Business Plan",
+        "Executive Summary",
+        "Market Research & Analysis"
+      ],
+      "sources": [
+        "word.cloud.microsoft",
+        "prometai.app",
+        "canva.com"
+      ],
+      "data_assets": [
+        "0 tables",
+        "6 images",
+        "14 lists",
+        "No FAQ section"
+      ],
+      "link_patterns": [
+        "3 external domains linked from the main content",
+        "0 primary or official domains"
+      ],
+      "trust_signals": [
+        "Dated 2026-08-11 in page metadata"
+      ],
+      "covered_well": "Sections on Keep Up With Us!; Why Create a Business Plan for Your Law Firm?; Foundations of Your Law Firm Business Plan; Executive Summary",
+      "gaps": "Observed: no links to primary rules, statutes or official data; commercial calls to action alongside the guidance",
+      "method": "Opened live on 2026-12-30 with a headless browser; headings, dates, links and assets extracted from the page."
     }
   ],
-  "content_gaps": [],
-  "value_add": "",
+  "content_gaps": [
+    "3 of 4 audited pages link to no primary rule, statute or official data source.",
+    "2 of 4 audited pages show no worked example in their headings.",
+    "1 of 4 audited pages show no update date.",
+    "2 of 4 audited pages carry commercial calls to action."
+  ],
+  "value_add": "Cites primary sources in the body text (Thomson Reuters Institute: 2026 Report on the State of the US Legal Market; New York City Bar Association: Writing a Business Plan for Law Firm) and adds a labeled hypothetical worked example, comparison tables.",
   "plan": {
     "reader_title": "Law Firm Business Plan: A 2027 Template With Budget, Staffing and Cash Scenarios",
     "seo_title": "Law Firm Business Plan: 2027 Template, Budget and Scenarios",
     "meta_description": "Law firm business plan for 2027: a template that separates billing from cash, sizes staff to real capacity, and tests three worked budget scenarios.",
     "slug": "/law-firms/law-firm-business-plan/",
-    "search_intent": "Informational",
-    "secondary_keywords": [],
-    "outline": [],
-    "evidence_map": [],
-    "visuals": [],
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "law firm business plan template",
+      "law firm business plan example",
+      "small law firm business plan",
+      "law firm cash flow forecast"
+    ],
+    "outline": [
+      "Key Takeaways",
+      "First, Separate Revenue, Billing, Collections, and Profit",
+      "Build the Client and Practice-Area Plan",
+      "A Worked 2027 Business Plan With Three Scenarios",
+      "Staff for Deliverable Work, Not Aspirational Billable Hours",
+      "Set a Technology Budget That Includes Review Time",
+      "Decide How the Firm Will Win Work",
+      "The Monthly Operating Review",
+      "Frequently Asked Questions"
+    ],
+    "evidence_map": [
+      "For 2027, the useful starting point is the firm's 2026 record of signed matters, work completed, invoices issued, collections and delivery c -> https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026",
+      "The New York City Bar's business plan guide for lawyers lists the general components of a complete plan: an executive summary, an analysis o -> https://www.nycbar.org/member-committee-career-services/small-law-firm-center-overview/small-firm-resources/writing-a-business-plan-for-law-firm-law-firm-business-plan-sample/"
+    ],
+    "visuals": [
+      "Featured image /assets/images/posts/law-firm-business-plan/featured-law-firm-business-plan-1600.jpg"
+    ],
     "internal_links": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-compensation-models/"
     ],
-    "external_link_opportunities": [],
-    "excluded_claims": [],
-    "drafting_cautions": []
+    "external_link_opportunities": [
+      "https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026",
+      "https://www.nycbar.org/member-committee-career-services/small-law-firm-center-overview/small-firm-resources/writing-a-business-plan-for-law-firm-law-firm-business-plan-sample/"
+    ],
+    "excluded_claims": [
+      "Statements that could not be matched to a live primary source were cut or softened during drafting.",
+      "No market-size, adoption or outcome figures from vendor summaries or search snippets."
+    ],
+    "drafting_cautions": [
+      "General information, not legal, financial or medical advice.",
+      "Label every invented example and calculation.",
+      "Rules vary by jurisdiction; Washington used as an example where cited.",
+      "No em dashes; Grade 8-9 prose."
+    ]
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "For 2027, the useful starting point is the firm's 2026 record of signed matters, work completed, invoices issued, collections and delivery costs. Industry research can inform assumptions, but it should not replace the firm's own data. The 2026 U.S. legal market report from Thomson Reuters describes record 2025 demand alongside intense expense growth from technology and talent. That is useful...",
+      "source_url": "https://www.thomsonreuters.com/en/institute/reports/state-of-the-us-legal-market-2026",
+      "verified": true
+    },
+    {
+      "statement": "The New York City Bar's business plan guide for lawyers lists the general components of a complete plan: an executive summary, an analysis of your market, finance and a marketing strategy. It also warns that a plan put away in a drawer does you no good, and recommends updating it on a regular cycle. This law firm business plan template follows that structure and adds the cash and staffing math...",
+      "source_url": "https://www.nycbar.org/member-committee-career-services/small-law-firm-center-overview/small-firm-resources/writing-a-business-plan-for-law-firm-law-firm-business-plan-sample/",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2026-12-30"
   },
   "qa": {
     "completed": false,
     "reviewer": "",
     "reviewed_at": ""
-  }
+  },
+  "competitor_audit_note": "4 of 8 candidate pages loaded for live audit on 2026-12-30; 4 refused automated access (403, 404, 429 or bot check) and were not retried or bypassed."
 }
