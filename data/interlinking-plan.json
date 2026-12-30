@@ -3546,7 +3546,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-seo-companies/",
       "/legal-marketing/law-firm-website-statistics/",
-      "/law-firms/law-firm-intake-process/"
+      "/law-firms/law-firm-intake-process/",
+      "/legal-marketing/law-firm-business-development/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3564,6 +3565,10 @@
       {
         "target": "/law-firms/law-firm-intake-process/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-business-development/",
+        "concept": "law firm business development"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4351,7 +4356,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-ppc/",
       "/law-firms/law-firm-intake-process/",
-      "/legal-marketing/law-firm-newsletter/"
+      "/legal-marketing/law-firm-newsletter/",
+      "/legal-marketing/law-firm-business-development/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4369,6 +4375,10 @@
       {
         "target": "/legal-marketing/law-firm-newsletter/",
         "concept": "law firm newsletter"
+      },
+      {
+        "target": "/legal-marketing/law-firm-business-development/",
+        "concept": "law firm business development"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -5248,5 +5258,43 @@
     "placement_guidance": "Owner-approved statistics batch (2026-11-10): links as placed in the edited draft.",
     "qa_status": "Added by owner approval 2026-11-10",
     "content_number": "150"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Business Development: Client Plans Beyond PPC and SEO",
+    "url_slug": "/legal-marketing/law-firm-business-development/",
+    "cluster": "Legal Marketing",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 50,
+    "primary_silo_hub": "/legal-marketing/law-firm-marketing-statistics/",
+    "approved_outbound_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-marketing-attribution/",
+      "/law-firms/law-firm-profitability-statistics/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-marketing/law-firm-marketing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-marketing-attribution/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-marketing/law-firm-marketing-attribution/",
+      "/legal-marketing/law-firm-marketing-companies/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "151"
   }
 ]

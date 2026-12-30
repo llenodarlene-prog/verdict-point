@@ -6420,7 +6420,7 @@
     "intent_rationale": "Ubersuggest marks law firm marketing companies as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-20.",
     "url_slug": "/legal-marketing/law-firm-marketing-companies/",
-    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-seo-companies/; /legal-marketing/law-firm-website-statistics/; /law-firms/law-firm-intake-process/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-seo-companies/; /legal-marketing/law-firm-website-statistics/; /law-firms/law-firm-intake-process/; /legal-marketing/law-firm-business-development/",
     "seo_title": "10 Best Law Firm Marketing Companies by Service Model",
     "meta_description": "Compare ten law firm marketing companies by service model, from full-service agencies to directories and DIY sites, with prices checked November 2026.",
     "launch_silo": "Legal Marketing Measurement",
@@ -6432,7 +6432,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-seo-companies/",
       "/legal-marketing/law-firm-website-statistics/",
-      "/law-firms/law-firm-intake-process/"
+      "/law-firms/law-firm-intake-process/",
+      "/legal-marketing/law-firm-business-development/"
     ]
   },
   {
@@ -7281,7 +7282,7 @@
     "intent_rationale": "Ubersuggest marks law firm marketing attribution as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/legal-marketing/law-firm-marketing-attribution/",
-    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /law-firms/law-firm-intake-process/; /legal-marketing/law-firm-newsletter/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /law-firms/law-firm-intake-process/; /legal-marketing/law-firm-newsletter/; /legal-marketing/law-firm-business-development/",
     "seo_title": "\"Law Firm Marketing Attribution: Leads to Signed Clients\"",
     "meta_description": "Set up law firm marketing attribution that ties ads, calls, and referrals to signed clients, using Google Ads and Analytics rules and a worked example.",
     "launch_silo": "Legal Marketing Measurement",
@@ -7293,7 +7294,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-ppc/",
       "/law-firms/law-firm-intake-process/",
-      "/legal-marketing/law-firm-newsletter/"
+      "/legal-marketing/law-firm-newsletter/",
+      "/legal-marketing/law-firm-business-development/"
     ]
   },
   {
@@ -8261,6 +8263,48 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/law-school-acceptance-rates/",
       "/legal/how-many-lawyers-in-the-us/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Law Firm Business Development: Client Plans Beyond PPC and SEO",
+    "primary_keyword": "law firm business development",
+    "secondary_keywords": "law firm business development plan; law firm business development strategy; lawyer referral rules; account planning for law firms",
+    "cluster": "Legal Marketing",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 21 (rewritten 2026-12-29). Ubersuggest 2026-12-29: law firm business development 140 U.S. monthly volume, SD 19.",
+    "data_source_plan": "Template draft rewritten by Claude; Washington RPC 7.3, 7.1 and 1.5(e) PDFs (checked live 2026-12-28) used for referral, solicitation and fee-split rules. Owner chart counts hypothetical.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Lawyers want a practical business development system and the rules on referrals.",
+    "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
+    "url_slug": "/legal-marketing/law-firm-business-development/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-marketing-attribution/; /law-firms/law-firm-profitability-statistics/",
+    "seo_title": "Law Firm Business Development: Client Plans Beyond PPC",
+    "meta_description": "Law firm business development for 2027: define target matters, build account plans, manage referrals within ethics rules, and measure signed work.",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "151",
+    "internal_link_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-marketing-attribution/",
+      "/law-firms/law-firm-profitability-statistics/"
     ]
   }
 ]
