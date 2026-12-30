@@ -5148,7 +5148,8 @@
     "approved_outbound_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-billing-statistics/",
-      "/legal-tech/legal-practice-management-software/"
+      "/legal-tech/legal-practice-management-software/",
+      "/law-firms/law-firm-management/"
     ],
     "natural_anchor_concepts": [
       {
@@ -5161,6 +5162,10 @@
       },
       {
         "target": "/legal-tech/legal-practice-management-software/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-management/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -5533,7 +5538,8 @@
     "approved_outbound_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-billing-statistics/",
-      "/law-firms/law-firm-business-plan/"
+      "/law-firms/law-firm-business-plan/",
+      "/law-firms/law-firm-management/"
     ],
     "natural_anchor_concepts": [
       {
@@ -5546,6 +5552,10 @@
       },
       {
         "target": "/law-firms/law-firm-business-plan/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-management/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -5632,5 +5642,43 @@
     "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
     "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
     "content_number": "158"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Management for 2027: A Weekly Scorecard and Meeting Rhythm",
+    "url_slug": "/law-firms/law-firm-management/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-financial-management/",
+      "/law-firms/legal-project-management/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-financial-management/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/legal-project-management/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-financial-management/",
+      "/law-firms/legal-project-management/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "159"
   }
 ]

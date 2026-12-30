@@ -11,7 +11,7 @@ primary_keyword: legal project management
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /legal-tech/legal-practice-management-software/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /legal-tech/legal-practice-management-software/; /law-firms/law-firm-management/
 research_record: content/research/blog-146.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -117,7 +117,7 @@ All figures here are illustrative. The method matters more than the numbers: rea
 
 ## Track Progress Against the Plan
 
-Status reports should compare actual progress with the plan, not just list time entries. A useful weekly or biweekly status report covers:
+Status reports should compare actual progress with the plan, not just list time entries. Matter reports can feed a firm-wide [law firm management scorecard](/law-firms/law-firm-management/). A useful weekly or biweekly status report covers:
 
 - **Milestones** completed, due and at risk.
 - **Budget** spent to date against budget for completed phases.

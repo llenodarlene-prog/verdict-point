@@ -5436,7 +5436,7 @@
     "intent_rationale": "Lawyers and firm managers want a practical method for planning and budgeting matters.",
     "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
     "url_slug": "/law-firms/legal-project-management/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /legal-tech/legal-practice-management-software/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /legal-tech/legal-practice-management-software/; /law-firms/law-firm-management/",
     "seo_title": "Legal Project Management: Matter Budgets, Roles, Milestones",
     "meta_description": "Legal project management for 2027: build a matter charter, set milestones and owners, budget by phase, control scope changes, and report against the plan.",
     "launch_silo": "Law Firm Economics",
@@ -5447,7 +5447,8 @@
     "internal_link_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-billing-statistics/",
-      "/legal-tech/legal-practice-management-software/"
+      "/legal-tech/legal-practice-management-software/",
+      "/law-firms/law-firm-management/"
     ]
   },
   {
@@ -5857,7 +5858,7 @@
     "intent_rationale": "Firm owners want to manage cash, collections and trust funds and forecast shortfalls.",
     "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
     "url_slug": "/law-firms/law-firm-financial-management/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /law-firms/law-firm-business-plan/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /law-firms/law-firm-business-plan/; /law-firms/law-firm-management/",
     "seo_title": "Law Firm Financial Management 2027: Cash, Trust, Forecasts",
     "meta_description": "Law firm financial management for 2027: billed vs collected cash, trust account rules, cash vs accrual views, and a 13-week forecast with a worked example.",
     "launch_silo": "Law Firm Economics",
@@ -5868,7 +5869,8 @@
     "internal_link_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-billing-statistics/",
-      "/law-firms/law-firm-business-plan/"
+      "/law-firms/law-firm-business-plan/",
+      "/law-firms/law-firm-management/"
     ]
   },
   {
@@ -5953,6 +5955,48 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/types-of-lawyers/",
       "/legal/lawyer-job-outlook/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Law Firm Management for 2027: A Weekly Scorecard and Meeting Rhythm",
+    "primary_keyword": "law firm management",
+    "secondary_keywords": "law firm kpis; small law firm management; law firm management structure",
+    "cluster": "Law Firms",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 30 (rewritten 2026-12-30). Ubersuggest 2026-12-30: law firm management 210 U.S. monthly volume, SD 17; law firm kpis 90. Overlap checked: blog-156 covers the cash dashboard; this page is the cross-functional weekly management cadence and links to it.",
+    "data_source_plan": "Template draft rewritten by Claude; Washington RPC 5.1 and 1.3 PDFs, Thomson Reuters LFFI Q3 2026 analysis and NC State Bar well-being summary checked live 2026-12-30; owner original scorecard chart with invented values.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Firm leaders want a practical weekly scorecard and meeting rhythm.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/law-firms/law-firm-management/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-financial-management/; /law-firms/legal-project-management/",
+    "seo_title": "Law Firm Management 2027: Weekly Scorecard and Meeting Plan",
+    "meta_description": "Law firm management made weekly: a 10-line scorecard across intake, delivery, cash, people and risk, with owners, triggers and a 30-minute meeting agenda.",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "159",
+    "internal_link_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-financial-management/",
+      "/law-firms/legal-project-management/"
     ]
   }
 ]
