@@ -4018,7 +4018,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks lawyer vs attorney as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-20.",
     "url_slug": "/legal/lawyer-vs-attorney/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/what-does-a-paralegal-do/; /legal/corporate-lawyer-salary/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/what-does-a-paralegal-do/; /legal/corporate-lawyer-salary/; /legal/nextgen-bar-exam/",
     "seo_title": "Lawyer vs Attorney: Is There a Difference in the U.S.?",
     "meta_description": "Lawyer vs attorney in the U.S.: what each title means, why licensing and court admission matter more than the label, and how to check a legal professional.",
     "launch_silo": "Legal Careers & Compensation",
@@ -4029,7 +4029,8 @@
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/what-does-a-paralegal-do/",
-      "/legal/corporate-lawyer-salary/"
+      "/legal/corporate-lawyer-salary/",
+      "/legal/nextgen-bar-exam/"
     ]
   },
   {
@@ -5670,7 +5671,7 @@
     "intent_rationale": "Statistics query; readers want sourced figures for law school acceptance rates.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-10.",
     "url_slug": "/legal/law-school-acceptance-rates/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/patent-litigation-statistics/; /legal/us-divorce-statistics/; /legal/types-of-lawyers/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/patent-litigation-statistics/; /legal/us-divorce-statistics/; /legal/types-of-lawyers/; /legal/nextgen-bar-exam/",
     "seo_title": "Law School Acceptance Rates: 2025 and 2026 Data",
     "meta_description": "Law school acceptance rates fell to a 65% national admission rate in 2025. See applicant and application counts, 2026 cycle data, and how to compare schools.",
     "launch_silo": "Legal Industry & Economics",
@@ -5682,7 +5683,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/patent-litigation-statistics/",
       "/legal/us-divorce-statistics/",
-      "/legal/types-of-lawyers/"
+      "/legal/types-of-lawyers/",
+      "/legal/nextgen-bar-exam/"
     ]
   },
   {
@@ -7554,6 +7556,48 @@
     "internal_link_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-compensation-models/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "NextGen Bar Exam: 2027 Dates, State Rollout, Scores and Applicant Checklist",
+    "primary_keyword": "nextgen bar exam",
+    "secondary_keywords": "nextgen bar exam states; what is the nextgen bar exam; nextgen bar exam format; nextgen bar exam vs ube",
+    "cluster": "Legal Business",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 3 (checked 2026-12-28). Ubersuggest 2026-12-28: nextgen bar exam 2,400 U.S. monthly volume, SD 32.",
+    "data_source_plan": "Owner-supplied draft revised by Claude; NCBE NextGen pages, adoption table (updated December 7, 2026), preparing page and minimum passing scores checked live 2026-12-28.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Law students and applicants want dates, which states use NextGen, and how scoring works.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/legal/nextgen-bar-exam/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/lawyer-vs-attorney/",
+    "seo_title": "NextGen Bar Exam: 2027 Dates, States, Scores and Format",
+    "meta_description": "NextGen bar exam guide for 2027: official February and July dates, which states start in July 2027, the 500 to 750 score scale, format and laptop rules.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "135",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/law-school-acceptance-rates/",
+      "/legal/lawyer-vs-attorney/"
     ]
   }
 ]
