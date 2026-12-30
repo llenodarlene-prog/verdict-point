@@ -1946,7 +1946,8 @@
       "/legal-business/general-counsel/",
       "/legal-business/legal-process-outsourcing/",
       "/legal-business/compliance-obligations-register/",
-      "/legal-business/legal-risk-management/"
+      "/legal-business/legal-risk-management/",
+      "/legal-business/legal-operations/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1972,6 +1973,10 @@
       {
         "target": "/legal-business/legal-risk-management/",
         "concept": "legal risk management"
+      },
+      {
+        "target": "/legal-business/legal-operations/",
+        "concept": "legal operations"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4070,7 +4075,8 @@
     "approved_outbound_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/legal-tech/legal-ebilling-software/",
-      "/legal-business/general-counsel/"
+      "/legal-business/general-counsel/",
+      "/legal-business/legal-operations/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4084,6 +4090,10 @@
       {
         "target": "/legal-business/general-counsel/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-business/legal-operations/",
+        "concept": "legal operations"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4657,5 +4667,48 @@
     "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
     "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
     "content_number": "138"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Operations: How to Build an Operating Model for an In-House Legal Team",
+    "url_slug": "/legal-business/legal-operations/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 331,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/",
+      "/legal-tech/legal-ebilling-software/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/in-house-counsel/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/outside-counsel-guidelines/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/legal-ebilling-software/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "139"
   }
 ]
