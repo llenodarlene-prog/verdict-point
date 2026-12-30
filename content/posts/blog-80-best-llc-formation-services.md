@@ -11,7 +11,7 @@ primary_keyword: llc formation services
 cluster: Legal Business
 launch_silo: Business Formation & Compliance
 silo_role: Hub
-approved_internal_links: /legal-business/best-registered-agent-services/; /legal-business/florida-llc-formation-services/; /legal-business/wyoming-llc-formation-services/; /legal-business/texas-llc-formation-services/; /legal-business/wyoming-registered-agent-services/; /legal-business/zenbusiness-vs-legalzoom/; /legal-business/trust-and-will-vs-legalzoom/; /legal-business/legalzoom-review/; /legal-business/zenbusiness-review/; /legal-business/legalzoom-alternatives/; /legal-business/legalzoom-vs-rocket-lawyer/
+approved_internal_links: /legal-business/best-registered-agent-services/; /legal-business/florida-llc-formation-services/; /legal-business/wyoming-llc-formation-services/; /legal-business/texas-llc-formation-services/; /legal-business/wyoming-registered-agent-services/; /legal-business/zenbusiness-vs-legalzoom/; /legal-business/trust-and-will-vs-legalzoom/; /legal-business/legalzoom-review/; /legal-business/zenbusiness-review/; /legal-business/legalzoom-alternatives/; /legal-business/legalzoom-vs-rocket-lawyer/; /legal-business/llc-vs-s-corp/
 research_record: content/research/blog-80.json
 image: /assets/images/posts/best-llc-formation-services/featured-provider-folders-1600.jpg
 image_alt: Seven labeled folders lined up on a desk below a laptop showing a seven-column comparison with one option highlighted
@@ -207,7 +207,7 @@ Some owners forming a business are also planning their estate. Our [Trust & Will
 
 A formation service may be unnecessary for a simple, single-owner company. State websites provide forms and instructions.
 
-Direct filing can work when you understand the entity choice, have a qualifying registered agent, can follow state instructions, and can get an EIN yourself. Ownership agreements, tax elections, regulated work, and investors add complexity that may call for a lawyer or tax professional.
+Direct filing can work when you understand the entity choice, have a qualifying registered agent, can follow state instructions, and can get an EIN yourself. Ownership agreements, tax elections, regulated work, and investors add complexity that may call for a lawyer or tax professional. If you are weighing a tax election, compare [LLC vs S corp](/legal-business/llc-vs-s-corp/) treatment before you file.
 
 ## Frequently Asked Questions
 
