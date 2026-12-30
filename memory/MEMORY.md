@@ -23,6 +23,9 @@ Hot cache for Claude sessions. Read this before starting work. Full detail is in
 | Legal AI blog (Blog 21) | Parked on `feature/blog-21-legal-ai` |
 | Rechecks | 7-day check 2027-01-02; monthly citation review due 2027-01-08 |
 
+## Content planning method
+- Any new topic, cluster or refresh plan follows the owner's 2027 content mapping method in `.claude/skills/content-mapping/SKILL.md`: inventory and overlap check, keyword and intent research, five competitor reviews, information gaps, original assets, scoring /100, full research brief, owner review before drafting.
+
 ## Preferences
 - Work continues in this session; finish open tasks before new blogs.
 - Concise status reports with what is live, what is on staging, and what is blocked.
