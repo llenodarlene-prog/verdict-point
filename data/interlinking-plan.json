@@ -1636,7 +1636,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/corporate-lawyer-salary/",
       "/legal-business/contract-lifecycle-management/",
-      "/legal-business/compliance-obligations-register/"
+      "/legal-business/compliance-obligations-register/",
+      "/legal-business/legal-risk-management/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1654,6 +1655,10 @@
       {
         "target": "/legal-business/compliance-obligations-register/",
         "concept": "compliance obligations register"
+      },
+      {
+        "target": "/legal-business/legal-risk-management/",
+        "concept": "legal risk management"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1905,7 +1910,8 @@
       "/legal/corporate-lawyer-salary/",
       "/legal-business/general-counsel/",
       "/legal-business/legal-process-outsourcing/",
-      "/legal-business/compliance-obligations-register/"
+      "/legal-business/compliance-obligations-register/",
+      "/legal-business/legal-risk-management/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1927,6 +1933,10 @@
       {
         "target": "/legal-business/compliance-obligations-register/",
         "concept": "compliance obligations register"
+      },
+      {
+        "target": "/legal-business/legal-risk-management/",
+        "concept": "legal risk management"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4326,5 +4336,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "131"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Risk Management: A 2027 Risk Register Method for Legal Teams",
+    "url_slug": "/legal-business/legal-risk-management/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 333,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/in-house-counsel/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/outside-counsel-guidelines/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-business/in-house-counsel/",
+      "/legal-business/general-counsel/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "132"
   }
 ]

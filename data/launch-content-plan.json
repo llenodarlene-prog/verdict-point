@@ -1648,7 +1648,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks general counsel as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-20.",
     "url_slug": "/legal-business/general-counsel/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/contract-lifecycle-management/; /legal-business/compliance-obligations-register/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/contract-lifecycle-management/; /legal-business/compliance-obligations-register/; /legal-business/legal-risk-management/",
     "seo_title": "General Counsel: Role, Reporting Lines, and First 90 Days",
     "meta_description": "What a general counsel does: the organization as client, scope beyond legal advice, how the role compares with chief legal officer, and a first-90-day plan.",
     "launch_silo": "Legal Careers & Compensation",
@@ -1660,7 +1660,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/corporate-lawyer-salary/",
       "/legal-business/contract-lifecycle-management/",
-      "/legal-business/compliance-obligations-register/"
+      "/legal-business/compliance-obligations-register/",
+      "/legal-business/legal-risk-management/"
     ]
   },
   {
@@ -1948,7 +1949,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks in house counsel as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal-business/in-house-counsel/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/general-counsel/; /legal-business/legal-process-outsourcing/; /legal-business/compliance-obligations-register/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/corporate-lawyer-salary/; /legal-business/general-counsel/; /legal-business/legal-process-outsourcing/; /legal-business/compliance-obligations-register/; /legal-business/legal-risk-management/",
     "seo_title": "In House Counsel: Role, Client, and Outside-Counsel Work",
     "meta_description": "What in house counsel do: who the client is, common titles, contracts and compliance work, outside counsel management, reporting lines, and pay data.",
     "launch_silo": "Legal Careers & Compensation",
@@ -1961,7 +1962,8 @@
       "/legal/corporate-lawyer-salary/",
       "/legal-business/general-counsel/",
       "/legal-business/legal-process-outsourcing/",
-      "/legal-business/compliance-obligations-register/"
+      "/legal-business/compliance-obligations-register/",
+      "/legal-business/legal-risk-management/"
     ]
   },
   {
@@ -4763,6 +4765,48 @@
       "/law-firms/law-firm-profitability-statistics/",
       "/legal-tech/best-ediscovery-software/",
       "/legal-tech/legal-docketing-software/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Legal Risk Management: A 2027 Risk Register Method for Legal Teams",
+    "primary_keyword": "legal risk management",
+    "secondary_keywords": "legal risk register; legal risk management plan; legal risk management example; inherent vs residual risk",
+    "cluster": "Legal Business",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 25 (retargeted, checked 2026-12-28). Ubersuggest 2026-12-28: legal risk management 90 U.S. monthly volume, SD 35, CPC 16.53; legal risk register 10, SD 19.",
+    "data_source_plan": "Owner-supplied draft revised by Claude; NIST CSRC glossary entries, DOJ JM 9-28.800 and CLOC Core 12 checked live 2026-12-28.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "In-house teams want a practical method to rank and respond to legal exposures.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/legal-business/legal-risk-management/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal-business/in-house-counsel/; /legal-business/outside-counsel-guidelines/",
+    "seo_title": "Legal Risk Management: 2027 Risk Register and Scoring Guide",
+    "meta_description": "Legal risk management for 2027: build a risk register, score likelihood and impact, test controls before cutting ratings, and set escalation rules.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "132",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal-business/in-house-counsel/",
+      "/legal-business/outside-counsel-guidelines/"
     ]
   }
 ]

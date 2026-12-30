@@ -16,3 +16,10 @@ Tracker records (content-plan, launch, interlinking) · 2 inbound links + pillar
 24 law clerk salary vs /legal/what-is-a-law-clerk/ · 31 legal fee agreements vs /law-firms/retainer-fee/ · 26 social media marketing vs /legal-marketing/law-firm-social-media-statistics/ · 06 website design vs /legal-marketing/law-firm-website-statistics/ · 08 lawyer job outlook vs /legal/how-many-lawyers-in-the-us/ · 20 bar exam pass rates vs /tools/ube-score-calculator/
 
 Featured images: all 31 owner images (AI-generated illustrations, 1600x900) saved in `sources/jan-2027-featured-images/` with the owner manifest. Install each as `assets/images/posts/<slug>/featured-*-1600.jpg` plus 800 px, with an asset record and descriptive alt text. Never describe them as screenshots or real data.
+
+## Progress log (2026-12-28)
+- Day 18 → blog 130 /legal-business/compliance-obligations-register/ (PR #236, draft)
+- Day 19 → blog 131 /law-firms/finding-an-expert-witness/ (PR #237, draft, stacked on #236)
+- Day 25 → blog 132 /legal-business/legal-risk-management/ (PR #238, draft, stacked on #237)
+- Visual evidence pack: original Verdict Point charts + manifest in sources/jan-2027-visual-evidence/. Third-party screenshots kept out of Git (rights unverified per owner's manifest); Cornell LII captures not used.
+- All three still need competitor audits + claims/fact_check/qa before draft:false.
