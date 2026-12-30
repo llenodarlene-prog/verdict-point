@@ -195,6 +195,10 @@ We did not estimate a 2026 national admission rate, because LSAC's cycle summary
 
 ## Frequently Asked Questions
 
+### Which Law Schools Have the Highest Acceptance Rates?
+
+This guide does not rank individual schools. Each school's own admissions disclosure reports completed applications and offers for an entering class, so you can calculate and compare rates yourself. Use the same entering year for every school, and read the rate beside class size and the entering profile.
+
 ### What Is the Average Law School Acceptance Rate?
 
 The national law school admission rate was 65% in the 2025 cycle, according to AccessLex. Individual schools can be far above or below that figure.
