@@ -3292,17 +3292,21 @@
    "blocks": [
     [
      "p",
-     "Yes, in practice. Federal Rule of Civil Procedure 11(b) does not mention AI, but anyone who signs or files a paper certifies that, after an inquiry reasonable under the circumstances, its legal contentions are warranted by existing law or a nonfrivolous argument."
+     "In federal civil cases, Federal Rule of Civil Procedure 11(b) applies, and it does not mention AI. By presenting a filing, an attorney or unrepresented party certifies that, to the best of their knowledge, information, and belief formed after an inquiry reasonable under the circumstances, its claims, defenses, and other legal contentions are warranted by existing law or by a nonfrivolous argument for extending, modifying, or reversing existing law or for establishing new law."
     ],
     [
      "p",
-     "A citation nobody opened cannot meet that standard, whoever or whatever drafted it. Read every cited case in a trusted source before filing. State courts and bars add their own rules, so check yours. Compare tools with citation checks in [AI tools for lawyers](/legal-tech/ai-tools-for-lawyers/)."
+     "The rule does not set a citation-checking method. What counts as reasonable depends on the circumstances. As a practical step, not a rule requirement, read each cited authority in a trusted source before filing. Also check any local rule, standing order, or state rule on AI use. This is general information, not legal advice."
+    ],
+    [
+     "p",
+     "Compare tools with citation features in [AI tools for lawyers](/legal-tech/ai-tools-for-lawyers/)."
     ]
    ],
    "sources": [
     {
-     "label": "Federal Rules of Civil Procedure: Rule 11 (Cornell LII)",
-     "url": "https://www.law.cornell.edu/rules/frcp/rule_11"
+     "label": "U.S. Courts: Federal Rules of Civil Procedure, Rule 11 (PDF)",
+     "url": "https://www.uscourts.gov/sites/default/files/document/federal-rules-of-civil-procedure.pdf#page=37"
     }
    ]
   },
