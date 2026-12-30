@@ -409,7 +409,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Law Firm Billing Statistics and Uncollected Work\". Reader needs a defined dataset or measurement method. Intent is inferred from the query; no positive volume estimate is available.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/law-firms/law-firm-billing-statistics/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/legal-podcasts/; /law-firms/litigation-funding/; /law-firms/alternative-fee-arrangements/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/legal-podcasts/; /law-firms/litigation-funding/; /law-firms/alternative-fee-arrangements/; /law-firms/law-firm-financial-management/",
     "seo_title": null,
     "meta_description": null,
     "launch_silo": "Law Firm Economics",
@@ -424,7 +424,8 @@
       "/legal-tech/lawpay-legal-payments-fees/",
       "/law-firms/legal-podcasts/",
       "/law-firms/litigation-funding/",
-      "/law-firms/alternative-fee-arrangements/"
+      "/law-firms/alternative-fee-arrangements/",
+      "/law-firms/law-firm-financial-management/"
     ]
   },
   {
@@ -8217,7 +8218,7 @@
     "intent_rationale": "Owners, buyers and partners want valuation methods and the sale rules.",
     "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
     "url_slug": "/law-firms/law-firm-valuation/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-compensation-models/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/law-firm-compensation-models/; /law-firms/law-firm-financial-management/",
     "seo_title": "Law Firm Valuation: 2027 Methods, Ethics and Due Diligence",
     "meta_description": "Law firm valuation for 2027: normalize earnings, test multiples, follow sale-of-practice rules on client notice and fees, and allocate goodwill for tax.",
     "launch_silo": "Law Firm Economics",
@@ -8228,7 +8229,8 @@
     "internal_link_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-succession-planning/",
-      "/law-firms/law-firm-compensation-models/"
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-financial-management/"
     ]
   },
   {
@@ -8481,6 +8483,48 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-social-media-statistics/",
       "/legal-marketing/attorney-advertising-rules/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Law Firm Financial Management for 2027: Cash, Collections and Trust Funds",
+    "primary_keyword": "law firm financial management",
+    "secondary_keywords": "law firm accounting; law firm cash flow; law firm accounting and financial management",
+    "cluster": "Law Firms",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 27 (rewritten 2026-12-29). Ubersuggest 2026-12-29: law firm financial management 30 U.S. monthly volume, SD 19. Overlap checked: article-9 covers billing statistics and article-10 profitability; this page is the cash, trust and forecast workflow and links to both.",
+    "data_source_plan": "Template draft rewritten by Claude; Thomson Reuters Institute LFFI Q3 2026 analysis (December 7, 2026), Washington RPC 1.15A PDF and IRS Publication 538 checked live 2026-12-29; owner original chart (hypothetical figures).",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Firm owners want to manage cash, collections and trust funds and forecast shortfalls.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/law-firms/law-firm-financial-management/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-billing-statistics/; /law-firms/law-firm-business-plan/",
+    "seo_title": "Law Firm Financial Management 2027: Cash, Trust, Forecasts",
+    "meta_description": "Law firm financial management for 2027: billed vs collected cash, trust account rules, cash vs accrual views, and a 13-week forecast with a worked example.",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "156",
+    "internal_link_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/law-firm-business-plan/"
     ]
   }
 ]

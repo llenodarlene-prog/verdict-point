@@ -471,7 +471,8 @@
       "/legal-tech/lawpay-legal-payments-fees/",
       "/law-firms/legal-podcasts/",
       "/law-firms/litigation-funding/",
-      "/law-firms/alternative-fee-arrangements/"
+      "/law-firms/alternative-fee-arrangements/",
+      "/law-firms/law-firm-financial-management/"
     ],
     "natural_anchor_concepts": [
       {
@@ -497,6 +498,10 @@
       {
         "target": "/law-firms/alternative-fee-arrangements/",
         "concept": "alternative fee arrangements"
+      },
+      {
+        "target": "/law-firms/law-firm-financial-management/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [
@@ -5237,7 +5242,8 @@
     "approved_outbound_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-succession-planning/",
-      "/law-firms/law-firm-compensation-models/"
+      "/law-firms/law-firm-compensation-models/",
+      "/law-firms/law-firm-financial-management/"
     ],
     "natural_anchor_concepts": [
       {
@@ -5250,6 +5256,10 @@
       },
       {
         "target": "/law-firms/law-firm-compensation-models/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-financial-management/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -5488,5 +5498,43 @@
     "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
     "qa_status": "Added by owner approval 2026-10-16",
     "content_number": "155"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Law Firm Financial Management for 2027: Cash, Collections and Trust Funds",
+    "url_slug": "/law-firms/law-firm-financial-management/",
+    "cluster": "Law Firms",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 332,
+    "primary_silo_hub": "/law-firms/law-firm-profitability-statistics/",
+    "approved_outbound_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/law-firm-business-plan/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/law-firms/law-firm-profitability-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-billing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/law-firms/law-firm-business-plan/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/law-firms/law-firm-billing-statistics/",
+      "/law-firms/law-firm-valuation/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "156"
   }
 ]

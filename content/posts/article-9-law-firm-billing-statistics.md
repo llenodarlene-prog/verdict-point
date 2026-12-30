@@ -11,7 +11,7 @@ primary_keyword: law firm billing statistics
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/legal-podcasts/; /law-firms/litigation-funding/; /law-firms/alternative-fee-arrangements/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /legal-tech/clio-legal-software-total-cost/; /legal-tech/smokeball-legal-software-time-capture/; /legal-tech/lawpay-legal-payments-fees/; /law-firms/legal-podcasts/; /law-firms/litigation-funding/; /law-firms/alternative-fee-arrangements/; /law-firms/law-firm-financial-management/
 research_record: content/research/article-9.json
 image: /assets/images/posts/law-firm-billing-statistics/featured-billing-report-timer-1600.jpg
 image_alt: A lawyer studying a printed billing report while a laptop shows a timer, an invoice icon, and charts
@@ -39,7 +39,7 @@ The latest public benchmarks help firms locate those delays. Clio's 2026 KPIs pr
 
 ## How Work Moves Through the Billing Funnel
 
-Billing performance is a sequence, not one percentage. Time must be recorded, approved, invoiced, paid, and deposited. A delay at any stage reduces the cash available for payroll and other costs.
+Billing performance is a sequence, not one percentage. Time must be recorded, approved, invoiced, paid, and deposited. A delay at any stage reduces the cash available for payroll and other costs. A [13-week cash forecast for law firms](/law-firms/law-firm-financial-management/) shows how those delays affect the weeks ahead.
 
 Clio's [2026 billing KPIs](https://www.clio.com/resources/legal-trends/benchmarks/) provide three operating rates. Utilization compares billable work with the working day. Realization compares the invoiced value with recorded billable value. Collection compares collected value with invoiced value.
 

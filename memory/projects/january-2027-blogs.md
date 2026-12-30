@@ -45,4 +45,5 @@ Featured images: all 31 owner images (AI-generated illustrations, 1600x900) save
 - Day 23 → blog 153 /legal-tech/attorney-client-privilege-ai/ (PR #259, draft, stacked). CA 2026 AI guidance, WA RPC 1.1/1.6/5.3, FRE 502.
 - Day 24 → blog 154 /legal/law-clerk-salary/ (PR #260, draft, stacked). OSCAR, JSP 2026 tables (RUS, NY, DC), O*NET 23-1012. Overlap with blog-61 checked: salary intent distinct.
 - Day 26 → blog 155 /legal-marketing/law-firm-social-media-marketing/ (PR #261, draft, stacked). WA RPC 7.1/7.3/1.6, 16 CFR 255. Overlap with article-7 and blog-143 checked: workflow intent distinct.
-- All twenty-six still need competitor audits + claims/fact_check/qa before draft:false.
+- Day 27 → blog 156 /law-firms/law-firm-financial-management/ (PR #262, draft, stacked). TR LFFI Q3 2026, WA RPC 1.15A, IRS Pub 538; owner chart. Overlap with article-9/10 checked.
+- All twenty-seven still need competitor audits + claims/fact_check/qa before draft:false.
