@@ -11,7 +11,7 @@ primary_keyword: lawyer job outlook
 cluster: Legal Business
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/what-is-a-law-clerk/; /legal/corporate-lawyer-salary/; /legal/law-clerk-salary/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/what-is-a-law-clerk/; /legal/corporate-lawyer-salary/; /legal/law-clerk-salary/; /legal/lawyer-burnout/
 research_record: content/research/blog-140.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -31,7 +31,7 @@ This guide explains what those numbers mean for someone entering or moving withi
 ## Key Takeaways
 
 - **Lawyer jobs are projected to grow 4.7%.** BLS projects 863,700 jobs in 2025 and 904,300 in 2035.
-- **About 28,700 openings a year.** Openings include replacement needs, so they far exceed net new jobs.
+- **About 28,700 openings a year.** Openings include replacement needs, so they far exceed net new jobs. Workload also shapes careers, as the 2026 study on [lawyer burnout](/legal/lawyer-burnout/) shows.
 - **The median wage was $159,670 in 2025.** That is the BLS median annual wage for lawyers.
 - **Paralegal jobs are projected to stay flat.** BLS projects a 0.3% decline, but about 40,800 openings a year.
 - **Judges and judicial law clerks grow more slowly.** Both are projected to grow 2.8%.

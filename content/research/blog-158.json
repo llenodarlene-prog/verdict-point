@@ -1,0 +1,284 @@
+{
+  "tracker_id": "Blog:158",
+  "status": "scaffolded",
+  "research_question": "How common is lawyer burnout, where is the risk highest, and what can firms change?",
+  "research_brief": {
+    "purpose": "Define burnout, report the 2026 lawyer well-being study accurately, and give firms a workload review.",
+    "audience": "US lawyers and law firm leaders",
+    "publication_year": "2027",
+    "data_period": "Survey fielded summer 2025; published September 2026",
+    "scope_limitations": "Self-reported screening measures, not diagnoses; subgroup figures from NC State Bar summary; full text blocked; worked example invented; not medical advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "lawyer burnout",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "lawyer mental health",
+        "type": "short-tail",
+        "volume": 1900,
+        "difficulty": 18,
+        "cpc": 44.87,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbar.gov/publications-resources/pathways-to-wellbeing/ten-years-later-what-the-largest-ever-lawyer-survey-says-about-our-well-being/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "lawyer burnout",
+        "type": "long-tail",
+        "volume": 210,
+        "difficulty": 32,
+        "cpc": 3.96,
+        "intent": "Informational",
+        "ranking_url": "https://pubmed.ncbi.nlm.nih.gov/42702271/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "lawyer burnout coach",
+        "type": "commercial",
+        "volume": 0,
+        "difficulty": 12,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbar.gov/publications-resources/pathways-to-wellbeing/ten-years-later-what-the-largest-ever-lawyer-survey-says-about-our-well-being/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "lawyer burnout rate",
+        "type": "problem",
+        "volume": 20,
+        "difficulty": 14,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://pubmed.ncbi.nlm.nih.gov/42702271/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is lawyer burnout",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "lawyer burnout statistics",
+        "type": "long-tail",
+        "volume": 20,
+        "difficulty": 13,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://pubmed.ncbi.nlm.nih.gov/42702271/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42702271/",
+      "title": "When demands equal distress: An updated understanding of lawyer mental health and well-being (abstract)",
+      "publisher": "PubMed / Journal of Affective Disorders",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-09-06",
+      "accessed_at": "2026-12-30",
+      "scope": "39,036 respondents, 28 jurisdictions; 47.5% burnout; 21.6/20.4/18.9% symptoms; AUDIT-C 41.8%/26.4%; barriers 53.3%/49.2%",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Abstract only; full text blocked at publisher; self-report screening"
+    },
+    {
+      "url": "https://www.ncbar.gov/publications-resources/pathways-to-wellbeing/ten-years-later-what-the-largest-ever-lawyer-survey-says-about-our-well-being/",
+      "title": "Ten Years Later: What the Largest-Ever Lawyer Survey Says About Our Well-Being",
+      "publisher": "North Carolina State Bar",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Hours, setting, litigation, age subgroups; 2016 comparison; employer recommendations",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Secondary summary of the study; page undated, accessed date used"
+    },
+    {
+      "url": "https://www.who.int/news/item/28-05-2019-burn-out-an-occupational-phenomenon-international-classification-of-diseases",
+      "title": "Burn-out an occupational phenomenon: International Classification of Diseases",
+      "publisher": "World Health Organization",
+      "source_type": "Primary or official page",
+      "year": "2019",
+      "published_at": "2019-05-28",
+      "accessed_at": "2026-12-30",
+      "scope": "ICD-11 definition and three dimensions",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Definition only"
+    },
+    {
+      "url": "https://988lifeline.org/",
+      "title": "988 Lifeline",
+      "publisher": "988 Lifeline",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Call, text or chat any time",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "limitations": "Crisis resource; accessed date used"
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Lawyer Burnout in 2027: What the Largest Survey Shows and What Firms Can Change",
+    "seo_title": "Lawyer Burnout 2027: Survey Data and What Firms Can Change",
+    "meta_description": "Lawyer burnout: 47.5% report high burnout in the 2026 study of 39,036 lawyers. What it is, where risk is highest, and a workload review firms can run.",
+    "slug": "/legal/lawyer-burnout/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "lawyer mental health",
+      "lawyer burnout statistics"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/types-of-lawyers/",
+      "/legal/lawyer-job-outlook/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

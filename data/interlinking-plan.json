@@ -1894,7 +1894,8 @@
       "/legal-business/in-house-counsel/",
       "/legal/us-divorce-statistics/",
       "/legal/patent-litigation-statistics/",
-      "/legal/lawyer-job-outlook/"
+      "/legal/lawyer-job-outlook/",
+      "/legal/lawyer-burnout/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1912,6 +1913,10 @@
       {
         "target": "/legal/lawyer-job-outlook/",
         "concept": "lawyer job outlook"
+      },
+      {
+        "target": "/legal/lawyer-burnout/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4892,7 +4897,8 @@
       "/legal/how-many-lawyers-in-the-us/",
       "/legal/what-is-a-law-clerk/",
       "/legal/corporate-lawyer-salary/",
-      "/legal/law-clerk-salary/"
+      "/legal/law-clerk-salary/",
+      "/legal/lawyer-burnout/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4913,6 +4919,10 @@
       },
       {
         "target": "/legal/law-clerk-salary/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/lawyer-burnout/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -5584,5 +5594,43 @@
     "placement_guidance": "Owner-approved additions (2026-11-04): links as placed in the edited draft.",
     "qa_status": "Added by owner approval 2026-11-04",
     "content_number": "157"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Lawyer Burnout in 2027: What the Largest Survey Shows and What Firms Can Change",
+    "url_slug": "/legal/lawyer-burnout/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 41,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/types-of-lawyers/",
+      "/legal/lawyer-job-outlook/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/lawyer-job-outlook/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/lawyer-job-outlook/",
+      "/legal/types-of-lawyers/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "158"
   }
 ]

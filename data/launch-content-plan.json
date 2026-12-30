@@ -1839,7 +1839,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks types of lawyers as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal/types-of-lawyers/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/",
     "seo_title": "Types of Lawyers: 15 Practice Areas and What They Do",
     "meta_description": "Fifteen types of lawyers by practice area, from corporate and litigation to immigration and tax, plus how employment settings and workforce data fit in.",
     "launch_silo": "Legal Careers & Compensation",
@@ -1853,7 +1853,8 @@
       "/legal-business/in-house-counsel/",
       "/legal/us-divorce-statistics/",
       "/legal/patent-litigation-statistics/",
-      "/legal/lawyer-job-outlook/"
+      "/legal/lawyer-job-outlook/",
+      "/legal/lawyer-burnout/"
     ]
   },
   {
@@ -5178,7 +5179,7 @@
     "intent_rationale": "Students and lawyers want the official outlook and what it means.",
     "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
     "url_slug": "/legal/lawyer-job-outlook/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/what-is-a-law-clerk/; /legal/corporate-lawyer-salary/; /legal/law-clerk-salary/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/what-is-a-law-clerk/; /legal/corporate-lawyer-salary/; /legal/law-clerk-salary/; /legal/lawyer-burnout/",
     "seo_title": "Lawyer Job Outlook: 2025 to 2035 Projections for 2027",
     "meta_description": "Lawyer job outlook for 2027: BLS projects 4.7% growth to 904,300 jobs by 2035 and 28,700 openings a year. How lawyers compare with other legal jobs.",
     "launch_silo": "Legal Careers & Compensation",
@@ -5191,7 +5192,8 @@
       "/legal/how-many-lawyers-in-the-us/",
       "/legal/what-is-a-law-clerk/",
       "/legal/corporate-lawyer-salary/",
-      "/legal/law-clerk-salary/"
+      "/legal/law-clerk-salary/",
+      "/legal/lawyer-burnout/"
     ]
   },
   {
@@ -5909,6 +5911,48 @@
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/best-legal-transcription-software/",
       "/legal-tech/trial-presentation-software/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Lawyer Burnout in 2027: What the Largest Survey Shows and What Firms Can Change",
+    "primary_keyword": "lawyer burnout",
+    "secondary_keywords": "lawyer mental health; lawyer burnout statistics; lawyer burnout rate",
+    "cluster": "Legal",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 29 (rewritten 2026-12-30). Ubersuggest 2026-12-30: lawyer burnout 210 U.S. monthly volume, SD 32. No existing burnout page.",
+    "data_source_plan": "Template draft rewritten by Claude; Krill and Anker 2026 Journal of Affective Disorders abstract (PubMed 42702271), NC State Bar summary column and WHO ICD-11 burn-out page checked live 2026-12-30. ScienceDirect full text blocked and not bypassed; figures confirmed in abstract and NC summary. Owner chart figures match both.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Lawyers and firm leaders want current burnout evidence and practical workload changes.",
+    "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
+    "url_slug": "/legal/lawyer-burnout/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/types-of-lawyers/; /legal/lawyer-job-outlook/",
+    "seo_title": "Lawyer Burnout 2027: Survey Data and What Firms Can Change",
+    "meta_description": "Lawyer burnout: 47.5% report high burnout in the 2026 study of 39,036 lawyers. What it is, where risk is highest, and a workload review firms can run.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "158",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/types-of-lawyers/",
+      "/legal/lawyer-job-outlook/"
     ]
   }
 ]
