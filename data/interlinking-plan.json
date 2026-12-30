@@ -2596,7 +2596,8 @@
       "/legal-business/legalzoom-review/",
       "/legal-business/zenbusiness-review/",
       "/legal-business/legalzoom-alternatives/",
-      "/legal-business/legalzoom-vs-rocket-lawyer/"
+      "/legal-business/legalzoom-vs-rocket-lawyer/",
+      "/legal-business/llc-vs-s-corp/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2634,6 +2635,10 @@
       {
         "target": "/legal-business/zenbusiness-review/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-business/llc-vs-s-corp/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -2714,7 +2719,8 @@
     "primary_silo_hub": "/legal-business/best-llc-formation-services/",
     "approved_outbound_targets": [
       "/legal-business/best-llc-formation-services/",
-      "/legal-business/texas-llc-formation-services/"
+      "/legal-business/texas-llc-formation-services/",
+      "/legal-business/llc-vs-s-corp/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2724,6 +2730,10 @@
       {
         "target": "/legal-business/texas-llc-formation-services/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-business/llc-vs-s-corp/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -5791,6 +5801,44 @@
     "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
     "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
     "content_number": "161"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "LLC vs S Corp: Taxes, Payroll and When to Elect",
+    "url_slug": "/legal-business/llc-vs-s-corp/",
+    "cluster": "Legal Business",
+    "launch_silo": "Business Formation & Compliance",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 64,
+    "primary_silo_hub": "/legal-business/best-llc-formation-services/",
+    "approved_outbound_targets": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/texas-llc-formation-services/",
+      "/legal-business/wyoming-llc-formation-services/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-business/best-llc-formation-services/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/texas-llc-formation-services/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/wyoming-llc-formation-services/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/wyoming-llc-formation-services/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-08): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-08",
+    "content_number": "162"
   },
   {
     "site": "VerdictPoint",

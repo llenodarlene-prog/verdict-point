@@ -5278,7 +5278,7 @@
     "intent_rationale": "Ubersuggest marks llc formation services as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-08.",
     "url_slug": "/legal-business/best-llc-formation-services/",
-    "internal_link_targets_launch_set": "/legal-business/best-registered-agent-services/; /legal-business/florida-llc-formation-services/; /legal-business/wyoming-llc-formation-services/; /legal-business/texas-llc-formation-services/; /legal-business/wyoming-registered-agent-services/; /legal-business/zenbusiness-vs-legalzoom/; /legal-business/trust-and-will-vs-legalzoom/; /legal-business/legalzoom-review/; /legal-business/zenbusiness-review/; /legal-business/legalzoom-alternatives/; /legal-business/legalzoom-vs-rocket-lawyer/",
+    "internal_link_targets_launch_set": "/legal-business/best-registered-agent-services/; /legal-business/florida-llc-formation-services/; /legal-business/wyoming-llc-formation-services/; /legal-business/texas-llc-formation-services/; /legal-business/wyoming-registered-agent-services/; /legal-business/zenbusiness-vs-legalzoom/; /legal-business/trust-and-will-vs-legalzoom/; /legal-business/legalzoom-review/; /legal-business/zenbusiness-review/; /legal-business/legalzoom-alternatives/; /legal-business/legalzoom-vs-rocket-lawyer/; /legal-business/llc-vs-s-corp/",
     "seo_title": "Best LLC Formation Services for 2026: 7 Compared",
     "meta_description": "Compare LLC formation services by state fees, package price, registered agent renewals, EIN costs, processing, subscriptions, and best fit.",
     "launch_silo": "Business Formation & Compliance",
@@ -5297,7 +5297,8 @@
       "/legal-business/legalzoom-review/",
       "/legal-business/zenbusiness-review/",
       "/legal-business/legalzoom-alternatives/",
-      "/legal-business/legalzoom-vs-rocket-lawyer/"
+      "/legal-business/legalzoom-vs-rocket-lawyer/",
+      "/legal-business/llc-vs-s-corp/"
     ]
   },
   {
@@ -5410,7 +5411,7 @@
     "intent_rationale": "Ubersuggest marks wyoming llc formation services as navigational.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-08.",
     "url_slug": "/legal-business/wyoming-llc-formation-services/",
-    "internal_link_targets_launch_set": "/legal-business/best-llc-formation-services/; /legal-business/texas-llc-formation-services/",
+    "internal_link_targets_launch_set": "/legal-business/best-llc-formation-services/; /legal-business/texas-llc-formation-services/; /legal-business/llc-vs-s-corp/",
     "seo_title": "Best Wyoming LLC Formation Services for 2026",
     "meta_description": "Compare Wyoming LLC formation services, state fees, registered agent renewals, annual license tax, processing, privacy limits, and best fit.",
     "launch_silo": "Business Formation & Compliance",
@@ -5420,7 +5421,8 @@
     "content_number": "83",
     "internal_link_targets": [
       "/legal-business/best-llc-formation-services/",
-      "/legal-business/texas-llc-formation-services/"
+      "/legal-business/texas-llc-formation-services/",
+      "/legal-business/llc-vs-s-corp/"
     ]
   },
   {
@@ -8748,6 +8750,48 @@
       "/legal/types-of-lawyers/",
       "/legal-business/contract-lifecycle-management/",
       "/legal/us-divorce-statistics/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "LLC vs S Corp: Taxes, Payroll and When to Elect",
+    "primary_keyword": "llc vs s corp",
+    "secondary_keywords": "llc vs s corp taxes; single member llc vs s corp; reasonable compensation; form 2553 deadline",
+    "cluster": "Legal Business",
+    "intent": "Commercial",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Approved second-slot topic 2026-12-30. Ubersuggest 2026-12-30: llc vs s corp 27,100 U.S. monthly volume, SD 22. No overlapping page; formation guides cover filing, not tax election.",
+    "data_source_plan": "IRS pages on LLCs, single-member LLCs, S corporations, S corp compensation, self-employment tax, QBI deduction, Form 8832 and Form 2553 instructions, read live 2026-12-30. Worked example is an invented calculation.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Commercial",
+    "intent_rationale": "Owners deciding whether their LLC should elect S corp taxation want the tax difference, eligibility, payroll duties and deadline.",
+    "no_data_publish_decision": "Publish: owner approved 2026-11-08.",
+    "url_slug": "/legal-business/llc-vs-s-corp/",
+    "internal_link_targets_launch_set": "/legal-business/best-llc-formation-services/; /legal-business/texas-llc-formation-services/; /legal-business/wyoming-llc-formation-services/",
+    "seo_title": "LLC vs S Corp: Taxes, Payroll and When to Elect",
+    "meta_description": "LLC vs S corp explained with IRS rules: default LLC taxation, self-employment tax, reasonable salary, Form 2553 deadlines and when the election fits.",
+    "launch_silo": "Business Formation & Compliance",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "162",
+    "internal_link_targets": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/texas-llc-formation-services/",
+      "/legal-business/wyoming-llc-formation-services/"
     ]
   },
   {
