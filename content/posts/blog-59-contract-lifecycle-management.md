@@ -11,7 +11,7 @@ primary_keyword: contract lifecycle management
 cluster: Legal Business
 launch_silo: Legal Technology Adoption
 silo_role: Supporting
-approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/document-management-software-law-firms/; /legal-business/general-counsel/
+approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/document-management-software-law-firms/; /legal-business/general-counsel/; /legal/mediation-vs-arbitration/
 research_record: content/research/blog-59.json
 image: /assets/images/posts/contract-lifecycle-management/counsel-reviewing-contract-with-colleague-1600.jpg
 image_alt: Legal professional walking a colleague through a contract while he takes notes at a conference table
@@ -141,7 +141,7 @@ For renewal, gather performance evidence and the current business need before se
 
 For closeout, ask what remains outstanding. Check final deliverables, payment questions, records, and any continuing commitments requiring attention. Do not assume that an expiry date makes every remaining issue disappear.
 
-Assign each outstanding action to someone who can confirm its completion. Preserve the final record and the basis for any unresolved item. This creates a usable handoff if a dispute or later question arises.
+Assign each outstanding action to someone who can confirm its completion. Preserve the final record and the basis for any unresolved item. This creates a usable handoff if a dispute or later question arises. Record any clause that sends disputes to [mediation or arbitration](/legal/mediation-vs-arbitration/) in the same place.
 
 ## Measure the Work with Defined Start and End Points
 

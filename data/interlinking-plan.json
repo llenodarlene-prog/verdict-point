@@ -1785,7 +1785,8 @@
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/document-management-software-law-firms/",
-      "/legal-business/general-counsel/"
+      "/legal-business/general-counsel/",
+      "/legal/mediation-vs-arbitration/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1799,6 +1800,10 @@
       {
         "target": "/legal-business/general-counsel/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal/mediation-vs-arbitration/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1900,7 +1905,8 @@
       "/legal/us-divorce-statistics/",
       "/legal/patent-litigation-statistics/",
       "/legal/lawyer-job-outlook/",
-      "/legal/lawyer-burnout/"
+      "/legal/lawyer-burnout/",
+      "/legal/mediation-vs-arbitration/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1921,6 +1927,10 @@
       },
       {
         "target": "/legal/lawyer-burnout/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/mediation-vs-arbitration/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -5738,6 +5748,49 @@
     "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
     "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
     "content_number": "160"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Mediation vs Arbitration: Cost, Process and Enforceability",
+    "url_slug": "/legal/mediation-vs-arbitration/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 42,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/types-of-lawyers/",
+      "/legal-business/contract-lifecycle-management/",
+      "/legal/us-divorce-statistics/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/contract-lifecycle-management/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/us-divorce-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/types-of-lawyers/",
+      "/legal-business/contract-lifecycle-management/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "161"
   },
   {
     "site": "VerdictPoint",

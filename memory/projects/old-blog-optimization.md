@@ -15,6 +15,8 @@ Source: owner upload "Verdict Point Validated Editorial Brief" (not stored in th
   Not forced (mismatched mapping or needs owner): O019 finger injury, O020 top law firms on hub, O029 online verdict homepage, O032 overlaps draft blog 159,
   O037 registered agent query on LLC page, O041 hub copy is owner-approved, O042 lawyer points, O052 owner pay needs data, O058-O062 P3 validate.
 
+- 2026-12-30 owner asked to implement the best approach for the 13 held briefs: O032 adds a related-guide link to the law firm management scorecard (blog 159; plain text until it publishes). O037 and O041 already covered (LLC page links registered agents 6x; hub copy names practice-management platforms). O058-O062 already cover their queries. O019, O020, O029, O042 left unchanged (mismatched mappings); O052 left unchanged (no owner-pay data source).
+
 ## Open
 - GSC baselines were not available in this session; record them before measuring the 2026-12-30 edits.
 - Rewrite candidates still unverified: law school debt calculator (studentaid.gov returned 503), probate fee calculator (no readable California source).
