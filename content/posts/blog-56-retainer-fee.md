@@ -11,7 +11,7 @@ primary_keyword: retainer fee
 cluster: Law Firms
 launch_silo: Payments & Billing
 silo_role: Supporting
-approved_internal_links: /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/legal-billing-chart/; /law-firms/law-firm-profitability-statistics/
+approved_internal_links: /legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/legal-billing-chart/; /law-firms/law-firm-profitability-statistics/; /law-firms/legal-malpractice-insurance/
 research_record: content/research/blog-56.json
 image: /assets/images/posts/retainer-fee/retainer-agreement-ledger-folder-calculator-1600.jpg
 image_alt: Open folder holding an engagement letter and a ledger sheet beside a pen and calculator on a stone desk
@@ -55,7 +55,7 @@ Avoid treating hourly billing and an initial deposit as mutually exclusive choic
 
 [ABA Model Rule 1.15(c)](https://www.americanbar.org/groups/professional_responsibility/publications/model_rules_of_professional_conduct/rule_1_15_safekeeping_property/) places advance fees and expenses in a client trust account. Under that model provision, withdrawals follow earned fees or incurred expenses. It does not authorize treating every initial payment as immediate operating income.
 
-Model Rule 1.15(e) separately addresses disputed funds. It calls for keeping the disputed property separate while distributing portions without a dispute. A billing disagreement therefore needs more attention than merely applying an invoice against a displayed balance.
+Model Rule 1.15(e) separately addresses disputed funds. It calls for keeping the disputed property separate while distributing portions without a dispute. A billing disagreement therefore needs more attention than merely applying an invoice against a displayed balance. Fee disputes are also an area where [legal malpractice insurance](/law-firms/legal-malpractice-insurance/) coverage is often limited.
 
 These are model provisions. Before deciding how a particular payment should move, check the governing jurisdiction's rules and the engagement terms. The California provisions below illustrate why the details matter.
 

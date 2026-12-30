@@ -4228,7 +4228,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks retainer fee as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-20.",
     "url_slug": "/law-firms/retainer-fee/",
-    "internal_link_targets_launch_set": "/legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/legal-billing-chart/; /law-firms/law-firm-profitability-statistics/",
+    "internal_link_targets_launch_set": "/legal-tech/clio-legal-software-total-cost/; /legal-tech/mycase-legal-software/; /law-firms/legal-billing-chart/; /law-firms/law-firm-profitability-statistics/; /law-firms/legal-malpractice-insurance/",
     "seo_title": "Retainer Fee: Advances, True Retainers, and Flat Fees",
     "meta_description": "How a retainer fee works: advances versus true retainers and flat fees, trust account rules, a worked ledger example, and when unearned money is refunded.",
     "launch_silo": "Payments & Billing",
@@ -4240,7 +4240,8 @@
       "/legal-tech/clio-legal-software-total-cost/",
       "/legal-tech/mycase-legal-software/",
       "/law-firms/legal-billing-chart/",
-      "/law-firms/law-firm-profitability-statistics/"
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/legal-malpractice-insurance/"
     ]
   },
   {
@@ -6962,7 +6963,7 @@
     "intent_rationale": "Ubersuggest marks law firm succession planning as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/law-firms/law-firm-succession-planning/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/; /law-firms/legal-malpractice-insurance/",
     "seo_title": "\"Law Firm Succession Planning Checklist for 2026\"",
     "meta_description": "A law firm succession planning checklist built on Oregon, Texas, and Florida bar guidance: assisting attorneys, trust accounts, access, and client notice.",
     "launch_silo": "Law Firm Economics",
@@ -6973,7 +6974,8 @@
     "internal_link_targets": [
       "/law-firms/law-firm-profitability-statistics/",
       "/law-firms/law-firm-compensation-models/",
-      "/legal-tech/trust-accounting-software-for-lawyers/"
+      "/legal-tech/trust-accounting-software-for-lawyers/",
+      "/law-firms/legal-malpractice-insurance/"
     ]
   },
   {
@@ -7642,6 +7644,48 @@
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/best-ediscovery-software/",
       "/legal-tech/everlaw-ediscovery-document-review/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Legal Malpractice Insurance: How Coverage Works and What to Check at Renewal",
+    "primary_keyword": "legal malpractice insurance",
+    "secondary_keywords": "cost of legal malpractice insurance; legal malpractice insurance for solo practitioners; tail coverage; claims-made policy",
+    "cluster": "Law Firms",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Owner January 2027 package, day 5 (rewritten 2026-12-28). Ubersuggest 2026-12-28: legal malpractice insurance 1,600 U.S. monthly volume, SD 31, CPC 102.57.",
+    "data_source_plan": "Template draft rewritten by Claude; Oregon PLF coverage, requirement and retirement pages and TLI policy comparison checked live 2026-12-28. ABA page blocked; Idaho page 404. No quotes compared.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Lawyers want to understand coverage terms, requirements and cost before buying or renewing.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/law-firms/legal-malpractice-insurance/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-succession-planning/; /law-firms/retainer-fee/",
+    "seo_title": "Legal Malpractice Insurance: 2027 Coverage and Renewal Guide",
+    "meta_description": "Legal malpractice insurance for 2027: how limits, defense costs, retroactive dates and tail coverage work, with Oregon PLF and Texas policy examples.",
+    "launch_silo": "Law Firm Economics",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "137",
+    "internal_link_targets": [
+      "/law-firms/law-firm-profitability-statistics/",
+      "/law-firms/law-firm-succession-planning/",
+      "/law-firms/retainer-fee/"
     ]
   }
 ]

@@ -11,7 +11,7 @@ primary_keyword: law firm succession planning
 cluster: Law Firms
 launch_silo: Law Firm Economics
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/
+approved_internal_links: /law-firms/law-firm-profitability-statistics/; /law-firms/law-firm-compensation-models/; /legal-tech/trust-accounting-software-for-lawyers/; /law-firms/legal-malpractice-insurance/
 research_record: content/research/blog-120.json
 image: /assets/images/posts/law-firm-succession-planning/featured-partners-review-binder-1600.jpg
 image_alt: Senior lawyer and younger colleague review a ring binder and checklist at a desk in a book-lined office
@@ -183,7 +183,7 @@ Most plans fail in the same few ways.
 * **One person holds every password.** If that person is you, the plan fails when you do.
 * **An outdated backup.** The named lawyer retired two years ago.
 * **No calendar owner.** Deadlines live in your head or a personal calendar.
-* **Forgotten bills.** Rent, payroll, malpractice premiums, and software subscriptions still come due.
+* **Forgotten bills.** Rent, payroll, malpractice premiums, and software subscriptions still come due. Tail coverage needs its own decision, covered in this guide to [legal malpractice insurance](/law-firms/legal-malpractice-insurance/).
 
 Review the plan after any partner change, bank change, software switch, or staff departure.
 
