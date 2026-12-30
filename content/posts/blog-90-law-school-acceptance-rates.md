@@ -11,7 +11,7 @@ primary_keyword: law school acceptance rates
 cluster: Legal
 launch_silo: Legal Industry & Economics
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/patent-litigation-statistics/; /legal/us-divorce-statistics/; /legal/types-of-lawyers/; /legal/nextgen-bar-exam/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/patent-litigation-statistics/; /legal/us-divorce-statistics/; /legal/types-of-lawyers/; /legal/nextgen-bar-exam/; /legal/bar-exam-pass-rates/
 research_record: content/research/blog-90.json
 image: /assets/images/posts/law-school-acceptance-rates/featured-law-library-sorting-1600.jpg
 image_alt: Card files on a law library desk sorted into two holders, one green and one gray, with students reading in the background
@@ -213,7 +213,7 @@ No. One applicant can apply to many schools, so application totals are much larg
 
 ### Does a Low Acceptance Rate Mean a Better School?
 
-No. A low rate measures selectivity for one applicant pool. Cost, bar passage, and job outcomes need separate evidence. The licensing exam itself is changing, as this guide to the [NextGen bar exam](/legal/nextgen-bar-exam/) explains.
+No. A low rate measures selectivity for one applicant pool. Cost, bar passage, and job outcomes need separate evidence. State-by-state results are collected in these [bar exam pass rates](/legal/bar-exam-pass-rates/). The licensing exam itself is changing, as this guide to the [NextGen bar exam](/legal/nextgen-bar-exam/) explains.
 
 ### Why Did the National Rate Fall in 2025?
 

@@ -1,0 +1,245 @@
+{
+  "tracker_id": "Blog:150",
+  "status": "scaffolded",
+  "research_question": "Owner draft (day 20) rewritten by Claude from NCBE Bar Pass Rates by Jurisdiction (July 2026 table updated 2026-11-12) and NCBE NextGen results release (2026-09-25), checked live 2026-12-28.",
+  "research_brief": {
+    "purpose": "Report July 2026 bar exam pass rates by state and explain how to read them.",
+    "audience": "US law students and bar applicants",
+    "publication_year": "2027",
+    "data_period": "July 2026 administration",
+    "scope_limitations": "Jurisdiction-reported rates with differing definitions; some jurisdictions blank; no July 2027 data exists."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "bar exam pass rates",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-28",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-28"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "bar exam pass rates",
+        "type": "short-tail",
+        "volume": 3600,
+        "difficulty": 32,
+        "cpc": 9.37,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/jurisdictions/bar-pass-rates-jurisdiction",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "california bar exam pass rates",
+        "type": "long-tail",
+        "volume": 1000,
+        "difficulty": 28,
+        "cpc": 2.19,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/jurisdictions/bar-pass-rates-jurisdiction",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "bar exam pass rates by state",
+        "type": "question",
+        "volume": 210,
+        "difficulty": 28,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/jurisdictions/bar-pass-rates-jurisdiction",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "2025 bar exam pass rates",
+        "type": "problem",
+        "volume": 140,
+        "difficulty": 27,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/jurisdictions/bar-pass-rates-jurisdiction",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "state bar exam pass rates",
+        "type": "commercial",
+        "volume": 170,
+        "difficulty": 33,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.ncbex.org/jurisdictions/bar-pass-rates-jurisdiction",
+        "ranking_url_note": "SERP URL not pulled; primary reference URL recorded instead.",
+        "retrieved_at": "2026-12-28",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.ncbex.org/jurisdictions/bar-pass-rates-jurisdiction",
+      "title": "Bar Exam Pass Rates by Jurisdiction",
+      "publisher": "National Conference of Bar Examiners",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-11-12",
+      "accessed_at": "2026-12-28",
+      "scope": "July 2026 table: overall, first-time, repeat, examinees, passing score, exam type; score scale and definition notes",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Jurisdiction-reported; definitions vary."
+    },
+    {
+      "url": "https://www.ncbex.org/news-resources/inaugural-nextgen-ube-results",
+      "title": "Inaugural NextGen UBE Results",
+      "publisher": "National Conference of Bar Examiners",
+      "source_type": "Primary or official page",
+      "year": "2026",
+      "published_at": "2026-09-25",
+      "accessed_at": "2026-12-28",
+      "scope": "2,630 examinees, mean 640.6, median 640, 72.7 percent overall, 85.2 first-time, 41.0 repeat; definition change",
+      "method": "Opened and read the live page text on 2026-12-28 (Claude fact-check).",
+      "limitations": "Jurisdiction-reported; definitions vary."
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Bar Exam Pass Rates: July 2026 Results by State and What They Mean for 2027",
+    "seo_title": "Bar Exam Pass Rates: July 2026 Results by State",
+    "meta_description": "Bar exam pass rates for July 2026 by state, from 48% in California to 89% in Utah, first-time vs repeat rates, and the first NextGen UBE results.",
+    "slug": "/legal/bar-exam-pass-rates/",
+    "search_intent": "Informational",
+    "secondary_keywords": [],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/law-school-acceptance-rates/",
+      "/legal/how-many-lawyers-in-the-us/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
