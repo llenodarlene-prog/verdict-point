@@ -7254,7 +7254,7 @@
     "intent_rationale": "Ubersuggest marks law firm ppc as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/legal-marketing/law-firm-ppc/",
-    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-marketing-attribution/; /legal-marketing/law-firm-seo-metrics/; /legal-marketing/attorney-advertising-rules/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-marketing-attribution/; /legal-marketing/law-firm-seo-metrics/; /legal-marketing/attorney-advertising-rules/; /legal-marketing/google-local-services-ads-for-lawyers/",
     "seo_title": "\"Law Firm PPC: Measure Cost per Signed Case in 2026\"",
     "meta_description": "Run law firm PPC on cost per signed case, not cost per click, with worked campaign math, Google Ads conversion settings, and advertising rules to check first.",
     "launch_silo": "Legal Marketing Measurement",
@@ -7266,7 +7266,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-marketing-attribution/",
       "/legal-marketing/law-firm-seo-metrics/",
-      "/legal-marketing/attorney-advertising-rules/"
+      "/legal-marketing/attorney-advertising-rules/",
+      "/legal-marketing/google-local-services-ads-for-lawyers/"
     ]
   },
   {
@@ -7975,7 +7976,7 @@
     "intent_rationale": "Lawyers and marketers want to know what ads can say and how solicitation and referral rules work.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal-marketing/attorney-advertising-rules/",
-    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /legal-marketing/law-firm-reviews-process/; /legal-marketing/law-firm-social-media-marketing/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /legal-marketing/law-firm-reviews-process/; /legal-marketing/law-firm-social-media-marketing/; /legal-marketing/google-local-services-ads-for-lawyers/",
     "seo_title": "Attorney Advertising Rules: What Lawyers Can Say in 2027",
     "meta_description": "Attorney advertising rules for 2027: misleading claims, past results, specialist claims, firm names, solicitation and paid referrals, with state examples.",
     "launch_silo": "Legal Marketing Measurement",
@@ -7987,7 +7988,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-ppc/",
       "/legal-marketing/law-firm-reviews-process/",
-      "/legal-marketing/law-firm-social-media-marketing/"
+      "/legal-marketing/law-firm-social-media-marketing/",
+      "/legal-marketing/google-local-services-ads-for-lawyers/"
     ]
   },
   {
@@ -8834,6 +8836,49 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/us-divorce-statistics/",
       "/legal/types-of-lawyers/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Google Local Services Ads for Lawyers vs Google Ads",
+    "primary_keyword": "google local services ads for lawyers",
+    "secondary_keywords": "google ads for lawyers; google local services ads; google local services ads cost; google local services ads vs google ads for lawyers",
+    "cluster": "Legal Marketing",
+    "intent": "Commercial",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Approved second-slot topic VP-B03 2026-12-30. Ubersuggest 2026-12-30: google local services ads for lawyers 90 U.S. monthly volume, SD 37, CPC $53.46. Law firm PPC guide never covers Local Services Ads, so no overlap.",
+    "data_source_plan": "Google Local Services Help (overview, leads, rankings, bidding, performance, screening requirements, verification process) and Google Ads Help (how Google Ads works, Quality Score), read live 2026-12-30. ABA Model Rule 7.2 page behind a bot check and not used. Cost example invented.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Commercial",
+    "intent_rationale": "Law firm owners and marketers deciding between pay-per-lead Local Services Ads and pay-per-click Google Ads.",
+    "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
+    "url_slug": "/legal-marketing/google-local-services-ads-for-lawyers/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /legal-marketing/attorney-advertising-rules/; /legal-marketing/law-firm-reviews-process/",
+    "seo_title": "Google Local Services Ads for Lawyers vs Google Ads",
+    "meta_description": "Google Local Services Ads for lawyers vs Google Ads: pay per lead vs per click, screening, eligible practice areas, rankings, lead credits and cost math.",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "164",
+    "internal_link_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-ppc/",
+      "/legal-marketing/attorney-advertising-rules/",
+      "/legal-marketing/law-firm-reviews-process/"
     ]
   }
 ]
