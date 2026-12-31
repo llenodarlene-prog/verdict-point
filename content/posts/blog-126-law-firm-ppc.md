@@ -11,7 +11,7 @@ primary_keyword: law firm ppc
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Supporting
-approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-marketing-attribution/; /legal-marketing/law-firm-seo-metrics/; /legal-marketing/attorney-advertising-rules/
+approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-marketing-attribution/; /legal-marketing/law-firm-seo-metrics/; /legal-marketing/attorney-advertising-rules/; /legal-marketing/google-local-services-ads-for-lawyers/
 research_record: content/research/blog-126.json
 image: /assets/images/posts/law-firm-ppc/featured-ad-funnel-dashboard-1600.jpg
 image_alt: Two lawyers review printed reports beside a wall screen showing ad spend, clicks, leads, signed cases, and a signed-case ROI tile
@@ -123,7 +123,7 @@ Not every legal search is a hiring search. "Car accident lawyer near me" signals
 * **Add negative keywords.** Exclude "free," "pro bono," "jobs," "salary," and other terms that bring the wrong searchers, if they do not fit your practice.
 * **Match landing pages to the search.** A page about one practice area in one city usually converts better than a general home page.
 
-Review the search terms report every week. It shows the actual searches that triggered your ads.
+Review the search terms report every week. It shows the actual searches that triggered your ads. Pay-per-lead ads follow different rules, covered in [Google Local Services Ads for lawyers](/legal-marketing/google-local-services-ads-for-lawyers/).
 
 ## Advertising Rules Are Part of the Campaign
 
