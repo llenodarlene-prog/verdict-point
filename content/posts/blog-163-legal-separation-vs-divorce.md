@@ -128,7 +128,7 @@ Three points follow:
 
 - **A final divorce by December 31** makes you unmarried for the whole year, and you cannot file jointly for that year.
 - **A separate maintenance decree** generally makes you unmarried for federal filing purposes, even though you are still married under state law.
-- **Living apart without a decree** usually leaves you married for tax purposes. The IRS explains that some spouses may still qualify for head of household if they file separately, paid more than half the cost of the home, lived apart from their spouse for the last 6 months of the year and had a qualifying child living with them for more than half the year.
+- **Living apart without a decree** usually leaves you married for tax purposes. Some spouses may still qualify for head of household, the IRS explains. You must file separately and pay more than half the cost of the home. Your spouse must not have lived there in the last 6 months of the year, and a qualifying child must have lived with you for more than half the year.
 
 Tax effects can be significant, so ask a tax professional how your decree's timing affects your return.
 

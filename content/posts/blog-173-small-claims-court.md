@@ -142,7 +142,7 @@ Small claims trades formality for speed. California's court date arrives in abou
 
 ## Do You Need a Lawyer?
 
-Not for the hearing in California, where lawyers cannot represent you. But advice can still help with harder questions: whether you have a legal claim, who to sue, how much to ask for, and how to collect. If your dispute exceeds the limit, a lawyer can explain your civil court options. Our guide to [types of lawyers](/legal/types-of-lawyers/) explains which practice areas handle civil disputes. For how the profession is organized, see our [legal industry statistics by firm size](/legal/legal-industry-statistics-firm-size/).
+Not for the hearing in California, where lawyers cannot represent you. But advice can still help with harder questions: whether you have a legal claim, who to sue, how much to ask for, and how to collect. If your dispute exceeds the limit, a lawyer can explain your civil court options. The overview of [types of lawyers](/legal/types-of-lawyers/) explains which practice areas handle civil disputes. For how the profession is organized, see our [legal industry statistics by firm size](/legal/legal-industry-statistics-firm-size/).
 
 ## Checking Your Own State
 

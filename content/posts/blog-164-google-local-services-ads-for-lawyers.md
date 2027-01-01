@@ -123,7 +123,7 @@ Budgets work daily. Google says it may spend up to twice your average daily budg
 
 Quality Score, rated 1 to 10 at the keyword level, is a diagnostic tool based on expected click-through rate, ad relevance and landing page experience. Google is explicit that Quality Score "is not an input in the ad auction." Use it to find weak ads and pages, not as a goal.
 
-Google also suggests advertisers plan to check their account at least once a week and budget 30 minutes to an hour for adjustments. For law firms, a weekly search terms review is the minimum. Our guide to [law firm PPC](/legal-marketing/law-firm-ppc/) walks through campaign settings, conversion tracking and cost per signed case.
+Google also suggests advertisers plan to check their account at least once a week and budget 30 minutes to an hour for adjustments. For law firms, a weekly search terms review is the minimum. A separate breakdown of [law firm PPC](/legal-marketing/law-firm-ppc/) walks through campaign settings, conversion tracking and cost per signed case.
 
 ## Comparing Cost: A Simplified Example
 

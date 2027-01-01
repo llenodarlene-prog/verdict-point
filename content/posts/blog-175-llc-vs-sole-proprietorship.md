@@ -73,7 +73,7 @@ The [IRS single-member LLC page](https://www.irs.gov/businesses/small-businesses
 
 The IRS adds that "an individual owner of a single-member LLC that operates a trade or business is subject to the tax on net earnings from self employment in the same manner as a sole proprietorship."
 
-So for federal income and self-employment tax, forming a single-member LLC usually changes little by itself. The tax difference comes only if the LLC makes an election. Our guide to [LLC vs S corp](/legal-business/llc-vs-s-corp/) explains when an S election can lower self-employment taxes and what it costs.
+So for federal income and self-employment tax, forming a single-member LLC usually changes little by itself. The tax difference comes only if the LLC makes an election. The comparison of [LLC vs S corp](/legal-business/llc-vs-s-corp/) explains when an S election can lower self-employment taxes and what it costs.
 
 ### Where an LLC is treated separately
 
@@ -109,7 +109,7 @@ The SBA explains four ways to register a business name:
 - **Trademark.** Protects a business name, goods and services at a national level.
 - **Domain name.** Your website address.
 
-A sole proprietor operating under a brand name usually needs a DBA. An LLC has its entity name, and may add DBAs. For nationwide protection of a brand, see our guide to [trademark registration services](/legal-business/trademark-registration-services/).
+A sole proprietor operating under a brand name usually needs a DBA. An LLC has its entity name, and may add DBAs. For nationwide protection of a brand, compare [trademark registration services](/legal-business/trademark-registration-services/).
 
 ## Banking and Records
 
