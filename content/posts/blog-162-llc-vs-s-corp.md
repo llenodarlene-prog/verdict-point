@@ -11,7 +11,7 @@ primary_keyword: llc vs s corp
 cluster: Legal Business
 launch_silo: Business Formation & Compliance
 silo_role: Supporting
-approved_internal_links: /legal-business/best-llc-formation-services/; /legal-business/texas-llc-formation-services/; /legal-business/wyoming-llc-formation-services/
+approved_internal_links: /legal-business/best-llc-formation-services/; /legal-business/texas-llc-formation-services/; /legal-business/wyoming-llc-formation-services/; /legal-business/llc-vs-sole-proprietorship/
 research_record: content/research/blog-162.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -50,7 +50,7 @@ This guide uses current IRS guidance to cover default LLC taxation, S corp eligi
 
 The [IRS page on limited liability companies](https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc) describes the LLC as a state-law structure. Owners are called members. The IRS notes that most states do not restrict ownership, there is no maximum number of members, and most states allow single-member LLCs. A few types of business, such as banks and insurance companies, generally cannot be LLCs.
 
-Legal protection comes from state law, while tax treatment comes from federal rules. That split is why the LLC vs S corp question exists at all.
+Legal protection comes from state law, while tax treatment comes from federal rules. That split is why the LLC vs S corp question exists at all. Whether to form an LLC in the first place is covered in [LLC vs sole proprietorship](/legal-business/llc-vs-sole-proprietorship/).
 
 By default, the IRS treats an LLC in one of two ways:
 
