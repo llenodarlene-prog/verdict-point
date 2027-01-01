@@ -1,0 +1,278 @@
+{
+  "tracker_id": "Blog:175",
+  "status": "scaffolded",
+  "research_question": "Should a solo business owner form an LLC or stay a sole proprietor, and what actually changes?",
+  "research_brief": {
+    "purpose": "Compare LLCs and sole proprietorships on liability, taxes, cost, names and switching, using SBA and IRS guidance.",
+    "audience": "US solo founders, freelancers and small business owners",
+    "publication_year": "2027",
+    "data_period": "SBA and IRS pages as read 2027-01-01",
+    "scope_limitations": "State rules and fees vary; example invented; not legal or tax advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "llc vs sole proprietorship",
+    "intent": "Informational",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "llc vs sole proprietorship",
+        "type": "short-tail",
+        "volume": 27100,
+        "difficulty": 41,
+        "cpc": 3.44,
+        "intent": "Informational",
+        "ranking_url": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "one person llc vs sole proprietorship",
+        "type": "long-tail",
+        "volume": 1300,
+        "difficulty": 15,
+        "cpc": 3.77,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "llc vs sole proprietorship tax",
+        "type": "commercial",
+        "volume": 590,
+        "difficulty": 38,
+        "cpc": 7.56,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is an llc vs sole proprietorship",
+        "type": "question",
+        "volume": 590,
+        "difficulty": 31,
+        "cpc": 7.6,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/businesses/small-businesses-self-employed/sole-proprietorships",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "benefits of llc vs sole proprietorship",
+        "type": "problem",
+        "volume": 260,
+        "difficulty": 33,
+        "cpc": 3.75,
+        "intent": "Informational",
+        "ranking_url": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+      "title": "Choose a business structure",
+      "publisher": "U.S. Small Business Administration",
+      "year": "2026",
+      "published_at": "2026-06-28",
+      "accessed_at": "2027-01-01",
+      "scope": "Comparison table; liability; business names; DBA; switching cautions",
+      "limitations": "Guideline only per SBA; last reviewed 2026-06-28",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/sole-proprietorships",
+      "title": "Sole proprietorships",
+      "publisher": "Internal Revenue Service",
+      "year": "2026",
+      "published_at": "2026-07-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Definition; forms",
+      "limitations": "Page last reviewed July 2026; exact day truncated in capture",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies",
+      "title": "Single member limited liability companies",
+      "publisher": "Internal Revenue Service",
+      "year": "2026",
+      "published_at": "2026-07-27",
+      "accessed_at": "2027-01-01",
+      "scope": "Disregarded entity; self-employment tax; EIN",
+      "limitations": "Page last reviewed 2026-07-27",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+      "title": "Self-employment tax",
+      "publisher": "Internal Revenue Service",
+      "year": "2026",
+      "published_at": "2026-11-27",
+      "accessed_at": "2027-01-01",
+      "scope": "15.3%; $184,500 2026 base; $400 threshold",
+      "limitations": "Page last reviewed 2026-11-27",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "LLC vs Sole Proprietorship: Liability, Taxes, Cost and When to Switch",
+    "seo_title": "LLC vs Sole Proprietorship: Liability, Taxes and Cost",
+    "meta_description": "LLC vs sole proprietorship explained with SBA and IRS rules: liability, default taxes, self-employment tax, EINs, state fees, DBAs and when to switch.",
+    "slug": "/legal-business/llc-vs-sole-proprietorship/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "one person llc vs sole proprietorship",
+      "llc vs sole proprietorship tax",
+      "what is an llc vs sole proprietorship",
+      "benefits of llc vs sole proprietorship"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/llc-vs-s-corp/",
+      "/legal-business/trademark-registration-services/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
