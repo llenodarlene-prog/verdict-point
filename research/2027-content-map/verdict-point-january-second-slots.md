@@ -235,3 +235,19 @@ The brief is built first, then the post, on its own feature branch, still `draft
 
 - The master tracker and briefs for Stack Row, Fin Loom and Wellness Signal need those repositories attached to a session.
 - Search Console, GA4 and Ahrefs baselines were not available in this session. These are marked HOLD in the skill's measurement step.
+
+## January 27 to 31 second-slot proposals (2027-01-01)
+
+All ten approved second slots (Jan 17 to 26) are drafted as blogs 161 to 170. These five are proposed for Jan 27 to 31. Keyword data is Ubersuggest, US, retrieved 2027-01-01. Status: **proposed, awaiting owner approval**.
+
+| Date | Proposed topic | Keyword (volume / SD) | Overlap check | Primary sources confirmed loading |
+|---|---|---|---|---|
+| Jan 27 | Chapter 7 vs Chapter 13 bankruptcy | "chapter 7 vs chapter 13" 18,100 / 12 | Bankruptcy statistics (us-bankruptcy-statistics) is data, not process | uscourts.gov Chapter 7 and Chapter 13 basics |
+| Jan 28 | Will vs trust | "will vs trust" 18,100 / 12; "living will vs will vs trust" 14,800 / 23 | Online will makers (B166) compares providers; Trust & Will vs LegalZoom (B87) is a head-to-head. This is the document-type decision | Cornell Wex trust and will |
+| Jan 29 | How to file in small claims court | "small claims court" 49,500 / 51; "how to file a small claims court" 6,600 / 64 | No existing page. Use a worked state example | California Courts small claims pages |
+| Jan 30 | Copyright vs trademark | "copyright vs trademark" 9,900 / 22 | Trademark registration services (B168) covers filing, not which protection applies | copyright.gov FAQ; USPTO trademark, patent or copyright page |
+| Jan 31 | LLC vs sole proprietorship | "llc vs sole proprietorship" 27,100 / 41 | LLC vs S corp (B162) is the tax election after forming. This is whether to form an LLC at all. Moderate overlap; keep tax detail short and link to B162 | SBA choose a business structure; IRS single-member LLC page |
+
+**Backup:** Power of attorney vs guardianship, "power of attorney vs guardianship" 2,400 / 10 (Cornell Wex guardianship loads). It sits close to Will vs trust, so use it only if one of the five is rejected.
+
+**Held:** Contingency fees (overlaps alternative fees B145 and fee agreements B160).
