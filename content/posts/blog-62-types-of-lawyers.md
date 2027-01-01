@@ -11,7 +11,7 @@ primary_keyword: types of lawyers
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/legal-separation-vs-divorce/; /legal/mediation-vs-arbitration/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/legal-separation-vs-divorce/; /legal/mediation-vs-arbitration/; /legal/online-will-makers/
 research_record: content/research/blog-62.json
 image: /assets/images/posts/types-of-lawyers/lawyers-from-several-practice-areas-library-meeting-1600.jpg
 image_alt: Group of lawyers reviewing documents together around a table in a law library
@@ -89,7 +89,7 @@ When comparing careers, ask about client communication and dispute-resolution wo
 
 ### 6 Estate Planning and Probate Lawyers
 
-Estate lawyers work on planning and administration involving property after death and related arrangements. The ABA trust-and-estate subjects include wills, trusts, estate planning, and administration.
+Estate lawyers work on planning and administration involving property after death and related arrangements. The ABA trust-and-estate subjects include wills, trusts, estate planning, and administration. For simple estates, some people start with [online will makers](/legal/online-will-makers/) and bring complex cases to a lawyer.
 
 Planning documents and administering an estate are separate kinds of work. A disputed estate adds another dimension. Do not assume every practitioner handles planning, tax questions, and litigation equally.
 

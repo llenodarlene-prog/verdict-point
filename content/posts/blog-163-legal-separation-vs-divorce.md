@@ -11,7 +11,7 @@ primary_keyword: legal separation vs divorce
 cluster: Legal
 launch_silo: Legal Industry & Economics
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/us-divorce-statistics/; /legal/types-of-lawyers/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/us-divorce-statistics/; /legal/types-of-lawyers/; /legal/online-will-makers/
 research_record: content/research/blog-163.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -150,7 +150,7 @@ The legal separation vs divorce choice depends on what you need when the case en
 **Divorce may fit when:**
 
 - Either spouse may want to remarry.
-- You want a clean financial and legal break, including inheritance rights at death.
+- You want a clean financial and legal break, including inheritance rights at death. Update your will either way; [online will makers](/legal/online-will-makers/) can handle simple changes.
 - The marriage has ended in practice and separation would likely lead to a second case anyway.
 
 Lawyers who focus on these cases are family lawyers. Our overview of [types of lawyers](/legal/types-of-lawyers/) explains what family lawyers handle and how practice areas differ. For broader context on how the profession is organized, see our [legal industry statistics by firm size](/legal/legal-industry-statistics-firm-size/).
