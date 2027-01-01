@@ -11,7 +11,7 @@ primary_keyword: corporate lawyer salary
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /law-firms/biglaw-salary-scale/; /legal/lawyer-vs-attorney/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /law-firms/biglaw-salary-scale/; /legal/lawyer-vs-attorney/; /legal/legal-recruiters/
 research_record: content/research/blog-55.json
 image: /assets/images/posts/corporate-lawyer-salary/corporate-counsel-reading-document-office-1600.jpg
 image_alt: Legal professional reading a document at a marble desk in a high-rise office with city towers outside
@@ -60,7 +60,7 @@ For example, Ropes & Gray's recruiting disclosure lists $225,000 for its 2025 cl
 
 The broader [associate salary scale comparison](/law-firms/biglaw-salary-scale/) keeps employer schedules and effective dates separate. Use the applicable class designation when comparing those rates with a firm offer.
 
-Ask which compensation class the firm assigns to a lateral hire. Record any recognized prior-service credit in the written terms. Do not assume that elapsed years since graduation automatically determine the offer's salary row.
+Ask which compensation class the firm assigns to a lateral hire. Record any recognized prior-service credit in the written terms. Do not assume that elapsed years since graduation automatically determine the offer's salary row. Experienced [legal recruiters](/legal/legal-recruiters/) can explain how a firm classes lateral hires.
 
 Keep counsel and partner offers outside an associate comparison unless the employer supplies matching evidence. A table headed associate base pay does not provide either category's compensation.
 

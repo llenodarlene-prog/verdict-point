@@ -1613,7 +1613,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/law-firms/biglaw-salary-scale/",
-      "/legal/lawyer-vs-attorney/"
+      "/legal/lawyer-vs-attorney/",
+      "/legal/legal-recruiters/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1627,6 +1628,10 @@
       {
         "target": "/legal/lawyer-vs-attorney/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal/legal-recruiters/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4948,7 +4953,8 @@
       "/legal/what-is-a-law-clerk/",
       "/legal/corporate-lawyer-salary/",
       "/legal/law-clerk-salary/",
-      "/legal/lawyer-burnout/"
+      "/legal/lawyer-burnout/",
+      "/legal/legal-recruiters/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4973,6 +4979,10 @@
       },
       {
         "target": "/legal/lawyer-burnout/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/legal-recruiters/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -6026,5 +6036,48 @@
     "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
     "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
     "content_number": "166"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Recruiters: How They Work, Who Pays and How to Choose One",
+    "url_slug": "/legal/legal-recruiters/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 331,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/lawyer-job-outlook/",
+      "/legal/corporate-lawyer-salary/",
+      "/legal/types-of-lawyers/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/lawyer-job-outlook/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/corporate-lawyer-salary/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/corporate-lawyer-salary/",
+      "/legal/lawyer-job-outlook/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "167"
   }
 ]
