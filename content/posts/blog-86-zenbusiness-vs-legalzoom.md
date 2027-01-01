@@ -11,7 +11,7 @@ primary_keyword: zenbusiness vs legalzoom
 cluster: Legal Business
 launch_silo: Business Formation & Compliance
 silo_role: Supporting
-approved_internal_links: /legal-business/best-llc-formation-services/; /legal-business/trust-and-will-vs-legalzoom/
+approved_internal_links: /legal-business/best-llc-formation-services/; /legal-business/trust-and-will-vs-legalzoom/; /legal-business/trademark-registration-services/
 research_record: content/research/blog-86.json
 image: /assets/images/posts/zenbusiness-vs-legalzoom/featured-two-tablets-1600.jpg
 image_alt: Two tablets on a desk, one showing a business formation progress screen and one showing a grid of legal documents
@@ -62,7 +62,7 @@ Choose LegalZoom if you expect to use attorney consultations or more legal docum
 
 ## The Advertised Price Is Only the First Number
 
-A $0 package doesn't mean a free LLC. The state still charges its filing fee, and optional services can create recurring charges.
+A $0 package doesn't mean a free LLC. The state still charges its filing fee, and optional services can create recurring charges. Trademark filing is a separate federal step; compare [trademark registration services](/legal-business/trademark-registration-services/).
 
 Run this four-part check before choosing:
 

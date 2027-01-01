@@ -110,7 +110,7 @@ RPC 7.3(b) in Washington bars giving anything of value to someone outside the fi
 
 The comment explains that a communication contains a recommendation if it endorses or vouches for a lawyer's credentials, abilities, competence or character. It confirms that lawyers may pay for directory listings, ads, airtime, domain names, sponsorships and internet advertising, and may pay employees and vendors for marketing work.
 
-This is the line to watch in paid lead programs. Paying for an ad placement is allowed. Paying a third party per referral, where the third party recommends you, raises concerns under the rule. Paid search is covered in more depth in this guide to [law firm PPC](/legal-marketing/law-firm-ppc/). Pay-per-lead placements are compared in our guide to [Google Local Services Ads for lawyers](/legal-marketing/google-local-services-ads-for-lawyers/).
+This is the line to watch in paid lead programs. Paying for an ad placement is allowed. Paying a third party per referral, where the third party recommends you, raises concerns under the rule. Paid search is covered in more depth in this guide to [law firm PPC](/legal-marketing/law-firm-ppc/). Pay-per-lead placements are compared in [Google Local Services Ads for lawyers](/legal-marketing/google-local-services-ads-for-lawyers/).
 
 ### Why Rule Numbers Differ Between States
 

@@ -11,7 +11,7 @@ primary_keyword: llc formation services
 cluster: Legal Business
 launch_silo: Business Formation & Compliance
 silo_role: Hub
-approved_internal_links: /legal-business/best-registered-agent-services/; /legal-business/florida-llc-formation-services/; /legal-business/wyoming-llc-formation-services/; /legal-business/texas-llc-formation-services/; /legal-business/wyoming-registered-agent-services/; /legal-business/zenbusiness-vs-legalzoom/; /legal-business/trust-and-will-vs-legalzoom/; /legal-business/legalzoom-review/; /legal-business/zenbusiness-review/; /legal-business/legalzoom-alternatives/; /legal-business/legalzoom-vs-rocket-lawyer/; /legal-business/llc-vs-s-corp/
+approved_internal_links: /legal-business/best-registered-agent-services/; /legal-business/florida-llc-formation-services/; /legal-business/wyoming-llc-formation-services/; /legal-business/texas-llc-formation-services/; /legal-business/wyoming-registered-agent-services/; /legal-business/zenbusiness-vs-legalzoom/; /legal-business/trust-and-will-vs-legalzoom/; /legal-business/legalzoom-review/; /legal-business/zenbusiness-review/; /legal-business/legalzoom-alternatives/; /legal-business/legalzoom-vs-rocket-lawyer/; /legal-business/llc-vs-s-corp/; /legal-business/trademark-registration-services/
 research_record: content/research/blog-80.json
 image: /assets/images/posts/best-llc-formation-services/featured-provider-folders-1600.jpg
 image_alt: Seven labeled folders lined up on a desk below a laptop showing a seven-column comparison with one option highlighted
@@ -33,7 +33,7 @@ No provider paid to be included. We checked every price and claim against offici
 
 - **State Fees Always Apply:** A $0 provider package removes the provider's charge, not the state filing fee.
 - **Renewals Decide the Winner:** Registered agent renewals run from $119 to $249 a year among these providers, so the second year matters most.
-- **EINs Are Free:** The IRS issues an EIN at no cost, so a paid EIN add-on only buys convenience.
+- **EINs Are Free:** The IRS issues an EIN at no cost, so a paid EIN add-on only buys convenience. A federal trademark is separate; see [trademark registration services](/legal-business/trademark-registration-services/).
 - **BOI Reporting Changed:** FinCEN now exempts U.S. companies from beneficial ownership reporting, so skip any domestic BOI add-on.
 - **Watch Preselected Trials:** Some checkouts add a free trial that renews monthly unless you remove it.
 

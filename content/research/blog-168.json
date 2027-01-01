@@ -1,0 +1,304 @@
+{
+  "tracker_id": "Blog:168",
+  "status": "scaffolded",
+  "research_question": "How much does federal trademark registration cost, who can file it, and how should a business compare registration services?",
+  "research_brief": {
+    "purpose": "Ground a trademark registration services comparison in USPTO fees, representation rules and scam warnings, with a checklist.",
+    "audience": "US small business owners and founders",
+    "publication_year": "2027",
+    "data_period": "USPTO pages and fee schedule as read 2026-12-31",
+    "scope_limitations": "Provider prices pending owner screenshots; US federal registration only; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "trademark registration services",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-31",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-31"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "trademark registration services",
+        "type": "short-tail",
+        "volume": 1300,
+        "difficulty": 34,
+        "cpc": 38.73,
+        "intent": "Commercial",
+        "ranking_url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best trademark registration services",
+        "type": "commercial",
+        "volume": 40,
+        "difficulty": 46,
+        "cpc": 32.18,
+        "intent": "Commercial",
+        "ranking_url": "https://www.uspto.gov/trademarks/basics/why-hire-private-trademark-attorney",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "us trademark registration services",
+        "type": "long-tail",
+        "volume": 40,
+        "difficulty": 65,
+        "cpc": 3.29,
+        "intent": "Commercial",
+        "ranking_url": "https://www.uspto.gov/trademarks/basics/what-trademark",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "online trademark registration services",
+        "type": "problem",
+        "volume": 30,
+        "difficulty": 75,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.uspto.gov/trademarks/protect/caution-misleading-notices",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "trademark registration services cost",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+      "title": "USPTO fee schedule",
+      "publisher": "United States Patent and Trademark Office",
+      "year": "2026",
+      "published_at": "2026-11-01",
+      "accessed_at": "2026-12-31",
+      "scope": "Trademark application, surcharge and post-registration fees",
+      "limitations": "Effective 2025-01-19, last revised 2026-11-01; fees change",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.uspto.gov/trademarks/basics/why-hire-private-trademark-attorney",
+      "title": "Why hire a private trademark attorney",
+      "publisher": "United States Patent and Trademark Office",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Foreign-domiciled must use US attorney; only US-licensed attorneys can represent",
+      "limitations": "Page undated",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.uspto.gov/trademarks/protect/caution-misleading-notices",
+      "title": "Caution: misleading notices",
+      "publisher": "United States Patent and Trademark Office",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Scam signs; never share password; USPTO does not recommend companies",
+      "limitations": "Page undated",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.uspto.gov/trademarks/basics/what-trademark",
+      "title": "What is a trademark",
+      "publisher": "United States Patent and Trademark Office",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Definition; scope of rights; use-based rights limited geographically",
+      "limitations": "Page undated",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.uspto.gov/trademarks/search",
+      "title": "Search our trademark database",
+      "publisher": "United States Patent and Trademark Office",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Search system and webinars",
+      "limitations": "Page undated",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.gerbenlaw.com/trademark-registration/",
+      "title": "Trademark registration guide",
+      "publisher": "Gerben Law",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Firm view on DIY vs attorney filing",
+      "limitations": "Law firm marketing content; firm's own opinion",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Trademark Registration Services: USPTO Fees, Who Can File and How to Choose",
+    "seo_title": "Trademark Registration Services: USPTO Fees and Rules",
+    "meta_description": "Trademark registration services compared against USPTO rules: $350 per class base fee, surcharges, who may file, scam warnings and questions to ask.",
+    "slug": "/legal-business/trademark-registration-services/",
+    "search_intent": "Navigational",
+    "secondary_keywords": [
+      "best trademark registration services",
+      "us trademark registration services",
+      "online trademark registration services",
+      "trademark registration cost"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/zenbusiness-vs-legalzoom/",
+      "/legal/patent-litigation-statistics/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

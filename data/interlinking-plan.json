@@ -2607,7 +2607,8 @@
       "/legal-business/zenbusiness-review/",
       "/legal-business/legalzoom-alternatives/",
       "/legal-business/legalzoom-vs-rocket-lawyer/",
-      "/legal-business/llc-vs-s-corp/"
+      "/legal-business/llc-vs-s-corp/",
+      "/legal-business/trademark-registration-services/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2648,6 +2649,10 @@
       },
       {
         "target": "/legal-business/llc-vs-s-corp/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/trademark-registration-services/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -2824,7 +2829,8 @@
     "primary_silo_hub": "/legal-business/best-llc-formation-services/",
     "approved_outbound_targets": [
       "/legal-business/best-llc-formation-services/",
-      "/legal-business/trust-and-will-vs-legalzoom/"
+      "/legal-business/trust-and-will-vs-legalzoom/",
+      "/legal-business/trademark-registration-services/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2834,6 +2840,10 @@
       {
         "target": "/legal-business/trust-and-will-vs-legalzoom/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-business/trademark-registration-services/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -6079,5 +6089,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "167"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Trademark Registration Services: USPTO Fees, Who Can File and How to Choose",
+    "url_slug": "/legal-business/trademark-registration-services/",
+    "cluster": "Legal Business",
+    "launch_silo": "Business Formation & Compliance",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 66,
+    "primary_silo_hub": "/legal-business/best-llc-formation-services/",
+    "approved_outbound_targets": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/zenbusiness-vs-legalzoom/",
+      "/legal/patent-litigation-statistics/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-business/best-llc-formation-services/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/zenbusiness-vs-legalzoom/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/patent-litigation-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-business/zenbusiness-vs-legalzoom/",
+      "/legal-business/best-llc-formation-services/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-08): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-08",
+    "content_number": "168"
   }
 ]

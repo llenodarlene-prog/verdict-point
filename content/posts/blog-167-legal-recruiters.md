@@ -96,7 +96,7 @@ The firms below illustrate the range of specialties. Each description reflects t
 
 ### Major, Lindsey & Africa
 
-Major, Lindsey & Africa says it has connected legal, compliance and board talent with opportunities for more than 40 years. Its site identifies the firm as "an Allegis Group company." The firm also publishes compensation research; our guide to [corporate lawyer salary](/legal/corporate-lawyer-salary/) cites its in-house compensation report.
+Major, Lindsey & Africa says it has connected legal, compliance and board talent with opportunities for more than 40 years. Its site identifies the firm as "an Allegis Group company." The firm also publishes compensation research, and our breakdown of [corporate lawyer salary](/legal/corporate-lawyer-salary/) cites its in-house compensation report.
 
 **Focus:** legal, compliance and board roles.
 
