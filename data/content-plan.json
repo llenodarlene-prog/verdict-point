@@ -4505,7 +4505,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks types of lawyers as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal/types-of-lawyers/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/legal-separation-vs-divorce/; /legal/mediation-vs-arbitration/; /legal/online-will-makers/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/legal-separation-vs-divorce/; /legal/mediation-vs-arbitration/; /legal/online-will-makers/; /legal/chapter-7-vs-chapter-13/",
     "seo_title": "Types of Lawyers: 15 Practice Areas and What They Do",
     "meta_description": "Fifteen types of lawyers by practice area, from corporate and litigation to immigration and tax, plus how employment settings and workforce data fit in.",
     "launch_silo": "Legal Careers & Compensation",
@@ -4523,7 +4523,8 @@
       "/legal/lawyer-burnout/",
       "/legal/legal-separation-vs-divorce/",
       "/legal/mediation-vs-arbitration/",
-      "/legal/online-will-makers/"
+      "/legal/online-will-makers/",
+      "/legal/chapter-7-vs-chapter-13/"
     ]
   },
   {
@@ -5880,7 +5881,7 @@
     "intent_rationale": "Statistics query; readers want sourced figures for bankruptcy statistics.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-10.",
     "url_slug": "/legal/us-bankruptcy-statistics/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/car-accident-statistics/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/car-accident-statistics/; /legal/chapter-7-vs-chapter-13/",
     "seo_title": "US Bankruptcy Statistics: 2026 Filings by Chapter",
     "meta_description": "Bankruptcy statistics from the US Courts: 621,111 filings in the year to September 2026, up 11.4%. See chapter, business, circuit, and pending-case data.",
     "launch_silo": "Legal Industry & Economics",
@@ -5891,7 +5892,8 @@
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/how-many-lawyers-in-the-us/",
-      "/legal/car-accident-statistics/"
+      "/legal/car-accident-statistics/",
+      "/legal/chapter-7-vs-chapter-13/"
     ]
   },
   {
@@ -9148,6 +9150,48 @@
       "/legal-marketing/law-firm-reviews-process/",
       "/legal-marketing/attorney-advertising-rules/",
       "/legal-marketing/google-local-services-ads-for-lawyers/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Chapter 7 vs Chapter 13 Bankruptcy: Differences, Eligibility and Costs",
+    "primary_keyword": "chapter 7 vs chapter 13",
+    "secondary_keywords": "chapter 7 vs chapter 13 bankruptcies; chapter 11 vs chapter 7 vs chapter 13; chapter 7 vs chapter 13 for individuals; means test",
+    "cluster": "Legal",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "High",
+    "linkable": "High",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Approved second-slot topic 2027-01-01. Ubersuggest 2027-01-01: chapter 7 vs chapter 13 18,100 U.S. monthly volume, SD 12. Distinct from bankruptcy statistics (data).",
+    "data_source_plan": "uscourts.gov Chapter 7 and Chapter 13 Bankruptcy Basics and Bankruptcy Basics overview, read live 2027-01-01. Filing counts reuse blog 94's verified court data.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "People considering bankruptcy want to know which chapter fits their income, property and goals.",
+    "no_data_publish_decision": "Publish: owner approved 2026-11-10.",
+    "url_slug": "/legal/chapter-7-vs-chapter-13/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/us-bankruptcy-statistics/; /legal/types-of-lawyers/",
+    "seo_title": "Chapter 7 vs Chapter 13 Bankruptcy: Key Differences",
+    "meta_description": "Chapter 7 vs Chapter 13 bankruptcy explained from uscourts.gov: eligibility, the means test, filing fees, timelines, saving a home and which debts survive.",
+    "launch_silo": "Legal Industry & Economics",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "171",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/us-bankruptcy-statistics/",
+      "/legal/types-of-lawyers/"
     ]
   }
 ]

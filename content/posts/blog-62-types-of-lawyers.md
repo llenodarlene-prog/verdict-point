@@ -11,7 +11,7 @@ primary_keyword: types of lawyers
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/legal-separation-vs-divorce/; /legal/mediation-vs-arbitration/; /legal/online-will-makers/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/legal-separation-vs-divorce/; /legal/mediation-vs-arbitration/; /legal/online-will-makers/; /legal/chapter-7-vs-chapter-13/
 research_record: content/research/blog-62.json
 image: /assets/images/posts/types-of-lawyers/lawyers-from-several-practice-areas-library-meeting-1600.jpg
 image_alt: Group of lawyers reviewing documents together around a table in a law library
@@ -137,7 +137,7 @@ Ask which authorities and forums the practice uses. Do not assume one profession
 
 ### 12 Bankruptcy and Restructuring Lawyers
 
-Bankruptcy lawyers address debt-related proceedings, while restructuring work may also involve negotiations outside court. [US Courts' Bankruptcy Basics](https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics) explains the federal bankruptcy framework for individuals and businesses.
+Bankruptcy lawyers address debt-related proceedings, while restructuring work may also involve negotiations outside court. Consumer clients often start by weighing [Chapter 7 vs Chapter 13](/legal/chapter-7-vs-chapter-13/). [US Courts' Bankruptcy Basics](https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics) explains the federal bankruptcy framework for individuals and businesses.
 
 The client's position changes the assignment. Representing a debtor differs from representing a creditor or another participant. Reviewing a proposed reorganization also differs from analyzing a particular claim.
 
