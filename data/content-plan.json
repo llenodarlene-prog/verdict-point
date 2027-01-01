@@ -4501,7 +4501,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks types of lawyers as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal/types-of-lawyers/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/legal-separation-vs-divorce/; /legal/mediation-vs-arbitration/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/legal-separation-vs-divorce/; /legal/mediation-vs-arbitration/; /legal/online-will-makers/",
     "seo_title": "Types of Lawyers: 15 Practice Areas and What They Do",
     "meta_description": "Fifteen types of lawyers by practice area, from corporate and litigation to immigration and tax, plus how employment settings and workforce data fit in.",
     "launch_silo": "Legal Careers & Compensation",
@@ -4518,7 +4518,8 @@
       "/legal/lawyer-job-outlook/",
       "/legal/lawyer-burnout/",
       "/legal/legal-separation-vs-divorce/",
-      "/legal/mediation-vs-arbitration/"
+      "/legal/mediation-vs-arbitration/",
+      "/legal/online-will-makers/"
     ]
   },
   {
@@ -8826,7 +8827,7 @@
     "intent_rationale": "Married people weighing separation or divorce want the practical differences, state procedure, taxes and how to choose.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-10.",
     "url_slug": "/legal/legal-separation-vs-divorce/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/us-divorce-statistics/; /legal/types-of-lawyers/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/us-divorce-statistics/; /legal/types-of-lawyers/; /legal/online-will-makers/",
     "seo_title": "Legal Separation vs Divorce: Key Differences",
     "meta_description": "Legal separation vs divorce explained: remarriage, property, support, residency, waiting periods and taxes, with California as the example.",
     "launch_silo": "Legal Industry & Economics",
@@ -8837,7 +8838,8 @@
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/us-divorce-statistics/",
-      "/legal/types-of-lawyers/"
+      "/legal/types-of-lawyers/",
+      "/legal/online-will-makers/"
     ]
   },
   {
@@ -8923,6 +8925,48 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/nextgen-bar-exam/",
       "/legal/bar-exam-pass-rates/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Online Will Makers: Prices, Plans and What You Still Have to Do",
+    "primary_keyword": "online will makers",
+    "secondary_keywords": "best online will makers; free online will makers; online will; will maker",
+    "cluster": "Legal",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Approved second-slot topic 2026-12-30. Ubersuggest 2026-12-31: online will makers 480 U.S. monthly volume, SD 37; best online will makers 1,900, SD 71. No overlapping page. HOLD FOR OWNER SCREENSHOTS: Rocket Lawyer blocked automated access; every featured tool needs a real screenshot.",
+    "data_source_plan": "Vendor pages for FreeWill, LegalZoom, Quicken WillMaker pricing, Trust & Will pricing, GoodTrust, Ethos and Cornell Wex 'will', read live 2026-12-31. Rocket Lawyer and Nolo encyclopedia blocked. WillMaker prices shown during a 25% off sale.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "People making a will want to compare free and paid online services on price, documents, state coverage and validity steps.",
+    "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
+    "url_slug": "/legal/online-will-makers/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/types-of-lawyers/; /legal/legal-separation-vs-divorce/",
+    "seo_title": "Online Will Makers: Prices, Plans and Signing Rules",
+    "meta_description": "Online will makers compared: free and paid plans from $109, what each includes, state exclusions, renewals, and how to sign a will so it is valid.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "166",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/types-of-lawyers/",
+      "/legal/legal-separation-vs-divorce/"
     ]
   }
 ]

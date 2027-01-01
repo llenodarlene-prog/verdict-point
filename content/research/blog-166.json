@@ -1,0 +1,317 @@
+{
+  "tracker_id": "Blog:166",
+  "status": "scaffolded",
+  "research_question": "Which online will maker fits my state, budget and estate, and what must I do to make the will valid?",
+  "research_brief": {
+    "purpose": "Compare online will makers from their public pricing pages and explain signing requirements and when to use a lawyer.",
+    "audience": "US adults with simple to moderate estates",
+    "publication_year": "2027",
+    "data_period": "Vendor pages as read 2026-12-31",
+    "scope_limitations": "No plans purchased; prices change and some were on sale; state law varies; not legal advice; Rocket Lawyer pending."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "online will makers",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-31",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-31"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "online will makers",
+        "type": "short-tail",
+        "volume": 480,
+        "difficulty": 37,
+        "cpc": 10.26,
+        "intent": "Commercial",
+        "ranking_url": "https://www.freewill.com/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best online will makers",
+        "type": "commercial",
+        "volume": 1900,
+        "difficulty": 71,
+        "cpc": 10.94,
+        "intent": "Commercial",
+        "ranking_url": "https://www.legalzoom.com/personal/estate-planning/last-will-and-testament.html",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "free online will makers",
+        "type": "problem",
+        "volume": 390,
+        "difficulty": 54,
+        "cpc": 6.09,
+        "intent": "Commercial",
+        "ranking_url": "https://www.freewill.com/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "top online will makers",
+        "type": "long-tail",
+        "volume": 10,
+        "difficulty": 5,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://trustandwill.com/pricing",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best online will makers of 2025",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.willmaker.com/pricing",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.law.cornell.edu/wex/will",
+      "title": "Wex: will",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2024",
+      "published_at": "2024-07-01",
+      "accessed_at": "2026-12-31",
+      "scope": "Validity: writing, signature, two witnesses; harmless error; capacity",
+      "limitations": "Encyclopedia entry reviewed July 2024",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.freewill.com/",
+      "title": "FreeWill",
+      "publisher": "FreeWill",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Free; 2,400+ partners; $15.2B bequests; 1 in 6 include charity",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.legalzoom.com/personal/estate-planning/last-will-and-testament.html",
+      "title": "Last will and testament",
+      "publisher": "LegalZoom",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "$129/$149/$299 tiers; renewals; all 50 states claim",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.willmaker.com/pricing",
+      "title": "WillMaker pricing",
+      "publisher": "Nolo",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "$109/$149/$219 during 25% sale; up to 5 family members; not valid in Louisiana",
+      "limitations": "Sale pricing at time of check",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://trustandwill.com/pricing",
+      "title": "Trust & Will pricing",
+      "publisher": "Trust & Will",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "$199 will; $499 trust; $2,500 attorney; $49/year; sign and notarize",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.mygoodtrust.com/",
+      "title": "GoodTrust",
+      "publisher": "GoodTrust",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Estate+ $149; all 50 states claim; 20 minutes",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.ethoslife.com/will/",
+      "title": "Ethos wills",
+      "publisher": "Ethos Estate Planning",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Not available in AK and LA; no legal advice",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Online Will Makers: Prices, Plans and What You Still Have to Do",
+    "seo_title": "Online Will Makers: Prices, Plans and Signing Rules",
+    "meta_description": "Online will makers compared: free and paid plans from $109, what each includes, state exclusions, renewals, and how to sign a will so it is valid.",
+    "slug": "/legal/online-will-makers/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "best online will makers",
+      "free online will makers",
+      "online will",
+      "will maker"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/types-of-lawyers/",
+      "/legal/legal-separation-vs-divorce/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

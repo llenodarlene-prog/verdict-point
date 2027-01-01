@@ -1907,7 +1907,8 @@
       "/legal/lawyer-job-outlook/",
       "/legal/lawyer-burnout/",
       "/legal/legal-separation-vs-divorce/",
-      "/legal/mediation-vs-arbitration/"
+      "/legal/mediation-vs-arbitration/",
+      "/legal/online-will-makers/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1936,6 +1937,10 @@
       },
       {
         "target": "/legal/mediation-vs-arbitration/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/online-will-makers/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -5874,7 +5879,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/us-divorce-statistics/",
-      "/legal/types-of-lawyers/"
+      "/legal/types-of-lawyers/",
+      "/legal/online-will-makers/"
     ],
     "natural_anchor_concepts": [
       {
@@ -5887,6 +5893,10 @@
       },
       {
         "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/online-will-makers/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -5978,5 +5988,43 @@
     "placement_guidance": "Owner January 2027 package (2026-12-28).",
     "qa_status": "Added by owner approval 2026-12-28",
     "content_number": "165"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Online Will Makers: Prices, Plans and What You Still Have to Do",
+    "url_slug": "/legal/online-will-makers/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 42,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/types-of-lawyers/",
+      "/legal/legal-separation-vs-divorce/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/legal-separation-vs-divorce/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/types-of-lawyers/",
+      "/legal/legal-separation-vs-divorce/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "166"
   }
 ]
