@@ -1198,7 +1198,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Building a Consistent Process for Law Firm Reviews\". Reader needs an explanation of the named business, process or behavior. A prior or newly returned volume estimate exists; it does not establish rankability.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication. Compare with VerdictPoint row 69 (\"law firm online reviews\"). Intended distinction: Building a Consistent Process for Law Firm Reviews. Merge into that page if the SERP and evidence do not support this separate scope.",
     "url_slug": "/legal-marketing/law-firm-reviews-process/",
-    "internal_link_targets_launch_set": "/law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/mycase-legal-software/; /legal-marketing/attorney-advertising-rules/; /legal-marketing/law-firm-newsletter/",
+    "internal_link_targets_launch_set": "/law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/mycase-legal-software/; /legal-marketing/attorney-advertising-rules/; /legal-marketing/law-firm-newsletter/; /legal-marketing/legal-directories/",
     "seo_title": "Law Firm Reviews: Build a Consistent Request Process",
     "meta_description": "Build a law firm reviews process with neutral invitations, clear eligibility rules, no Google review incentives, and privacy-aware approval.",
     "launch_silo": "Legal Marketing Measurement",
@@ -1211,7 +1211,8 @@
       "/legal-marketing/law-firm-website-statistics/",
       "/legal-tech/mycase-legal-software/",
       "/legal-marketing/attorney-advertising-rules/",
-      "/legal-marketing/law-firm-newsletter/"
+      "/legal-marketing/law-firm-newsletter/",
+      "/legal-marketing/legal-directories/"
     ]
   },
   {
@@ -1327,7 +1328,7 @@
     "intent_rationale": "Informational is an editorial classification for \"Law Firm Local SEO and Inconsistent Office Listings\". Reader needs an explanation of the named business, process or behavior. A prior or newly returned volume estimate exists; it does not establish rankability.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/legal-marketing/law-firm-local-seo-listing-consistency/",
-    "internal_link_targets_launch_set": "/legal-marketing/law-firm-seo-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/legal-technology-statistics/; /legal/legal-industry-statistics-firm-size/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-seo-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/legal-technology-statistics/; /legal/legal-industry-statistics-firm-size/; /legal-marketing/legal-directories/",
     "seo_title": "Law Firm Local SEO: Repair Inconsistent Listings",
     "meta_description": "Audit law firm local seo listings with verified office records, a fixed directory sample, clear correction priorities, and evidence that updates went live.",
     "launch_silo": "Legal Marketing Measurement",
@@ -1339,7 +1340,8 @@
       "/legal-marketing/law-firm-seo-statistics/",
       "/legal-marketing/law-firm-website-statistics/",
       "/legal-tech/legal-technology-statistics/",
-      "/legal/legal-industry-statistics-firm-size/"
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal-marketing/legal-directories/"
     ]
   },
   {
@@ -6442,6 +6444,50 @@
       "/legal-tech/relativity-ediscovery-hosting/",
       "/legal-tech/best-ediscovery-software/",
       "/legal-tech/legal-hold-software/"
+    ]
+  },
+  {
+    "_source_row": 71,
+    "type": "Blog",
+    "working_title": "Legal Directories: How Law Firms Should Choose and Manage Listings",
+    "primary_keyword": "legal directories",
+    "secondary_keywords": "lawyer directories; online lawyer directories; best legal directories; avvo vs findlaw",
+    "cluster": "Legal Marketing",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready for Source Verification",
+    "ahrefs_volume": 700,
+    "ahrefs_kd": 12,
+    "cpc": 50,
+    "traffic_potential": 1500,
+    "ai_overview": "No",
+    "research_status": "Approved second-slot topic 2026-12-30 (absorbs Avvo vs FindLaw). Ubersuggest 2026-12-31: legal directories 480 U.S. monthly volume, SD 60; lawyer directories 1,900, SD 79. HOLD FOR OWNER SCREENSHOTS: Avvo, FindLaw, Justia, Martindale-Hubbell, Super Lawyers and Lawyers.com blocked automated access.",
+    "data_source_plan": "Google Business Profile guidelines (individual practitioners section) and Best Lawyers methodology, read live 2026-12-31. Consumer directory plans pending owner screenshots. Audit example invented.",
+    "medium_variation": "Law Firm Local SEO: Small Listing Errors Can Fragment Office Information",
+    "medium_angle": "Editorial question: Small Listing Errors Can Fragment Office Information. Investigate law firm business listings and attorney NAP consistency. Research route: Document a fixed directory sample and verified office records. Develop the decision or interpretation problem, using selected evidence from the owned page; do not reproduce its full reference table.",
+    "telegraph_variation": "Law Firm Local SEO: Directory Discrepancies by Office",
+    "telegraph_angle": "Briefing scope: Directory Discrepancies by Office. Evidence needed: Document a fixed directory sample and verified office records. Report the specific measure or verified service detail, its period or date checked, and its practical implication. Cite the owned comparison for the full method. Use an evergreen brief if no dated development is verified.",
+    "search_intent_value": "Relevant / demand recorded",
+    "intent_type": "Informational",
+    "intent_rationale": "Law firm owners and marketers deciding which legal directories to use and how to keep listings accurate and compliant.",
+    "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
+    "url_slug": "/legal-marketing/legal-directories/",
+    "internal_link_targets_launch_set": "/legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-local-seo-listing-consistency/; /legal-marketing/law-firm-reviews-process/; /legal-marketing/attorney-advertising-rules/; /legal-marketing/google-local-services-ads-for-lawyers/",
+    "seo_title": "Legal Directories: How Law Firms Choose and Manage Listings",
+    "meta_description": "Legal directories for law firms: Google Business Profile rules for lawyers, how Best Lawyers peer review works, paid listing questions and a listing audit.",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "170",
+    "internal_link_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-local-seo-listing-consistency/",
+      "/legal-marketing/law-firm-reviews-process/",
+      "/legal-marketing/attorney-advertising-rules/",
+      "/legal-marketing/google-local-services-ads-for-lawyers/"
     ]
   }
 ]

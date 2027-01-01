@@ -1309,7 +1309,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-online-reviews-response/",
       "/legal-marketing/attorney-advertising-rules/",
-      "/legal-marketing/law-firm-newsletter/"
+      "/legal-marketing/law-firm-newsletter/",
+      "/legal-marketing/legal-directories/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1331,6 +1332,10 @@
       {
         "target": "/legal-marketing/law-firm-newsletter/",
         "concept": "law firm newsletter"
+      },
+      {
+        "target": "/legal-marketing/legal-directories/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1434,7 +1439,8 @@
       "/legal-tech/legal-technology-statistics/",
       "/legal/legal-industry-statistics-firm-size/",
       "/legal-marketing/local-seo-for-law-firms-multiple-offices/",
-      "/legal-marketing/law-firm-marketing-statistics/"
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/legal-directories/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1452,6 +1458,10 @@
       {
         "target": "/legal/legal-industry-statistics-firm-size/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal-marketing/legal-directories/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -6186,5 +6196,53 @@
     "placement_guidance": "Link upward in the early context section. Add lateral links only where an existing sentence naturally covers the target.",
     "qa_status": "Planned — place links after drafting; flag any target with no natural home",
     "content_number": "169"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Directories: How Law Firms Should Choose and Manage Listings",
+    "url_slug": "/legal-marketing/legal-directories/",
+    "cluster": "Legal Marketing",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "publish_phase": 4,
+    "publish_order": 30,
+    "primary_silo_hub": "/legal-marketing/law-firm-marketing-statistics/",
+    "approved_outbound_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-local-seo-listing-consistency/",
+      "/legal-marketing/law-firm-reviews-process/",
+      "/legal-marketing/attorney-advertising-rules/",
+      "/legal-marketing/google-local-services-ads-for-lawyers/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-marketing/law-firm-marketing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-local-seo-listing-consistency/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-reviews-process/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/attorney-advertising-rules/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/google-local-services-ads-for-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-marketing/law-firm-local-seo-listing-consistency/",
+      "/legal-marketing/law-firm-reviews-process/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16",
+    "content_number": "170"
   }
 ]
