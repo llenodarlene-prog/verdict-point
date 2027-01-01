@@ -11,7 +11,7 @@ primary_keyword: nextgen bar exam
 cluster: Legal Business
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/lawyer-vs-attorney/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/lawyer-vs-attorney/; /legal/bar-exam-prep-courses/
 research_record: content/research/blog-135.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -83,7 +83,7 @@ An applicant planning to sit in one jurisdiction and practice in another must ch
 
 The following workflow is a planning sequence, not a claim that every jurisdiction has identical deadlines.
 
-1. **Choose the admission jurisdiction first.** Confirm whether it uses NextGen on the intended date. Do not choose a preparation course before checking this fact.
+1. **Choose the admission jurisdiction first.** Confirm whether it uses NextGen on the intended date. Do not choose a preparation course before checking this fact. Once you know the format, compare [bar exam prep courses](/legal/bar-exam-prep-courses/) on practice material and terms.
 2. **Verify eligibility.** Review educational requirements, prior examination history, character and fitness processes and any local-law components.
 3. **Record the application deadline.** Confirm whether the deadline differs for regular, late or transferred applicants.
 4. **Confirm testing arrangements.** Check laptop requirements, test software, identification, accommodations, permitted materials and reporting instructions.

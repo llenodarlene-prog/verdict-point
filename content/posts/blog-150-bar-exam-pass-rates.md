@@ -11,7 +11,7 @@ primary_keyword: bar exam pass rates
 cluster: Legal
 launch_silo: Legal Industry & Economics
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/how-many-lawyers-in-the-us/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/how-many-lawyers-in-the-us/; /legal/bar-exam-prep-courses/
 research_record: content/research/blog-150.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -149,7 +149,7 @@ Pass rates describe a past population, not your personal odds. Still, they offer
 1. **Check your jurisdiction's own rates and exam type.** More jurisdictions switch to NextGen in July 2027, so your exam format may change.
 2. **Look at first-time rates if you are a first-time taker.** The overall rate mixes in repeaters.
 3. **Treat small jurisdictions carefully.** A few examinees can swing a percentage.
-4. **Prepare for repeat risk.** Repeat rates are much lower, so plan to pass the first time where possible.
+4. **Prepare for repeat risk.** Repeat rates are much lower, so plan to pass the first time where possible. Our comparison of [bar exam prep courses](/legal/bar-exam-prep-courses/) covers prices, real questions and repeat guarantees.
 5. **Check the passing score.** It differs by jurisdiction and exam.
 
 For context on who enters law school before taking the bar, see these [law school acceptance rates](/legal/law-school-acceptance-rates/). For the number of licensed lawyers each state already has, see this breakdown of [how many lawyers are in the US](/legal/how-many-lawyers-in-the-us/). Profession-wide counts by firm size are in these [legal industry statistics](/legal/legal-industry-statistics-firm-size/).

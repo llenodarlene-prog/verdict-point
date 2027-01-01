@@ -4740,7 +4740,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/law-school-acceptance-rates/",
-      "/legal/lawyer-vs-attorney/"
+      "/legal/lawyer-vs-attorney/",
+      "/legal/bar-exam-prep-courses/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4753,6 +4754,10 @@
       },
       {
         "target": "/legal/lawyer-vs-attorney/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/bar-exam-prep-courses/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -5360,7 +5365,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/law-school-acceptance-rates/",
-      "/legal/how-many-lawyers-in-the-us/"
+      "/legal/how-many-lawyers-in-the-us/",
+      "/legal/bar-exam-prep-courses/"
     ],
     "natural_anchor_concepts": [
       {
@@ -5373,6 +5379,10 @@
       },
       {
         "target": "/legal/how-many-lawyers-in-the-us/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/bar-exam-prep-courses/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -5930,5 +5940,43 @@
     "placement_guidance": "Owner-approved additions (2026-12-14): links as placed in the edited draft.",
     "qa_status": "Added by owner approval 2026-12-14",
     "content_number": "164"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Bar Exam Prep Courses: Full Courses and Supplements Compared",
+    "url_slug": "/legal/bar-exam-prep-courses/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 336,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/nextgen-bar-exam/",
+      "/legal/bar-exam-pass-rates/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/nextgen-bar-exam/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/bar-exam-pass-rates/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/nextgen-bar-exam/",
+      "/legal/bar-exam-pass-rates/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "165"
   }
 ]
