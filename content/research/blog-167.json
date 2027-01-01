@@ -1,0 +1,305 @@
+{
+  "tracker_id": "Blog:167",
+  "status": "scaffolded",
+  "research_question": "How do legal recruiters work, who pays them, and how should an attorney choose one?",
+  "research_brief": {
+    "purpose": "Explain legal recruiter roles, fees, search types and NALSC ethics duties, with example firms and a vetting checklist.",
+    "audience": "US associates, partners and in-house attorneys considering a move",
+    "publication_year": "2027",
+    "data_period": "NALSC code and firm pages as read 2026-12-31",
+    "scope_limitations": "Firm examples are not a ranking; firm claims unverified; fee levels not quoted."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "legal recruiters",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-31",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-31"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "legal recruiters",
+        "type": "short-tail",
+        "volume": 1000,
+        "difficulty": 46,
+        "cpc": 22,
+        "intent": "Commercial",
+        "ranking_url": "https://www.nalsc.org/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "top legal recruiters",
+        "type": "commercial",
+        "volume": 390,
+        "difficulty": 43,
+        "cpc": 10.32,
+        "intent": "Commercial",
+        "ranking_url": "https://www.laterallink.com/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "legal recruiters in house",
+        "type": "long-tail",
+        "volume": 140,
+        "difficulty": 15,
+        "cpc": 16.37,
+        "intent": "Commercial",
+        "ranking_url": "https://www.mlaglobal.com/en/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how do legal recruiters get paid",
+        "type": "question",
+        "volume": 30,
+        "difficulty": 17,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.nalsc.org/code-of-ethics",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best legal recruiters",
+        "type": "problem",
+        "volume": 70,
+        "difficulty": 33,
+        "cpc": 43.66,
+        "intent": "Commercial",
+        "ranking_url": "https://www.lippmanjungers.com/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.nalsc.org/code-of-ethics",
+      "title": "NALSC Code of Ethics",
+      "publisher": "National Association of Legal Search Consultants",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Duties to employers and candidates; consent; six-month rule; fee-paying employer",
+      "limitations": "Professional association code; binds members only",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.nalsc.org/",
+      "title": "National Association of Legal Search Consultants",
+      "publisher": "National Association of Legal Search Consultants",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Founded 1984; history since late 1960s; member directory",
+      "limitations": "Association page, undated",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.mlaglobal.com/en/",
+      "title": "Major, Lindsey & Africa",
+      "publisher": "Major, Lindsey & Africa",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "40+ years; Allegis Group company",
+      "limitations": "Firm marketing page, undated; accessed date used; claims are the firm's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.kinneyrecruiting.com/",
+      "title": "Kinney Recruiting",
+      "publisher": "Kinney Recruiting",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Thousands placed in 18 countries; privacy statement",
+      "limitations": "Firm marketing page, undated; accessed date used; claims are the firm's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.laterallink.com/",
+      "title": "Lateral Link",
+      "publisher": "Lateral Link",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Retained and contingent; dozen+ locations; $1B portables",
+      "limitations": "Firm marketing page, undated; accessed date used; claims are the firm's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.lippmanjungers.com/",
+      "title": "Lippman Jungers Bala",
+      "publisher": "Lippman Jungers Bala",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "400+ partners; 20+ offices opened",
+      "limitations": "Firm marketing page, undated; accessed date used; claims are the firm's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Legal Recruiters: How They Work, Who Pays and How to Choose One",
+    "seo_title": "Legal Recruiters: How They Work and Who Pays",
+    "meta_description": "Legal recruiters explained: who pays the fee, retained vs contingent searches, the NALSC Code of Ethics, example firms and questions to ask first.",
+    "slug": "/legal/legal-recruiters/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "top legal recruiters",
+      "best legal recruiters",
+      "how do legal recruiters get paid",
+      "legal recruiters in house"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/lawyer-job-outlook/",
+      "/legal/corporate-lawyer-salary/",
+      "/legal/types-of-lawyers/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

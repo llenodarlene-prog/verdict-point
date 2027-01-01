@@ -4198,7 +4198,7 @@
     "intent_rationale": "Informational query; Ubersuggest marks corporate lawyer salary as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-20.",
     "url_slug": "/legal/corporate-lawyer-salary/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /law-firms/biglaw-salary-scale/; /legal/lawyer-vs-attorney/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /law-firms/biglaw-salary-scale/; /legal/lawyer-vs-attorney/; /legal/legal-recruiters/",
     "seo_title": "Corporate Lawyer Salary: In-House and Law Firm Pay by Role",
     "meta_description": "Corporate lawyer salary by role: BLS lawyer pay, BigLaw associate base scales, in-house placement medians, and advertised corporate counsel ranges.",
     "launch_silo": "Legal Careers & Compensation",
@@ -4209,7 +4209,8 @@
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/law-firms/biglaw-salary-scale/",
-      "/legal/lawyer-vs-attorney/"
+      "/legal/lawyer-vs-attorney/",
+      "/legal/legal-recruiters/"
     ]
   },
   {
@@ -7849,7 +7850,7 @@
     "intent_rationale": "Students and lawyers want the official outlook and what it means.",
     "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
     "url_slug": "/legal/lawyer-job-outlook/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/what-is-a-law-clerk/; /legal/corporate-lawyer-salary/; /legal/law-clerk-salary/; /legal/lawyer-burnout/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/what-is-a-law-clerk/; /legal/corporate-lawyer-salary/; /legal/law-clerk-salary/; /legal/lawyer-burnout/; /legal/legal-recruiters/",
     "seo_title": "Lawyer Job Outlook: 2025 to 2035 Projections for 2027",
     "meta_description": "Lawyer job outlook for 2027: BLS projects 4.7% growth to 904,300 jobs by 2035 and 28,700 openings a year. How lawyers compare with other legal jobs.",
     "launch_silo": "Legal Careers & Compensation",
@@ -7863,7 +7864,8 @@
       "/legal/what-is-a-law-clerk/",
       "/legal/corporate-lawyer-salary/",
       "/legal/law-clerk-salary/",
-      "/legal/lawyer-burnout/"
+      "/legal/lawyer-burnout/",
+      "/legal/legal-recruiters/"
     ]
   },
   {
@@ -8967,6 +8969,49 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/types-of-lawyers/",
       "/legal/legal-separation-vs-divorce/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Legal Recruiters: How They Work, Who Pays and How to Choose One",
+    "primary_keyword": "legal recruiters",
+    "secondary_keywords": "top legal recruiters; best legal recruiters; how do legal recruiters get paid; legal recruiters in house",
+    "cluster": "Legal Business",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Approved second-slot topic 2026-12-30. Ubersuggest 2026-12-31: legal recruiters 1,000 U.S. monthly volume, SD 46. No overlapping page.",
+    "data_source_plan": "NALSC home page and Code of Ethics; firm pages for Major, Lindsey & Africa, Kinney Recruiting, Lateral Link, Lippman Jungers Bala, read live 2026-12-31. BCG Attorney Search blocked; Garrison & Sisson returned a Cloudflare 522 error. No primary source found for fee levels, so none quoted.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Attorneys considering a lateral move want to know how recruiters work, who pays and how to vet one.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/legal/legal-recruiters/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/lawyer-job-outlook/; /legal/corporate-lawyer-salary/; /legal/types-of-lawyers/",
+    "seo_title": "Legal Recruiters: How They Work and Who Pays",
+    "meta_description": "Legal recruiters explained: who pays the fee, retained vs contingent searches, the NALSC Code of Ethics, example firms and questions to ask first.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "167",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/lawyer-job-outlook/",
+      "/legal/corporate-lawyer-salary/",
+      "/legal/types-of-lawyers/"
     ]
   }
 ]
