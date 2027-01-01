@@ -5839,7 +5839,7 @@
     "intent_rationale": "Statistics query; readers want sourced figures for patent litigation statistics.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-10.",
     "url_slug": "/legal/patent-litigation-statistics/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/medical-malpractice-statistics/; /legal/law-school-acceptance-rates/; /legal-tech/ip-docketing-software/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/medical-malpractice-statistics/; /legal/law-school-acceptance-rates/; /legal-tech/ip-docketing-software/; /legal-business/copyright-vs-trademark/",
     "seo_title": "Patent Litigation Statistics: 2025 Courts and PTAB",
     "meta_description": "Patent litigation statistics: 4,075 federal patent cases in 2025, up 23%, and PTAB institution falling from 68% to 41%. See the data, periods, and limits.",
     "launch_silo": "Legal Industry & Economics",
@@ -5851,7 +5851,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/medical-malpractice-statistics/",
       "/legal/law-school-acceptance-rates/",
-      "/legal-tech/ip-docketing-software/"
+      "/legal-tech/ip-docketing-software/",
+      "/legal-business/copyright-vs-trademark/"
     ]
   },
   {
@@ -9054,7 +9055,7 @@
     "intent_rationale": "Business owners choosing how to register a federal trademark want fees, who may file, scam risks and how to compare services.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-08.",
     "url_slug": "/legal-business/trademark-registration-services/",
-    "internal_link_targets_launch_set": "/legal-business/best-llc-formation-services/; /legal-business/zenbusiness-vs-legalzoom/; /legal/patent-litigation-statistics/",
+    "internal_link_targets_launch_set": "/legal-business/best-llc-formation-services/; /legal-business/zenbusiness-vs-legalzoom/; /legal/patent-litigation-statistics/; /legal-business/copyright-vs-trademark/",
     "seo_title": "Trademark Registration Services: USPTO Fees and Rules",
     "meta_description": "Trademark registration services compared against USPTO rules: $350 per class base fee, surcharges, who may file, scam warnings and questions to ask.",
     "launch_silo": "Business Formation & Compliance",
@@ -9065,7 +9066,8 @@
     "internal_link_targets": [
       "/legal-business/best-llc-formation-services/",
       "/legal-business/zenbusiness-vs-legalzoom/",
-      "/legal/patent-litigation-statistics/"
+      "/legal/patent-litigation-statistics/",
+      "/legal-business/copyright-vs-trademark/"
     ]
   },
   {
@@ -9282,6 +9284,48 @@
       "/legal/court-backlog-statistics/",
       "/legal/mediation-vs-arbitration/",
       "/legal/types-of-lawyers/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Copyright vs Trademark: What Each Protects and How to Register",
+    "primary_keyword": "copyright vs trademark",
+    "secondary_keywords": "patent vs copyright vs trademark; copyright vs trademark vs patent; copyright vs trademark examples; what is copyright vs trademark",
+    "cluster": "Legal Business",
+    "intent": "Navigational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Approved second-slot topic 2027-01-01. Ubersuggest 2027-01-01: copyright vs trademark 9,900 U.S. monthly volume, SD 22. Distinct from trademark registration services (B168), which covers filing.",
+    "data_source_plan": "Copyright Office FAQs (general, protect, duration) and fees page; USPTO trademark-patent-copyright, what-is-a-trademark, fee schedule and misleading notices pages, read live 2026-12-31 to 2027-01-01. Copyright fees change 2027-01-05, so no fee figures quoted. Worked example invented.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Navigational",
+    "intent_rationale": "Creators and business owners want to know which protection applies to which asset and how to register.",
+    "no_data_publish_decision": "Publish: owner approved 2026-11-08.",
+    "url_slug": "/legal-business/copyright-vs-trademark/",
+    "internal_link_targets_launch_set": "/legal-business/best-llc-formation-services/; /legal-business/trademark-registration-services/; /legal/patent-litigation-statistics/",
+    "seo_title": "Copyright vs Trademark: What Each Protects and How to File",
+    "meta_description": "Copyright vs trademark explained from the Copyright Office and USPTO: what each protects, when rights start, duration, registration, costs and examples.",
+    "launch_silo": "Business Formation & Compliance",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "174",
+    "internal_link_targets": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/trademark-registration-services/",
+      "/legal/patent-litigation-statistics/"
     ]
   }
 ]

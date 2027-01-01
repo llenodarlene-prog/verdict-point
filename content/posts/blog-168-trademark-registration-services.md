@@ -11,7 +11,7 @@ primary_keyword: trademark registration services
 cluster: Legal Business
 launch_silo: Business Formation & Compliance
 silo_role: Supporting
-approved_internal_links: /legal-business/best-llc-formation-services/; /legal-business/zenbusiness-vs-legalzoom/; /legal/patent-litigation-statistics/
+approved_internal_links: /legal-business/best-llc-formation-services/; /legal-business/zenbusiness-vs-legalzoom/; /legal/patent-litigation-statistics/; /legal-business/copyright-vs-trademark/
 research_record: content/research/blog-168.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -111,7 +111,7 @@ Two common misunderstandings:
 
 You become a trademark owner as soon as you use your mark, but the USPTO notes those rights are limited to the area where you provide your goods or services. Federal registration gives stronger, nationwide protection.
 
-A trademark is separate from your business entity. Forming an LLC registers a name with your state, not a federal trademark. Our comparison of [LLC formation services](/legal-business/best-llc-formation-services/) covers the state filing side.
+A trademark is separate from your business entity. Creative content is protected differently; see [copyright vs trademark](/legal-business/copyright-vs-trademark/). Forming an LLC registers a name with your state, not a federal trademark. Our comparison of [LLC formation services](/legal-business/best-llc-formation-services/) covers the state filing side.
 
 ## Types of Trademark Registration Services
 
