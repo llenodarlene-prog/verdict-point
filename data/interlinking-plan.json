@@ -943,7 +943,8 @@
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/everlaw-ediscovery-document-review/",
-      "/legal-tech/harvey-legal-ai-pilot/"
+      "/legal-tech/harvey-legal-ai-pilot/",
+      "/legal-tech/everlaw-vs-relativity/"
     ],
     "natural_anchor_concepts": [
       {
@@ -957,6 +958,10 @@
       {
         "target": "/legal-tech/harvey-legal-ai-pilot/",
         "concept": "existing phrase about harvey legal ai"
+      },
+      {
+        "target": "/legal-tech/everlaw-vs-relativity/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [
@@ -4803,7 +4808,8 @@
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/best-ediscovery-software/",
-      "/legal-tech/everlaw-ediscovery-document-review/"
+      "/legal-tech/everlaw-ediscovery-document-review/",
+      "/legal-tech/everlaw-vs-relativity/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4816,6 +4822,10 @@
       },
       {
         "target": "/legal-tech/everlaw-ediscovery-document-review/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/everlaw-vs-relativity/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -6127,5 +6137,54 @@
     "placement_guidance": "Owner-approved additions (2026-11-08): links as placed in the edited draft.",
     "qa_status": "Added by owner approval 2026-11-08",
     "content_number": "168"
+  },
+  {
+    "_source_row": 19,
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Everlaw vs Relativity: Pricing Models, AI, Security and Fit",
+    "url_slug": "/legal-tech/everlaw-vs-relativity/",
+    "cluster": "Legal Tech",
+    "launch_silo": "eDiscovery & Legal AI",
+    "silo_role": "Commercial Support",
+    "publish_phase": 3,
+    "publish_order": 18,
+    "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
+    "approved_outbound_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/everlaw-ediscovery-document-review/",
+      "/legal-tech/relativity-ediscovery-hosting/",
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/legal-hold-software/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-tech/legal-technology-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/everlaw-ediscovery-document-review/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/relativity-ediscovery-hosting/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/best-ediscovery-software/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/legal-hold-software/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-tech/relativity-ediscovery-hosting/",
+      "/legal-tech/legal-hold-software/"
+    ],
+    "placement_guidance": "Link upward in the early context section. Add lateral links only where an existing sentence naturally covers the target.",
+    "qa_status": "Planned — place links after drafting; flag any target with no natural home",
+    "content_number": "169"
   }
 ]

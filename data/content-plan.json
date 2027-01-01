@@ -2335,7 +2335,7 @@
     "intent_rationale": "Commercial Investigation is an editorial classification for \"Comparing Relativity eDiscovery Hosting Options\". Reader is evaluating a product, provider or purchase requirement. A prior or newly returned volume estimate exists; it does not establish rankability.",
     "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
     "url_slug": "/legal-tech/relativity-ediscovery-hosting/",
-    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/everlaw-ediscovery-document-review/; /legal-tech/harvey-legal-ai-pilot/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/everlaw-ediscovery-document-review/; /legal-tech/harvey-legal-ai-pilot/; /legal-tech/everlaw-vs-relativity/",
     "seo_title": null,
     "meta_description": null,
     "launch_silo": "eDiscovery & Legal AI",
@@ -2346,7 +2346,8 @@
     "internal_link_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/everlaw-ediscovery-document-review/",
-      "/legal-tech/harvey-legal-ai-pilot/"
+      "/legal-tech/harvey-legal-ai-pilot/",
+      "/legal-tech/everlaw-vs-relativity/"
     ]
   },
   {
@@ -7683,7 +7684,7 @@
     "intent_rationale": "Legal and IT teams want to know what legal hold software does and how to evaluate it.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-04.",
     "url_slug": "/legal-tech/legal-hold-software/",
-    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-ediscovery-software/; /legal-tech/everlaw-ediscovery-document-review/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/best-ediscovery-software/; /legal-tech/everlaw-ediscovery-document-review/; /legal-tech/everlaw-vs-relativity/",
     "seo_title": "Legal Hold Software: How It Works and What to Test (2027)",
     "meta_description": "Legal hold software for 2027: what it automates, what Rule 37(e) expects, how Microsoft Purview holds work, and a test plan to run before you buy.",
     "launch_silo": "Legal Technology Adoption",
@@ -7694,7 +7695,8 @@
     "internal_link_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/best-ediscovery-software/",
-      "/legal-tech/everlaw-ediscovery-document-review/"
+      "/legal-tech/everlaw-ediscovery-document-review/",
+      "/legal-tech/everlaw-vs-relativity/"
     ]
   },
   {
@@ -9056,6 +9058,50 @@
       "/legal-business/best-llc-formation-services/",
       "/legal-business/zenbusiness-vs-legalzoom/",
       "/legal/patent-litigation-statistics/"
+    ]
+  },
+  {
+    "_source_row": 59,
+    "type": "Blog",
+    "working_title": "Everlaw vs Relativity: Pricing Models, AI, Security and Fit",
+    "primary_keyword": "everlaw vs relativity",
+    "secondary_keywords": "relativity ediscovery; everlaw ediscovery; relativity ediscovery pricing; everlaw ediscovery platform",
+    "cluster": "Legal Tech",
+    "intent": "Commercial Investigation",
+    "priority": "P1",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready for Source Verification",
+    "ahrefs_volume": 900,
+    "ahrefs_kd": 7,
+    "cpc": 4,
+    "traffic_potential": 1400,
+    "ai_overview": "Yes",
+    "research_status": "Approved second-slot topic 2026-12-30. Ubersuggest 2026-12-31: everlaw vs relativity 50 U.S. monthly volume, SD 14. Head-to-head comparison intent distinct from Everlaw review (blog 7), Relativity hosting (blog 8) and eDiscovery list (blog 79); links to all three. HOLD FOR OWNER SCREENSHOTS of both tools (existing Relativity pricing screenshot from Nov 2026 may be reused if still current).",
+    "data_source_plan": "Everlaw home, product, pricing and security pages; Relativity home, pricing and security pages; FRCP 26 and 34 (Cornell LII), read live 2026-12-31. No platform testing.",
+    "medium_variation": "Relativity eDiscovery: Hosting Choices Affect More Than the Software Bill",
+    "medium_angle": "Editorial question: Hosting Choices Affect More Than the Software Bill. Investigate Relativity hosting and Relativity document review. Research route: Relativity official deployment documentation; compare hosted options. Develop the decision or interpretation problem, using selected evidence from the owned page; do not reproduce its full reference table.",
+    "telegraph_variation": "Relativity eDiscovery: Relativity Deployment Options",
+    "telegraph_angle": "Briefing scope: Relativity Deployment Options. Evidence needed: Relativity official deployment documentation; compare hosted options. Report the specific measure or verified service detail, its period or date checked, and its practical implication. Cite the owned comparison for the full method. Use an evergreen brief if no dated development is verified.",
+    "search_intent_value": "Relevant / demand recorded",
+    "intent_type": "Commercial Investigation",
+    "intent_rationale": "Legal teams choosing between Everlaw and Relativity want pricing structure, AI, security and fit compared.",
+    "no_data_publish_decision": "Editorial brief prepared; verify sources and search-result fit before publication.",
+    "url_slug": "/legal-tech/everlaw-vs-relativity/",
+    "internal_link_targets_launch_set": "/legal-tech/legal-technology-statistics/; /legal-tech/everlaw-ediscovery-document-review/; /legal-tech/relativity-ediscovery-hosting/; /legal-tech/best-ediscovery-software/; /legal-tech/legal-hold-software/",
+    "seo_title": "Everlaw vs Relativity: Pricing, AI, Security and Fit",
+    "meta_description": "Everlaw vs Relativity compared from vendor pages: unlimited users vs committed volume, bundled AI, security claims, a pilot plan and contract questions.",
+    "launch_silo": "eDiscovery & Legal AI",
+    "silo_role": "Commercial Support",
+    "research_brief": "https://docs.google.com/document/d/10E9NMtNruCR7mh_MNSzsli0T4hATerU6G6wSf2h3CPU/edit?usp=drivesdk",
+    "deep_research_stage": "Deep Research Complete — Outline Ready",
+    "content_number": "169",
+    "internal_link_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/everlaw-ediscovery-document-review/",
+      "/legal-tech/relativity-ediscovery-hosting/",
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/legal-hold-software/"
     ]
   }
 ]

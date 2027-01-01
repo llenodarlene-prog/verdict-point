@@ -11,7 +11,7 @@ primary_keyword: relativity ediscovery
 cluster: Legal Tech
 launch_silo: eDiscovery & Legal AI
 silo_role: Commercial Support
-approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/everlaw-ediscovery-document-review/; /legal-tech/harvey-legal-ai-pilot/
+approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/everlaw-ediscovery-document-review/; /legal-tech/harvey-legal-ai-pilot/; /legal-tech/everlaw-vs-relativity/
 research_record: content/research/blog-8.json
 image: /assets/images/posts/relativity-ediscovery-hosting/featured-cloud-hosted-review-1600.jpg
 image_alt: A laptop showing a document review list with highlighted text in front of server racks and a cloud padlock graphic
@@ -154,7 +154,7 @@ Before choosing dates, complete this readiness checklist:
 
 The schedule should include a pilot matter. Choose one with realistic complexity but manageable risk. Record every defect and correction. Those findings improve the plan for later waves.
 
-The same discipline applies when comparing Relativity with [Everlaw document review](/legal-tech/everlaw-ediscovery-document-review/). Workflow fit depends on real matter steps, not feature lists.
+The same discipline applies when comparing Relativity with [Everlaw document review](/legal-tech/everlaw-ediscovery-document-review/). Workflow fit depends on real matter steps, not feature lists. Pricing models and security claims are set side by side in [Everlaw vs Relativity](/legal-tech/everlaw-vs-relativity/).
 
 ## Treat 2027 as the Decision Year
 
