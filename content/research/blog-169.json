@@ -1,0 +1,332 @@
+{
+  "tracker_id": "Blog:169",
+  "status": "scaffolded",
+  "research_question": "How do Everlaw and Relativity differ on pricing, AI, security and fit, and how should a legal team test them?",
+  "research_brief": {
+    "purpose": "Compare Everlaw and Relativity from public vendor pages with a pilot plan and contract checklist.",
+    "audience": "Litigation support managers, law firm and in-house legal teams",
+    "publication_year": "2027",
+    "data_period": "Vendor pages as read 2026-12-31",
+    "scope_limitations": "No prices published by either vendor; no platform testing; vendor claims unverified."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "everlaw vs relativity",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-31",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-31"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "everlaw vs relativity",
+        "type": "short-tail",
+        "volume": 50,
+        "difficulty": 14,
+        "cpc": 44.39,
+        "intent": "Commercial",
+        "ranking_url": "https://www.everlaw.com/pricing/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "relativity ediscovery",
+        "type": "long-tail",
+        "volume": 590,
+        "difficulty": 33,
+        "cpc": 45.04,
+        "intent": "Commercial",
+        "ranking_url": "https://www.relativity.com/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "everlaw ediscovery",
+        "type": "commercial",
+        "volume": 140,
+        "difficulty": 19,
+        "cpc": 111.62,
+        "intent": "Commercial",
+        "ranking_url": "https://www.everlaw.com/product/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "relativity ediscovery pricing",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 31,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.relativity.com/pricing/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is relativity ediscovery",
+        "type": "question",
+        "volume": 20,
+        "difficulty": 36,
+        "cpc": 6.76,
+        "intent": "Commercial",
+        "ranking_url": "https://www.relativity.com/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.everlaw.com/pricing/",
+      "title": "Everlaw pricing",
+      "publisher": "Everlaw",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Unlimited users; quote; features; 1M docs/hour; no-credit single document AI",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.everlaw.com/security/",
+      "title": "Everlaw security and compliance",
+      "publisher": "Everlaw",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "SOC 2 Type 2; AES-256; TLS 1.2+; 99.9% uptime",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.everlaw.com/product/",
+      "title": "Everlaw product",
+      "publisher": "Everlaw",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Deep Dive; Coding Suggestions; AI integrations",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.relativity.com/pricing/",
+      "title": "Relativity aiR pricing",
+      "publisher": "Relativity ODA LLC",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Pay as you go or 1-3 year; AI included; no per-user fees; MCP; separate solutions",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.relativity.com/security/",
+      "title": "Relativity security",
+      "publisher": "Relativity ODA LLC",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "NIST SP 800-53; ISO 27001:2022 and 27018; FedRAMP Moderate for aiR Government; lockbox; CMK",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.relativity.com/",
+      "title": "Relativity home",
+      "publisher": "Relativity ODA LLC",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "claiR; summaries; redaction; FedRAMP environment",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_26",
+      "title": "Federal Rule of Civil Procedure 26",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Scope of discovery; proportionality",
+      "limitations": "Federal rule; current text",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/rules/frcp/rule_34",
+      "title": "Federal Rule of Civil Procedure 34",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Producing documents and ESI",
+      "limitations": "Federal rule; current text",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Everlaw vs Relativity: Pricing Models, AI, Security and Fit",
+    "seo_title": "Everlaw vs Relativity: Pricing, AI, Security and Fit",
+    "meta_description": "Everlaw vs Relativity compared from vendor pages: unlimited users vs committed volume, bundled AI, security claims, a pilot plan and contract questions.",
+    "slug": "/legal-tech/everlaw-vs-relativity/",
+    "search_intent": "Commercial Investigation",
+    "secondary_keywords": [
+      "relativity ediscovery",
+      "everlaw ediscovery",
+      "relativity ediscovery pricing",
+      "everlaw ediscovery platform"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/everlaw-ediscovery-document-review/",
+      "/legal-tech/relativity-ediscovery-hosting/",
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/legal-hold-software/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
