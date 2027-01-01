@@ -4563,7 +4563,7 @@
     "intent_rationale": "Ubersuggest marks court backlog statistics as informational.",
     "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
     "url_slug": "/legal/court-backlog-statistics/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/judicial-vacancies/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/judicial-vacancies/; /legal/small-claims-court/",
     "seo_title": "\"Court Backlog Statistics: Federal Courts in 2026\"",
     "meta_description": "Federal court backlog statistics for the year ending September 30, 2026: filings, terminations, pending cases, median times, and clearance rates.",
     "launch_silo": "Legal Industry & Economics",
@@ -4573,7 +4573,8 @@
     "content_number": "125",
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
-      "/legal/judicial-vacancies/"
+      "/legal/judicial-vacancies/",
+      "/legal/small-claims-court/"
     ]
   },
   {
@@ -6093,7 +6094,7 @@
     "intent_rationale": "Readers deciding between dispute processes or drafting a clause want who decides, enforceability, cost drivers and appeal limits.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal/mediation-vs-arbitration/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/types-of-lawyers/; /legal-business/contract-lifecycle-management/; /legal/us-divorce-statistics/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/types-of-lawyers/; /legal-business/contract-lifecycle-management/; /legal/us-divorce-statistics/; /legal/small-claims-court/",
     "seo_title": "Mediation vs Arbitration: Cost, Process and Enforceability",
     "meta_description": "Mediation vs arbitration explained: who decides, when awards bind under the FAA, the narrow grounds to vacate, confidentiality, cost and tiered clauses.",
     "launch_silo": "Legal Careers & Compensation",
@@ -6105,7 +6106,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/types-of-lawyers/",
       "/legal-business/contract-lifecycle-management/",
-      "/legal/us-divorce-statistics/"
+      "/legal/us-divorce-statistics/",
+      "/legal/small-claims-court/"
     ]
   },
   {
@@ -6577,6 +6579,49 @@
       "/legal/online-will-makers/",
       "/legal/types-of-lawyers/",
       "/legal/legal-separation-vs-divorce/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "How to File in Small Claims Court: Limits, Costs and Steps",
+    "primary_keyword": "small claims court",
+    "secondary_keywords": "how to file a small claims court; what is small claims court; do i need a lawyer for small claims court; small claims court california limit",
+    "cluster": "Legal",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Approved second-slot topic 2027-01-01. Ubersuggest 2027-01-01: small claims court 49,500 U.S. monthly volume, SD 51. No existing page.",
+    "data_source_plan": "California Courts small claims overview and Self-Help Guide pages (overview, before you start, trial, after trial), read live 2027-01-01. Federal civil median reuses blog 125's court data. Worked example invented.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "People with a money dispute want to know how small claims works, what it costs and the steps to file.",
+    "no_data_publish_decision": "Publish: owner approved 2026-12-14.",
+    "url_slug": "/legal/small-claims-court/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/court-backlog-statistics/; /legal/mediation-vs-arbitration/; /legal/types-of-lawyers/",
+    "seo_title": "How to File in Small Claims Court: Limits, Costs, Steps",
+    "meta_description": "How small claims court works, with California as the example: $12,500 limit, $30 to $100 fees, filing, serving, evidence and collection.",
+    "launch_silo": "Legal Industry & Economics",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "173",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/court-backlog-statistics/",
+      "/legal/mediation-vs-arbitration/",
+      "/legal/types-of-lawyers/"
     ]
   }
 ]

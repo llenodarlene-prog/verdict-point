@@ -4409,7 +4409,8 @@
     "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
-      "/legal/judicial-vacancies/"
+      "/legal/judicial-vacancies/",
+      "/legal/small-claims-court/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4419,6 +4420,10 @@
       {
         "target": "/legal/judicial-vacancies/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal/small-claims-court/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -5854,7 +5859,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/types-of-lawyers/",
       "/legal-business/contract-lifecycle-management/",
-      "/legal/us-divorce-statistics/"
+      "/legal/us-divorce-statistics/",
+      "/legal/small-claims-court/"
     ],
     "natural_anchor_concepts": [
       {
@@ -5871,6 +5877,10 @@
       },
       {
         "target": "/legal/us-divorce-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/small-claims-court/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -6345,5 +6355,48 @@
     "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
     "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
     "content_number": "172"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "How to File in Small Claims Court: Limits, Costs and Steps",
+    "url_slug": "/legal/small-claims-court/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Industry & Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 325,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/court-backlog-statistics/",
+      "/legal/mediation-vs-arbitration/",
+      "/legal/types-of-lawyers/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/court-backlog-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/mediation-vs-arbitration/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/court-backlog-statistics/",
+      "/legal/mediation-vs-arbitration/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-12-14): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-12-14",
+    "content_number": "173"
   }
 ]

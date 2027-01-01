@@ -11,7 +11,7 @@ primary_keyword: mediation vs arbitration
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/types-of-lawyers/; /legal-business/contract-lifecycle-management/; /legal/us-divorce-statistics/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/types-of-lawyers/; /legal-business/contract-lifecycle-management/; /legal/us-divorce-statistics/; /legal/small-claims-court/
 research_record: content/research/blog-161.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -28,7 +28,7 @@ This guide compares the two processes using the Federal Arbitration Act, the Fed
 
 ## Key Takeaways
 
-- **The mediator does not decide.** A mediator facilitates settlement talks and cannot impose a result. If talks fail, the parties can still go to court or arbitration.
+- **The mediator does not decide.** A mediator facilitates settlement talks and cannot impose a result. If talks fail, the parties can still go to court or arbitration. For smaller money claims, that court may be [small claims court](/legal/small-claims-court/).
 - **The arbitrator does decide.** An arbitrator hears the case and issues an award that is usually binding under the parties' agreement.
 - **Arbitration clauses are enforceable.** The Federal Arbitration Act says a written arbitration provision in a contract involving commerce is "valid, irrevocable, and enforceable," subject to ordinary contract defenses.
 - **Courts confirm awards.** Under 9 U.S.C. § 9, a court must confirm an award unless it is vacated, modified or corrected, and the application can be made within one year.
