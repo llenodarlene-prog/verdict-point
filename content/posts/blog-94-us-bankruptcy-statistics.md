@@ -11,7 +11,7 @@ primary_keyword: bankruptcy statistics
 cluster: Legal
 launch_silo: Legal Industry & Economics
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/car-accident-statistics/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/how-many-lawyers-in-the-us/; /legal/car-accident-statistics/; /legal/chapter-7-vs-chapter-13/
 research_record: content/research/blog-94.json
 image: /assets/images/posts/us-bankruptcy-statistics/featured-files-falling-chart-1600.jpg
 image_alt: Four stacks of case files on a desk in front of a brass line chart that falls and levels off, with a US map and scales behind
@@ -96,7 +96,7 @@ Chapter 7 added 46,561 cases in one year. That is the largest numeric increase o
 
 ### Chapter 13
 
-Chapter 13 recorded 219,116 filings, about 35% of the total. It lets individuals with regular income repay debts under a court-approved plan, subject to eligibility rules.
+Chapter 13 recorded 219,116 filings, about 35% of the total. It lets individuals with regular income repay debts under a court-approved plan, subject to eligibility rules. The practical trade-offs are set out in [Chapter 7 vs Chapter 13](/legal/chapter-7-vs-chapter-13/).
 
 A filing count does not show how many plans were completed. Filed, dismissed, discharged, and pending cases are separate measures.
 

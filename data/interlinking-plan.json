@@ -1928,7 +1928,8 @@
       "/legal/lawyer-burnout/",
       "/legal/legal-separation-vs-divorce/",
       "/legal/mediation-vs-arbitration/",
-      "/legal/online-will-makers/"
+      "/legal/online-will-makers/",
+      "/legal/chapter-7-vs-chapter-13/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1961,6 +1962,10 @@
       },
       {
         "target": "/legal/online-will-makers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/chapter-7-vs-chapter-13/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -3136,7 +3141,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/how-many-lawyers-in-the-us/",
-      "/legal/car-accident-statistics/"
+      "/legal/car-accident-statistics/",
+      "/legal/chapter-7-vs-chapter-13/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3150,6 +3156,10 @@
       {
         "target": "/legal/car-accident-statistics/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal/chapter-7-vs-chapter-13/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -6244,5 +6254,43 @@
     "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
     "qa_status": "Added by owner approval 2026-10-16",
     "content_number": "170"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Chapter 7 vs Chapter 13 Bankruptcy: Differences, Eligibility and Costs",
+    "url_slug": "/legal/chapter-7-vs-chapter-13/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Industry & Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 7,
+    "publish_order": 74,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/us-bankruptcy-statistics/",
+      "/legal/types-of-lawyers/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/us-bankruptcy-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/us-bankruptcy-statistics/",
+      "/legal/types-of-lawyers/"
+    ],
+    "placement_guidance": "Owner-approved statistics batch (2026-11-10): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-10",
+    "content_number": "171"
   }
 ]
