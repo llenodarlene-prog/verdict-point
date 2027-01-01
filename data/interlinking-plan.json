@@ -3107,7 +3107,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/medical-malpractice-statistics/",
       "/legal/law-school-acceptance-rates/",
-      "/legal-tech/ip-docketing-software/"
+      "/legal-tech/ip-docketing-software/",
+      "/legal-business/copyright-vs-trademark/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3125,6 +3126,10 @@
       {
         "target": "/legal-tech/ip-docketing-software/",
         "concept": "IP docketing software"
+      },
+      {
+        "target": "/legal-business/copyright-vs-trademark/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -6154,7 +6159,8 @@
     "approved_outbound_targets": [
       "/legal-business/best-llc-formation-services/",
       "/legal-business/zenbusiness-vs-legalzoom/",
-      "/legal/patent-litigation-statistics/"
+      "/legal/patent-litigation-statistics/",
+      "/legal-business/copyright-vs-trademark/"
     ],
     "natural_anchor_concepts": [
       {
@@ -6167,6 +6173,10 @@
       },
       {
         "target": "/legal/patent-litigation-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/copyright-vs-trademark/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -6398,5 +6408,43 @@
     "placement_guidance": "Owner-approved additions (2026-12-14): links as placed in the edited draft.",
     "qa_status": "Added by owner approval 2026-12-14",
     "content_number": "173"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Copyright vs Trademark: What Each Protects and How to Register",
+    "url_slug": "/legal-business/copyright-vs-trademark/",
+    "cluster": "Legal Business",
+    "launch_silo": "Business Formation & Compliance",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 66,
+    "primary_silo_hub": "/legal-business/best-llc-formation-services/",
+    "approved_outbound_targets": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/trademark-registration-services/",
+      "/legal/patent-litigation-statistics/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-business/best-llc-formation-services/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/trademark-registration-services/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/patent-litigation-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-business/trademark-registration-services/",
+      "/legal/patent-litigation-statistics/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-08): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-08",
+    "content_number": "174"
   }
 ]

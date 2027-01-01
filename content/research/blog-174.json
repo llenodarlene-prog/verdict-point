@@ -1,0 +1,330 @@
+{
+  "tracker_id": "Blog:174",
+  "status": "scaffolded",
+  "research_question": "What is the difference between copyright and trademark, and which does a business need for each asset?",
+  "research_brief": {
+    "purpose": "Explain copyright and trademark protection, start, duration, registration and limits, with a business asset example.",
+    "audience": "US creators, founders and small businesses",
+    "publication_year": "2027",
+    "data_period": "Agency pages as read 2027-01-01",
+    "scope_limitations": "US federal law only; copyright fees changing 2027-01-05; example invented; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "copyright vs trademark",
+    "intent": "Informational",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "copyright vs trademark",
+        "type": "short-tail",
+        "volume": 9900,
+        "difficulty": 22,
+        "cpc": 7.05,
+        "intent": "Informational",
+        "ranking_url": "https://www.copyright.gov/help/faq/faq-general.html",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "patent vs copyright vs trademark",
+        "type": "long-tail",
+        "volume": 880,
+        "difficulty": 37,
+        "cpc": 3.98,
+        "intent": "Informational",
+        "ranking_url": "https://www.uspto.gov/trademarks/basics/trademark-patent-copyright",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "copyright vs trademark vs patent",
+        "type": "commercial",
+        "volume": 720,
+        "difficulty": 35,
+        "cpc": 3.42,
+        "intent": "Informational",
+        "ranking_url": "https://www.uspto.gov/trademarks/basics/trademark-patent-copyright",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "copyright vs trademark examples",
+        "type": "problem",
+        "volume": 50,
+        "difficulty": 38,
+        "cpc": 2.15,
+        "intent": "Informational",
+        "ranking_url": "https://www.copyright.gov/help/faq/faq-protect.html",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is copyright vs trademark",
+        "type": "question",
+        "volume": 20,
+        "difficulty": 23,
+        "cpc": 0.56,
+        "intent": "Informational",
+        "ranking_url": "https://www.copyright.gov/help/faq/faq-general.html",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.copyright.gov/help/faq/faq-general.html",
+      "title": "Copyright FAQ: general",
+      "publisher": "U.S. Copyright Office",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Definition; automatic protection; registration voluntary but needed to sue; poor man's copyright",
+      "limitations": "Agency page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.copyright.gov/help/faq/faq-protect.html",
+      "title": "Copyright FAQ: what does copyright protect",
+      "publisher": "U.S. Copyright Office",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Names, titles, slogans not protected; ideas; domain names; recipes",
+      "limitations": "Agency page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.copyright.gov/help/faq/faq-duration.html",
+      "title": "Copyright FAQ: duration",
+      "publisher": "U.S. Copyright Office",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Life plus 70 years for post-1978 works",
+      "limitations": "Agency page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.copyright.gov/about/fees.html",
+      "title": "Copyright Office fees",
+      "publisher": "U.S. Copyright Office",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Fees change January 5, 2027",
+      "limitations": "Fee amounts not quoted because they change on 2027-01-05",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.uspto.gov/trademarks/basics/trademark-patent-copyright",
+      "title": "Trademark, patent, or copyright",
+      "publisher": "United States Patent and Trademark Office",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Comparison; examples; brand vs trademark; agencies",
+      "limitations": "Agency page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.uspto.gov/trademarks/basics/what-trademark",
+      "title": "What is a trademark",
+      "publisher": "United States Patent and Trademark Office",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Use-based rights; nationwide registration",
+      "limitations": "Agency page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+      "title": "USPTO fee schedule",
+      "publisher": "United States Patent and Trademark Office",
+      "year": "2026",
+      "published_at": "2026-11-01",
+      "accessed_at": "2027-01-01",
+      "scope": "$350 per class base; $650 combined Section 8 and 9",
+      "limitations": "Effective 2025-01-19, last revised 2026-11-01",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.uspto.gov/trademarks/protect/caution-misleading-notices",
+      "title": "Caution: misleading notices",
+      "publisher": "United States Patent and Trademark Office",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Never share USPTO.gov password",
+      "limitations": "Agency page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Copyright vs Trademark: What Each Protects and How to Register",
+    "seo_title": "Copyright vs Trademark: What Each Protects and How to File",
+    "meta_description": "Copyright vs trademark explained from the Copyright Office and USPTO: what each protects, when rights start, duration, registration, costs and examples.",
+    "slug": "/legal-business/copyright-vs-trademark/",
+    "search_intent": "Navigational",
+    "secondary_keywords": [
+      "patent vs copyright vs trademark",
+      "copyright vs trademark vs patent",
+      "copyright vs trademark examples",
+      "what is copyright vs trademark"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/trademark-registration-services/",
+      "/legal/patent-litigation-statistics/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
