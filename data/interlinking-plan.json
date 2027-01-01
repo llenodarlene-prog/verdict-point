@@ -2884,7 +2884,8 @@
     "primary_silo_hub": "/legal-business/best-llc-formation-services/",
     "approved_outbound_targets": [
       "/legal-business/best-llc-formation-services/",
-      "/legal-business/legalzoom-review/"
+      "/legal-business/legalzoom-review/",
+      "/legal/will-vs-trust/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2894,6 +2895,10 @@
       {
         "target": "/legal-business/legalzoom-review/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal/will-vs-trust/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -6053,7 +6058,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/types-of-lawyers/",
-      "/legal/legal-separation-vs-divorce/"
+      "/legal/legal-separation-vs-divorce/",
+      "/legal/will-vs-trust/"
     ],
     "natural_anchor_concepts": [
       {
@@ -6066,6 +6072,10 @@
       },
       {
         "target": "/legal/legal-separation-vs-divorce/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/will-vs-trust/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -6292,5 +6302,48 @@
     "placement_guidance": "Owner-approved statistics batch (2026-11-10): links as placed in the edited draft.",
     "qa_status": "Added by owner approval 2026-11-10",
     "content_number": "171"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Will vs Trust: Which One Do You Need?",
+    "url_slug": "/legal/will-vs-trust/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 42,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/online-will-makers/",
+      "/legal/types-of-lawyers/",
+      "/legal/legal-separation-vs-divorce/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/online-will-makers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/legal-separation-vs-divorce/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/online-will-makers/",
+      "/legal-business/trust-and-will-vs-legalzoom/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "172"
   }
 ]

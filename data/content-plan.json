@@ -5584,7 +5584,7 @@
     "intent_rationale": "Ubersuggest marks trust & will vs legalzoom as commercial.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-08.",
     "url_slug": "/legal-business/trust-and-will-vs-legalzoom/",
-    "internal_link_targets_launch_set": "/legal-business/best-llc-formation-services/; /legal-business/legalzoom-review/",
+    "internal_link_targets_launch_set": "/legal-business/best-llc-formation-services/; /legal-business/legalzoom-review/; /legal/will-vs-trust/",
     "seo_title": "Trust & Will vs LegalZoom: 2026 Estate Plan Comparison",
     "meta_description": "Compare Trust & Will and LegalZoom prices, included documents, revisions, memberships, attorney support, and the situations that need a lawyer.",
     "launch_silo": "Business Formation & Compliance",
@@ -5594,7 +5594,8 @@
     "content_number": "87",
     "internal_link_targets": [
       "/legal-business/best-llc-formation-services/",
-      "/legal-business/legalzoom-review/"
+      "/legal-business/legalzoom-review/",
+      "/legal/will-vs-trust/"
     ]
   },
   {
@@ -8965,7 +8966,7 @@
     "intent_rationale": "People making a will want to compare free and paid online services on price, documents, state coverage and validity steps.",
     "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
     "url_slug": "/legal/online-will-makers/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/types-of-lawyers/; /legal/legal-separation-vs-divorce/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/types-of-lawyers/; /legal/legal-separation-vs-divorce/; /legal/will-vs-trust/",
     "seo_title": "Online Will Makers: Prices, Plans and Signing Rules",
     "meta_description": "Online will makers compared: free and paid plans from $109, what each includes, state exclusions, renewals, and how to sign a will so it is valid.",
     "launch_silo": "Legal Careers & Compensation",
@@ -8976,7 +8977,8 @@
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/types-of-lawyers/",
-      "/legal/legal-separation-vs-divorce/"
+      "/legal/legal-separation-vs-divorce/",
+      "/legal/will-vs-trust/"
     ]
   },
   {
@@ -9192,6 +9194,49 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/us-bankruptcy-statistics/",
       "/legal/types-of-lawyers/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Will vs Trust: Which One Do You Need?",
+    "primary_keyword": "will vs trust",
+    "secondary_keywords": "living will vs will vs trust; a will vs trust; benefits of a will vs trust; will vs trust texas",
+    "cluster": "Legal",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Approved second-slot topic 2027-01-01. Ubersuggest 2027-01-01: will vs trust 18,100 U.S. monthly volume, SD 12. Document-type decision distinct from online will makers (B166) and Trust & Will vs LegalZoom (B87).",
+    "data_source_plan": "Cornell Wex (will, trust, revocable trust, living trust, pour-over will, probate, living will), CFPB revocable living trust explainer, IRS estate tax page, read live 2027-01-01. Worked example invented.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "People planning an estate want to know whether they need a will, a trust or both.",
+    "no_data_publish_decision": "Publish: owner approved 2026-10-26.",
+    "url_slug": "/legal/will-vs-trust/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/online-will-makers/; /legal/types-of-lawyers/; /legal/legal-separation-vs-divorce/",
+    "seo_title": "Will vs Trust: Differences, Probate, Cost and How to Choose",
+    "meta_description": "Will vs trust explained: when each takes effect, probate, funding a living trust, pour-over wills, incapacity, cost and estate tax thresholds.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "172",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/online-will-makers/",
+      "/legal/types-of-lawyers/",
+      "/legal/legal-separation-vs-divorce/"
     ]
   }
 ]
