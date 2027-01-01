@@ -11,7 +11,7 @@ primary_keyword: online will makers
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/types-of-lawyers/; /legal/legal-separation-vs-divorce/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/types-of-lawyers/; /legal/legal-separation-vs-divorce/; /legal/will-vs-trust/
 research_record: content/research/blog-166.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -117,7 +117,7 @@ Trust & Will's pricing page lists:
 
 Trust & Will says most people are covered by its Trust Plan, but it recommends an attorney for a child with special needs, high-net-worth estates of $15 million or more, a business with 3 or more employees, or complex blended-family dynamics. It also tells users to "sign and notarize the documents" after receiving them.
 
-**Best for:** homeowners weighing a trust to avoid probate, with an attorney path if needs grow.
+**Best for:** homeowners weighing a trust to avoid probate, with an attorney path if needs grow. The underlying choice is explained in [will vs trust](/legal/will-vs-trust/).
 
 ### Ethos
 
