@@ -4976,7 +4976,7 @@
     "intent_rationale": "Law students and applicants want dates, which states use NextGen, and how scoring works.",
     "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
     "url_slug": "/legal/nextgen-bar-exam/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/lawyer-vs-attorney/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/lawyer-vs-attorney/; /legal/bar-exam-prep-courses/",
     "seo_title": "NextGen Bar Exam: 2027 Dates, States, Scores and Format",
     "meta_description": "NextGen bar exam guide for 2027: official February and July dates, which states start in July 2027, the 500 to 750 score scale, format and laptop rules.",
     "launch_silo": "Legal Careers & Compensation",
@@ -4987,7 +4987,8 @@
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/law-school-acceptance-rates/",
-      "/legal/lawyer-vs-attorney/"
+      "/legal/lawyer-vs-attorney/",
+      "/legal/bar-exam-prep-courses/"
     ]
   },
   {
@@ -5616,7 +5617,7 @@
     "intent_rationale": "Applicants and students want current pass rates by state and how to read them.",
     "no_data_publish_decision": "Publish: owner approved 2026-11-10.",
     "url_slug": "/legal/bar-exam-pass-rates/",
-    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/how-many-lawyers-in-the-us/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/how-many-lawyers-in-the-us/; /legal/bar-exam-prep-courses/",
     "seo_title": "Bar Exam Pass Rates: July 2026 Results by State",
     "meta_description": "Bar exam pass rates for July 2026 by state, from 48% in California to 89% in Utah, first-time vs repeat rates, and the first NextGen UBE results.",
     "launch_silo": "Legal Industry & Economics",
@@ -5627,7 +5628,8 @@
     "internal_link_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/law-school-acceptance-rates/",
-      "/legal/how-many-lawyers-in-the-us/"
+      "/legal/how-many-lawyers-in-the-us/",
+      "/legal/bar-exam-prep-courses/"
     ]
   },
   {
@@ -6219,6 +6221,48 @@
       "/legal-marketing/law-firm-ppc/",
       "/legal-marketing/attorney-advertising-rules/",
       "/legal-marketing/law-firm-reviews-process/"
+    ]
+  },
+  {
+    "_source_row": null,
+    "type": "Blog",
+    "working_title": "Bar Exam Prep Courses: Full Courses and Supplements Compared",
+    "primary_keyword": "bar exam prep courses",
+    "secondary_keywords": "best bar exam prep courses; california bar exam prep courses; florida bar exam prep courses; new york bar exam prep courses",
+    "cluster": "Legal Business",
+    "intent": "Informational",
+    "priority": "P2",
+    "geo_aeo": "Medium",
+    "linkable": "Medium",
+    "status": "Ready",
+    "ahrefs_volume": null,
+    "ahrefs_kd": null,
+    "cpc": null,
+    "traffic_potential": null,
+    "ai_overview": "",
+    "research_status": "Approved second-slot topic 2026-12-30. Ubersuggest 2026-12-31: bar exam prep courses 4,400 U.S. monthly volume, SD 25. Distinct from NextGen bar exam and bar pass rate pages. HOLD FOR OWNER SCREENSHOTS: Themis, Kaplan, UWorld blocked automated access; BARBRI pricing page did not load; every featured tool needs a real screenshot.",
+    "data_source_plan": "NCBE NextGen UBE and UBE pages; vendor pages for BARBRI, Helix, Crushendo, AdaptiBar, Studicata, Quimbee read live 2026-12-31. Themis and Kaplan showed bot checks (not bypassed); UWorld refused connection. Owner to supply screenshots of live pricing pages.",
+    "medium_variation": "",
+    "medium_angle": "",
+    "telegraph_variation": "",
+    "telegraph_angle": "",
+    "search_intent_value": "Owner-approved addition",
+    "intent_type": "Informational",
+    "intent_rationale": "Bar applicants choosing a full prep course or supplement want price, format coverage, practice material and guarantees.",
+    "no_data_publish_decision": "Publish after verification: owner approved January 2027 plan 2026-12-28.",
+    "url_slug": "/legal/bar-exam-prep-courses/",
+    "internal_link_targets_launch_set": "/legal/legal-industry-statistics-firm-size/; /legal/nextgen-bar-exam/; /legal/bar-exam-pass-rates/",
+    "seo_title": "Bar Exam Prep Courses: Full Courses and Supplements",
+    "meta_description": "Bar exam prep courses compared: published prices, real released questions, guarantees, NextGen UBE coverage and how to pick a full course or supplement.",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "research_brief": null,
+    "deep_research_stage": null,
+    "content_number": "165",
+    "internal_link_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/nextgen-bar-exam/",
+      "/legal/bar-exam-pass-rates/"
     ]
   }
 ]
