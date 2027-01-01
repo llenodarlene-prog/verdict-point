@@ -1,0 +1,254 @@
+{
+  "tracker_id": "Blog:170",
+  "status": "scaffolded",
+  "research_question": "Which legal directories should a law firm use, and how should it manage listings, rankings and compliance?",
+  "research_brief": {
+    "purpose": "Explain directory types, Google practitioner profile rules and Best Lawyers methodology, with questions for paid listings and an audit routine.",
+    "audience": "US law firm owners, marketers and office managers",
+    "publication_year": "2027",
+    "data_period": "Google and Best Lawyers pages as read 2026-12-31",
+    "scope_limitations": "Consumer directory plans pending owner screenshots; example invented; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "legal directories",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-31",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-31"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "legal directories",
+        "type": "short-tail",
+        "volume": 480,
+        "difficulty": 60,
+        "cpc": 11.52,
+        "intent": "Commercial",
+        "ranking_url": "https://support.google.com/business/answer/3038177",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "lawyer directories",
+        "type": "long-tail",
+        "volume": 1900,
+        "difficulty": 79,
+        "cpc": 5.82,
+        "intent": "Commercial",
+        "ranking_url": "https://support.google.com/business/answer/3038177",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "online lawyer directories",
+        "type": "commercial",
+        "volume": 260,
+        "difficulty": 23,
+        "cpc": 7.99,
+        "intent": "Commercial",
+        "ranking_url": "https://www.bestlawyers.com/methodology",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "avvo vs findlaw",
+        "type": "problem",
+        "volume": 10,
+        "difficulty": 18,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://support.google.com/business/answer/3038177",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what are legal directories",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.bestlawyers.com/methodology",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/business/answer/3038177",
+      "title": "Guidelines for representing your business on Google",
+      "publisher": "Google",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Individual practitioners; multiple practitioners; one profile; categories; suspension",
+      "limitations": "Help page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.bestlawyers.com/methodology",
+      "title": "Best Lawyers methodology",
+      "publisher": "Best Lawyers",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Peer review process; nominations; 1-5 scale; eligibility",
+      "limitations": "Vendor methodology page; vendor's own description",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Legal Directories: How Law Firms Should Choose and Manage Listings",
+    "seo_title": "Legal Directories: How Law Firms Choose and Manage Listings",
+    "meta_description": "Legal directories for law firms: Google Business Profile rules for lawyers, how Best Lawyers peer review works, paid listing questions and a listing audit.",
+    "slug": "/legal-marketing/legal-directories/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "lawyer directories",
+      "online lawyer directories",
+      "best legal directories",
+      "avvo vs findlaw"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-local-seo-listing-consistency/",
+      "/legal-marketing/law-firm-reviews-process/",
+      "/legal-marketing/attorney-advertising-rules/",
+      "/legal-marketing/google-local-services-ads-for-lawyers/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "",
+      "source_url": "",
+      "verified": false
+    }
+  ],
+  "fact_check": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
