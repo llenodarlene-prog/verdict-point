@@ -312,15 +312,25 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "The Copyright Office's general FAQ describes copyright as protection \"grounded in the U.S. Constitution and granted by law for original works of authorship fixed in a tangible medium of expression.\" It covers literary, dramatic, musical and artistic works, such as poetry, novels, movies, songs, computer software and architecture, whether published or not.",
+      "source_url": "https://www.copyright.gov/help/faq/faq-general.html",
+      "verified": true
+    },
+    {
+      "statement": "For works created after January 1, 1978, the Copyright Office's duration FAQ says protection generally lasts for the life of the author plus 70 years. Anonymous works, pseudonymous works and works made for hire follow a different term. Works created on or after that date do not need renewal.",
+      "source_url": "https://www.copyright.gov/help/faq/faq-duration.html",
+      "verified": true
+    },
+    {
+      "statement": "The USPTO's comparison of trademarks, patents and copyrights describes a trademark as a word, phrase, design or combination that identifies your goods or services, distinguishes them from others, and indicates their source. Its example is Coca-Cola for soft drinks.",
+      "source_url": "https://www.uspto.gov/trademarks/basics/trademark-patent-copyright",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,

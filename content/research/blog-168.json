@@ -287,15 +287,25 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "The USPTO fee schedule lists these main trademark fees for electronic filing:",
+      "source_url": "https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule",
+      "verified": true
+    },
+    {
+      "statement": "The USPTO's page on why to hire a private trademark attorney says:",
+      "source_url": "https://www.uspto.gov/trademarks/basics/why-hire-private-trademark-attorney",
+      "verified": true
+    },
+    {
+      "statement": "The USPTO's scam warning page gives clear rules:",
+      "source_url": "https://www.uspto.gov/trademarks/protect/caution-misleading-notices",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,

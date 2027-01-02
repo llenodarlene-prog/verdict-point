@@ -326,15 +326,25 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "Cornell's Wex entry on wills defines a will as a legal document that states how a person wants their estate managed and distributed after death. Without one, property passes under the state's intestacy law.",
+      "source_url": "https://www.law.cornell.edu/wex/will",
+      "verified": true
+    },
+    {
+      "statement": "The CFPB's explainer on revocable living trusts describes three roles:",
+      "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-revocable-living-trust-en-1775/",
+      "verified": true
+    },
+    {
+      "statement": "For most families, federal estate tax is not an issue. The IRS estate tax page lists the filing threshold by year of death:",
+      "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,

@@ -260,15 +260,25 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "The IRS sole proprietorship page defines a sole proprietor as \"someone who owns an unincorporated business by themselves.\" There is no filing to create one. If you start freelancing, consulting or selling on your own without forming an entity, you are a sole proprietor by default.",
+      "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/sole-proprietorships",
+      "verified": true
+    },
+    {
+      "statement": "The SBA's business structure guide lists a sole proprietorship as having \"unlimited personal liability.\" In practice, that means business debts and legal claims can reach your personal savings, home and other assets.",
+      "source_url": "https://www.sba.gov/business-guide/launch-your-business/choose-business-structure",
+      "verified": true
+    },
+    {
+      "statement": "The IRS single-member LLC page explains that an LLC with one member is \"disregarded as separate from its owner\" for income tax purposes unless it elects to be treated as a corporation. If the owner is an individual, the LLC's activity usually goes on Schedule C, just like a sole proprietorship.",
+      "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,

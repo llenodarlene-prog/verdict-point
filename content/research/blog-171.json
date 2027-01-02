@@ -247,15 +247,20 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "The uscourts.gov Chapter 7 Bankruptcy Basics page describes Chapter 7 as liquidation, \"the sale of a debtor's nonexempt property and the distribution of the proceeds to creditors.\" There is no repayment plan.",
+      "source_url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics",
+      "verified": true
+    },
+    {
+      "statement": "The Chapter 13 Bankruptcy Basics page describes Chapter 13 as an \"adjustment of debts of an individual with regular income.\" It lets you keep property and pay debts over time.",
+      "source_url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,

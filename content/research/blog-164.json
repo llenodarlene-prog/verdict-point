@@ -326,15 +326,20 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "Google Local Services Ads for lawyers follow the same rules as other professional categories. Google's Local Services Ads overview explains that the ads appear prominently in Google Search when people search for services you offer in areas you choose. A potential client can call you, send a message or, in some categories, book through the ad. When someone reaches out, you get an email, and \"the lead is yours to turn into a customer.\"",
+      "source_url": "https://support.google.com/localservices/answer/6224841",
+      "verified": true
+    },
+    {
+      "statement": "Google's page on how leads work says you pay for valid leads. Leads judged invalid or low quality at first contact are not charged. Charged leads are reassessed over time and may be credited automatically if found to be low quality, with Google assessing lead quality over a 30-day period.",
+      "source_url": "https://support.google.com/localservices/answer/7195435",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,
