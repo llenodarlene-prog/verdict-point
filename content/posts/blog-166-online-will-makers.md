@@ -59,6 +59,7 @@ We did not create accounts, pay for plans or review finished documents. Rocket L
 | LegalZoom | $129 Basic Will | $149 Pro Will, $299 Premium Will | Says documents accepted in all 50 states | Attorney consultations on higher tiers |
 | GoodTrust Estate+ | $149 for will, trust and directives | Renews at $39 a year | Says valid in all 50 states | Digital vault |
 | Trust & Will | $199 Will Plan | $499 Trust Plan | Not stated on the page we checked | $49 yearly membership listed |
+| Ethos | Not shown | Not shown | Not available in Alaska or Louisiana | Attorney-approved templates |
 | Rocket Lawyer | Free will template | Membership from $12.41 a month, billed yearly | Not stated | 7-day free trial |
 
 ## Free Online Will Maker
@@ -132,13 +133,17 @@ Trust & Will says most people are covered by its Trust Plan, but it recommends a
 
 ### Rocket Lawyer
 
-Rocket Lawyer's last will page invites you to make a will "for free" and save, print and download it. Its broader services come through membership. The pricing page lists Standard at $12.41 a month, Plus at $20.75 and Pro at $29.08, each billed yearly after a free 7-day trial. Plans include unlimited documents and e-signatures, plus set numbers of attorney questions.
+Rocket Lawyer's last will page invites you to make a will "for free" and save, print and download it. Its broader services come through membership. The pricing page lists Standard at $12.41 a month, Plus at $20.75 and Pro at $29.08, each billed yearly after a free 7-day trial. Plans include unlimited documents and set numbers of attorney questions.
 
 ![Rocket Lawyer pricing page showing Standard, Plus and Pro memberships at $12.41, $20.75 and $29.08 a month billed yearly](/assets/images/posts/online-will-makers/rocket-lawyer-pricing-1600.jpg "Rocket Lawyer membership pricing page, captured January 2027.")
 
 **Best for:** people who want ongoing document and attorney access, not just a will.
 
-Ethos, which also sells online wills, redirected to another site during our capture and is not reviewed here.
+### Ethos
+
+Ethos offers attorney-approved will and trust templates through Ethos Estate Planning, LLC. Its page says execution requirements vary by state and the service is "not available in AK and LA." We found no price on its page.
+
+![Ethos estate planning page headed Attorney-approved wills and trusts with a Get started button](/assets/images/posts/online-will-makers/ethos-wills-1600.jpg "Ethos wills and trusts page, captured January 2027.")
 
 ## What Makes an Online Will Valid
 

@@ -8746,26 +8746,6 @@
     "alt_guidance": "Crushendo UBE Suite listing at $690 with real MBE questions, essays, performance tests and lifetime access"
   },
   {
-    "path": "/assets/images/posts/bar-exam-prep-courses/adaptibar-pricing-1600.jpg",
-    "title": "AdaptiBar pricing page",
-    "use": "Blog 165 tool screenshot",
-    "width": 1348,
-    "height": 926,
-    "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.adaptibar.com/pricing/, captured by the site owner 2027-01-02",
-    "alt_guidance": "AdaptiBar pricing page showing MCQ Simulator products for the MBE or NextGen UBE at $495"
-  },
-  {
-    "path": "/assets/images/posts/bar-exam-prep-courses/adaptibar-pricing-800.jpg",
-    "title": "AdaptiBar pricing page",
-    "use": "Blog 165 tool screenshot",
-    "width": 800,
-    "height": 550,
-    "rights_status": "approved",
-    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.adaptibar.com/pricing/, captured by the site owner 2027-01-02",
-    "alt_guidance": "AdaptiBar pricing page showing MCQ Simulator products for the MBE or NextGen UBE at $495"
-  },
-  {
     "path": "/assets/images/posts/bar-exam-prep-courses/studicata-pricing-1600.jpg",
     "title": "Studicata video lectures page",
     "use": "Blog 165 tool screenshot",
@@ -9184,5 +9164,65 @@
     "rights_status": "approved",
     "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.superlawyers.com/about/selection-process/, captured by the site owner 2027-01-02",
     "alt_guidance": "Super Lawyers selection process page describing a patented multiphase process based on peer nominations and independent research"
+  },
+  {
+    "path": "/assets/images/posts/bar-exam-prep-courses/adaptibar-writing-guide-1600.jpg",
+    "title": "AdaptiBar essay practice screen",
+    "use": "Blog 165 tool screenshot",
+    "width": 1600,
+    "height": 1070,
+    "rights_status": "approved",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.adaptibar.com/ (product identified by the site owner), captured by the site owner and supplied 2027-01-02",
+    "alt_guidance": "AdaptiBar essay practice screen with a Torts question and its Rule Funnel breaking the issue into assault elements"
+  },
+  {
+    "path": "/assets/images/posts/bar-exam-prep-courses/adaptibar-writing-guide-800.jpg",
+    "title": "AdaptiBar essay practice screen",
+    "use": "Blog 165 tool screenshot",
+    "width": 800,
+    "height": 535,
+    "rights_status": "approved",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.adaptibar.com/ (product identified by the site owner), captured by the site owner and supplied 2027-01-02",
+    "alt_guidance": "AdaptiBar essay practice screen with a Torts question and its Rule Funnel breaking the issue into assault elements"
+  },
+  {
+    "path": "/assets/images/posts/online-will-makers/ethos-wills-1600.jpg",
+    "title": "Ethos wills and trusts page",
+    "use": "Blog 166 tool screenshot",
+    "width": 1600,
+    "height": 812,
+    "rights_status": "approved",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.ethoslife.com/will/ (matches the page text read 2026-12-31), captured by the site owner and supplied 2027-01-02",
+    "alt_guidance": "Ethos estate planning page headed Attorney-approved wills and trusts with a Get started button"
+  },
+  {
+    "path": "/assets/images/posts/online-will-makers/ethos-wills-800.jpg",
+    "title": "Ethos wills and trusts page",
+    "use": "Blog 166 tool screenshot",
+    "width": 800,
+    "height": 406,
+    "rights_status": "approved",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.ethoslife.com/will/ (matches the page text read 2026-12-31), captured by the site owner and supplied 2027-01-02",
+    "alt_guidance": "Ethos estate planning page headed Attorney-approved wills and trusts with a Get started button"
+  },
+  {
+    "path": "/assets/images/posts/legal-directories/martindale-home-1600.jpg",
+    "title": "Martindale home page",
+    "use": "Blog 170 tool screenshot",
+    "width": 1600,
+    "height": 764,
+    "rights_status": "approved",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.martindale.com/ (identified from page branding), captured by the site owner and supplied 2027-01-02",
+    "alt_guidance": "Martindale home page with a lawyer search bar and a Grow Your Practice button"
+  },
+  {
+    "path": "/assets/images/posts/legal-directories/martindale-home-800.jpg",
+    "title": "Martindale home page",
+    "use": "Blog 170 tool screenshot",
+    "width": 800,
+    "height": 382,
+    "rights_status": "approved",
+    "rights_source": "Owner-approved editorial screenshot of a public vendor page, https://www.martindale.com/ (identified from page branding), captured by the site owner and supplied 2027-01-02",
+    "alt_guidance": "Martindale home page with a lawyer search bar and a Grow Your Practice button"
   }
 ]
