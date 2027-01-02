@@ -11,7 +11,7 @@ primary_keyword: divorce statistics
 cluster: Legal
 launch_silo: Legal Industry & Economics
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/medical-malpractice-statistics/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/medical-malpractice-statistics/; /legal/legal-separation-vs-divorce/
 research_record: content/research/blog-91.json
 image: /assets/images/posts/us-divorce-statistics/featured-two-folders-keys-map-1600.jpg
 image_alt: Two document folders, each with a house key, beneath a dotted US map, calendar pads, and rows of people icons
@@ -174,7 +174,7 @@ It cannot show that marriages became more successful for every group. It also ca
 
 ## Where Divorce Statistics Fit in Legal Data
 
-Divorce counts are administrative records, like many legal statistics. They capture filings that reached a recorded outcome, not every separation. The same caution applies to [medical malpractice statistics](/legal/medical-malpractice-statistics/), where payment reports are not the same as proven negligence.
+Divorce counts are administrative records, like many legal statistics. They capture filings that reached a recorded outcome, not every separation. Couples who choose [legal separation vs divorce](/legal/legal-separation-vs-divorce/) stay married and fall outside divorce counts. The same caution applies to [medical malpractice statistics](/legal/medical-malpractice-statistics/), where payment reports are not the same as proven negligence.
 
 Family law is also one of the largest areas of legal work. If you are weighing a legal career, our breakdown of [law school acceptance rates](/legal/law-school-acceptance-rates/) shows how competitive admissions became in 2025. For a wider view of the profession, see the [legal industry statistics by firm size](/legal/legal-industry-statistics-firm-size/).
 

@@ -1,0 +1,354 @@
+{
+  "tracker_id": "Blog:172",
+  "status": "scaffolded",
+  "research_question": "Does a person need a will, a revocable living trust, or both, and how do they differ?",
+  "research_brief": {
+    "purpose": "Compare wills and revocable living trusts on timing, probate, funding, incapacity, cost and tax.",
+    "audience": "US adults planning an estate",
+    "publication_year": "2027",
+    "data_period": "Sources as read 2027-01-01; IRS thresholds 2024-2027",
+    "scope_limitations": "State law varies; example invented; not legal or tax advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "will vs trust",
+    "intent": "Informational",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "will vs trust",
+        "type": "short-tail",
+        "volume": 18100,
+        "difficulty": 12,
+        "cpc": 2.29,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/wex/revocable_trust",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "living will vs will vs trust",
+        "type": "long-tail",
+        "volume": 14800,
+        "difficulty": 23,
+        "cpc": 1.97,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/wex/living_will",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "benefits of a will vs trust",
+        "type": "problem",
+        "volume": 480,
+        "difficulty": 33,
+        "cpc": 1.9,
+        "intent": "Informational",
+        "ranking_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-revocable-living-trust-en-1775/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "will vs trust texas",
+        "type": "commercial",
+        "volume": 480,
+        "difficulty": 21,
+        "cpc": 2.02,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/wex/probate",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "a will vs trust",
+        "type": "question",
+        "volume": 1000,
+        "difficulty": 19,
+        "cpc": 1.34,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/wex/will",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.law.cornell.edu/wex/will",
+      "title": "Wex: will",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2024",
+      "published_at": "2024-07-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Definition; signing; intestacy",
+      "limitations": "Reviewed July 2024",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/wex/trust",
+      "title": "Wex: trust",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2022",
+      "published_at": "2022-08-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Elements; trustee; successor trustee",
+      "limitations": "Reviewed August 2022",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/wex/revocable_trust",
+      "title": "Wex: revocable trust",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Will substitute; revocable during lifetime",
+      "limitations": "Encyclopedia entry; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/wex/living_trust",
+      "title": "Wex: living trust",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2022",
+      "published_at": "2022-02-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Flexibility; possible higher tax and creditor exposure",
+      "limitations": "Reviewed February 2022",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/wex/pour-over_will",
+      "title": "Wex: pour-over will",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Residual assets into trust; poorly drafted may still pass through probate",
+      "limitations": "Encyclopedia entry; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/wex/probate",
+      "title": "Wex: probate",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2026",
+      "published_at": "2026-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Probate process; executor",
+      "limitations": "Reviewed January 2026",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/wex/living_will",
+      "title": "Wex: living will",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Advance directive",
+      "limitations": "Encyclopedia entry; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-revocable-living-trust-en-1775/",
+      "title": "What is a revocable living trust?",
+      "publisher": "Consumer Financial Protection Bureau",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Roles; probate public and expensive; funding; incapacity",
+      "limitations": "General consumer information; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax",
+      "title": "Estate tax",
+      "publisher": "Internal Revenue Service",
+      "year": "2026",
+      "published_at": "2026-12-09",
+      "accessed_at": "2027-01-01",
+      "scope": "Filing thresholds 2024-2027; portability",
+      "limitations": "Page last reviewed 2026-12-09",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Will vs Trust: Which One Do You Need?",
+    "seo_title": "Will vs Trust: Differences, Probate, Cost and How to Choose",
+    "meta_description": "Will vs trust explained: when each takes effect, probate, funding a living trust, pour-over wills, incapacity, cost and estate tax thresholds.",
+    "slug": "/legal/will-vs-trust/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "living will vs will vs trust",
+      "a will vs trust",
+      "benefits of a will vs trust",
+      "will vs trust texas"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/online-will-makers/",
+      "/legal/types-of-lawyers/",
+      "/legal/legal-separation-vs-divorce/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "Cornell's Wex entry on wills defines a will as a legal document that states how a person wants their estate managed and distributed after death. Without one, property passes under the state's intestacy law.",
+      "source_url": "https://www.law.cornell.edu/wex/will",
+      "verified": true
+    },
+    {
+      "statement": "The CFPB's explainer on revocable living trusts describes three roles:",
+      "source_url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-revocable-living-trust-en-1775/",
+      "verified": true
+    },
+    {
+      "statement": "For most families, federal estate tax is not an issue. The IRS estate tax page lists the filing threshold by year of death:",
+      "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/estate-tax",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

@@ -11,7 +11,7 @@ primary_keyword: patent litigation statistics
 cluster: Legal
 launch_silo: Legal Industry & Economics
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/medical-malpractice-statistics/; /legal/law-school-acceptance-rates/; /legal-tech/ip-docketing-software/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/medical-malpractice-statistics/; /legal/law-school-acceptance-rates/; /legal-tech/ip-docketing-software/; /legal-business/copyright-vs-trademark/
 research_record: content/research/blog-93.json
 image: /assets/images/posts/patent-litigation-statistics/featured-prototype-blueprints-1600.jpg
 image_alt: Metal engineering prototype beside technical blueprints and a stack of sealed folders, with a branching diagram on the wall
@@ -32,7 +32,7 @@ This page keeps the forums separate and names the period behind each figure. We 
 ## Key Takeaways
 
 - **Court Filings Rose:** District courts received 4,075 patent cases in fiscal 2025, up 23%.
-- **Broader IP Growth:** Intellectual property cases rose 16% to 17,234, with trademark cases up 25%.
+- **Broader IP Growth:** Intellectual property cases rose 16% to 17,234, with trademark cases up 25%. The protections differ, as [copyright vs trademark](/legal-business/copyright-vs-trademark/) explains.
 - **PTAB Institution Fell:** The petition-level institution rate dropped from 68% in fiscal 2024 to 41% in fiscal 2026.
 - **Fewer USPTO Appeals:** Federal Circuit appeals from the USPTO fell 26% to 368 in the year ending March 31, 2025.
 - **Periods Differ:** Court data use fiscal years or March year-ends; PTAB uses USPTO fiscal years.

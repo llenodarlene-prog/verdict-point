@@ -36,13 +36,13 @@ This checklist separates those questions and gives a practical control for each.
 - **Marketing claims are not enough.** California says reasonable efforts require more than reliance on generalized marketing assurances.
 - **Agentic tools raise the stakes.** Tools with ongoing access to email, files or calendars need tighter access limits and human review before anything leaves the firm.
 - **Waiver rules still apply.** FRE 502(b) protects inadvertent disclosures only when the holder took reasonable steps to prevent and fix them.
-- **Billing is part of the risk.** California says hourly bills must reflect time actually spent, and general AI subscriptions are usually overhead.
+- **A federal court has ruled.** In United States v. Heppner (S.D.N.Y. 2026), a defendant's own Claude chats were held not privileged.
 
 ## Two Different Questions: Confidentiality and Privilege
 
 Lawyers often use "privileged" and "confidential" as if they meant the same thing. For attorney-client privilege and AI, that habit causes mistakes.
 
-The confidentiality duty is broad. Washington's [RPC 1.6](https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf) says a lawyer "shall make reasonable efforts to prevent the inadvertent or unauthorized disclosure of, or unauthorized access to, information relating to the representation of a client." That covers far more than conversations with the client. It reaches information from any source, not just what the client said.
+The confidentiality duty is broad. Washington's RPC 1.6 says a lawyer "shall make reasonable efforts to prevent the inadvertent or unauthorized disclosure of, or unauthorized access to, information relating to the representation of a client." That covers far more than conversations with the client. It reaches information from any source, not just what the client said.
 
 Privilege is narrower. FRE 502 defines attorney-client privilege as "the protection that applicable law provides for confidential attorney-client communications." It is a rule about what a court can compel a party to disclose. It can be lost through waiver, and whether a given disclosure waives it depends on the facts and the governing law.
 
@@ -71,9 +71,9 @@ On agentic systems, the guidance goes further. It says an attorney must not depl
 
 ## Competence: You Must Understand the Tool
 
-Confidentiality failures often start as competence failures. A lawyer who does not know where prompts are stored cannot judge the risk.
+Confidentiality failures often start as competence failures. AI is now built into research, review and practice tools, as the [legal technology statistics](/legal-tech/legal-technology-statistics/) show by source and year, so every lawyer needs to know where prompts are stored.
 
-Washington's [RPC 1.1](https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_01_00.pdf) comment 8 says that to maintain competence, a lawyer should keep abreast of changes in the law and its practice, "including the benefits and risks associated with relevant technology." California's guidance describes two related duties. First, gain a reasonable understanding of the system's capabilities, data sources, limitations and material risks before using it for legal services. Second, review, verify and correct the output.
+Washington's RPC 1.1 comment 8 says that to maintain competence, a lawyer should keep abreast of changes in the law and its practice, "including the benefits and risks associated with relevant technology." California's guidance describes two related duties. First, gain a reasonable understanding of the system's capabilities, data sources, limitations and material risks before using it for legal services. Second, review, verify and correct the output.
 
 For attorney-client privilege and AI, this means a lawyer should know, before the first client prompt:
 
@@ -138,6 +138,16 @@ Two other parts of the rule are useful in practice:
 
 State privilege law differs between jurisdictions. Whether sharing information with an AI vendor is itself a waiving disclosure depends on the facts and governing law. This guide does not answer it for any jurisdiction.
 
+## A Federal Court Has Ruled: United States v. Heppner
+
+The first written federal ruling on this question came in [United States v. Heppner](https://storage.courtlistener.com/recap/gov.uscourts.nysd.652137/gov.uscourts.nysd.652137.27.0.pdf), a criminal case in the Southern District of New York. In a memorandum filed February 17, 2026, Judge Jed S. Rakoff held that about thirty-one documents the defendant created with the consumer version of Claude were protected by neither the attorney-client privilege nor the work product doctrine.
+
+The court gave three reasons on privilege. First, Claude is not an attorney, and the court said that "alone disposes" of the claim. Second, the exchanges were not confidential, because the platform's privacy policy allowed it to collect inputs and outputs, use them for training and disclose them to third parties. Third, the defendant did not use Claude to obtain legal advice. He acted on his own, and his lawyer "did not direct" him to run the searches. Sharing the outputs with counsel afterward did not make them privileged.
+
+The opinion leaves one door open. The court said that had counsel directed the use, the tool "might arguably" have functioned like an agent working within the privilege. On work product, the documents failed because they were not prepared at counsel's direction.
+
+For firms, the lesson matches the checklist above: keep client-facing AI use inside a lawyer-directed workflow, on tools whose terms do not allow training on or disclosure of inputs, and tell clients not to run their own matters through consumer chatbots. Other courts may reach different conclusions, so check the law of your forum.
+
 ## Worked Example: One Firm, Three Uses
 
 Here is a hypothetical small firm with three proposed AI uses. The facts are invented to show how the checklist works.
@@ -151,16 +161,6 @@ Here is a hypothetical small firm with three proposed AI uses. The facts are inv
 The first use involves no client information. The second may need consent, depending on vendor terms. The third needs the tightest limits because the agent sees everything, which matches California's point that diligence rises with access and autonomy.
 
 If any answer in the vendor review is unknown, the correct entry is "unknown," and the high-risk uses wait. A guess about retention is not a reasonable effort.
-
-## Billing for AI Work
-
-Privilege and billing meet in the engagement letter. California's guidance says a lawyer may charge for actual time spent, such as crafting prompts and reviewing output, and that hourly billing "must reflect the time actually spent." It says subscriptions for tools with general office functions typically count as overhead.
-
-Matter-specific costs, such as per-use fees for specialized tools, may be charged if the fee agreement discloses it. The charge must reasonably reflect actual cost, with no markup absent informed written consent. Cover AI use, data handling and billing together in the engagement letter.
-
-## Where Firm Adoption Stands
-
-California's guidance notes that research platforms, document review systems and practice management tools already include some AI, so attorney-client privilege and AI is a present issue. The Verdict Point [legal technology statistics](/legal-tech/legal-technology-statistics/) page tracks the wider adoption numbers by source and year.
 
 ## The Bottom Line
 
@@ -180,17 +180,10 @@ Both. The ethics side asks whether the lawyer made reasonable efforts to protect
 
 It depends on the tool, the task and the jurisdiction. California's guidance makes informed consent the baseline when a tool presents material confidentiality risks. It also says a lawyer must consider telling the client about AI use and follow client instructions that limit it.
 
-### Are AI agents riskier than chat tools?
-
-California's guidance says risk varies with access and autonomy. Agents connected to email, files or calendars may have ongoing access to large volumes of client data. It says lawyers must not let them send client information outside the firm without safeguards and human review.
-
-### What is a FRE 502(d) order?
-
-It is a federal court order that privilege is not waived by disclosure connected with the pending litigation. Under the rule, that disclosure is then not a waiver in any other federal or state proceeding. It can help when large document sets are processed with AI-assisted review.
-
 ## Resources
 
 - [State Bar of California, Practical Guidance for the Use of Generative Artificial Intelligence in the Practice of Law (approved May 14, 2026, PDF)](https://www.calbar.ca.gov/sites/default/files/portals/0/documents/ethics/Generative-AI-Practical-Guidance.pdf)
 - [Washington RPC 1.6, Confidentiality of Information (PDF)](https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_06_00.pdf)
 - [Washington RPC 1.1, Competence (PDF)](https://www.courts.wa.gov/court_rules/pdf/RPC/GA_RPC_01_01_00.pdf)
+- [United States v. Heppner, No. 25 Cr. 503 (JSR), Memorandum (S.D.N.Y. Feb. 17, 2026), ECF No. 27 (PDF)](https://storage.courtlistener.com/recap/gov.uscourts.nysd.652137/gov.uscourts.nysd.652137.27.0.pdf)
 - [Federal Rule of Evidence 502, Attorney-Client Privilege and Work Product; Limitations on Waiver (Cornell LII)](https://www.law.cornell.edu/rules/fre/rule_502)

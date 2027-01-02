@@ -11,7 +11,7 @@ primary_keyword: law firm reviews
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Supporting
-approved_internal_links: /law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/mycase-legal-software/; /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-online-reviews-response/; /legal-marketing/attorney-advertising-rules/; /legal-marketing/law-firm-newsletter/
+approved_internal_links: /law-firms/law-firm-client-acquisition-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/mycase-legal-software/; /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-online-reviews-response/; /legal-marketing/attorney-advertising-rules/; /legal-marketing/law-firm-newsletter/; /legal-marketing/legal-directories/
 research_record: content/research/blog-17.json
 image: /assets/images/posts/law-firm-reviews-process/professional-reviews-message-laptop-desk-1600.jpg
 image_alt: Professional in a white blouse reading a message on a laptop at a wooden desk in a glass-walled office
@@ -87,7 +87,7 @@ Law firm reviews need a consistent trigger for invitations. The trigger should r
 
 An attorney should consider whether the relationship, timing, or circumstances make an invitation inappropriate. Record the reason using a controlled category, without exposing case detail.
 
-Do not use an internal satisfaction score to decide who sees the public-review link. That can turn feedback collection into selective solicitation.
+Do not use an internal satisfaction score to decide who sees the public-review link. That can turn feedback collection into selective solicitation. Reviews on [legal directories](/legal-marketing/legal-directories/) deserve the same care.
 
 The program can still offer private feedback to everyone. The private route should remain available regardless of whether the person writes a public review.
 

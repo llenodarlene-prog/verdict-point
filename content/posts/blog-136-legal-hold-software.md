@@ -11,7 +11,7 @@ primary_keyword: legal hold software
 cluster: Legal Tech
 launch_silo: Legal Technology Adoption
 silo_role: Supporting
-approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/best-ediscovery-software/; /legal-tech/everlaw-ediscovery-document-review/
+approved_internal_links: /legal-tech/legal-technology-statistics/; /legal-tech/best-ediscovery-software/; /legal-tech/everlaw-ediscovery-document-review/; /legal-tech/everlaw-vs-relativity/
 research_record: content/research/blog-136.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -58,7 +58,7 @@ The value of a dedicated tool is the record. A spreadsheet and email can send no
 
 ## Legal Holds vs eDiscovery Review
 
-A legal hold is about keeping potentially relevant information from being lost. eDiscovery review happens later, when collected material is searched, coded and prepared for production. The two connect, because a hold defines what is available to collect, but they are separate purchases in many firms and companies.
+A legal hold is about keeping potentially relevant information from being lost. Review platforms differ too, as the [Everlaw vs Relativity](/legal-tech/everlaw-vs-relativity/) comparison shows. eDiscovery review happens later, when collected material is searched, coded and prepared for production. The two connect, because a hold defines what is available to collect, but they are separate purchases in many firms and companies.
 
 If your team is also comparing review platforms, see this comparison of [eDiscovery software](/legal-tech/best-ediscovery-software/). Review tools such as [Everlaw's collaborative review platform](/legal-tech/everlaw-ediscovery-document-review/) start where preservation ends. Buying a review platform does not by itself give you a defensible hold process.
 

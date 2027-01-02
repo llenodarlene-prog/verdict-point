@@ -11,7 +11,7 @@ primary_keyword: attorney advertising rules
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Supporting
-approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /legal-marketing/law-firm-reviews-process/; /legal-marketing/law-firm-social-media-marketing/
+approved_internal_links: /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/law-firm-ppc/; /legal-marketing/law-firm-reviews-process/; /legal-marketing/law-firm-social-media-marketing/; /legal-marketing/google-local-services-ads-for-lawyers/
 research_record: content/research/blog-143.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -110,7 +110,7 @@ RPC 7.3(b) in Washington bars giving anything of value to someone outside the fi
 
 The comment explains that a communication contains a recommendation if it endorses or vouches for a lawyer's credentials, abilities, competence or character. It confirms that lawyers may pay for directory listings, ads, airtime, domain names, sponsorships and internet advertising, and may pay employees and vendors for marketing work.
 
-This is the line to watch in paid lead programs. Paying for an ad placement is allowed. Paying a third party per referral, where the third party recommends you, raises concerns under the rule. Paid search is covered in more depth in this guide to [law firm PPC](/legal-marketing/law-firm-ppc/).
+This is the line to watch in paid lead programs. Paying for an ad placement is allowed. Paying a third party per referral, where the third party recommends you, raises concerns under the rule. Paid search is covered in more depth in this guide to [law firm PPC](/legal-marketing/law-firm-ppc/). Pay-per-lead placements are compared in [Google Local Services Ads for lawyers](/legal-marketing/google-local-services-ads-for-lawyers/).
 
 ### Why Rule Numbers Differ Between States
 

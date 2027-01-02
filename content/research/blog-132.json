@@ -381,7 +381,7 @@
     "1 of 5 audited pages show no update date.",
     "0 of 5 audited pages carry commercial calls to action."
   ],
-  "value_add": "Cites primary sources in the body text (NIST CSRC: Risk Register (glossary); NIST CSRC: risk response (glossary); CLOC: CLOC Core 12) and adds an owner-supplied original chart, a labeled hypothetical worked example, comparison tables.",
+  "value_add": "Cites primary sources in the body text (NIST CSRC: Risk Register (glossary); CLOC: CLOC Core 12) and adds an owner-supplied original chart, a labeled hypothetical worked example, comparison tables.",
   "plan": {
     "reader_title": "Legal Risk Management: A 2027 Risk Register Method for Legal Teams",
     "seo_title": "Legal Risk Management: 2027 Risk Register and Scoring Guide",
@@ -408,7 +408,6 @@
     ],
     "evidence_map": [
       "The NIST glossary defines a risk register as a repository of risk information understood over time. NIST is an authoritative framework refer -> https://csrc.nist.gov/glossary/term/risk_register",
-      "The response may be avoidance, mitigation, sharing or transfer, or risk acceptance. NIST's risk response glossary describes these broad cate -> https://csrc.nist.gov/glossary/term/risk_response",
       "CLOC's Core 12 functions can help identify which legal-operations capability owns the process, such as firm/vendor management, information g -> https://cloc.org/cloc-core-12/"
     ],
     "visuals": [
@@ -423,7 +422,6 @@
     ],
     "external_link_opportunities": [
       "https://csrc.nist.gov/glossary/term/risk_register",
-      "https://csrc.nist.gov/glossary/term/risk_response",
       "https://cloc.org/cloc-core-12/"
     ],
     "excluded_claims": [
@@ -441,11 +439,6 @@
     {
       "statement": "The NIST glossary defines a risk register as a repository of risk information understood over time. NIST is an authoritative framework reference, but its risk definition does not make this template obligatory for every corporation. The Justice Manual's compliance program section asks prosecutors whether a compliance program is well designed, whether it is adequately resourced and empowered,...",
       "source_url": "https://csrc.nist.gov/glossary/term/risk_register",
-      "verified": true
-    },
-    {
-      "statement": "The response may be avoidance, mitigation, sharing or transfer, or risk acceptance. NIST's risk response glossary describes these broad categories. An organization should record who has authority to accept residual exposure and what happens if the decision is challenged.",
-      "source_url": "https://csrc.nist.gov/glossary/term/risk_response",
       "verified": true
     },
     {

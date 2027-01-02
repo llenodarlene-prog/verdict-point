@@ -1,0 +1,405 @@
+{
+  "tracker_id": "Blog:165",
+  "status": "scaffolded",
+  "research_question": "Which bar exam prep course or supplement fits my exam format, budget and weak areas?",
+  "research_brief": {
+    "purpose": "Compare full bar prep courses and supplements from public vendor pages and NCBE guidance, with a NextGen adoption table and selection checklist.",
+    "audience": "US law students and repeat bar takers",
+    "publication_year": "2027",
+    "data_period": "Vendor pages and NCBE pages as read 2026-12-31",
+    "scope_limitations": "No courses purchased or tested; vendor claims unverified; three major vendors pending owner screenshots."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "bar exam prep courses",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-31",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-31"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "bar exam prep courses",
+        "type": "short-tail",
+        "volume": 4400,
+        "difficulty": 25,
+        "cpc": 9.49,
+        "intent": "Commercial",
+        "ranking_url": "https://www.ncbex.org/exams/nextgen",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "california bar exam prep courses",
+        "type": "long-tail",
+        "volume": 480,
+        "difficulty": 29,
+        "cpc": 7.79,
+        "intent": "Commercial",
+        "ranking_url": "https://www.quimbee.com/bar-review",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "florida bar exam prep courses",
+        "type": "commercial",
+        "volume": 110,
+        "difficulty": 24,
+        "cpc": 4.6,
+        "intent": "Commercial",
+        "ranking_url": "https://www.quimbee.com/bar-review",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "new york bar exam prep courses",
+        "type": "problem",
+        "volume": 50,
+        "difficulty": 8,
+        "cpc": 4.81,
+        "intent": "Commercial",
+        "ranking_url": "https://www.ncbex.org/exams/ube",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "best bar exam prep courses",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://www.crushendo.com/",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-31",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.ncbex.org/exams/nextgen",
+      "title": "NextGen UBE",
+      "publisher": "National Conference of Bar Examiners",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Adoption by July 2026/2027/2028; 500-750 scale; official study resources",
+      "limitations": "Page undated; adoption subject to change",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.ncbex.org/exams/ube",
+      "title": "Uniform Bar Examination",
+      "publisher": "National Conference of Bar Examiners",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "MBE 50%, MEE 30%, MPT 20%; 400-point scale; portability",
+      "limitations": "Page undated",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.barbri.com/bar-review-course/",
+      "title": "BARBRI Bar Review course",
+      "publisher": "BARBRI",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Repeat guarantee; extended 6-10 months; supplemental tools",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.adaptibar.com/",
+      "title": "AdaptiBar",
+      "publisher": "AdaptiBar",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "$495 MCQ; $295 writing; $395 lectures; CriticalPass $135-$295",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.quimbee.com/bar-review",
+      "title": "Quimbee SideBar Videos",
+      "publisher": "Quimbee",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "200+ videos; 800+ MCQ; UBE, CA, FL; NextGen lessons",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.helixbarreview.org/",
+      "title": "Helix Bar Review",
+      "publisher": "Helix Bar Review",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "90% July 2025 UBE pass rate claim; switch offer up to $275",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.crushendo.com/",
+      "title": "Crushendo",
+      "publisher": "Crushendo",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "UBE Suite $690; lifetime access; 30-day guarantee; question counts",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.studicata.com/bar-exam",
+      "title": "Studicata bar exam",
+      "publisher": "Studicata",
+      "year": "2026",
+      "published_at": "2026-12-31",
+      "accessed_at": "2026-12-31",
+      "scope": "Studicata+ $29/month; VIP+ $99; 180+ lectures",
+      "limitations": "Vendor marketing page, undated; accessed date used; claims are the vendor's own",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.barbri.com/bar-review-course/pricing/2027?tab=selfpay",
+      "title": "BARBRI 2027 bar review pricing",
+      "publisher": "BARBRI",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Premium $2,599 and Elite $3,599 sale prices; 1,000+ NCBE-licensed MBE questions",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://themisbar.com/bar-review/",
+      "title": "Themis Bar Review",
+      "publisher": "Themis Bar Review",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "July 2027 $2,195 paid in full or $2,395; 2028/2029 $1,895; 4-month access; Pass or Free Repeat Guarantee",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://www.kaptest.com/bar-exam",
+      "title": "Kaplan bar exam review",
+      "publisher": "Kaplan",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Complete $1,999, Ultimate $2,999; 4,000+ MBE questions; pass guaranteed or repeat free; up to 6 months",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://enroll.helixbarreview.org/helix-nextgen/",
+      "title": "Helix NextGen",
+      "publisher": "Helix Bar Review by AccessLex",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "$1,199; five months access; AccessLex co-developed NCBE NextGen practice materials",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://www.helixbarreview.org/helix-pass-rates",
+      "title": "Helix pass rates",
+      "publisher": "Helix Bar Review by AccessLex",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "July 2025 UBE first-time J.D. takers: 90% at 75% completion, 94% at 100% completion",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Bar Exam Prep Courses: Full Courses and Supplements Compared",
+    "seo_title": "Bar Exam Prep Courses: Full Courses and Supplements",
+    "meta_description": "Bar exam prep courses compared: published prices, real released questions, guarantees, NextGen UBE coverage and how to pick a full course or supplement.",
+    "slug": "/legal/bar-exam-prep-courses/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "best bar exam prep courses",
+      "california bar exam prep courses",
+      "florida bar exam prep courses",
+      "new york bar exam prep courses"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/nextgen-bar-exam/",
+      "/legal/bar-exam-pass-rates/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "BARBRI's bar review course page describes a personalized study approach with a Pass Predictor, expert-led content and attorney support when questions arise. Testimonials on the page mention a Personal Study Plan and essay scoring with feedback.",
+      "source_url": "https://www.barbri.com/bar-review-course/",
+      "verified": true
+    },
+    {
+      "statement": "AdaptiBar's product page says it combines \"real, released bar exam questions\" with adaptive technology. Its multiple-choice product for the MBE or NextGen UBE is listed at $495. AdaptiBar says its database includes real questions from past exams written by NCBE, with detailed explanations for each.",
+      "source_url": "https://www.adaptibar.com/",
+      "verified": true
+    },
+    {
+      "statement": "NCBE publishes official resources for the NextGen UBE, including the content scope, the official examinees' guide, sourcebooks of law, study aids with authentic questions, and an exam software preview. The NCBE NextGen UBE page lists them.",
+      "source_url": "https://www.ncbex.org/exams/nextgen",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

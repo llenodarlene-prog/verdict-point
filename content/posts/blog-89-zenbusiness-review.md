@@ -11,7 +11,7 @@ primary_keyword: zenbusiness reviews
 cluster: Legal Business
 launch_silo: Business Formation & Compliance
 silo_role: Supporting
-approved_internal_links: /legal-business/best-llc-formation-services/; /legal-business/best-registered-agent-services/
+approved_internal_links: /legal-business/best-llc-formation-services/; /legal-business/best-registered-agent-services/; /legal-business/llc-vs-sole-proprietorship/
 research_record: content/research/blog-89.json
 image: /assets/images/posts/zenbusiness-review/featured-plan-tiers-1600.jpg
 image_alt: Laptop showing a three-step formation flow next to a card of three plan tiers and a desk calendar marked with renewal icons
@@ -31,7 +31,7 @@ No company paid to be included. We checked every price against ZenBusiness's off
 
 ## Key Takeaways
 
-- **Starter Is $0:** It covers filing, but the state fee and add-ons cost extra.
+- **Starter Is $0:** It covers filing, but the state fee and add-ons cost extra. First decide whether you need an LLC at all; see [LLC vs sole proprietorship](/legal-business/llc-vs-sole-proprietorship/).
 - **Pro Is the Best Value:** At $199 it includes the EIN and agreement that cost $99 each on Starter.
 - **Several Things Renew:** Pro renews at $199, and Starter's free compliance year renews at $199 too.
 - **Watch the Website Trial:** Starter preselects a builder that renews at $15 a month unless you remove it.

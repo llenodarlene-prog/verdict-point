@@ -11,7 +11,7 @@ primary_keyword: nextgen bar exam
 cluster: Legal Business
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/lawyer-vs-attorney/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/law-school-acceptance-rates/; /legal/lawyer-vs-attorney/; /legal/bar-exam-prep-courses/
 research_record: content/research/blog-135.json
 ai_exceptions: 
 ai_exception_reason: 
@@ -26,7 +26,7 @@ image_alt: Law student studying at a desk with law books, a calendar with two hi
 
 The **NextGen bar exam** (the NextGen UBE) is scheduled for **February 23 to 24 and July 27 to 28, 2027**, but not every U.S. jurisdiction will use it at the same time. An applicant must check the examination administered by the jurisdiction where they intend to apply, its passing-score rule, eligibility, registration deadlines and any local admission requirements. A national exam calendar is only the first step.
 
-The National Conference of Bar Examiners (NCBE) has published official [NextGen UBE dates and information](https://www.ncbex.org/exams/nextgen) and a [jurisdiction-by-jurisdiction adoption table](https://www.ncbex.org/exams/nextgen/nextgen-ube-scores-score-portability/nextgen-ube-adoption-jurisdiction). The adoption table reviewed for this guide was last updated **December 7, 2026**. Individual jurisdictions can change operational details, so applicants should treat this as a dated planning guide rather than a substitute for their admission office's instructions.
+The National Conference of Bar Examiners (NCBE) has published official [NextGen UBE dates and information](https://www.ncbex.org/exams/nextgen) and a jurisdiction-by-jurisdiction adoption table. The adoption table reviewed for this guide was last updated **December 7, 2026**. Individual jurisdictions can change operational details, so applicants should treat this as a dated planning guide rather than a substitute for their admission office's instructions.
 
 Passing the NextGen bar exam is one step toward a law license. The title that follows is explained in this guide to [lawyer vs attorney](/legal/lawyer-vs-attorney/). For the size of the profession new lawyers join, see these [legal industry statistics by firm size](/legal/legal-industry-statistics-firm-size/).
 
@@ -83,7 +83,7 @@ An applicant planning to sit in one jurisdiction and practice in another must ch
 
 The following workflow is a planning sequence, not a claim that every jurisdiction has identical deadlines.
 
-1. **Choose the admission jurisdiction first.** Confirm whether it uses NextGen on the intended date. Do not choose a preparation course before checking this fact.
+1. **Choose the admission jurisdiction first.** Confirm whether it uses NextGen on the intended date. Do not choose a preparation course before checking this fact. Once you know the format, compare [bar exam prep courses](/legal/bar-exam-prep-courses/) on practice material and terms.
 2. **Verify eligibility.** Review educational requirements, prior examination history, character and fitness processes and any local-law components.
 3. **Record the application deadline.** Confirm whether the deadline differs for regular, late or transferred applicants.
 4. **Confirm testing arrangements.** Check laptop requirements, test software, identification, accommodations, permitted materials and reporting instructions.

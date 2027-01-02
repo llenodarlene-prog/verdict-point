@@ -11,7 +11,7 @@ primary_keyword: law firm local seo
 cluster: Legal Marketing
 launch_silo: Legal Marketing Measurement
 silo_role: Supporting
-approved_internal_links: /legal-marketing/law-firm-seo-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/legal-technology-statistics/; /legal/legal-industry-statistics-firm-size/; /legal-marketing/local-seo-for-law-firms-multiple-offices/; /legal-marketing/law-firm-marketing-statistics/
+approved_internal_links: /legal-marketing/law-firm-seo-statistics/; /legal-marketing/law-firm-website-statistics/; /legal-tech/legal-technology-statistics/; /legal/legal-industry-statistics-firm-size/; /legal-marketing/local-seo-for-law-firms-multiple-offices/; /legal-marketing/law-firm-marketing-statistics/; /legal-marketing/legal-directories/
 research_record: content/research/blog-20.json
 image: /assets/images/posts/law-firm-local-seo-listing-consistency/phone-map-listing-laptop-office-photo-1600.jpg
 image_alt: Person checking a map pin on a phone beside a laptop showing a business listing with office photos
@@ -31,7 +31,7 @@ This blog provides a proposed reconciliation method. It does not report a direct
 ## Key Takeaways
 
 - **Establish the Correct Record:** Verify office facts before using one public listing to correct another.
-- **Use a Fixed Sample:** Name the directories and profiles included in the audit.
+- **Use a Fixed Sample:** Name the directories and profiles included in the audit. Choosing which [legal directories](/legal-marketing/legal-directories/) to include is its own decision.
 - **Prioritize User Harm:** Wrong contact routes deserve attention before harmless formatting differences.
 - **Verify Publication:** A submitted change is not a completed correction.
 

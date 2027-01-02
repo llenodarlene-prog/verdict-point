@@ -26,7 +26,7 @@ image_alt: Law office desk with brass scales of justice, law books, a pen and a 
 
 The main legal industry trends heading into 2027 pull in two directions. Demand is strong and firms are investing, but technology costs are rising, collections are slowing and staffing models are shifting. The useful question is not whether legal work will grow. It is **which firms can turn that demand into collected revenue after the cost of delivering the work**.
 
-The [2027 Citi Hildebrandt Client Advisory](https://www.citiglobalwealth.com/atwork/insights/citi-hildebrandt-client-advisory), published December 10, 2026, expects growth in M&A and transactional work, private capital, litigation, projects and infrastructure, cybersecurity and AI-related work, and bankruptcy and restructuring. That is a **forward-looking assessment**, not evidence that these practices have already grown in 2027. Its real value is as a set of planning assumptions that firms can test against their own matters and pipelines.
+The 2027 Citi Hildebrandt Client Advisory, published December 10, 2026, expects growth in M&A and transactional work, private capital, litigation, projects and infrastructure, cybersecurity and AI-related work, and bankruptcy and restructuring. That is a **forward-looking assessment**, not evidence that these practices have already grown in 2027. Its real value is as a set of planning assumptions that firms can test against their own matters and pipelines.
 
 ## Key Takeaways
 

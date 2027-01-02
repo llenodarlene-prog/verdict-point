@@ -11,7 +11,7 @@ primary_keyword: types of lawyers
 cluster: Legal
 launch_silo: Legal Careers & Compensation
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/lawyer-vs-attorney/; /legal-business/in-house-counsel/; /legal/us-divorce-statistics/; /legal/patent-litigation-statistics/; /legal/lawyer-job-outlook/; /legal/lawyer-burnout/; /legal/legal-separation-vs-divorce/; /legal/mediation-vs-arbitration/; /legal/online-will-makers/; /legal/chapter-7-vs-chapter-13/
 research_record: content/research/blog-62.json
 image: /assets/images/posts/types-of-lawyers/lawyers-from-several-practice-areas-library-meeting-1600.jpg
 image_alt: Group of lawyers reviewing documents together around a table in a law library
@@ -59,7 +59,7 @@ For career research, ask whether the role emphasizes advisory work, drafting, or
 
 Commercial litigators handle business disputes. The ABA Litigation Section includes business and commercial cases within its civil-litigation subjects.
 
-An illustrative assignment could involve assessing a contract dispute and preparing the record for a hearing. The work may include research, factual analysis, and written arguments. Settlement discussions and procedural preparation can also form part of a dispute assignment.
+An illustrative assignment could involve assessing a contract dispute and preparing the record for a hearing. The work may include research, factual analysis, and written arguments. Settlement discussions and procedural preparation can also form part of a dispute assignment. Some disputes go to [mediation vs arbitration](/legal/mediation-vs-arbitration/) instead of court.
 
 Do not treat litigation as a promise of constant courtroom appearances. Ask which stage the employer handles and what junior lawyers prepare. A trial role and a document-heavy discovery role can sit within the same field.
 
@@ -81,7 +81,7 @@ Ask whether the work emphasizes counseling, negotiation, investigation, or litig
 
 ### 5 Family Lawyers
 
-Family lawyers work on legal issues involving family relationships. The ABA Family Law Section covers adoption, [divorce](/legal/us-divorce-statistics/), parentage, and related subjects.
+Family lawyers work on legal issues involving family relationships. The ABA Family Law Section covers adoption, [divorce](/legal/us-divorce-statistics/), parentage, and related subjects. They also advise clients weighing [legal separation or divorce](/legal/legal-separation-vs-divorce/).
 
 Possible assignments include reviewing proposed agreements or preparing material for a family-court proceeding. The relevant jurisdiction and circumstances determine the legal requirements. A general description cannot establish an outcome for an individual family.
 
@@ -89,7 +89,7 @@ When comparing careers, ask about client communication and dispute-resolution wo
 
 ### 6 Estate Planning and Probate Lawyers
 
-Estate lawyers work on planning and administration involving property after death and related arrangements. The ABA trust-and-estate subjects include wills, trusts, estate planning, and administration.
+Estate lawyers work on planning and administration involving property after death and related arrangements. The ABA trust-and-estate subjects include wills, trusts, estate planning, and administration. For simple estates, some people start with [online will makers](/legal/online-will-makers/) and bring complex cases to a lawyer.
 
 Planning documents and administering an estate are separate kinds of work. A disputed estate adds another dimension. Do not assume every practitioner handles planning, tax questions, and litigation equally.
 
@@ -137,7 +137,7 @@ Ask which authorities and forums the practice uses. Do not assume one profession
 
 ### 12 Bankruptcy and Restructuring Lawyers
 
-Bankruptcy lawyers address debt-related proceedings, while restructuring work may also involve negotiations outside court. [US Courts' Bankruptcy Basics](https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics) explains the federal bankruptcy framework for individuals and businesses.
+Bankruptcy lawyers address debt-related proceedings, while restructuring work may also involve negotiations outside court. Consumer clients often start by weighing [Chapter 7 vs Chapter 13](/legal/chapter-7-vs-chapter-13/). [US Courts' Bankruptcy Basics](https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics) explains the federal bankruptcy framework for individuals and businesses.
 
 The client's position changes the assignment. Representing a debtor differs from representing a creditor or another participant. Reviewing a proposed reorganization also differs from analyzing a particular claim.
 

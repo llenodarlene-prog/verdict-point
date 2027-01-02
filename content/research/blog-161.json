@@ -1,0 +1,329 @@
+{
+  "tracker_id": "Blog:161",
+  "status": "scaffolded",
+  "research_question": "How do mediation and arbitration differ in who decides, enforceability, cost and review, and when should each be used?",
+  "research_brief": {
+    "purpose": "Compare mediation and arbitration against federal law and give a decision guide and tiered-clause structure.",
+    "audience": "US business owners, in-house counsel and individuals facing a dispute or drafting a clause",
+    "publication_year": "2027",
+    "data_period": "Statutes and rules as of 2026-12-30",
+    "scope_limitations": "Federal law (FAA, FRE 408, 28 U.S.C. 652); state law and provider rules vary; cost example invented; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "mediation vs arbitration",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "mediation vs arbitration",
+        "type": "short-tail",
+        "volume": 5400,
+        "difficulty": 10,
+        "cpc": 4.03,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/uscode/text/9/2",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "mediation vs arbitration vs litigation",
+        "type": "long-tail",
+        "volume": 210,
+        "difficulty": 29,
+        "cpc": 9.44,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/uscode/text/9/10",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "divorce mediation vs arbitration",
+        "type": "commercial",
+        "volume": 90,
+        "difficulty": 15,
+        "cpc": 3.55,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/wex/mediation",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "negotiation vs mediation vs arbitration",
+        "type": "problem",
+        "volume": 70,
+        "difficulty": 29,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/wex/mediation",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is mediation vs arbitration",
+        "type": "question",
+        "volume": 30,
+        "difficulty": 12,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.law.cornell.edu/wex/mediation",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.law.cornell.edu/uscode/text/9/2",
+      "title": "9 U.S. Code 2 - Validity, irrevocability, and enforcement of agreements to arbitrate",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Written arbitration provisions valid, irrevocable and enforceable subject to contract defenses",
+      "limitations": "Federal statute; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/uscode/text/9/9",
+      "title": "9 U.S. Code 9 - Award of arbitrators; confirmation",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Confirmation within one year; court must grant unless vacated, modified or corrected",
+      "limitations": "Federal statute; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/uscode/text/9/10",
+      "title": "9 U.S. Code 10 - Same; vacation; grounds",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Four grounds to vacate an award",
+      "limitations": "Federal statute",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/uscode/text/9/12",
+      "title": "9 U.S. Code 12 - Notice of motions to vacate or modify",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Three-month notice period",
+      "limitations": "Federal statute",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/rules/fre/rule_408",
+      "title": "Rule 408. Compromise Offers and Negotiations",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2011",
+      "published_at": "2011-12-01",
+      "accessed_at": "2026-12-30",
+      "scope": "Settlement offers and statements inadmissible to prove or disprove a claim; exceptions",
+      "limitations": "Federal evidence rule; not a general confidentiality rule",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/uscode/text/28/652",
+      "title": "28 U.S. Code 652 - Jurisdiction",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "District courts must require consideration of ADR, offer a process, and provide for confidentiality by local rule",
+      "limitations": "Federal district courts only",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.law.cornell.edu/wex/mediation",
+      "title": "Wex: mediation",
+      "publisher": "Cornell Legal Information Institute",
+      "year": "2023",
+      "published_at": "2023-07-31",
+      "accessed_at": "2026-12-30",
+      "scope": "Definition: neutral facilitates, non-binding, ex parte caucus",
+      "limitations": "Legal encyclopedia definition, last reviewed July 2023",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Mediation vs Arbitration: Cost, Process and Enforceability",
+    "seo_title": "Mediation vs Arbitration: Cost, Process and Enforceability",
+    "meta_description": "Mediation vs arbitration explained: who decides, when awards bind under the FAA, the narrow grounds to vacate, confidentiality, cost and tiered clauses.",
+    "slug": "/legal/mediation-vs-arbitration/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "mediation vs arbitration vs litigation",
+      "divorce mediation vs arbitration",
+      "binding arbitration",
+      "arbitration award vacate"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/types-of-lawyers/",
+      "/legal-business/contract-lifecycle-management/",
+      "/legal/us-divorce-statistics/",
+      "/legal/small-claims-court/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "The Legal Information Institute's definition of mediation describes it as \"an alternative dispute resolution method with a neutral person helping the parties find a solution to their dispute.\" It adds that a mediator \"does not usually make a decision on the merits of the case\" and that mediation \"is non-binding and a resolution may not be imposed upon the parties.\"",
+      "source_url": "https://www.law.cornell.edu/wex/mediation",
+      "verified": true
+    },
+    {
+      "statement": "The core federal rule is 9 U.S.C. § 2, the Federal Arbitration Act. It says a written arbitration provision in a maritime transaction or \"a contract evidencing a transaction involving commerce\" is \"valid, irrevocable, and enforceable, save upon such grounds as exist at law or in equity for the revocation of any contract.\"",
+      "source_url": "https://www.law.cornell.edu/uscode/text/9/2",
+      "verified": true
+    },
+    {
+      "statement": "Settlement talks in court.** Federal Rule of Evidence 408 bars using evidence of offers to compromise, and \"conduct or a statement made during compromise negotiations,\" to prove or disprove \"the validity or amount of a disputed claim\" or to impeach by a prior inconsistent statement. The rule has exceptions. A court may admit the evidence for another purpose, such as proving bias or an effort to obstruct a criminal investigation. Rule 408 is an evidence rule, not a general secrecy rule, so it does not stop a party from talking about the mediation outside court.",
+      "source_url": "https://www.law.cornell.edu/rules/fre/rule_408",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

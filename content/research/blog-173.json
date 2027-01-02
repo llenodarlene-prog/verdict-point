@@ -1,0 +1,302 @@
+{
+  "tracker_id": "Blog:173",
+  "status": "scaffolded",
+  "research_question": "How does small claims court work, what does it cost, and what are the steps to file and collect?",
+  "research_brief": {
+    "purpose": "Explain the small claims process step by step using California's court guide, with a checklist for other states.",
+    "audience": "US individuals and small businesses with money disputes",
+    "publication_year": "2027",
+    "data_period": "California court pages as read 2027-01-01",
+    "scope_limitations": "California used as the example; other states differ; example invented; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "small claims court",
+    "intent": "Informational",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "small claims court",
+        "type": "short-tail",
+        "volume": 49500,
+        "difficulty": 51,
+        "cpc": 8.37,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.ca.gov/1256.htm",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "how to file a small claims court",
+        "type": "long-tail",
+        "volume": 6600,
+        "difficulty": 64,
+        "cpc": 4.47,
+        "intent": "Informational",
+        "ranking_url": "https://selfhelp.courts.ca.gov/small-claims",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is small claims court",
+        "type": "question",
+        "volume": 2400,
+        "difficulty": 44,
+        "cpc": 3.28,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.ca.gov/1256.htm",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "do i need a lawyer for small claims court",
+        "type": "problem",
+        "volume": 880,
+        "difficulty": 31,
+        "cpc": 3.65,
+        "intent": "Informational",
+        "ranking_url": "https://www.courts.ca.gov/1256.htm",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "small claims court california limit",
+        "type": "commercial",
+        "volume": 1600,
+        "difficulty": 29,
+        "cpc": 1.69,
+        "intent": "Informational",
+        "ranking_url": "https://selfhelp.courts.ca.gov/small-claims/before-you-start",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.courts.ca.gov/1256.htm",
+      "title": "Small claims",
+      "publisher": "Judicial Council of California",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Limits; $30-$100 fee; 1-2 months; no lawyers; collection; appeal rules",
+      "limitations": "California only; page undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://selfhelp.courts.ca.gov/small-claims",
+      "title": "Small claims (Self-Help Guide)",
+      "publisher": "Judicial Council of California",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Process steps; $12,500 and $6,250 limits",
+      "limitations": "California only; page undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://selfhelp.courts.ca.gov/small-claims/before-you-start",
+      "title": "Before you start a small claims case",
+      "publisher": "Judicial Council of California",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Limits; twice per year over $2,500; examples; money vs orders",
+      "limitations": "California only; page undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://selfhelp.courts.ca.gov/small-claims/trial",
+      "title": "Get ready for your court date",
+      "publisher": "Judicial Council of California",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Evidence; copies; INT-300; MC-410; remote hearings",
+      "limitations": "California only; page undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://selfhelp.courts.ca.gov/small-claims/after-trial",
+      "title": "After the trial",
+      "publisher": "Judicial Council of California",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "SC-130/SC-200; 30-day wait; appeal rules",
+      "limitations": "California only; page undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "How to File in Small Claims Court: Limits, Costs and Steps",
+    "seo_title": "How to File in Small Claims Court: Limits, Costs, Steps",
+    "meta_description": "How small claims court works, with California as the example: $12,500 limit, $30 to $100 fees, filing, serving, evidence and collection.",
+    "slug": "/legal/small-claims-court/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "how to file a small claims court",
+      "what is small claims court",
+      "do i need a lawyer for small claims court",
+      "small claims court california limit"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/court-backlog-statistics/",
+      "/legal/mediation-vs-arbitration/",
+      "/legal/types-of-lawyers/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "The California small claims overview says small claims lets you sue a person, business or government agency you think owes you money. It calls small claims \"a cheaper and faster process\" than regular civil court, which it describes as \"much more challenging and expensive.\"",
+      "source_url": "https://www.courts.ca.gov/1256.htm",
+      "verified": true
+    },
+    {
+      "statement": "California's before-you-start guide asks three questions.",
+      "source_url": "https://selfhelp.courts.ca.gov/small-claims/before-you-start",
+      "verified": true
+    },
+    {
+      "statement": "California's trial preparation guide gives practical steps:",
+      "source_url": "https://selfhelp.courts.ca.gov/small-claims/trial",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

@@ -11,7 +11,7 @@ primary_keyword: court backlog statistics
 cluster: Legal
 launch_silo: Legal Industry & Economics
 silo_role: Supporting
-approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/judicial-vacancies/
+approved_internal_links: /legal/legal-industry-statistics-firm-size/; /legal/judicial-vacancies/; /legal/small-claims-court/
 research_record: content/research/blog-125.json
 image: /assets/images/posts/court-backlog-statistics/featured-case-files-trend-charts-1600.jpg
 image_alt: Lawyer studies rising bar and line charts on a monitor beside tall stacks of case files and a wall calendar full of check marks
@@ -32,7 +32,7 @@ Those court backlog statistics need context. This page explains what the federal
 * **592,534 pending:** District courts had 592,534 pending cases for the year ending September 30, 2026, up from 526,581 a year earlier.
 * **Filings beat closures:** 489,668 filings against 416,450 terminations gives a clearance rate of about 85.0%.
 * **Old civil cases:** 148,841 civil cases, or 29.9%, were over three years old, down from 39.3% two years earlier.
-* **Civil trials take time:** The median time from filing to trial for civil cases was 33.0 months.
+* **Civil trials take time:** The median time from filing to trial for civil cases was 33.0 months. Smaller money disputes can go to [small claims court](/legal/small-claims-court/) instead.
 * **Appeals grew too:** Courts of appeals had 37,879 pending appeals, up from 33,748 a year earlier.
 
 ## Where These Numbers Come From

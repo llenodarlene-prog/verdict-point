@@ -943,7 +943,8 @@
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/everlaw-ediscovery-document-review/",
-      "/legal-tech/harvey-legal-ai-pilot/"
+      "/legal-tech/harvey-legal-ai-pilot/",
+      "/legal-tech/everlaw-vs-relativity/"
     ],
     "natural_anchor_concepts": [
       {
@@ -957,6 +958,10 @@
       {
         "target": "/legal-tech/harvey-legal-ai-pilot/",
         "concept": "existing phrase about harvey legal ai"
+      },
+      {
+        "target": "/legal-tech/everlaw-vs-relativity/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [
@@ -1304,7 +1309,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-online-reviews-response/",
       "/legal-marketing/attorney-advertising-rules/",
-      "/legal-marketing/law-firm-newsletter/"
+      "/legal-marketing/law-firm-newsletter/",
+      "/legal-marketing/legal-directories/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1326,6 +1332,10 @@
       {
         "target": "/legal-marketing/law-firm-newsletter/",
         "concept": "law firm newsletter"
+      },
+      {
+        "target": "/legal-marketing/legal-directories/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1429,7 +1439,8 @@
       "/legal-tech/legal-technology-statistics/",
       "/legal/legal-industry-statistics-firm-size/",
       "/legal-marketing/local-seo-for-law-firms-multiple-offices/",
-      "/legal-marketing/law-firm-marketing-statistics/"
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/legal-directories/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1447,6 +1458,10 @@
       {
         "target": "/legal/legal-industry-statistics-firm-size/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal-marketing/legal-directories/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1613,7 +1628,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/law-firms/biglaw-salary-scale/",
-      "/legal/lawyer-vs-attorney/"
+      "/legal/lawyer-vs-attorney/",
+      "/legal/legal-recruiters/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1627,6 +1643,10 @@
       {
         "target": "/legal/lawyer-vs-attorney/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal/legal-recruiters/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1785,7 +1805,8 @@
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/document-management-software-law-firms/",
-      "/legal-business/general-counsel/"
+      "/legal-business/general-counsel/",
+      "/legal/mediation-vs-arbitration/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1799,6 +1820,10 @@
       {
         "target": "/legal-business/general-counsel/",
         "concept": "existing phrase in the owner-approved editorial draft"
+      },
+      {
+        "target": "/legal/mediation-vs-arbitration/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -1900,7 +1925,11 @@
       "/legal/us-divorce-statistics/",
       "/legal/patent-litigation-statistics/",
       "/legal/lawyer-job-outlook/",
-      "/legal/lawyer-burnout/"
+      "/legal/lawyer-burnout/",
+      "/legal/legal-separation-vs-divorce/",
+      "/legal/mediation-vs-arbitration/",
+      "/legal/online-will-makers/",
+      "/legal/chapter-7-vs-chapter-13/"
     ],
     "natural_anchor_concepts": [
       {
@@ -1921,6 +1950,22 @@
       },
       {
         "target": "/legal/lawyer-burnout/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/legal-separation-vs-divorce/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/mediation-vs-arbitration/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/online-will-makers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/chapter-7-vs-chapter-13/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -2581,7 +2626,9 @@
       "/legal-business/legalzoom-review/",
       "/legal-business/zenbusiness-review/",
       "/legal-business/legalzoom-alternatives/",
-      "/legal-business/legalzoom-vs-rocket-lawyer/"
+      "/legal-business/legalzoom-vs-rocket-lawyer/",
+      "/legal-business/llc-vs-s-corp/",
+      "/legal-business/trademark-registration-services/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2619,6 +2666,14 @@
       {
         "target": "/legal-business/zenbusiness-review/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-business/llc-vs-s-corp/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/trademark-registration-services/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -2699,7 +2754,8 @@
     "primary_silo_hub": "/legal-business/best-llc-formation-services/",
     "approved_outbound_targets": [
       "/legal-business/best-llc-formation-services/",
-      "/legal-business/texas-llc-formation-services/"
+      "/legal-business/texas-llc-formation-services/",
+      "/legal-business/llc-vs-s-corp/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2709,6 +2765,10 @@
       {
         "target": "/legal-business/texas-llc-formation-services/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-business/llc-vs-s-corp/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -2789,7 +2849,8 @@
     "primary_silo_hub": "/legal-business/best-llc-formation-services/",
     "approved_outbound_targets": [
       "/legal-business/best-llc-formation-services/",
-      "/legal-business/trust-and-will-vs-legalzoom/"
+      "/legal-business/trust-and-will-vs-legalzoom/",
+      "/legal-business/trademark-registration-services/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2799,6 +2860,10 @@
       {
         "target": "/legal-business/trust-and-will-vs-legalzoom/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-business/trademark-registration-services/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -2819,7 +2884,8 @@
     "primary_silo_hub": "/legal-business/best-llc-formation-services/",
     "approved_outbound_targets": [
       "/legal-business/best-llc-formation-services/",
-      "/legal-business/legalzoom-review/"
+      "/legal-business/legalzoom-review/",
+      "/legal/will-vs-trust/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2829,6 +2895,10 @@
       {
         "target": "/legal-business/legalzoom-review/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal/will-vs-trust/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -2880,7 +2950,8 @@
     "primary_silo_hub": "/legal-business/best-llc-formation-services/",
     "approved_outbound_targets": [
       "/legal-business/best-llc-formation-services/",
-      "/legal-business/best-registered-agent-services/"
+      "/legal-business/best-registered-agent-services/",
+      "/legal-business/llc-vs-sole-proprietorship/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2890,6 +2961,10 @@
       {
         "target": "/legal-business/best-registered-agent-services/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal-business/llc-vs-sole-proprietorship/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -2961,7 +3036,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/law-school-acceptance-rates/",
-      "/legal/medical-malpractice-statistics/"
+      "/legal/medical-malpractice-statistics/",
+      "/legal/legal-separation-vs-divorce/"
     ],
     "natural_anchor_concepts": [
       {
@@ -2975,6 +3051,10 @@
       {
         "target": "/legal/medical-malpractice-statistics/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal/legal-separation-vs-divorce/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3032,7 +3112,8 @@
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/medical-malpractice-statistics/",
       "/legal/law-school-acceptance-rates/",
-      "/legal-tech/ip-docketing-software/"
+      "/legal-tech/ip-docketing-software/",
+      "/legal-business/copyright-vs-trademark/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3050,6 +3131,10 @@
       {
         "target": "/legal-tech/ip-docketing-software/",
         "concept": "IP docketing software"
+      },
+      {
+        "target": "/legal-business/copyright-vs-trademark/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -3071,7 +3156,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/how-many-lawyers-in-the-us/",
-      "/legal/car-accident-statistics/"
+      "/legal/car-accident-statistics/",
+      "/legal/chapter-7-vs-chapter-13/"
     ],
     "natural_anchor_concepts": [
       {
@@ -3085,6 +3171,10 @@
       {
         "target": "/legal/car-accident-statistics/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal/chapter-7-vs-chapter-13/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4329,7 +4419,8 @@
     "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
-      "/legal/judicial-vacancies/"
+      "/legal/judicial-vacancies/",
+      "/legal/small-claims-court/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4339,6 +4430,10 @@
       {
         "target": "/legal/judicial-vacancies/",
         "concept": "phrase placed in the edited owner draft"
+      },
+      {
+        "target": "/legal/small-claims-court/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4361,7 +4456,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-marketing-attribution/",
       "/legal-marketing/law-firm-seo-metrics/",
-      "/legal-marketing/attorney-advertising-rules/"
+      "/legal-marketing/attorney-advertising-rules/",
+      "/legal-marketing/google-local-services-ads-for-lawyers/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4379,6 +4475,10 @@
       {
         "target": "/legal-marketing/attorney-advertising-rules/",
         "concept": "attorney advertising rules"
+      },
+      {
+        "target": "/legal-marketing/google-local-services-ads-for-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
       }
     ],
     "reciprocal_inbound_from": [],
@@ -4705,7 +4805,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/law-school-acceptance-rates/",
-      "/legal/lawyer-vs-attorney/"
+      "/legal/lawyer-vs-attorney/",
+      "/legal/bar-exam-prep-courses/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4718,6 +4819,10 @@
       },
       {
         "target": "/legal/lawyer-vs-attorney/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/bar-exam-prep-courses/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -4743,7 +4848,8 @@
     "approved_outbound_targets": [
       "/legal-tech/legal-technology-statistics/",
       "/legal-tech/best-ediscovery-software/",
-      "/legal-tech/everlaw-ediscovery-document-review/"
+      "/legal-tech/everlaw-ediscovery-document-review/",
+      "/legal-tech/everlaw-vs-relativity/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4756,6 +4862,10 @@
       },
       {
         "target": "/legal-tech/everlaw-ediscovery-document-review/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/everlaw-vs-relativity/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -4903,7 +5013,8 @@
       "/legal/what-is-a-law-clerk/",
       "/legal/corporate-lawyer-salary/",
       "/legal/law-clerk-salary/",
-      "/legal/lawyer-burnout/"
+      "/legal/lawyer-burnout/",
+      "/legal/legal-recruiters/"
     ],
     "natural_anchor_concepts": [
       {
@@ -4928,6 +5039,10 @@
       },
       {
         "target": "/legal/lawyer-burnout/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/legal-recruiters/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -5030,7 +5145,8 @@
       "/legal-marketing/law-firm-marketing-statistics/",
       "/legal-marketing/law-firm-ppc/",
       "/legal-marketing/law-firm-reviews-process/",
-      "/legal-marketing/law-firm-social-media-marketing/"
+      "/legal-marketing/law-firm-social-media-marketing/",
+      "/legal-marketing/google-local-services-ads-for-lawyers/"
     ],
     "natural_anchor_concepts": [
       {
@@ -5047,6 +5163,10 @@
       },
       {
         "target": "/legal-marketing/law-firm-social-media-marketing/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/google-local-services-ads-for-lawyers/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -5320,7 +5440,8 @@
     "approved_outbound_targets": [
       "/legal/legal-industry-statistics-firm-size/",
       "/legal/law-school-acceptance-rates/",
-      "/legal/how-many-lawyers-in-the-us/"
+      "/legal/how-many-lawyers-in-the-us/",
+      "/legal/bar-exam-prep-courses/"
     ],
     "natural_anchor_concepts": [
       {
@@ -5333,6 +5454,10 @@
       },
       {
         "target": "/legal/how-many-lawyers-in-the-us/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/bar-exam-prep-courses/",
         "concept": "descriptive phrase placed in the draft"
       }
     ],
@@ -5728,5 +5853,646 @@
     "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
     "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
     "content_number": "160"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Mediation vs Arbitration: Cost, Process and Enforceability",
+    "url_slug": "/legal/mediation-vs-arbitration/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 42,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/types-of-lawyers/",
+      "/legal-business/contract-lifecycle-management/",
+      "/legal/us-divorce-statistics/",
+      "/legal/small-claims-court/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/contract-lifecycle-management/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/us-divorce-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/small-claims-court/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/types-of-lawyers/",
+      "/legal-business/contract-lifecycle-management/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "161"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "LLC vs S Corp: Taxes, Payroll and When to Elect",
+    "url_slug": "/legal-business/llc-vs-s-corp/",
+    "cluster": "Legal Business",
+    "launch_silo": "Business Formation & Compliance",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 64,
+    "primary_silo_hub": "/legal-business/best-llc-formation-services/",
+    "approved_outbound_targets": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/texas-llc-formation-services/",
+      "/legal-business/wyoming-llc-formation-services/",
+      "/legal-business/llc-vs-sole-proprietorship/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-business/best-llc-formation-services/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/texas-llc-formation-services/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/wyoming-llc-formation-services/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/llc-vs-sole-proprietorship/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/wyoming-llc-formation-services/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-08): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-08",
+    "content_number": "162"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Separation vs Divorce: Key Differences and How to Choose",
+    "url_slug": "/legal/legal-separation-vs-divorce/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Industry & Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 7,
+    "publish_order": 71,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/us-divorce-statistics/",
+      "/legal/types-of-lawyers/",
+      "/legal/online-will-makers/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/us-divorce-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/online-will-makers/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/us-divorce-statistics/",
+      "/legal/types-of-lawyers/"
+    ],
+    "placement_guidance": "Owner-approved statistics batch (2026-11-10): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-10",
+    "content_number": "163"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Google Local Services Ads for Lawyers vs Google Ads",
+    "url_slug": "/legal-marketing/google-local-services-ads-for-lawyers/",
+    "cluster": "Legal Marketing",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 326,
+    "primary_silo_hub": "/legal-marketing/law-firm-marketing-statistics/",
+    "approved_outbound_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-ppc/",
+      "/legal-marketing/attorney-advertising-rules/",
+      "/legal-marketing/law-firm-reviews-process/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-marketing/law-firm-marketing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-ppc/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/attorney-advertising-rules/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-reviews-process/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-marketing/attorney-advertising-rules/",
+      "/legal-marketing/law-firm-ppc/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-12-14): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-12-14",
+    "content_number": "164"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Bar Exam Prep Courses: Full Courses and Supplements Compared",
+    "url_slug": "/legal/bar-exam-prep-courses/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 336,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/nextgen-bar-exam/",
+      "/legal/bar-exam-pass-rates/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/nextgen-bar-exam/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/bar-exam-pass-rates/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/nextgen-bar-exam/",
+      "/legal/bar-exam-pass-rates/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "165"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Online Will Makers: Prices, Plans and What You Still Have to Do",
+    "url_slug": "/legal/online-will-makers/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 42,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/types-of-lawyers/",
+      "/legal/legal-separation-vs-divorce/",
+      "/legal/will-vs-trust/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/legal-separation-vs-divorce/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/will-vs-trust/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/types-of-lawyers/",
+      "/legal/legal-separation-vs-divorce/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "166"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Recruiters: How They Work, Who Pays and How to Choose One",
+    "url_slug": "/legal/legal-recruiters/",
+    "cluster": "Legal Business",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 331,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/lawyer-job-outlook/",
+      "/legal/corporate-lawyer-salary/",
+      "/legal/types-of-lawyers/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/lawyer-job-outlook/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/corporate-lawyer-salary/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/corporate-lawyer-salary/",
+      "/legal/lawyer-job-outlook/"
+    ],
+    "placement_guidance": "Owner January 2027 package (2026-12-28).",
+    "qa_status": "Added by owner approval 2026-12-28",
+    "content_number": "167"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Trademark Registration Services: USPTO Fees, Who Can File and How to Choose",
+    "url_slug": "/legal-business/trademark-registration-services/",
+    "cluster": "Legal Business",
+    "launch_silo": "Business Formation & Compliance",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 66,
+    "primary_silo_hub": "/legal-business/best-llc-formation-services/",
+    "approved_outbound_targets": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/zenbusiness-vs-legalzoom/",
+      "/legal/patent-litigation-statistics/",
+      "/legal-business/copyright-vs-trademark/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-business/best-llc-formation-services/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/zenbusiness-vs-legalzoom/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/patent-litigation-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/copyright-vs-trademark/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-business/zenbusiness-vs-legalzoom/",
+      "/legal-business/best-llc-formation-services/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-08): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-08",
+    "content_number": "168"
+  },
+  {
+    "_source_row": 19,
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Everlaw vs Relativity: Pricing Models, AI, Security and Fit",
+    "url_slug": "/legal-tech/everlaw-vs-relativity/",
+    "cluster": "Legal Tech",
+    "launch_silo": "eDiscovery & Legal AI",
+    "silo_role": "Commercial Support",
+    "publish_phase": 3,
+    "publish_order": 18,
+    "primary_silo_hub": "/legal-tech/legal-technology-statistics/",
+    "approved_outbound_targets": [
+      "/legal-tech/legal-technology-statistics/",
+      "/legal-tech/everlaw-ediscovery-document-review/",
+      "/legal-tech/relativity-ediscovery-hosting/",
+      "/legal-tech/best-ediscovery-software/",
+      "/legal-tech/legal-hold-software/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-tech/legal-technology-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/everlaw-ediscovery-document-review/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/relativity-ediscovery-hosting/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/best-ediscovery-software/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-tech/legal-hold-software/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-tech/relativity-ediscovery-hosting/",
+      "/legal-tech/legal-hold-software/"
+    ],
+    "placement_guidance": "Link upward in the early context section. Add lateral links only where an existing sentence naturally covers the target.",
+    "qa_status": "Planned — place links after drafting; flag any target with no natural home",
+    "content_number": "169"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Legal Directories: How Law Firms Should Choose and Manage Listings",
+    "url_slug": "/legal-marketing/legal-directories/",
+    "cluster": "Legal Marketing",
+    "launch_silo": "Legal Marketing Measurement",
+    "silo_role": "Supporting",
+    "publish_phase": 4,
+    "publish_order": 30,
+    "primary_silo_hub": "/legal-marketing/law-firm-marketing-statistics/",
+    "approved_outbound_targets": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-local-seo-listing-consistency/",
+      "/legal-marketing/law-firm-reviews-process/",
+      "/legal-marketing/attorney-advertising-rules/",
+      "/legal-marketing/google-local-services-ads-for-lawyers/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-marketing/law-firm-marketing-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-local-seo-listing-consistency/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/law-firm-reviews-process/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/attorney-advertising-rules/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-marketing/google-local-services-ads-for-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-marketing/law-firm-local-seo-listing-consistency/",
+      "/legal-marketing/law-firm-reviews-process/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16",
+    "content_number": "170"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Chapter 7 vs Chapter 13 Bankruptcy: Differences, Eligibility and Costs",
+    "url_slug": "/legal/chapter-7-vs-chapter-13/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Industry & Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 7,
+    "publish_order": 74,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/us-bankruptcy-statistics/",
+      "/legal/types-of-lawyers/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/us-bankruptcy-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/us-bankruptcy-statistics/",
+      "/legal/types-of-lawyers/"
+    ],
+    "placement_guidance": "Owner-approved statistics batch (2026-11-10): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-10",
+    "content_number": "171"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Will vs Trust: Which One Do You Need?",
+    "url_slug": "/legal/will-vs-trust/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Careers & Compensation",
+    "silo_role": "Supporting",
+    "publish_phase": 5,
+    "publish_order": 42,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/online-will-makers/",
+      "/legal/types-of-lawyers/",
+      "/legal/legal-separation-vs-divorce/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/online-will-makers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/legal-separation-vs-divorce/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/online-will-makers/",
+      "/legal-business/trust-and-will-vs-legalzoom/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-10-16): links as placed in the editorial draft.",
+    "qa_status": "Added by owner approval 2026-10-16; owner lifted the Hold / SERP Review status",
+    "content_number": "172"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "How to File in Small Claims Court: Limits, Costs and Steps",
+    "url_slug": "/legal/small-claims-court/",
+    "cluster": "Legal",
+    "launch_silo": "Legal Industry & Economics",
+    "silo_role": "Supporting",
+    "publish_phase": 8,
+    "publish_order": 325,
+    "primary_silo_hub": "/legal/legal-industry-statistics-firm-size/",
+    "approved_outbound_targets": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/court-backlog-statistics/",
+      "/legal/mediation-vs-arbitration/",
+      "/legal/types-of-lawyers/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal/legal-industry-statistics-firm-size/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/court-backlog-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/mediation-vs-arbitration/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/types-of-lawyers/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal/court-backlog-statistics/",
+      "/legal/mediation-vs-arbitration/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-12-14): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-12-14",
+    "content_number": "173"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "Copyright vs Trademark: What Each Protects and How to Register",
+    "url_slug": "/legal-business/copyright-vs-trademark/",
+    "cluster": "Legal Business",
+    "launch_silo": "Business Formation & Compliance",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 66,
+    "primary_silo_hub": "/legal-business/best-llc-formation-services/",
+    "approved_outbound_targets": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/trademark-registration-services/",
+      "/legal/patent-litigation-statistics/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-business/best-llc-formation-services/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/trademark-registration-services/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal/patent-litigation-statistics/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-business/trademark-registration-services/",
+      "/legal/patent-litigation-statistics/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-08): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-08",
+    "content_number": "174"
+  },
+  {
+    "site": "VerdictPoint",
+    "type": "Blog",
+    "working_title": "LLC vs Sole Proprietorship: Liability, Taxes, Cost and When to Switch",
+    "url_slug": "/legal-business/llc-vs-sole-proprietorship/",
+    "cluster": "Legal Business",
+    "launch_silo": "Business Formation & Compliance",
+    "silo_role": "Supporting",
+    "publish_phase": 6,
+    "publish_order": 64,
+    "primary_silo_hub": "/legal-business/best-llc-formation-services/",
+    "approved_outbound_targets": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/llc-vs-s-corp/",
+      "/legal-business/trademark-registration-services/"
+    ],
+    "natural_anchor_concepts": [
+      {
+        "target": "/legal-business/best-llc-formation-services/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/llc-vs-s-corp/",
+        "concept": "descriptive phrase placed in the draft"
+      },
+      {
+        "target": "/legal-business/trademark-registration-services/",
+        "concept": "descriptive phrase placed in the draft"
+      }
+    ],
+    "reciprocal_inbound_from": [
+      "/legal-business/llc-vs-s-corp/",
+      "/legal-business/zenbusiness-review/"
+    ],
+    "placement_guidance": "Owner-approved additions (2026-11-08): links as placed in the edited draft.",
+    "qa_status": "Added by owner approval 2026-11-08",
+    "content_number": "175"
   }
 ]

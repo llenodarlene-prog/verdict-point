@@ -113,16 +113,16 @@
   ],
   "statistics": [
     {
-      "claim": "The BLS Employment Projections table gives these figures for lawyers (occupation code 23-1011):",
-      "source_url": "https://data.bls.gov/projections/occupationProj",
-      "data_year": "2026",
+      "claim": "The median wage was $159,670 in 2025. That is the BLS median annual wage for lawyers, as reported on O*NET's lawyer profile.",
+      "source_url": "https://www.onetonline.org/link/summary/23-1011.00",
+      "data_year": "2025",
       "geography": "United States",
-      "population": "Rows 23-1011, 23-2011, 23-1023, 23-1012, 23-1021, 23-1022, 23-2093: 2025 and 2035 employment, change, percent change, an",
+      "population": "2025 median wage $159,670; 863,700 employed; 28,700 projected openings 2025-2035",
       "sample": "Not applicable",
       "denominator": "Not applicable",
       "unit": "As stated in the source",
       "method": "Read from the live primary source and matched to the post text",
-      "limitations": "Projections, not measurements; national only.",
+      "limitations": "Data year recorded as published date; national figures",
       "sponsored": false,
       "partial_year": false,
       "estimate": false,
@@ -356,7 +356,7 @@
     "0 of 5 audited pages show no update date.",
     "1 of 5 audited pages carry commercial calls to action."
   ],
-  "value_add": "Cites primary sources in the body text (U.S. Bureau of Labor Statistics: Occupational Projections Data, 2025-2035) and adds comparison tables.",
+  "value_add": "Cites primary sources in the body text (O*NET OnLine: Summary Report for 23-1011.00 Lawyers; U.S. Bureau of Labor Statistics: Occupational Projections Data, 2025-2035) and adds comparison tables.",
   "plan": {
     "reader_title": "Lawyer Job Outlook: What the 2025 to 2035 Projections Mean for 2027",
     "seo_title": "Lawyer Job Outlook: 2025 to 2035 Projections for 2027",
@@ -383,6 +383,7 @@
       "Frequently Asked Questions"
     ],
     "evidence_map": [
+      "The median wage was $159,670 in 2025. That is the BLS median annual wage for lawyers, as reported on O*NET's lawyer profile. -> https://www.onetonline.org/link/summary/23-1011.00",
       "The BLS Employment Projections table gives these figures for lawyers (occupation code 23-1011): -> https://data.bls.gov/projections/occupationProj"
     ],
     "visuals": [
@@ -394,9 +395,11 @@
       "/legal/what-is-a-law-clerk/",
       "/legal/corporate-lawyer-salary/",
       "/legal/law-clerk-salary/",
-      "/legal/lawyer-burnout/"
+      "/legal/lawyer-burnout/",
+      "/legal/legal-recruiters/"
     ],
     "external_link_opportunities": [
+      "https://www.onetonline.org/link/summary/23-1011.00",
       "https://data.bls.gov/projections/occupationProj"
     ],
     "excluded_claims": [
@@ -411,6 +414,11 @@
     ]
   },
   "claims": [
+    {
+      "statement": "The median wage was $159,670 in 2025. That is the BLS median annual wage for lawyers, as reported on O*NET's lawyer profile.",
+      "source_url": "https://www.onetonline.org/link/summary/23-1011.00",
+      "verified": true
+    },
     {
       "statement": "The BLS Employment Projections table gives these figures for lawyers (occupation code 23-1011):",
       "source_url": "https://data.bls.gov/projections/occupationProj",

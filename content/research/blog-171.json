@@ -1,0 +1,270 @@
+{
+  "tracker_id": "Blog:171",
+  "status": "scaffolded",
+  "research_question": "Should an individual file Chapter 7 or Chapter 13 bankruptcy, and how do the chapters differ?",
+  "research_brief": {
+    "purpose": "Compare Chapter 7 and Chapter 13 on eligibility, process, fees, discharge and fit using uscourts.gov.",
+    "audience": "US individuals considering bankruptcy",
+    "publication_year": "2027",
+    "data_period": "uscourts.gov pages as read 2027-01-01; filing counts for 12 months ending 2026-09-30",
+    "scope_limitations": "Federal rules only; exemptions and medians vary by state; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "chapter 7 vs chapter 13",
+    "intent": "Informational",
+    "serp_checked_at": "2027-01-01",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2027-01-01"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "chapter 7 vs chapter 13",
+        "type": "short-tail",
+        "volume": 18100,
+        "difficulty": 12,
+        "cpc": 8.95,
+        "intent": "Informational",
+        "ranking_url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "chapter 7 vs chapter 13 bankruptcies",
+        "type": "long-tail",
+        "volume": 1300,
+        "difficulty": 29,
+        "cpc": 8.45,
+        "intent": "Informational",
+        "ranking_url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "chapter 11 vs chapter 7 vs chapter 13",
+        "type": "commercial",
+        "volume": 1000,
+        "difficulty": 17,
+        "cpc": 4.83,
+        "intent": "Informational",
+        "ranking_url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "chapter 7 vs chapter 13 for individuals",
+        "type": "problem",
+        "volume": 590,
+        "difficulty": 32,
+        "cpc": 9.08,
+        "intent": "Informational",
+        "ranking_url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is chapter 7 vs chapter 13",
+        "type": "question",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Informational",
+        "ranking_url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2027-01-01",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics",
+      "title": "Chapter 7 - Bankruptcy Basics",
+      "publisher": "Administrative Office of the U.S. Courts",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Liquidation; means test; fees $245/$75/$15; 21-40 days; 99% discharge; nondischargeable debts",
+      "limitations": "Judiciary explainer page, undated; accessed date used; fees change",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics",
+      "title": "Chapter 13 - Bankruptcy Basics",
+      "publisher": "Administrative Office of the U.S. Courts",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Plan 3-5 years; $2,750,000 limit; fees $235/$78; timelines; co-debtor stay; discharge",
+      "limitations": "Judiciary explainer page, undated; accessed date used; fees change",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics",
+      "title": "Bankruptcy Basics",
+      "publisher": "Administrative Office of the U.S. Courts",
+      "year": "2027",
+      "published_at": "2027-01-01",
+      "accessed_at": "2027-01-01",
+      "scope": "Overview of bankruptcy chapters",
+      "limitations": "Judiciary explainer page, undated; accessed date used; fees change",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Chapter 7 vs Chapter 13 Bankruptcy: Differences, Eligibility and Costs",
+    "seo_title": "Chapter 7 vs Chapter 13 Bankruptcy: Key Differences",
+    "meta_description": "Chapter 7 vs Chapter 13 bankruptcy explained from uscourts.gov: eligibility, the means test, filing fees, timelines, saving a home and which debts survive.",
+    "slug": "/legal/chapter-7-vs-chapter-13/",
+    "search_intent": "Informational",
+    "secondary_keywords": [
+      "chapter 7 vs chapter 13 bankruptcies",
+      "chapter 11 vs chapter 7 vs chapter 13",
+      "chapter 7 vs chapter 13 for individuals",
+      "means test"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal/legal-industry-statistics-firm-size/",
+      "/legal/us-bankruptcy-statistics/",
+      "/legal/types-of-lawyers/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "The uscourts.gov Chapter 7 Bankruptcy Basics page describes Chapter 7 as liquidation, \"the sale of a debtor's nonexempt property and the distribution of the proceeds to creditors.\" There is no repayment plan.",
+      "source_url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics",
+      "verified": true
+    },
+    {
+      "statement": "The Chapter 13 Bankruptcy Basics page describes Chapter 13 as an \"adjustment of debts of an individual with regular income.\" It lets you keep property and pay debts over time.",
+      "source_url": "https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-13-bankruptcy-basics",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

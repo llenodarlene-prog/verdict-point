@@ -11,7 +11,7 @@ primary_keyword: trust & will vs legalzoom
 cluster: Legal Business
 launch_silo: Business Formation & Compliance
 silo_role: Supporting
-approved_internal_links: /legal-business/best-llc-formation-services/; /legal-business/legalzoom-review/
+approved_internal_links: /legal-business/best-llc-formation-services/; /legal-business/legalzoom-review/; /legal/will-vs-trust/
 research_record: content/research/blog-87.json
 image: /assets/images/posts/trust-and-will-vs-legalzoom/featured-estate-folders-1600.jpg
 image_alt: Navy will folder with a tree emblem and green trust binder with a house emblem, beside a family photo and a checklist
@@ -215,7 +215,7 @@ Yes. LegalZoom says the Pro Will plan renews at $25 a month after 30 days, and i
 
 ### Can an Online Trust Avoid Probate?
 
-A properly created and funded trust can keep covered assets out of probate. The document alone doesn't transfer assets into the trust.
+A properly created and funded trust can keep covered assets out of probate. The document alone doesn't transfer assets into the trust. The broader [will vs trust](/legal/will-vs-trust/) decision comes first.
 
 ### Is Trust & Will vs LegalZoom a Choice Between Valid and Invalid Wills?
 

@@ -1,0 +1,341 @@
+{
+  "tracker_id": "Blog:162",
+  "status": "scaffolded",
+  "research_question": "Should an LLC keep default tax treatment or elect S corp status, and what changes for taxes, payroll and eligibility?",
+  "research_brief": {
+    "purpose": "Explain LLC vs S corp as an entity vs tax election decision with IRS rules, a simplified calculation and fit criteria.",
+    "audience": "US small business owners and LLC members",
+    "publication_year": "2027",
+    "data_period": "IRS guidance as read 2026-12-30; 2026 Social Security wage base",
+    "scope_limitations": "Federal tax only; state taxes vary; example invented and simplified; not tax or legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "llc vs s corp",
+    "intent": "Informational",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "llc vs s corp",
+        "type": "short-tail",
+        "volume": 27100,
+        "difficulty": 22,
+        "cpc": 8.88,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporations",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "llc vs s corp taxes",
+        "type": "long-tail",
+        "volume": 880,
+        "difficulty": 38,
+        "cpc": 11.53,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "llc vs s corp for small business",
+        "type": "commercial",
+        "volume": 390,
+        "difficulty": 30,
+        "cpc": 12.42,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "single person llc vs s corp",
+        "type": "problem",
+        "volume": 390,
+        "difficulty": 33,
+        "cpc": 12.51,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what is an llc vs s corp",
+        "type": "question",
+        "volume": 30,
+        "difficulty": 29,
+        "cpc": 2.73,
+        "intent": "Informational",
+        "ranking_url": "https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc",
+      "title": "Limited liability company (LLC)",
+      "publisher": "Internal Revenue Service",
+      "year": "2026",
+      "published_at": "2026-10-10",
+      "accessed_at": "2026-12-30",
+      "scope": "Default LLC classification; Form 8832 75-day and 12-month window; membership",
+      "limitations": "IRS web page; 'Page Last Reviewed or Updated' date used as published_at",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/single-member-limited-liability-companies",
+      "title": "Single member limited liability companies",
+      "publisher": "Internal Revenue Service",
+      "year": "2026",
+      "published_at": "2026-07-27",
+      "accessed_at": "2026-12-30",
+      "scope": "Disregarded entity; self-employment tax; separate entity for employment tax; EIN",
+      "limitations": "IRS web page; 'Page Last Reviewed or Updated' date used as published_at",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporations",
+      "title": "S corporations",
+      "publisher": "Internal Revenue Service",
+      "year": "2026",
+      "published_at": "2026-12-21",
+      "accessed_at": "2026-12-30",
+      "scope": "Pass-through; eligibility; 100 shareholders; one class of stock; Form 2553 signed by all shareholders; payroll forms",
+      "limitations": "IRS web page; 'Page Last Reviewed or Updated' date used as published_at",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+      "title": "S corporation compensation and medical insurance issues",
+      "publisher": "Internal Revenue Service",
+      "year": "2026",
+      "published_at": "2026-03-03",
+      "accessed_at": "2026-12-30",
+      "scope": "Reasonable compensation; reclassification; factors",
+      "limitations": "IRS web page; 'Page Last Reviewed or Updated' date used as published_at",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+      "title": "Self-employment tax (Social Security and Medicare taxes)",
+      "publisher": "Internal Revenue Service",
+      "year": "2026",
+      "published_at": "2026-11-27",
+      "accessed_at": "2026-12-30",
+      "scope": "15.3% rate; $184,500 2026 wage base; 0.9% additional Medicare; $400 threshold",
+      "limitations": "IRS web page; 'Page Last Reviewed or Updated' date used as published_at",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/newsroom/qualified-business-income-deduction",
+      "title": "Qualified business income deduction",
+      "publisher": "Internal Revenue Service",
+      "year": "2026",
+      "published_at": "2026-10-30",
+      "accessed_at": "2026-12-30",
+      "scope": "20% QBI; reasonable compensation excluded; post-2025 minimum deduction",
+      "limitations": "IRS web page; 'Page Last Reviewed or Updated' date used as published_at",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/instructions/i2553",
+      "title": "Instructions for Form 2553",
+      "publisher": "Internal Revenue Service",
+      "year": "2026",
+      "published_at": "2026-04-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Timing 2 months 15 days; examples; family shareholder rule; late election relief Rev. Proc. 2013-30",
+      "limitations": "IRS web page; 'Page Last Reviewed or Updated' date used as published_at",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://www.irs.gov/forms-pubs/about-form-8832",
+      "title": "About Form 8832, Entity Classification Election",
+      "publisher": "Internal Revenue Service",
+      "year": "2026",
+      "published_at": "2026-11-09",
+      "accessed_at": "2026-12-30",
+      "scope": "Entity classification election",
+      "limitations": "IRS web page; 'Page Last Reviewed or Updated' date used as published_at",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "LLC vs S Corp: Taxes, Payroll and When to Elect",
+    "seo_title": "LLC vs S Corp: Taxes, Payroll and When to Elect",
+    "meta_description": "LLC vs S corp explained with IRS rules: default LLC taxation, self-employment tax, reasonable salary, Form 2553 deadlines and when the election fits.",
+    "slug": "/legal-business/llc-vs-s-corp/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "llc vs s corp taxes",
+      "single member llc vs s corp",
+      "reasonable compensation",
+      "form 2553 deadline"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-business/best-llc-formation-services/",
+      "/legal-business/texas-llc-formation-services/",
+      "/legal-business/wyoming-llc-formation-services/",
+      "/legal-business/llc-vs-sole-proprietorship/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "The IRS page on limited liability companies describes the LLC as a state-law structure. Owners are called members. The IRS notes that most states do not restrict ownership, there is no maximum number of members, and most states allow single-member LLCs. A few types of business, such as banks and insurance companies, generally cannot be LLCs.",
+      "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc",
+      "verified": true
+    },
+    {
+      "statement": "The IRS overview of S corporations describes them as corporations that elect to pass income, losses, deductions and credits through to shareholders for federal tax purposes. Shareholders report that income on their personal returns at individual rates, which lets the business avoid double taxation on corporate income. The S corporation itself can still owe tax on certain built-in gains and passive income.",
+      "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporations",
+      "verified": true
+    },
+    {
+      "statement": "S corp.** An owner who works in the business is a shareholder-employee. The IRS guidance on S corporation compensation says the company \"must pay reasonable compensation to a shareholder-employee in return for services\" before it makes non-wage distributions. Wages carry Social Security, Medicare and income tax withholding. Distributions beyond that salary are not subject to employment taxes.",
+      "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}

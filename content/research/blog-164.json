@@ -1,0 +1,349 @@
+{
+  "tracker_id": "Blog:164",
+  "status": "scaffolded",
+  "research_question": "Should a law firm use Google Local Services Ads, Google Ads search campaigns, or both, and how do they differ?",
+  "research_brief": {
+    "purpose": "Compare Local Services Ads and Google Ads for law firms on charging, screening, ranking and fit using Google's help pages.",
+    "audience": "US law firm owners, marketers and intake managers",
+    "publication_year": "2027",
+    "data_period": "Google help pages as read 2026-12-30",
+    "scope_limitations": "US; platform rules change; cost example invented; ethics depends on state rules; not legal advice."
+  },
+  "keyword_research": {
+    "approved_primary_keyword": "google local services ads for lawyers",
+    "intent": "Commercial",
+    "serp_checked_at": "2026-12-30",
+    "tools": [
+      {
+        "name": "Ubersuggest",
+        "status": "verified",
+        "retrieved_at": "2026-12-30"
+      }
+    ],
+    "queries": [
+      {
+        "keyword": "google local services ads for lawyers",
+        "type": "short-tail",
+        "volume": 90,
+        "difficulty": 37,
+        "cpc": 53.46,
+        "intent": "Commercial",
+        "ranking_url": "https://support.google.com/localservices/answer/6224841",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "google ads for lawyers",
+        "type": "commercial",
+        "volume": 210,
+        "difficulty": 13,
+        "cpc": 195.73,
+        "intent": "Commercial",
+        "ranking_url": "https://support.google.com/google-ads/answer/6227565",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "google local services ads cost",
+        "type": "problem",
+        "volume": 260,
+        "difficulty": 61,
+        "cpc": 10.24,
+        "intent": "Commercial",
+        "ranking_url": "https://support.google.com/localservices/answer/7195435",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "what are google local services ads",
+        "type": "question",
+        "volume": 90,
+        "difficulty": 49,
+        "cpc": 13.03,
+        "intent": "Commercial",
+        "ranking_url": "https://support.google.com/localservices/answer/6224841",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      },
+      {
+        "keyword": "google local services ads vs google ads for lawyers",
+        "type": "long-tail",
+        "volume": 0,
+        "difficulty": 4,
+        "cpc": 0,
+        "intent": "Commercial",
+        "ranking_url": "https://support.google.com/localservices/answer/7527305",
+        "ranking_url_note": "SERP URL not pulled; reference URL recorded instead.",
+        "retrieved_at": "2026-12-30",
+        "tool": "Ubersuggest"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "url": "https://support.google.com/localservices/answer/6224841",
+      "title": "Getting started with Local Services Ads",
+      "publisher": "Google",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "How LSA works; Google Verified badge; pre-badge ads; categories",
+      "limitations": "Google help page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://support.google.com/localservices/answer/7195435",
+      "title": "How leads work",
+      "publisher": "Google",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Valid leads; credits; 30-day reassessment; charge status; call timer",
+      "limitations": "Google help page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://support.google.com/localservices/answer/7527305",
+      "title": "About ad rankings",
+      "publisher": "Google",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Auction; responsiveness; profile quality; multi-location",
+      "limitations": "Google help page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://support.google.com/localservices/answer/10125017",
+      "title": "How bidding works for Local Services Ads",
+      "publisher": "Google",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Bid modes; 10 leads per week; 2 weeks",
+      "limitations": "Google help page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://support.google.com/localservices/answer/12492201",
+      "title": "Improve your Local Services Ads performance",
+      "publisher": "Google",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "5 reviews; message leads cost less",
+      "limitations": "Google help page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://support.google.com/localservices/answer/12174778",
+      "title": "Business screening and verification requirements",
+      "publisher": "Google",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "17 lawyer categories under Professional Services",
+      "limitations": "Google help page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://support.google.com/localservices/answer/6226575",
+      "title": "Understand the screening and verification process",
+      "publisher": "Google",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Background, license, representative checks; not charged",
+      "limitations": "Google help page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://support.google.com/google-ads/answer/6227565",
+      "title": "How Google Ads works",
+      "publisher": "Google",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "Ad Rank factors; CPC; daily budget up to 2x",
+      "limitations": "Google help page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    },
+    {
+      "url": "https://support.google.com/google-ads/answer/6167118",
+      "title": "About Quality Score for Search campaigns",
+      "publisher": "Google",
+      "year": "2026",
+      "published_at": "2026-12-30",
+      "accessed_at": "2026-12-30",
+      "scope": "1-10; three components; not an auction input",
+      "limitations": "Google help page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
+    }
+  ],
+  "statistics": [
+    {
+      "claim": "",
+      "source_url": "",
+      "data_year": "",
+      "geography": "",
+      "population": "",
+      "sample": "",
+      "denominator": "",
+      "unit": "",
+      "method": "",
+      "limitations": "",
+      "sponsored": false,
+      "partial_year": false,
+      "estimate": false,
+      "verified": false
+    }
+  ],
+  "competitors": [
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    },
+    {
+      "title": "",
+      "url": "",
+      "publisher": "",
+      "format": "",
+      "updated_at": "",
+      "headings": [],
+      "coverage": [],
+      "sources": [],
+      "data_assets": [],
+      "link_patterns": [],
+      "trust_signals": [],
+      "covered_well": "",
+      "gaps": ""
+    }
+  ],
+  "content_gaps": [],
+  "value_add": "",
+  "plan": {
+    "reader_title": "Google Local Services Ads for Lawyers vs Google Ads",
+    "seo_title": "Google Local Services Ads for Lawyers vs Google Ads",
+    "meta_description": "Google Local Services Ads for lawyers vs Google Ads: pay per lead vs per click, screening, eligible practice areas, rankings, lead credits and cost math.",
+    "slug": "/legal-marketing/google-local-services-ads-for-lawyers/",
+    "search_intent": "Commercial",
+    "secondary_keywords": [
+      "google ads for lawyers",
+      "google local services ads",
+      "google local services ads cost",
+      "google local services ads vs google ads for lawyers"
+    ],
+    "outline": [],
+    "evidence_map": [],
+    "visuals": [],
+    "internal_links": [
+      "/legal-marketing/law-firm-marketing-statistics/",
+      "/legal-marketing/law-firm-ppc/",
+      "/legal-marketing/attorney-advertising-rules/",
+      "/legal-marketing/law-firm-reviews-process/"
+    ],
+    "external_link_opportunities": [],
+    "excluded_claims": [],
+    "drafting_cautions": []
+  },
+  "claims": [
+    {
+      "statement": "Google Local Services Ads for lawyers follow the same rules as other professional categories. Google's Local Services Ads overview explains that the ads appear prominently in Google Search when people search for services you offer in areas you choose. A potential client can call you, send a message or, in some categories, book through the ad. When someone reaches out, you get an email, and \"the lead is yours to turn into a customer.\"",
+      "source_url": "https://support.google.com/localservices/answer/6224841",
+      "verified": true
+    },
+    {
+      "statement": "Google's page on how leads work says you pay for valid leads. Leads judged invalid or low quality at first contact are not charged. Charged leads are reassessed over time and may be credited automatically if found to be low quality, with Google assessing lead quality over a 30-day period.",
+      "source_url": "https://support.google.com/localservices/answer/7195435",
+      "verified": true
+    }
+  ],
+  "fact_check": {
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
+  },
+  "qa": {
+    "completed": false,
+    "reviewer": "",
+    "reviewed_at": ""
+  }
+}
