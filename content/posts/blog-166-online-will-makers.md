@@ -144,7 +144,7 @@ Practical steps to follow:
 - **Store the original safely** and tell your executor where it is.
 - **Review it after major life events,** such as marriage, divorce, a new child or a move to another state.
 
-A divorce or legal separation can change who inherits, so revisit your will when your marriage status changes. Our guide to [legal separation vs divorce](/legal/legal-separation-vs-divorce/) explains what changes when you separate but stay married.
+A divorce or legal separation can change who inherits, so revisit your will when your marriage status changes. The comparison of [legal separation vs divorce](/legal/legal-separation-vs-divorce/) explains what changes when you separate but stay married.
 
 ## Online Will Maker vs Estate Lawyer
 
