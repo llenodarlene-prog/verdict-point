@@ -222,6 +222,18 @@ You can use them with any course. NCBE offers authentic questions, sourcebooks a
 
 Timing depends on your schedule and the course. Check the provider's recommended study plan and your exam date.
 
+### How is the legacy UBE weighted?
+
+NCBE says the MBE counts for 50%, the MEE 30% and the MPT 20%, on a 400-point scale.
+
+### How is the NextGen UBE scored?
+
+NCBE reports a single score on a 500 to 750 scale. Each jurisdiction sets its own passing score.
+
+### Does Crushendo offer a refund?
+
+Its page lists a 30-day money-back guarantee.
+
 ## Resources
 
 - [NCBE: NextGen UBE](https://www.ncbex.org/exams/nextgen)

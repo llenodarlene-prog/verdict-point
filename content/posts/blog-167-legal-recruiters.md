@@ -203,6 +203,18 @@ They can be. Lateral Link, for example, describes an in-house placement team.
 
 NALSC says it can provide a full directory of its members on request.
 
+### What is an off-limits list?
+
+Names an employer gives a search firm that it must not solicit. The NALSC code bars using those names to solicit attorneys.
+
+### How long after a placement can a recruiter solicit from that office?
+
+Under the NALSC code, not for six months, unless the search firm and employer agree otherwise.
+
+### Will a recruiter tell me the results of my submissions?
+
+A NALSC member must report results of authorized submissions to you in a timely manner.
+
 ## Resources
 
 - [NALSC: Code of Ethics](https://www.nalsc.org/code-of-ethics)

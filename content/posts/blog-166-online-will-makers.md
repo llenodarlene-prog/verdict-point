@@ -209,6 +209,18 @@ Not always. Watch for memberships, such as Trust & Will's $49 yearly plan, and L
 
 After marriage, divorce, a new child, a move or a major change in assets.
 
+### Is a living will the same as a last will?
+
+No. A living will covers medical wishes. A last will covers property and guardians after death.
+
+### Does LegalZoom offer attorney help?
+
+Its Pro and Premium Will tiers include 30-minute attorney consultations for 30 days or 1 year.
+
+### Does FreeWill ask me to leave money to charity?
+
+It invites you to consider a gift, but you do not have to. FreeWill says one in six users include a charity.
+
 ## Resources
 
 - [Wex: will (Cornell LII)](https://www.law.cornell.edu/wex/will)

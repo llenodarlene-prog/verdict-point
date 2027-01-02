@@ -183,6 +183,22 @@ We could not verify either site's current plans because both blocked our check. 
 
 Yes. A directory profile is a communication about your services, so state advertising rules apply.
 
+### Should support staff have their own Google Business Profile?
+
+No. Google says support staff should not create their own profiles.
+
+### How should a solo lawyer at a branded office name a profile?
+
+Google suggests one shared profile named [brand/company]: [practitioner name].
+
+### Can I offer a discount for reviews?
+
+No. Google treats incentives for posting, changing or removing reviews as fake and misleading content.
+
+### What score does Best Lawyers use?
+
+Voters rate nominees from 1 to 5, where 5 means they would certainly refer a case, or choose Do Not Know.
+
 ## Resources
 
 - [Google Business Profile: Guidelines for representing your business](https://support.google.com/business/answer/3038177)

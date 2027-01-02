@@ -24,7 +24,7 @@ modified: 2027-01-17
 
 Mediation vs arbitration comes down to one question: who decides? In mediation, a neutral mediator helps the parties negotiate, but the parties decide whether to settle. Nothing is imposed. In arbitration, a neutral arbitrator hears the dispute and makes a decision, usually binding, that a court can turn into a judgment. That single difference drives cost, speed, appeal rights and how the result is enforced.
 
-This guide compares the two processes using the Federal Arbitration Act, the Federal Rules of Evidence and the federal statute on court-annexed dispute resolution. It covers how each process works, when a mediated settlement or an arbitration award is enforceable, the narrow grounds for undoing an award, and how to choose. State law and the rules named in a contract can change the answer, so treat this as general information, not legal advice.
+This guide, checked against primary sources on December 30, 2026, compares the two processes using the Federal Arbitration Act, the Federal Rules of Evidence and the federal statute on court-annexed dispute resolution. It covers how each process works, when a mediated settlement or an arbitration award is enforceable, the narrow grounds for undoing an award, and how to choose. State law and the rules named in a contract can change the answer, so treat this as general information, not legal advice.
 
 ## Key Takeaways
 

@@ -201,6 +201,22 @@ Yes, but the SBA warns about possible restrictions, tax consequences and other c
 
 It depends on risk. An LLC adds liability separation for freelancers with real exposure, at the cost of state fees.
 
+### What forms does a sole proprietor file?
+
+Usually Form 1040 with Schedule C, plus Schedule SE for self-employment tax.
+
+### Does a single-member LLC file its own income tax return?
+
+Not by default. Its activity goes on the owner's return unless it elects corporate treatment.
+
+### Is a DBA the same as an LLC?
+
+No. A DBA is a trade name. An LLC is a registered legal entity.
+
+### Do I owe self-employment tax on small profits?
+
+You owe it if net earnings from self-employment are $400 or more.
+
 ## Resources
 
 - [SBA: Choose a business structure](https://www.sba.gov/business-guide/launch-your-business/choose-business-structure)

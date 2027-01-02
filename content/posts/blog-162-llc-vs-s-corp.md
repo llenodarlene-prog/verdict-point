@@ -24,7 +24,7 @@ modified: 2027-01-18
 
 LLC vs S corp is not really a choice between two kinds of company. An LLC is a business structure created under state law. An S corporation is a federal tax status that a corporation, or an LLC eligible to be taxed as one, elects by filing IRS Form 2553. So an LLC can stay an LLC under state law and still be taxed as an S corp. The real question is whether your LLC should keep its default tax treatment or make the S election.
 
-This guide uses current IRS guidance to cover default LLC taxation, S corp eligibility, the election deadline and owner payroll, with a simplified calculation of where savings come from. Tax results depend on your numbers and your state, so treat this as general information, not tax or legal advice.
+This guide uses IRS guidance read on December 30, 2026, to cover default LLC taxation, S corp eligibility, the election deadline and owner payroll, with a simplified calculation of where savings come from. Tax results depend on your numbers and your state, so treat this as general information, not tax or legal advice.
 
 ## Key Takeaways
 
@@ -48,16 +48,16 @@ This guide uses current IRS guidance to cover default LLC taxation, S corp eligi
 
 ## What an LLC Is, and How the IRS Taxes It by Default
 
-The [IRS page on limited liability companies](https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc) describes the LLC as a state-law structure. Owners are called members. The IRS notes that most states do not restrict ownership, there is no maximum number of members, and most states allow single-member LLCs. A few types of business, such as banks and insurance companies, generally cannot be LLCs.
+The [IRS page on limited liability companies](https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc) describes the LLC as a state-law structure. Owners are called members. The IRS notes there is no maximum number of members. A few types of business, such as banks and insurance companies, generally cannot be LLCs.
 
-Legal protection comes from state law, while tax treatment comes from federal rules. That split is why the LLC vs S corp question exists at all. Whether to form an LLC in the first place is covered in [LLC vs sole proprietorship](/legal-business/llc-vs-sole-proprietorship/).
+Legal protection comes from state law and tax treatment from federal rules. That split is why the LLC vs S corp question exists at all. Whether to form an LLC in the first place is covered in [LLC vs sole proprietorship](/legal-business/llc-vs-sole-proprietorship/).
 
 By default, the IRS treats an LLC in one of two ways:
 
 - **Single-member LLC:** treated as "disregarded as separate from its owner" for income tax purposes. If the owner is an individual, business activity usually goes on Schedule C of Form 1040.
 - **LLC with two or more members:** classified as a partnership. It files an information return and gives each member a Schedule K-1, and the partnership itself does not pay income tax.
 
-There is an exception that catches many new owners. Even a disregarded single-member LLC is treated as a separate entity for employment taxes and certain excise taxes. If the LLC has employees, it uses its own name and employer identification number for payroll.
+Even a disregarded single-member LLC is treated as a separate entity for employment taxes and certain excise taxes. If the LLC has employees, it uses its own name and employer identification number for payroll.
 
 An LLC that wants a different classification files Form 8832. The IRS says that election generally cannot take effect more than 75 days before it is filed or more than 12 months after. The Form 2553 instructions let an entity eligible to be treated as a corporation make the S election directly on Form 2553.
 
@@ -111,15 +111,15 @@ Assume a single-member LLC owner earns $120,000 of business profit, and an S cor
 | Tax at 15.3% on that amount | $18,360 | $10,710 |
 | Gross difference before added costs | | $7,650 |
 
-This is deliberately rough. Schedule SE applies its own adjustments before the rate, and the payroll figure splits between employer and employee halves, so real numbers differ. It also leaves out income tax, the qualified business income deduction, state taxes and unemployment taxes.
+This is rough. Schedule SE applies its own adjustments, and it omits income tax, the QBI deduction and state taxes.
 
-The added costs are real too. An S corp owner usually runs payroll, files quarterly Form 941 and annual Form 940, files Form 1120-S and keeps corporate-style records. Payroll software or a payroll provider, plus preparation of a corporate return, adds cost that a Schedule C filer does not have. If your salary would need to be close to your profit, the gap shrinks toward zero and the extra costs can outweigh it.
+The added costs are real too. An S corp owner usually runs payroll, files quarterly Form 941 and annual Form 940, files Form 1120-S and keeps corporate-style records. Payroll and a corporate return add cost a Schedule C filer does not have. If your salary would need to be close to your profit, the gap shrinks toward zero and the extra costs can outweigh it.
 
 ### Where the QBI Deduction Fits
 
 The qualified business income deduction lets eligible owners of sole proprietorships, partnerships and S corporations deduct up to 20% of qualified business income, subject to limits. The IRS lists "amounts received as reasonable compensation from an S corporation" among the items that are not qualified business income. In other words, the salary you pay yourself through an S corp does not count toward the deduction, while a default LLC's profit generally can.
 
-For tax years beginning after 2025, the IRS also describes a new minimum deduction for active qualified business income, tied to material participation. These rules interact with the salary choice, so model both setups with your tax adviser rather than assuming the S election always wins.
+These rules interact with the salary choice, so model both setups with your tax adviser rather than assuming the S election always wins.
 
 ## How and When to Make the S Election
 
@@ -136,11 +136,11 @@ Before you file:
 
 ## When Each Option Tends to Fit
 
-There is no profit number that settles LLC vs S corp for everyone. These patterns help frame the conversation with an adviser.
+No single profit number settles LLC vs S corp for everyone.
 
 **Keeping the default LLC often fits when:**
 
-- Profit is modest, so the employment tax gap is small compared with payroll and filing costs.
+- Profit is modest, so the tax gap is small next to payroll and filing costs.
 - Most of the profit would have to be paid as salary anyway, because the owner produces nearly all revenue.
 - Members want profit splits that differ from ownership.
 - An owner or planned investor is not an eligible S corporation shareholder, such as a corporation, partnership or nonresident alien.
@@ -152,7 +152,7 @@ There is no profit number that settles LLC vs S corp for everyone. These pattern
 - Ownership is simple and fits the 100-shareholder and one-class rules.
 - The business has staff, equipment or other income sources that support distributions beyond the owner's salary.
 
-Formation and tax election are separate steps. Many owners form an LLC first and elect S status later, once profit justifies the extra work. If you are still choosing how to form, the comparison of [LLC formation services](/legal-business/best-llc-formation-services/) covers state fees, registered agents and what the providers include. Owners forming out of state should also read the [Wyoming LLC formation services](/legal-business/wyoming-llc-formation-services/) guide on annual license tax and foreign registration.
+Formation and tax election are separate steps. If you are still choosing how to form, the comparison of [LLC formation services](/legal-business/best-llc-formation-services/) covers state fees, registered agents and what the providers include. Owners forming out of state should also read the [Wyoming LLC formation services](/legal-business/wyoming-llc-formation-services/) guide on annual license tax and foreign registration.
 
 ## The Bottom Line
 
@@ -187,6 +187,26 @@ No more than 100 shareholders. Spouses and certain family members can be counted
 ### Does an S election change my LLC's liability protection?
 
 No. Liability protection comes from state law and your LLC's formation. The S election changes federal tax treatment only.
+
+### What is a disregarded entity?
+
+It is how the IRS treats a single-member LLC for income tax by default. The LLC's activity goes on the owner's return, usually Schedule C.
+
+### What is the self-employment tax rate?
+
+The IRS lists 15.3%: 12.4% for Social Security and 2.9% for Medicare.
+
+### Can an S corporation have more than one class of stock?
+
+No. It can have only one class, though differences in voting rights are allowed.
+
+### Does S corp salary count for the QBI deduction?
+
+No. The IRS lists reasonable compensation from an S corporation as not qualified business income.
+
+### Which IRS form does an S corporation file?
+
+Form 1120-S, with income passing to shareholders on Schedule K-1.
 
 ## Resources
 

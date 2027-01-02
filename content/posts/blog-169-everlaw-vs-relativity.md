@@ -192,6 +192,22 @@ Both say yes. Everlaw names Claude, Harvey and Gemini. Relativity describes an M
 
 It depends on volume, reviewers and contract terms. Run the same pilot on both and compare.
 
+### How fast does Everlaw process documents?
+
+Its pricing page lists high-speed processing at 1 million documents per hour.
+
+### Does Relativity offer customer managed keys?
+
+Yes. Its security page lists lockbox, customer managed keys and a Security Center.
+
+### What certifications does Relativity list?
+
+ISO/IEC 27001:2022 and 27018, with FedRAMP Moderate for Relativity aiR Government.
+
+### What discovery rule governs proportionality?
+
+Federal Rule of Civil Procedure 26(b)(1) limits discovery to what is relevant and proportional to the needs of the case.
+
 ## Resources
 
 - [Everlaw pricing](https://www.everlaw.com/pricing/)

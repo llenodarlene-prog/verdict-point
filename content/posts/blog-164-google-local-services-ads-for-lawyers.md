@@ -123,7 +123,7 @@ Budgets work daily. Google says it may spend up to twice your average daily budg
 
 Quality Score, rated 1 to 10 at the keyword level, is a diagnostic tool based on expected click-through rate, ad relevance and landing page experience. Google is explicit that Quality Score "is not an input in the ad auction." Use it to find weak ads and pages, not as a goal.
 
-Google also suggests advertisers plan to check their account at least once a week and budget 30 minutes to an hour for adjustments. For law firms, a weekly search terms review is the minimum. A separate breakdown of [law firm PPC](/legal-marketing/law-firm-ppc/) walks through campaign settings, conversion tracking and cost per signed case.
+Google suggests checking your account weekly, budgeting 30 minutes to an hour. For law firms, a weekly search terms review is the minimum. A separate breakdown of [law firm PPC](/legal-marketing/law-firm-ppc/) walks through campaign settings, conversion tracking and cost per signed case.
 
 ## Comparing Cost: A Simplified Example
 
@@ -220,6 +220,14 @@ It depends on your state. Paying for advertising is generally allowed, but payin
 ### Do multiple offices get multiple Local Services ads?
 
 Google shows only the highest-ranking ad when several of your locations serve the same area.
+
+### Do message leads cost less than phone leads?
+
+Google says message leads typically cost less than phone leads.
+
+### Does Google charge for background checks?
+
+No. Google says businesses are not charged for the background check.
 
 ## Resources
 

@@ -206,6 +206,18 @@ A combined Section 8 declaration and Section 9 renewal is $650 per class when fi
 
 No. Forming an LLC registers a name with your state. A federal trademark comes from the USPTO.
 
+### What is a statement of use?
+
+A filing showing you now use the mark. The USPTO fee is $150 per class when filed electronically.
+
+### How much does it cost to keep a trademark registered?
+
+A combined Section 8 declaration and Section 9 renewal is $650 per class when filed electronically.
+
+### What if I file on paper?
+
+The base application costs $850 per class on paper, compared with $350 electronically.
+
 ## Resources
 
 - [USPTO fee schedule](https://www.uspto.gov/learning-and-resources/fees-and-payment/uspto-fee-schedule)
