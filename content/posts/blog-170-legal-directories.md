@@ -102,7 +102,7 @@ A directory profile is a communication about your services. The rules that apply
 
 - **Badges and ratings.** Only claim a rating or award you actually hold, and follow any conditions the directory sets for displaying it.
 - **Specialist language.** Words like "specialist" or "expert" can be restricted depending on your state.
-- **Reviews and testimonials.** Reviews must be genuine, and offering something in exchange for a review can raise problems.
+- **Reviews and testimonials.** Reviews must be genuine. Google's [guidance on getting reviews](https://support.google.com/business/answer/3474122) says offering incentives, such as free or discounted services, for posting, changing or removing reviews counts as fake and misleading content.
 - **Pay-per-lead programs.** Paying for advertising is generally allowed, but paying for recommendations is restricted in many states.
 
 Our overview of [attorney advertising rules](/legal-marketing/attorney-advertising-rules/) covers misleading claims, specialist claims and paid referrals in more detail. This is general information, not legal advice. Check your state's rules.
@@ -187,3 +187,4 @@ Yes. A directory profile is a communication about your services, so state advert
 
 - [Google Business Profile: Guidelines for representing your business](https://support.google.com/business/answer/3038177)
 - [Best Lawyers: Methodology](https://www.bestlawyers.com/methodology)
+- [Google Business Profile: Tips to get more reviews](https://support.google.com/business/answer/3474122)
