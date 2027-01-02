@@ -314,15 +314,25 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "Everlaw's pricing page headline is \"Simple, Transparent Pricing,\" and it says plans include unlimited users, standard data migration and U.S.-based support. You then request a quote. The page lists platform features including:",
+      "source_url": "https://www.everlaw.com/pricing/",
+      "verified": true
+    },
+    {
+      "statement": "Relativity's aiR pricing page says you can \"pay as you go, or lock in savings with a one- or three-year commitment.\" It says claiR, Assist, aiR Review, Privilege and Case Strategy are included with your committed data volume, with \"no extra AI licenses required.\"",
+      "source_url": "https://www.relativity.com/pricing/",
+      "verified": true
+    },
+    {
+      "statement": "Platform choice does not change the discovery rules. Under Federal Rule of Civil Procedure 26(b)(1), parties may obtain nonprivileged discovery that is relevant to a claim or defense and \"proportional to the needs of the case.\" Courts weigh the importance of the issues, the amount in controversy, the parties' relative access to information and resources, and whether the burden or expense outweighs the likely benefit.",
+      "source_url": "https://www.law.cornell.edu/rules/frcp/rule_26",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,

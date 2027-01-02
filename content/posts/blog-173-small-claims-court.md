@@ -198,6 +198,18 @@ Generally no. California's guide says you can ask for money equal to the propert
 
 You may need to file in regular civil court. A lawyer can explain your options.
 
+### How many times can I sue for over $2,500?
+
+In California, no more than twice per calendar year.
+
+### Can I get an interpreter?
+
+Yes. California's guide says to file form INT-300 as early as possible.
+
+### What if I need a disability accommodation?
+
+File form MC-410 with the court's ADA coordinator at least 5 days before your court date.
+
 ## Resources
 
 - [California Courts: Small claims overview](https://www.courts.ca.gov/1256.htm)

@@ -312,15 +312,25 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "BARBRI's bar review course page describes a personalized study approach with a Pass Predictor, expert-led content and attorney support when questions arise. Testimonials on the page mention a Personal Study Plan and essay scoring with feedback.",
+      "source_url": "https://www.barbri.com/bar-review-course/",
+      "verified": true
+    },
+    {
+      "statement": "AdaptiBar's product page says it combines \"real, released bar exam questions\" with adaptive technology. Its multiple-choice product for the MBE or NextGen UBE is listed at $495. AdaptiBar says its database includes real questions from past exams written by NCBE, with detailed explanations for each.",
+      "source_url": "https://www.adaptibar.com/",
+      "verified": true
+    },
+    {
+      "statement": "NCBE publishes official resources for the NextGen UBE, including the content scope, the official examinees' guide, sourcebooks of law, study aids with authentic questions, and an exam software preview. The NCBE NextGen UBE page lists them.",
+      "source_url": "https://www.ncbex.org/exams/nextgen",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,

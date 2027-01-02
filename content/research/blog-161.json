@@ -301,15 +301,25 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "The Legal Information Institute's definition of mediation describes it as \"an alternative dispute resolution method with a neutral person helping the parties find a solution to their dispute.\" It adds that a mediator \"does not usually make a decision on the merits of the case\" and that mediation \"is non-binding and a resolution may not be imposed upon the parties.\"",
+      "source_url": "https://www.law.cornell.edu/wex/mediation",
+      "verified": true
+    },
+    {
+      "statement": "The core federal rule is 9 U.S.C. § 2, the Federal Arbitration Act. It says a written arbitration provision in a maritime transaction or \"a contract evidencing a transaction involving commerce\" is \"valid, irrevocable, and enforceable, save upon such grounds as exist at law or in equity for the revocation of any contract.\"",
+      "source_url": "https://www.law.cornell.edu/uscode/text/9/2",
+      "verified": true
+    },
+    {
+      "statement": "Settlement talks in court.** Federal Rule of Evidence 408 bars using evidence of offers to compromise, and \"conduct or a statement made during compromise negotiations,\" to prove or disprove \"the validity or amount of a disputed claim\" or to impeach by a prior inconsistent statement. The rule has exceptions. A court may admit the evidence for another purpose, such as proving bias or an effort to obstruct a criminal investigation. Rule 408 is an evidence rule, not a general secrecy rule, so it does not stop a party from talking about the mediation outside court.",
+      "source_url": "https://www.law.cornell.edu/rules/fre/rule_408",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,

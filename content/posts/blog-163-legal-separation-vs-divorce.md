@@ -24,7 +24,7 @@ modified: 2027-01-19
 
 Legal separation vs divorce comes down to one result: whether you are still married when the case ends. A divorce ends the marriage. A legal separation keeps the marriage in place while a court divides property and debts and makes orders about support and children. Both are court cases, and in many states they use the same forms and steps.
 
-Why choose separation if the court handles most of the same issues? Common reasons include religious beliefs, keeping a spouse on an insurance or benefit plan, and not yet meeting a state's residency rule for divorce. This guide explains how each process works, using California's court self-help pages as a worked example, and covers what changes for taxes, remarriage and timing. Family law is set by each state, so check your own state's rules and talk to a family lawyer before you file. This is general information, not legal advice.
+Why choose separation if the court handles most of the same issues? Common reasons include religious beliefs, keeping a spouse on an insurance or benefit plan, and not yet meeting a state's residency rule for divorce. This guide, checked against official sources on December 30, 2026, explains how each process works, using California's court self-help pages as a worked example, and covers what changes for taxes, remarriage and timing. Family law is set by each state, so check your own state's rules and talk to a family lawyer before you file. This is general information, not legal advice.
 
 ## Key Takeaways
 
@@ -204,6 +204,10 @@ Yes. Courts can make custody and child support orders in both legal separation a
 ### Is no-fault divorce available everywhere?
 
 Yes. Cornell's Wex says all states now recognize no-fault divorce, though some still allow fault-based divorce too.
+
+### Does legal separation change my federal filing status?
+
+Yes, if you are legally separated under a divorce or separate maintenance decree on the last day of the year. The IRS then treats you as unmarried.
 
 ## Resources
 

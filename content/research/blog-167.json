@@ -287,15 +287,25 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "In attorney search, the employer typically pays. The NALSC Code of Ethics refers throughout to employers that pay recruiting fees, and it bars a member firm from soliciting a candidate it placed \"while that candidate remains with the employer that paid the recruiting fee.\"",
+      "source_url": "https://www.nalsc.org/code-of-ethics",
+      "verified": true
+    },
+    {
+      "statement": "Lateral Link says it is based in more than a dozen locations across the United States and Asia, and that its team is made up of former biglaw attorneys. It says it places attorneys with clients including Am Law 200 firms and global corporations. Its partner team says it has moved partners and groups with $2 million to $50 million of business and has \"transacted over $1 Billion in overall portables.\" Lateral Link also notes sister companies under a common parent, including an AI recruiting platform.",
+      "source_url": "https://www.laterallink.com/",
+      "verified": true
+    },
+    {
+      "statement": "Lippman Jungers Bala describes itself as a global legal recruiting firm focused on \"top tier partner & practice group placement and new office openings.\" It says it has placed more than 400 partners and opened more than 20 offices for law firms in the U.S., Europe, Asia and Latin America, with offices in Los Angeles, Chicago, Milwaukee and New York.",
+      "source_url": "https://www.lippmanjungers.com/",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,

@@ -313,15 +313,25 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "The IRS page on limited liability companies describes the LLC as a state-law structure. Owners are called members. The IRS notes that most states do not restrict ownership, there is no maximum number of members, and most states allow single-member LLCs. A few types of business, such as banks and insurance companies, generally cannot be LLCs.",
+      "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/limited-liability-company-llc",
+      "verified": true
+    },
+    {
+      "statement": "The IRS overview of S corporations describes them as corporations that elect to pass income, losses, deductions and credits through to shareholders for federal tax purposes. Shareholders report that income on their personal returns at individual rates, which lets the business avoid double taxation on corporate income. The S corporation itself can still owe tax on certain built-in gains and passive income.",
+      "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporations",
+      "verified": true
+    },
+    {
+      "statement": "S corp.** An owner who works in the business is a shareholder-employee. The IRS guidance on S corporation compensation says the company \"must pay reasonable compensation to a shareholder-employee in return for services\" before it makes non-wage distributions. Wages carry Social Security, Medicare and income tax withholding. Distributions beyond that salary are not subject to employment taxes.",
+      "source_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,

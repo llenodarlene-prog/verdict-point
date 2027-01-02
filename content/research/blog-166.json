@@ -300,15 +300,25 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "FreeWill's home page says you can create a will for free in about 20 minutes. It says its tools are \"100% free\" and that it will never ask for credit card details or charge a fee to access your documents. The service is funded by partnerships with more than 2,400 nonprofits and businesses, and FreeWill says those partners have raised more than $15.2 billion in bequests.",
+      "source_url": "https://www.freewill.com/",
+      "verified": true
+    },
+    {
+      "statement": "LegalZoom's last will page says its will estate plans start at $129 and that its estate planning documents \"have been accepted in all 50 states.\" It lists three tiers:",
+      "source_url": "https://www.legalzoom.com/personal/estate-planning/last-will-and-testament.html",
+      "verified": true
+    },
+    {
+      "statement": "Cornell's Wex entry on wills explains that a valid will must follow the law where it is executed or where the person lives at signing or at death. It says a will should generally be in writing and signed by the testator, and the signing should be witnessed by two people. The person making the will must have capacity and intend the document to be their will.",
+      "source_url": "https://www.law.cornell.edu/wex/will",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,

@@ -199,6 +199,22 @@ A revocable trust generally does not. Federal estate tax applies only above the 
 
 Usually you, as trustee, during your life. A successor trustee takes over after death or incapacity.
 
+### Who is the grantor of a trust?
+
+The person who creates it, also called the settlor or trustor, according to the CFPB.
+
+### What is probate?
+
+The court process that proves a will is valid and supervises paying debts and distributing property.
+
+### Can the surviving spouse use unused estate tax exemption?
+
+The IRS says an estate may elect to pass unused exemption to a surviving spouse on a timely filed return.
+
+### Is a pour-over will enough on its own?
+
+No. Assets passing under it may still need probate. Funding the trust during life still matters.
+
 ## Resources
 
 - [Wex: will (Cornell LII)](https://www.law.cornell.edu/wex/will)

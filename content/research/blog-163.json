@@ -313,15 +313,25 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "Cornell's Wex entry on legal separation describes it as an arrangement in which a married couple lives apart but stays legally married. It can be agreed between the spouses or ordered by a court decree, and the rights of separated spouses depend on the form of separation and the laws where they live.",
+      "source_url": "https://www.law.cornell.edu/wex/legal_separation",
+      "verified": true
+    },
+    {
+      "statement": "The California courts' legal separation guide explains that before filing for divorce, one spouse must have lived in California for the past 6 months and in the filing county for at least 3 months. To file for legal separation, only one spouse must live in California, and there is no time requirement.",
+      "source_url": "https://selfhelp.courts.ca.gov/legal-separation",
+      "verified": true
+    },
+    {
+      "statement": "Taxes are one place where legal separation vs divorce can matter as much as the court order. Federal tax filing status depends on your marital status on the last day of the year. IRS Publication 501 says you are considered unmarried for the whole year if, on that date, you are unmarried or \"legally separated from your spouse under a divorce or separate maintenance decree.\" State law decides whether you are legally separated.",
+      "source_url": "https://www.irs.gov/publications/p501",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,

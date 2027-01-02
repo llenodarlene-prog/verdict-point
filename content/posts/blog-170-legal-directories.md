@@ -102,7 +102,7 @@ A directory profile is a communication about your services. The rules that apply
 
 - **Badges and ratings.** Only claim a rating or award you actually hold, and follow any conditions the directory sets for displaying it.
 - **Specialist language.** Words like "specialist" or "expert" can be restricted depending on your state.
-- **Reviews and testimonials.** Reviews must be genuine, and offering something in exchange for a review can raise problems.
+- **Reviews and testimonials.** Reviews must be genuine. Google's [guidance on getting reviews](https://support.google.com/business/answer/3474122) says offering incentives, such as free or discounted services, for posting, changing or removing reviews counts as fake and misleading content.
 - **Pay-per-lead programs.** Paying for advertising is generally allowed, but paying for recommendations is restricted in many states.
 
 Our overview of [attorney advertising rules](/legal-marketing/attorney-advertising-rules/) covers misleading claims, specialist claims and paid referrals in more detail. This is general information, not legal advice. Check your state's rules.
@@ -183,7 +183,24 @@ We could not verify either site's current plans because both blocked our check. 
 
 Yes. A directory profile is a communication about your services, so state advertising rules apply.
 
+### Should support staff have their own Google Business Profile?
+
+No. Google says support staff should not create their own profiles.
+
+### How should a solo lawyer at a branded office name a profile?
+
+Google suggests one shared profile named [brand/company]: [practitioner name].
+
+### Can I offer a discount for reviews?
+
+No. Google treats incentives for posting, changing or removing reviews as fake and misleading content.
+
+### What score does Best Lawyers use?
+
+Voters rate nominees from 1 to 5, where 5 means they would certainly refer a case, or choose Do Not Know.
+
 ## Resources
 
 - [Google Business Profile: Guidelines for representing your business](https://support.google.com/business/answer/3038177)
 - [Best Lawyers: Methodology](https://www.bestlawyers.com/methodology)
+- [Google Business Profile: Tips to get more reviews](https://support.google.com/business/answer/3474122)

@@ -225,6 +225,18 @@ Generally not. Most government-funded or guaranteed educational loans are not di
 
 Yes. Non-contingent liquidated debts must total less than $2,750,000.
 
+### How soon is the meeting of creditors?
+
+21 to 40 days after filing in Chapter 7, and 21 to 50 days in Chapter 13.
+
+### When do Chapter 13 plan payments start?
+
+Within 30 days of filing, even before the plan is confirmed.
+
+### Can I pay the filing fee in installments?
+
+Yes, with court permission, in up to four installments.
+
 ## Resources
 
 - [uscourts.gov: Chapter 7 Bankruptcy Basics](https://www.uscourts.gov/court-programs/bankruptcy/bankruptcy-basics/chapter-7-bankruptcy-basics)

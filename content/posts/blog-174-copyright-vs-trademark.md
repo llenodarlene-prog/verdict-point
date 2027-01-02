@@ -197,6 +197,18 @@ No. The Copyright Office says it is not a substitute for registration.
 
 The U.S. Copyright Office registers copyrights. The USPTO registers trademarks.
 
+### Does copyright protect ideas?
+
+No. It protects the expression of ideas, not the ideas, systems or methods themselves.
+
+### Are domain names protected by copyright?
+
+No. The Copyright Office says copyright does not protect domain names.
+
+### Do I need to publish a work to have copyright?
+
+No. The Copyright Office says publication is not necessary for protection.
+
 ## Resources
 
 - [U.S. Copyright Office: General FAQ](https://www.copyright.gov/help/faq/faq-general.html)

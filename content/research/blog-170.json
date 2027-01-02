@@ -109,6 +109,19 @@
       "source_type": "Primary or official page",
       "method": "Opened and read the live text (Claude fact-check).",
       "verified": true
+    },
+    {
+      "url": "https://support.google.com/business/answer/3474122",
+      "title": "Tips to get more reviews",
+      "publisher": "Google",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Reviews must reflect genuine experience; incentives for reviews are fake and misleading content",
+      "limitations": "Help page, undated; accessed date used",
+      "source_type": "Primary or official page",
+      "method": "Opened and read the live text (Claude fact-check).",
+      "verified": true
     }
   ],
   "statistics": [
@@ -236,15 +249,25 @@
   },
   "claims": [
     {
-      "statement": "",
-      "source_url": "",
-      "verified": false
+      "statement": "For many firms, the most-seen local listing is the Google Business Profile. Google's guidelines for representing your business set specific rules for lawyers.",
+      "source_url": "https://support.google.com/business/answer/3038177",
+      "verified": true
+    },
+    {
+      "statement": "Peer-review rankings recognize lawyers based on surveys of other lawyers. Best Lawyers' methodology page says it has used the same methodology for more than 40 years and calls its process \"Purely Peer Review.\"",
+      "source_url": "https://www.bestlawyers.com/methodology",
+      "verified": true
+    },
+    {
+      "statement": "Reviews and testimonials.** Reviews must be genuine. Google's guidance on getting reviews says offering incentives, such as free or discounted services, for posting, changing or removing reviews counts as fake and misleading content.",
+      "source_url": "https://support.google.com/business/answer/3474122",
+      "verified": true
     }
   ],
   "fact_check": {
-    "completed": false,
-    "reviewer": "",
-    "reviewed_at": ""
+    "completed": true,
+    "reviewer": "Claude (live primary-source fact-check)",
+    "reviewed_at": "2027-01-01"
   },
   "qa": {
     "completed": false,
