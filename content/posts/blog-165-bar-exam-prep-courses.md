@@ -137,7 +137,7 @@ AdaptiBar's [product page](https://www.adaptibar.com/) says it combines "real, r
 
 The same page lists other tools:
 
-![AdaptiBar pricing page showing MCQ Simulator products for the MBE or NextGen UBE at $495](/assets/images/posts/bar-exam-prep-courses/adaptibar-pricing-1600.jpg "AdaptiBar pricing page, captured January 2027.")
+![AdaptiBar essay practice screen with a Torts question and its Rule Funnel breaking the issue into assault elements](/assets/images/posts/bar-exam-prep-courses/adaptibar-writing-guide-1600.jpg "AdaptiBar essay practice with Rule Funnel, captured January 2027.")
 
 - A writing product with real released essay and performance test questions at $295
 - MBE video lectures by Professor Jonathan Grossman with 12-month access at $395

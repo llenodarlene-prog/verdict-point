@@ -97,7 +97,11 @@ FindLaw's legal directory advertising page describes profile placement across it
 
 ![FindLaw legal directory advertising page describing directory profile placement](/assets/images/posts/legal-directories/findlaw-directory-1600.jpg "FindLaw directory advertising page, captured January 2027.")
 
-Avvo, Martindale-Hubbell and Lawyers.com stayed on security checks for both our automated reader and a manual capture, so we do not describe their plans here.
+Martindale's home page invites searches of what it calls "the richest database of legal professionals," with a separate Grow Your Practice path for lawyers. Its listing plans and prices are not shown there.
+
+![Martindale home page with a lawyer search bar and a Grow Your Practice button](/assets/images/posts/legal-directories/martindale-home-1600.jpg "Martindale home page, captured January 2027.")
+
+Avvo and Lawyers.com stayed on security checks, so we do not describe their plans here.
 
 Use these questions with any consumer directory:
 
