@@ -18,13 +18,15 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-24
 modified: 2027-01-24
+image: /assets/images/posts/trademark-registration-services/featured-trademark-registration-services-1600.jpg
+image_alt: Trademark and patent application materials with a calendar and document checklist
 ---
 
 # Trademark Registration Services: USPTO Fees, Who Can File and How to Choose
 
 Trademark registration services help you apply for a federal trademark with the United States Patent and Trademark Office. They range from online filing companies to flat-fee trademark law firms. Before you compare them, know two facts from the USPTO. First, the government fee is $350 per class for an electronic base application, before any surcharges. Second, only trademark owners or their U.S.-licensed attorneys can file documents with the USPTO. A non-lawyer company cannot legally represent you there.
 
-This guide explains what the USPTO charges, what a service can and cannot do for you, how to spot a trademark scam, and how to compare providers. Official details come from USPTO pages read on December 31, 2026, including the fee schedule effective January 19, 2025, last revised November 1, 2026. Several filing companies' pricing pages blocked our automated check, so their prices are pending confirmation from the live pages. This is general information, not legal advice.
+This guide explains what the USPTO charges, what a service can and cannot do for you, how to spot a trademark scam, and how to compare providers. Official details come from USPTO pages read on December 31, 2026, including the fee schedule effective January 19, 2025, last revised November 1, 2026. Filing companies' prices come from screenshots of their public pages captured January 2, 2027. This is general information, not legal advice.
 
 ## Key Takeaways
 
@@ -130,7 +132,25 @@ The right choice among trademark registration services depends on risk. A distin
 
 ### Provider pricing
 
-Several online filing companies' pricing pages blocked our automated check or did not load, including LegalZoom, Trademark Engine, Rocket Lawyer, ZenBusiness and Trademarkia. Their prices and packages are pending confirmation from the live pages before publication. When you compare them, use the checklist below rather than headline prices alone.
+These are the service fees shown on each provider's public page in January 2027. Every one is charged on top of USPTO fees.
+
+| Provider | Packages shown | Attorney role stated |
+|---|---|---|
+| Trademark Engine | Basic $49, Standard $299, Premium $539, plus applicable fees | Basic says the application is reviewed by a U.S.-licensed attorney |
+| Rocket Lawyer | Starting at $400 with a Plus or Pro membership, plus USPTO fees | Experienced trademark attorney support |
+| Trademarkia | Entry $599, Standard $699, Premium $879, plus government fees | U.S. licensed attorney prepares a pre-filing advisement on every plan |
+| LegalZoom | Premium Trademark Registration $899, plus federal fees | Attorney files the application with the USPTO |
+| ZenBusiness | Price not shown publicly | Help center describes an attorney-reviewed filing service in the customer dashboard |
+
+![Trademark Engine pricing page showing Basic at $49, Standard at $299 and Premium at $539, each plus applicable fees](/assets/images/posts/trademark-registration-services/trademark-engine-pricing-1600.jpg "Trademark Engine pricing page, captured January 2027.")
+
+![LegalZoom Premium Trademark Registration at $899 plus federal fees, with attorney filing and search included](/assets/images/posts/trademark-registration-services/legalzoom-trademark-1600.jpg "LegalZoom trademark registration page, captured January 2027.")
+
+![Trademarkia plan comparison showing Entry at $599, Standard at $699 and Premium at $879, each plus government fees](/assets/images/posts/trademark-registration-services/trademarkia-pricing-1600.jpg "Trademarkia trademark plans page, captured January 2027.")
+
+![Rocket Lawyer trademark page stating registration starts at $400 with a Plus or Pro membership, plus USPTO fees](/assets/images/posts/trademark-registration-services/rocket-lawyer-trademark-1600.jpg "Rocket Lawyer trademark page, captured January 2027.")
+
+Compare what each package includes, not only the price. The checklist below helps.
 
 ## How to Compare Trademark Registration Services
 

@@ -187,6 +187,71 @@
       "source_type": "Primary or official page",
       "method": "Opened and read the live text (Claude fact-check).",
       "verified": true
+    },
+    {
+      "url": "https://www.barbri.com/bar-review-course/pricing/2027?tab=selfpay",
+      "title": "BARBRI 2027 bar review pricing",
+      "publisher": "BARBRI",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Premium $2,599 and Elite $3,599 sale prices; 1,000+ NCBE-licensed MBE questions",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://themisbar.com/bar-review/",
+      "title": "Themis Bar Review",
+      "publisher": "Themis Bar Review",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "July 2027 $2,195 paid in full or $2,395; 2028/2029 $1,895; 4-month access; Pass or Free Repeat Guarantee",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://www.kaptest.com/bar-exam",
+      "title": "Kaplan bar exam review",
+      "publisher": "Kaplan",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Complete $1,999, Ultimate $2,999; 4,000+ MBE questions; pass guaranteed or repeat free; up to 6 months",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://enroll.helixbarreview.org/helix-nextgen/",
+      "title": "Helix NextGen",
+      "publisher": "Helix Bar Review by AccessLex",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "$1,199; five months access; AccessLex co-developed NCBE NextGen practice materials",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://www.helixbarreview.org/helix-pass-rates",
+      "title": "Helix pass rates",
+      "publisher": "Helix Bar Review by AccessLex",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "July 2025 UBE first-time J.D. takers: 90% at 75% completion, 94% at 100% completion",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
     }
   ],
   "statistics": [

@@ -18,6 +18,8 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-18
 modified: 2027-01-18
+image: /assets/images/posts/llc-vs-s-corp/featured-llc-vs-s-corp-1600.jpg
+image_alt: Business owner reviewing a document beside LLC and S Corp binders and a laptop in an office
 ---
 
 # LLC vs S Corp: Taxes, Payroll and When to Elect
@@ -29,10 +31,10 @@ This guide uses IRS guidance read on December 30, 2026, to cover default LLC tax
 ## Key Takeaways
 
 - **An LLC is a legal entity. An S corp is a tax election.** The IRS describes the LLC as "a business structure allowed by state statute," while S status comes from filing Form 2553.
-- **Default LLC taxation depends on owners.** A single-member LLC is disregarded for income tax purposes. A domestic LLC with two or more members is taxed as a partnership unless it elects otherwise.
+- **Default LLC taxation depends on owners.** One owner: disregarded. Two or more: taxed as a partnership unless it elects otherwise.
 - **S corp owners who work in the business must take a salary.** The IRS says an S corporation must pay "reasonable compensation" to a shareholder-employee before making non-wage distributions.
 - **The possible saving sits in the distributions.** Wages carry Social Security and Medicare taxes. Distributions on top of a reasonable salary are not subject to employment taxes.
-- **Timing matters.** Form 2553 generally must be filed no more than 2 months and 15 days after the start of the tax year the election is meant to cover, and late-election relief exists in some cases.
+- **Timing matters.** Form 2553 is generally due within 2 months and 15 days of the start of the tax year it should cover. Late relief exists in some cases.
 
 ## LLC vs S Corp at a Glance
 

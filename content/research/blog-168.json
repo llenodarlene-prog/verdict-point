@@ -161,6 +161,71 @@
       "source_type": "Primary or official page",
       "method": "Opened and read the live text (Claude fact-check).",
       "verified": true
+    },
+    {
+      "url": "https://www.legalzoom.com/business/intellectual-property/trademark-registration-overview.html",
+      "title": "LegalZoom trademark registration",
+      "publisher": "LegalZoom",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Premium $899 plus federal fees; attorney filing",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://www.rocketlawyer.com/trademark",
+      "title": "Rocket Lawyer trademark",
+      "publisher": "Rocket Lawyer",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Starting at $400 with Plus or Pro membership plus USPTO fees",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://www.trademarkengine.com/",
+      "title": "Trademark Engine",
+      "publisher": "Trademark Engine",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Basic $49, Standard $299, Premium $539 plus applicable fees",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://www.trademarkia.com/tm_reg",
+      "title": "Trademarkia trademark registration",
+      "publisher": "Trademarkia",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Entry $599, Standard $699, Premium $879 plus government fees",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://help.zenbusiness.com/websites-domains-email/domain-trademark-availability",
+      "title": "ZenBusiness help: trademark availability",
+      "publisher": "ZenBusiness",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Attorney-reviewed trademark filing via dashboard; no public price",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
     }
   ],
   "statistics": [

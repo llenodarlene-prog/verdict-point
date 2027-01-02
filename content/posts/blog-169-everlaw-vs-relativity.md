@@ -18,6 +18,8 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-26
 modified: 2027-01-26
+image: /assets/images/posts/everlaw-vs-relativity/featured-everlaw-vs-relativity-1600.jpg
+image_alt: Litigation support team reviewing case documentation and workflow on a laptop
 ---
 
 # Everlaw vs Relativity: Pricing Models, AI, Security and Fit
@@ -64,6 +66,8 @@ Everlaw's [pricing page](https://www.everlaw.com/pricing/) headline is "Simple, 
 - Deep Dive for transcripts, with natural-language Q&A
 - An intake portal, case management and compliance reporting
 
+![Everlaw pricing page stating plans include unlimited users, with a quote request form](/assets/images/posts/everlaw-vs-relativity/everlaw-pricing-1600.jpg "Everlaw pricing page, captured January 2027.")
+
 The "single document no credits" wording suggests that some AI use at larger scale may draw on credits. Ask Everlaw how credits are priced and what counts as single-document use.
 
 ### Relativity
@@ -71,6 +75,8 @@ The "single document no credits" wording suggests that some AI use at larger sca
 Relativity's [aiR pricing page](https://www.relativity.com/pricing/) says you can "pay as you go, or lock in savings with a one- or three-year commitment." It says claiR, Assist, aiR Review, Privilege and Case Strategy are included with your committed data volume, with "no extra AI licenses required."
 
 Relativity also says open APIs, its App Hub and partner integrations come at no extra license cost. Some solutions are licensed separately, including data breach response, document translation, FOIA request management and data preservation.
+
+![Relativity aiR pricing page headed One commitment, AI included, describing committed data volume](/assets/images/posts/everlaw-vs-relativity/relativity-pricing-1600.jpg "Relativity aiR pricing page, captured January 2027.")
 
 ### What the difference means
 

@@ -174,6 +174,45 @@
       "source_type": "Primary or official page",
       "method": "Opened and read the live text (Claude fact-check).",
       "verified": true
+    },
+    {
+      "url": "https://www.rocketlawyer.com/pricing",
+      "title": "Rocket Lawyer pricing",
+      "publisher": "Rocket Lawyer",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Standard $12.41, Plus $20.75, Pro $29.08 a month billed yearly; 7-day trial",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://www.rocketlawyer.com/document/last-will-and-testament",
+      "title": "Rocket Lawyer last will and testament",
+      "publisher": "Rocket Lawyer",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Make a will for free and save, print and download",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://support.mygoodtrust.com/support/solutions/articles/66000513649-how-much-does-goodtrust-cost-",
+      "title": "How much does GoodTrust cost",
+      "publisher": "GoodTrust",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Estate+ $149; renews $39 a year",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
     }
   ],
   "statistics": [

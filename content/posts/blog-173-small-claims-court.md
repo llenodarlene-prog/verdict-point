@@ -18,6 +18,8 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-29
 modified: 2027-01-29
+image: /assets/images/posts/small-claims-court/featured-small-claims-court-1600.jpg
+image_alt: Person submitting documents at a small claims court clerk window
 ---
 
 # How to File in Small Claims Court: Limits, Costs and Steps

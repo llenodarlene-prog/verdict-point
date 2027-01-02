@@ -18,6 +18,8 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-31
 modified: 2027-01-31
+image: /assets/images/posts/llc-vs-sole-proprietorship/featured-llc-vs-sole-proprietorship-1600.jpg
+image_alt: Freelancer reviewing business structure options at a home desk
 ---
 
 # LLC vs Sole Proprietorship: Liability, Taxes, Cost and When to Switch

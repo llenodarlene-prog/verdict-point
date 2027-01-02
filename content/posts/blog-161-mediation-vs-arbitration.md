@@ -18,6 +18,8 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-17
 modified: 2027-01-17
+image: /assets/images/posts/mediation-vs-arbitration/featured-mediation-vs-arbitration-1600.jpg
+image_alt: Mediator facilitating a discussion between two parties, with an arbitrator shown in a separate panel
 ---
 
 # Mediation vs Arbitration: Cost, Process and Enforceability
@@ -163,11 +165,9 @@ Different lawyers handle these processes. The overview of [types of lawyers](/le
 
 ## Mediation vs Arbitration in Specific Settings
 
-**Employment and consumer contracts.** Some of these contracts include arbitration clauses. Enforcement can depend on federal and state law and on the clause's terms. Check current law for the specific type of claim.
+**Employment and consumer contracts.** Some include arbitration clauses. Enforcement depends on federal and state law and the clause's terms.
 
 **Divorce and family disputes.** Mediation can address parenting and property issues. Family law rules vary by state, and some issues may need court approval. For data on how often marriages end, see the [US divorce statistics](/legal/us-divorce-statistics/).
-
-**Securities disputes.** Brokerage agreements may send disputes to a forum run by the industry's self-regulatory organization. Check the agreement and that forum's current rules.
 
 **Federal civil cases.** Under 28 U.S.C. § 652, federal courts must have parties consider alternative dispute resolution and must offer at least one process. Check the district's local rules.
 

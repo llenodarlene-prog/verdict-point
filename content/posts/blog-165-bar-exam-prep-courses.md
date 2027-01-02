@@ -18,22 +18,24 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-20
 modified: 2027-01-20
+image: /assets/images/posts/bar-exam-prep-courses/featured-bar-exam-prep-courses-1600.jpg
+image_alt: Law graduate studying with outlines and flashcards at a desk
 ---
 
 # Bar Exam Prep Courses: Full Courses and Supplements Compared
 
 The best bar exam prep courses give you a structured study plan, real released questions, graded essay practice, and material that matches the exam your jurisdiction actually gives. That last point matters more than ever. Between July 2026 and July 2028, most jurisdictions are moving from the legacy Uniform Bar Exam to the NextGen UBE, according to the National Conference of Bar Examiners. A course built for the wrong format is a poor buy at any price.
 
-This guide compares full bar exam prep courses and lower-cost supplements using the providers' own public pages, checked on December 31, 2026. We note what each page states, what it costs where a price is published, and where a vendor's site blocked our check. No provider paid to be included, and we did not buy or test any course. Treat vendor pass rates and testimonials as marketing claims, not independent results.
+This guide compares full bar exam prep courses and lower-cost supplements using the providers' own public pages, checked December 31, 2026, and screenshots of those pages captured January 2, 2027. We note what each page states and what it costs. No provider paid to be included, and we did not buy or test any course. Treat vendor pass rates and testimonials as marketing claims, not independent results.
 
 ## Key Takeaways
 
 - **Check your exam format first.** NCBE lists jurisdictions starting the NextGen UBE in July 2026, July 2027 and July 2028.
 - **Full courses and supplements do different jobs.** A full course gives lectures, outlines, a schedule and practice. A supplement fills one gap, such as multiple-choice drills or essays.
-- **Published prices vary widely.** Crushendo lists its UBE Suite at $690. AdaptiBar lists its question bank at $495. Studicata+ is $29 a month.
+- **Published prices vary widely.** Full courses we checked ran from $690 (Crushendo) to $3,599 (BARBRI Elite). Kaplan starts at $1,999, Themis at $1,895 and Helix NextGen at $1,199.
 - **Real released questions are a key differentiator.** AdaptiBar and Crushendo both advertise licensed or real past questions.
-- **Read guarantees closely.** BARBRI's guarantee lets you repeat the course without paying additional tuition if you complete it and do not pass. Crushendo lists a 30-day money-back guarantee.
-- **Some big names were not verifiable.** Themis, Kaplan and UWorld blocked our automated check, so their prices and features are pending confirmation from their live pages.
+- **Read guarantees closely.** BARBRI, Themis and Kaplan all offer a repeat if you do not pass, each with conditions. Crushendo lists a 30-day money-back guarantee.
+- **Sales change the math.** BARBRI, Themis and Helix all showed limited-time discounts in January 2027, so check the current price.
 
 ## How We Compared Bar Exam Prep Courses
 
@@ -45,20 +47,19 @@ We checked each provider's public pages for five things:
 4. **Published price and access period.**
 5. **Refund or repeat terms.**
 
-We did not log in, buy accounts or sit practice exams. Where a page refused automated access, we say so rather than fill the gap from third-party sites. Features and prices change often, so confirm on the provider's page before you pay.
+We did not log in, buy accounts or sit practice exams. Where a page refused automated access, we used screenshots of the live public page captured on January 2, 2027. UWorld could not be captured, so we leave it out. Features and prices change often, so confirm on the provider's page before you pay.
 
 ## Bar Exam Prep Courses at a Glance
 
-| Provider | Type | Published price | Stated access | Notable stated features |
+| Provider | Type | Published price (Jan 2027) | Stated access | Notable stated features |
 |---|---|---|---|---|
-| BARBRI Bar Review | Full course | Not shown on pages we could load | Extended option: 6 to 10 months | Personal study plan, essay scoring and feedback, repeat guarantee |
-| Themis Bar Review | Full course | Pending verification | Pending | Site blocked our check |
-| Kaplan Bar Review | Full course | Pending verification | Pending | Site blocked our check |
-| UWorld Legal | Full course and question bank | Pending verification | Pending | Site blocked our check |
-| Helix Bar Review | Full course | Not shown on pages we loaded | Not stated | NextGen UBE focus, graded feedback, switch offer up to $275 |
-| Crushendo UBE Suite | Full course | $690 | Lifetime | 1,350+ real MBE questions, audio outlines, 30-day money-back guarantee |
+| BARBRI Bar Review | Full course | Premium $2,599, Elite $3,599 (sale prices) | Extended option: 6 to 10 months | 1,000+ NCBE-licensed MBE questions, repeat guarantee |
+| Themis Bar Review | Full course | $2,195 for July 2027 paid in full; $1,895 for 2028 or 2029 | 4 months | Pass or free repeat guarantee for first-time takers |
+| Kaplan Bar Review | Full course | Complete $1,999, Ultimate $2,999 | Up to 6 months | 4,000+ MBE questions, pass or repeat free |
+| Helix Bar Review | Full course | Helix NextGen $1,199 | Five months before the exam | Built by AccessLex, NextGen focus |
+| Crushendo UBE Suite | Full course | $690 | Lifetime | 1,350+ real MBE questions, 30-day money-back guarantee |
 | AdaptiBar | Supplement | $495 question bank | Varies by product | Licensed NCBE questions, adaptive drills |
-| Studicata+ | Subscription | $29 a month | Monthly | 180+ on-demand lectures for law school and bar prep |
+| Studicata+ | Subscription | $29 a month | Monthly | 180+ on-demand lectures |
 | Quimbee SideBar Videos | Supplement | Not shown on page we loaded | Not stated | 200+ short videos, 800+ quiz questions |
 
 ## Full Bar Exam Prep Courses
@@ -69,33 +70,49 @@ BARBRI's [bar review course page](https://www.barbri.com/bar-review-course/) des
 
 Its guarantee is specific. BARBRI says that if you complete a BARBRI Bar Review course and don't pass, you can repeat the course "without paying additional tuition." That is a repeat, not a refund. The page also describes an Extended U.S. Bar Prep course for international students that pairs Foundations in U.S. Law with 6 to 10 months of access and coaching.
 
-BARBRI's page promotes supplemental tools sold alongside the course, including an MCQ Simulator, a Writing Guide, flashcards, MBE video lectures and tutoring. We could not load a published course price, so confirm pricing directly.
+BARBRI's 2027 pricing page lists Premium Bar Review at $2,599 and Elite Bar Review at $3,599, both shown as sale prices against $2,999 and $3,999. Both include 1,000+ NCBE-licensed MBE questions or NextGen question sets. Elite adds AdaptiBar, CriticalPass and Quimbee supplements upfront.
+
+![BARBRI 2027 Bar Exam Review pricing page showing Premium Bar Review at $2,599 and Elite Bar Review at $3,599, each marked down from a higher list price](/assets/images/posts/bar-exam-prep-courses/barbri-pricing-1600.jpg "BARBRI 2027 bar review pricing page, captured January 2027.")
 
 **Best for:** students who want a large, structured program with a repeat option.
 
 ### Themis Bar Review
 
-Themis offers a full bar review course. Its site showed a human-verification check to our automated reader, and we did not try to get around it. Pricing, access period, guarantee terms and NextGen coverage are pending verification from the live page before this guide is published.
+Themis's bar review pricing page lists July 2027 exam prep at $2,195 if you pay full tuition now, or $2,395 if you pay $25 now, against a $2,995 list price. Prep for 2028 or 2029 exams is $1,895. Each option includes 4 months of access, and the page labels the savings as limited-time.
+
+Its FAQ describes a Pass or Free Repeat Guarantee: if you are a first-time Themis taker and do not pass, Themis provides a free repeat for the next administration of the same bar exam. The page also links to NextGen prep.
+
+![Themis Bar Review pricing page showing July 2027 prep at $2,195 paid in full or $2,395 with $25 down, and 2028 and 2029 prep at $1,895](/assets/images/posts/bar-exam-prep-courses/themis-pricing-1600.jpg "Themis Bar Review pricing page, captured January 2027.")
+
+**Best for:** students who want a lower-priced full course with a repeat guarantee.
 
 ### Kaplan Bar Review
 
-Kaplan's bar review site also blocked our automated check. We will confirm its pricing, format coverage and any pass guarantee from the live page before publishing. Until then, compare Kaplan's current terms directly on its site using the criteria in this guide.
+Kaplan's bar exam page lists two courses: Complete at $1,999 and Ultimate at $2,999. Complete includes 4,000+ exam-like MBE questions (3,000 for NextGen), released NCBE questions and unlimited writing grading. Ultimate adds one-on-one support, an attorney coach and 3 hours of private tutoring.
+
+Kaplan's feature list says "pass guaranteed or repeat for free" and up to 6 months of access. It also describes a NextGen course with 3,000+ realistic questions.
+
+![Kaplan bar review course page showing Complete at $1,999 and Ultimate at $2,999 with included features](/assets/images/posts/bar-exam-prep-courses/kaplan-pricing-1600.jpg "Kaplan bar review courses page, captured January 2027.")
+
+**Best for:** students who want a large question bank and optional tutoring.
 
 ### UWorld Legal
 
-UWorld's site refused our connection, so we have not verified its current bar products, prices or NextGen support. Those details are pending.
+UWorld's site refused both our automated check and a manual capture, so we could not verify its current bar products or prices. We have left it out of the comparison rather than rely on third-party figures.
 
 ### Helix Bar Review
 
-Helix says it offers active learning methods, personalized control of your study plan and expert support aimed at the NextGen UBE. Its home page reports a 90% pass rate on the July 2025 UBE. That is the provider's own figure, and the page does not explain the method, so treat it with care.
+Helix, from AccessLex Institute, lists Helix NextGen at $1,199. Its product page says AccessLex was selected by NCBE to co-develop official practice materials for the NextGen UBE, and that you get full course access five months before the exam.
 
-The page also offers a switching incentive. Students who put a deposit on another bar prep program can switch to Helix and "save up to $275." Student quotes mention game-style study tools and in-depth grader feedback. We did not find a published course price on the pages we loaded.
+Helix's pass-rate page reports July 2025 national UBE results for first-time J.D. takers: 90% for students who completed 75% of the course and 94% for those who completed all of it. These are the provider's own figures for the legacy UBE, not the NextGen exam, and depend on completion.
+
+![Helix NextGen product page showing a $1,199 price and a course overview](/assets/images/posts/bar-exam-prep-courses/helix-nextgen-1600.jpg "Helix NextGen product page, captured January 2027.")
 
 **Best for:** NextGen UBE takers who want graded feedback and an alternative to the largest providers.
 
 ### Crushendo UBE Suite
 
-Crushendo is the clearest on price. Its page lists the UBE Suite at $690 with immediate, lifetime access. It states the course includes:
+Crushendo is the lowest-priced full course we found. Its page lists the UBE Suite at $690 with immediate, lifetime access. It states the course includes:
 
 - 1,350+ real MBE questions
 - 300+ real essays with point sheets
@@ -103,6 +120,8 @@ Crushendo is the clearest on price. Its page lists the UBE Suite at $690 with im
 - 700+ short audio chunks and 250+ mnemonics
 - Written, audio and attack outlines, plus flashcards
 - Lifetime support and a 30-day money-back guarantee
+
+![Crushendo UBE Suite listing at $690 with real MBE questions, essays, performance tests and lifetime access](/assets/images/posts/bar-exam-prep-courses/crushendo-ube-suite-1600.jpg "Crushendo UBE Suite page, captured January 2027.")
 
 Crushendo also offers one-on-one tutoring, which several testimonials on the page mention. Its page includes a comparison table against other providers, but we did not rely on its figures for competitors.
 
@@ -118,6 +137,8 @@ AdaptiBar's [product page](https://www.adaptibar.com/) says it combines "real, r
 
 The same page lists other tools:
 
+![AdaptiBar pricing page showing MCQ Simulator products for the MBE or NextGen UBE at $495](/assets/images/posts/bar-exam-prep-courses/adaptibar-pricing-1600.jpg "AdaptiBar pricing page, captured January 2027.")
+
 - A writing product with real released essay and performance test questions at $295
 - MBE video lectures by Professor Jonathan Grossman with 12-month access at $395
 - CriticalPass flashcards for the MBE, UBE or NextGen UBE, from $135 to $295
@@ -131,15 +152,19 @@ Studicata says it is trusted by more than 100,000 students and bar takers. Studi
 
 **Best for:** students who want low-cost lectures month to month, or review that continues from law school.
 
+![Studicata video lectures page showing the Studicata+ plan at $29 a month](/assets/images/posts/bar-exam-prep-courses/studicata-pricing-1600.jpg "Studicata video lectures page, captured January 2027.")
+
 ### Quimbee SideBar Videos
 
 Quimbee SideBar Videos are built to supplement a full course. Quimbee says there are 200+ videos of 5 to 7 minutes covering every bar subject, with 800+ multiple-choice questions in short quizzes. It says they cover all UBE jurisdictions plus California and Florida, and now include NextGen-aligned lessons.
 
 **Best for:** students who get stuck on specific rules and want short visual explanations.
 
+![Quimbee SideBar Videos overview page describing short illustrated bar exam lessons](/assets/images/posts/bar-exam-prep-courses/quimbee-sidebar-1600.jpg "Quimbee SideBar Videos overview page, captured January 2027.")
+
 ### A note on related products
 
-Several supplements appear across more than one provider's site. BARBRI's page promotes an MCQ Simulator, a Writing Guide, CriticalPass flashcards and Quimbee SideBar Videos. AdaptiBar's page sells CriticalPass and Quimbee SideBar too, and Quimbee's page points readers to AdaptiBar's MCQ Simulator and Writing Guide. If you are comparing bundles, check whether you are buying overlapping tools twice.
+Several supplements appear on more than one site. BARBRI's Elite tier bundles AdaptiBar, CriticalPass and Quimbee, and AdaptiBar and Quimbee each promote the other's tools. If you are comparing bundles, check whether you are buying overlapping tools twice.
 
 ## Free and Official Materials
 
@@ -170,13 +195,7 @@ Confirm your own date with your bar admission office, since plans can change. Ou
 - **Repeat taker:** targeted supplements for your weakest section, plus graded feedback.
 - **Strong on essays, weak on multiple choice:** a question bank with real released questions.
 
-**Then check these points on the provider's page:**
-
-- Stated support for your exam format and jurisdiction
-- Real released questions, not only practice items written by the vendor
-- How many essays are graded and how fast
-- The access period, and whether it covers a retake
-- The exact refund or repeat terms, including any conditions
+Then check the provider's page against the five criteria in our method above, especially access period and the exact repeat or refund conditions.
 
 Pass rates differ a lot by jurisdiction and test taker, as our state-by-state [bar exam pass rates](/legal/bar-exam-pass-rates/) show. A provider's headline rate is not a prediction for you. For context on the profession you are joining, see our [legal industry statistics by firm size](/legal/legal-industry-statistics-firm-size/).
 
@@ -188,7 +207,7 @@ Pick bar exam prep courses that match your exam format first, then compare pract
 
 ### How much do bar exam prep courses cost?
 
-Published prices we found range from $29 a month for Studicata+ to $690 for Crushendo's UBE Suite. Several providers did not show prices on pages we could check.
+Full courses we checked ranged from $690 for Crushendo to $3,599 for BARBRI Elite in January 2027. Studicata+ is $29 a month.
 
 ### Do I need a full course to pass the bar?
 

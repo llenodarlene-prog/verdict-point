@@ -18,13 +18,15 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-23
 modified: 2027-01-23
+image: /assets/images/posts/legal-directories/featured-legal-directories-1600.jpg
+image_alt: Lawyer checking a firm listing on a laptop near a map display
 ---
 
 # Legal Directories: How Law Firms Should Choose and Manage Listings
 
 Legal directories are websites that list lawyers and law firms so potential clients, referral sources and other lawyers can find them. They fall into three broad groups: consumer lawyer directories with free and paid profiles, peer-review rankings that recognize lawyers through surveys, and general local listings such as a Google Business Profile. Each works differently, costs differently and carries different rules.
 
-This guide explains how to choose legal directories and keep listings accurate, using the pages we could verify on December 31, 2026. Google's Business Profile guidelines and Best Lawyers' methodology loaded for us. Most consumer directory sites, including Avvo, FindLaw, Justia, Martindale-Hubbell, Super Lawyers and Lawyers.com, blocked our automated check, so their current plans and prices are pending confirmation from their live pages. We did not buy any listing, and no directory paid to be included.
+This guide explains how to choose legal directories and keep listings accurate, using the pages we could verify on December 31, 2026. Google's Business Profile guidelines and Best Lawyers' methodology loaded for us. Justia, FindLaw and Super Lawyers come from screenshots of their public pages captured January 2, 2027. Avvo, Martindale-Hubbell and Lawyers.com could not be captured. We did not buy any listing, and no directory paid to be included.
 
 ## Key Takeaways
 
@@ -34,7 +36,7 @@ This guide explains how to choose legal directories and keep listings accurate, 
 - **Paid placement and earned recognition are different.** Know which you are buying before you pay.
 - **Consistency matters more than volume.** Wrong phone numbers and old addresses across directories confuse clients.
 - **Advertising rules still apply.** Directory profiles, badges and reviews are communications about your services.
-- **Pricing for most consumer directories is pending.** Their sites blocked our check.
+- **Free listings exist.** Justia offers free profiles for licensed attorneys, with premium placements as an upgrade.
 
 ## The Three Types of Legal Directories
 
@@ -79,15 +81,25 @@ Its stated process:
 
 Best Lawyers says the nominator and the number of nominations "has no effect on a lawyer's recognition." It does not accept nominations for in-house lawyers, and it suggests nominees have at least 10 years in practice. It also awards "Lawyer of the Year" to one lawyer per specialty and metro area per edition, and runs "Ones to Watch" for earlier-career lawyers.
 
-Other peer-review and rating products use their own methods. Super Lawyers and Martindale-Hubbell ratings pages did not load for our check, so we have not described their methods here. Read each methodology before citing a rating in your marketing.
+Super Lawyers describes a patented multiphase selection process that combines peer nominations and evaluations with independent research, scoring each candidate on 12 indicators of peer recognition and professional achievement. Selections are made annually, state by state. Read each methodology before citing a rating in your marketing.
+
+![Super Lawyers selection process page describing a patented multiphase process based on peer nominations and independent research](/assets/images/posts/legal-directories/super-lawyers-selection-1600.jpg "Super Lawyers selection process page, captured January 2027.")
 
 ## Consumer Lawyer Directories
 
 Consumer directories let people search for lawyers by location and practice area. Most offer a free basic profile and paid upgrades, such as better placement, extra content, lead forms or call tracking.
 
-We could not verify the current plans of the largest consumer legal directories. Avvo, FindLaw, Justia, Lawyers.com and Martindale-Hubbell all blocked our automated check or denied access, and we did not try to get around those blocks. Their pricing and features are pending confirmation from their live pages before this guide is published. That includes a head-to-head comparison of Avvo and FindLaw.
+Justia's lawyer directory page lists free profiles for licensed attorneys, distribution in the Justia and LII directories, and premium placements for higher visibility. It says the directory gets over a million visits a month.
 
-Until then, use these questions with any consumer directory:
+![Justia Lawyer Directory page listing free profiles for licensed attorneys and premium placements](/assets/images/posts/legal-directories/justia-directory-1600.jpg "Justia Lawyer Directory marketing page, captured January 2027.")
+
+FindLaw's legal directory advertising page describes profile placement across its directory network. It does not show a public price.
+
+![FindLaw legal directory advertising page describing directory profile placement](/assets/images/posts/legal-directories/findlaw-directory-1600.jpg "FindLaw directory advertising page, captured January 2027.")
+
+Avvo, Martindale-Hubbell and Lawyers.com stayed on security checks for both our automated reader and a manual capture, so we do not describe their plans here.
+
+Use these questions with any consumer directory:
 
 - **Is the free profile enough?** Claim and correct free profiles before paying for anything.
 - **What exactly does the paid tier add?** Placement, badges, lead forms, call tracking or content.
@@ -177,7 +189,7 @@ It depends on your practice and market. Track leads from each listing to signed 
 
 ### Is Avvo or FindLaw better?
 
-We could not verify either site's current plans because both blocked our check. Compare them using the questions in this guide.
+FindLaw describes directory profile placement without a public price, and Avvo's site could not be captured. Compare them using the questions in this guide.
 
 ### Do directory profiles have to follow advertising rules?
 

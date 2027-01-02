@@ -18,6 +18,8 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-27
 modified: 2027-01-27
+image: /assets/images/posts/chapter-7-vs-chapter-13/featured-chapter-7-vs-chapter-13-1600.jpg
+image_alt: Person discussing a budget and financial paperwork with an adviser
 ---
 
 # Chapter 7 vs Chapter 13 Bankruptcy: Differences, Eligibility and Costs
