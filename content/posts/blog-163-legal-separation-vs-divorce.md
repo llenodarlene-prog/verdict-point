@@ -18,6 +18,8 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-19
 modified: 2027-01-19
+image: /assets/images/posts/legal-separation-vs-divorce/featured-legal-separation-vs-divorce-1600.jpg
+image_alt: Couple meeting a family lawyer across a desk
 ---
 
 # Legal Separation vs Divorce: Key Differences and How to Choose

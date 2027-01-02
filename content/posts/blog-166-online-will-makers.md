@@ -18,6 +18,8 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-21
 modified: 2027-01-21
+image: /assets/images/posts/online-will-makers/featured-online-will-makers-1600.jpg
+image_alt: Person preparing an online will at a kitchen table with a laptop
 ---
 
 # Online Will Makers: Prices, Plans and What You Still Have to Do
@@ -46,7 +48,7 @@ We looked at each provider's public pages for:
 4. **Attorney access**, if any, and how long it lasts.
 5. **State coverage** and stated exclusions.
 
-We did not create accounts, pay for plans or review finished documents. Where a site blocked our check, we say so. Rocket Lawyer's will page did not load for our automated reader, so its current terms are pending verification.
+We did not create accounts, pay for plans or review finished documents. Rocket Lawyer blocked our automated reader, so we used screenshots of its live public pages captured January 2, 2027.
 
 ## Online Will Makers at a Glance
 
@@ -55,10 +57,9 @@ We did not create accounts, pay for plans or review finished documents. Where a 
 | FreeWill | Free | None | Not stated | Funded by nonprofit partners, no credit card |
 | Quicken WillMaker & Trust | $109 Starter Plan | $149 Plus, $219 All Access | Not valid in Louisiana, U.S. territories or Canada | Prices shown during a 25% off sale |
 | LegalZoom | $129 Basic Will | $149 Pro Will, $299 Premium Will | Says documents accepted in all 50 states | Attorney consultations on higher tiers |
-| GoodTrust Estate+ | $149 for will, trust and directives | Not compared here | Says valid in all 50 states | Digital vault |
+| GoodTrust Estate+ | $149 for will, trust and directives | Renews at $39 a year | Says valid in all 50 states | Digital vault |
 | Trust & Will | $199 Will Plan | $499 Trust Plan | Not stated on the page we checked | $49 yearly membership listed |
-| Ethos | Not shown on the page we loaded | Not shown | Not available in Alaska or Louisiana | Attorney-approved templates |
-| Rocket Lawyer | Pending verification | Pending | Pending | Site blocked our check |
+| Rocket Lawyer | Free will template | Membership from $12.41 a month, billed yearly | Not stated | 7-day free trial |
 
 ## Free Online Will Maker
 
@@ -67,6 +68,8 @@ We did not create accounts, pay for plans or review finished documents. Where a 
 FreeWill's [home page](https://www.freewill.com/) says you can create a will for free in about 20 minutes. It says its tools are "100% free" and that it will never ask for credit card details or charge a fee to access your documents. The service is funded by partnerships with more than 2,400 nonprofits and businesses, and FreeWill says those partners have raised more than $15.2 billion in bequests.
 
 The model is worth understanding. FreeWill says one in six users include a charity in their will, and the site invites you to consider a gift. You do not have to leave one. FreeWill also says online estate planning "isn't suitable for everyone" and that it points out where an attorney may help as you answer questions. Its tools include a durable financial power of attorney.
+
+![FreeWill home page offering a free will with no credit card required](/assets/images/posts/online-will-makers/freewill-home-1600.jpg "FreeWill home page, captured January 2027.")
 
 **Best for:** people with simple estates who want a basic will at no cost.
 
@@ -77,6 +80,8 @@ The model is worth understanding. FreeWill says one in six users include a chari
 Nolo's Quicken WillMaker & Trust is downloadable and online software for wills, living trusts, healthcare directives and financial powers of attorney. Nolo says a team of lawyer-editors keeps documents in line with each state's laws, but it also states that its estate planning documents are "not valid in Louisiana, U.S. Territories, or Canada."
 
 Its pricing page showed three plans during a 25% off New Year sale:
+
+![WillMaker pricing page showing Starter at $109, Plus at $149 and All Access at $219 with a sale banner](/assets/images/posts/online-will-makers/willmaker-pricing-1600.jpg "Quicken WillMaker & Trust pricing page, captured January 2027.")
 
 - **Starter Plan: $109**
 - **Plus Plan: $149**
@@ -94,6 +99,8 @@ LegalZoom's [last will page](https://www.legalzoom.com/personal/estate-planning/
 - **Pro Will, $149:** adds a healthcare directive, medical and financial powers of attorney, a HIPAA authorization, unlimited revisions for 30 days, one printed and shipped set, and unlimited 30-minute attorney consultations for 30 days, which then renew at $25 a month.
 - **Premium Will, $299:** extends revisions and attorney consultations to 1 year, with renewal at $199 a year, and adds an annual one-hour estate planning review with an attorney plus discounts on other services.
 
+![LegalZoom will pricing showing Basic Will at $129, Pro Will at $149 and Premium Will at $299](/assets/images/posts/online-will-makers/legalzoom-will-pricing-1600.jpg "LegalZoom last will pricing, captured January 2027.")
+
 The attorneys are described as independent. Watch the renewal terms if you do not want ongoing charges.
 
 **Best for:** people who want the option to ask an attorney questions while they complete documents.
@@ -103,6 +110,8 @@ The attorneys are described as independent. Watch the renewal terms if you do no
 GoodTrust says its Estate+ plan covers an unlimited will, trust and directives for $149, and that its documents are valid in all 50 states. It says the average plan takes about 20 minutes to complete. A Digital Vault stores documents and tracks online accounts you can share with others.
 
 GoodTrust says its documents are crafted by estate planning attorneys. Treat the "valid in all 50 states" line as a claim about the document template. Validity still depends on signing your will correctly.
+
+![GoodTrust help article stating Estate+ costs $149 and renews at $39 a year](/assets/images/posts/online-will-makers/goodtrust-pricing-1600.jpg "GoodTrust pricing help article, captured January 2027.")
 
 **Best for:** people who want a will and trust in one low-cost plan, plus digital account planning.
 
@@ -115,19 +124,21 @@ Trust & Will's pricing page lists:
 - **Attorney service, from $2,500:** a match with a pre-screened attorney for complex needs.
 - **Membership, $49 a year:** AI-powered answers, a Digital Vault and one free document shipment per year.
 
+![Trust & Will pricing article listing a $199 will, a $499 trust-based plan and a $49 yearly membership](/assets/images/posts/online-will-makers/trust-and-will-pricing-1600.jpg "Trust & Will pricing help article, captured January 2027.")
+
 Trust & Will says most people are covered by its Trust Plan, but it recommends an attorney for a child with special needs, high-net-worth estates of $15 million or more, a business with 3 or more employees, or complex blended-family dynamics. It also tells users to "sign and notarize the documents" after receiving them.
 
 **Best for:** homeowners weighing a trust to avoid probate, with an attorney path if needs grow. The underlying choice is explained in [will vs trust](/legal/will-vs-trust/).
 
-### Ethos
-
-Ethos offers attorney-approved will and trust templates through Ethos Estate Planning, LLC. Its page says documents follow state-specific laws, that execution requirements vary by state, and that the service is "not available in AK and LA." Ethos also says it does not offer legal or tax advice. We did not find a price on the page we loaded.
-
-**Best for:** people already exploring Ethos products who live in a supported state.
-
 ### Rocket Lawyer
 
-Rocket Lawyer's wills page blocked our automated check, and we did not try to get around it. Its pricing, membership terms and state coverage are pending verification from the live page before publishing.
+Rocket Lawyer's last will page invites you to make a will "for free" and save, print and download it. Its broader services come through membership. The pricing page lists Standard at $12.41 a month, Plus at $20.75 and Pro at $29.08, each billed yearly after a free 7-day trial. Plans include unlimited documents and e-signatures, plus set numbers of attorney questions.
+
+![Rocket Lawyer pricing page showing Standard, Plus and Pro memberships at $12.41, $20.75 and $29.08 a month billed yearly](/assets/images/posts/online-will-makers/rocket-lawyer-pricing-1600.jpg "Rocket Lawyer membership pricing page, captured January 2027.")
+
+**Best for:** people who want ongoing document and attorney access, not just a will.
+
+Ethos, which also sells online wills, redirected to another site during our capture and is not reviewed here.
 
 ## What Makes an Online Will Valid
 

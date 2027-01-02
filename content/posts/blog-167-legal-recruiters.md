@@ -18,6 +18,8 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-22
 modified: 2027-01-22
+image: /assets/images/posts/legal-recruiters/featured-legal-recruiters-1600.jpg
+image_alt: Legal recruiter meeting an attorney in a quiet office lounge
 ---
 
 # Legal Recruiters: How They Work, Who Pays and How to Choose One

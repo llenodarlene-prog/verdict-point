@@ -18,6 +18,8 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-30
 modified: 2027-01-30
+image: /assets/images/posts/copyright-vs-trademark/featured-copyright-vs-trademark-1600.jpg
+image_alt: Designer desk with a camera, sketchbook, and copyright and trademark symbols
 ---
 
 # Copyright vs Trademark: What Each Protects and How to Register

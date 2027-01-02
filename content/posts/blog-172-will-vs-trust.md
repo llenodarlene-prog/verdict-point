@@ -18,6 +18,8 @@ ai_exception_reason:
 author: Darlene Aberin
 published: 2027-01-28
 modified: 2027-01-28
+image: /assets/images/posts/will-vs-trust/featured-will-vs-trust-1600.jpg
+image_alt: Two estate planning folders, a will and a trust, beside house keys
 ---
 
 # Will vs Trust: Which One Do You Need?

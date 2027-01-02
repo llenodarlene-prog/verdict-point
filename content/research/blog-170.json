@@ -122,6 +122,45 @@
       "source_type": "Primary or official page",
       "method": "Opened and read the live text (Claude fact-check).",
       "verified": true
+    },
+    {
+      "url": "https://www.justia.com/marketing/lawyer-directory/",
+      "title": "Justia Lawyer Directory",
+      "publisher": "Justia",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Free profiles; Justia and LII distribution; premium placements; over a million visits a month",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://www.findlaw.com/lawyer-marketing/services/legal-directory-advertising/",
+      "title": "FindLaw legal directory advertising",
+      "publisher": "FindLaw",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Directory profile placement; no public price",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
+    },
+    {
+      "url": "https://www.superlawyers.com/about/selection-process/",
+      "title": "Super Lawyers selection process",
+      "publisher": "Super Lawyers",
+      "year": "2027",
+      "published_at": "2027-01-02",
+      "accessed_at": "2027-01-02",
+      "scope": "Patented multiphase process; 12 indicators; annual, state by state",
+      "limitations": "Vendor marketing page; verified from an owner-supplied screenshot of the live public page captured 2027-01-02; prices change",
+      "source_type": "Vendor page",
+      "method": "Read from owner-supplied screenshot of the live public page (Claude review).",
+      "verified": true
     }
   ],
   "statistics": [
